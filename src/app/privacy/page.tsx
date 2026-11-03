@@ -1,0 +1,51 @@
+export default function PrivacyPage() {
+  return (
+    <div className="max-w-3xl mx-auto px-4 py-12">
+      <h1 className="text-4xl font-serif font-bold mb-4">Privacy Policy</h1>
+      <p className="text-sm text-text-muted mb-8">Last Updated: November 2026</p>
+
+      <div className="space-y-8 text-sm leading-relaxed text-text">
+        <section className="space-y-3">
+          <h2 className="text-xl font-serif font-bold">1. How We Protect Student Identity</h2>
+          <p>
+            UniVox PK was built with a fundamental privacy principle: <strong>students should never face academic or administrative backlash for sharing honest educational feedback.</strong>
+          </p>
+          <p>
+            When you verify your enrollment via @edu.pk email or student identification documents, your real identity is verified once and permanently severed from your public reviews. Your reviews are displayed solely under your chosen pseudonym.
+          </p>
+        </section>
+
+        <section className="space-y-3">
+          <h2 className="text-xl font-serif font-bold">2. Information We Collect</h2>
+          <ul className="list-disc list-inside space-y-1.5 text-text-muted">
+            <li><strong>Account data:</strong> Name, email address, and authentication provider identifiers.</li>
+            <li><strong>Verification proof:</strong> University email confirmation or temporary document uploads. Verification documents are inspected privately by authorized moderators and deleted following verification approval.</li>
+            <li><strong>Review contributions:</strong> Star ratings, criteria scores, program names, and written comments.</li>
+          </ul>
+        </section>
+
+        <section className="space-y-3">
+          <h2 className="text-xl font-serif font-bold">3. Evidence & Media Stripping</h2>
+          <p>
+            Optional photos or document evidence attached to reviews (e.g. syllabus or fee receipt) have all EXIF metadata (including location, device serials, and timestamps) stripped prior to storage.
+          </p>
+        </section>
+
+        <section className="space-y-3">
+          <h2 className="text-xl font-serif font-bold">4. Zero Data Selling</h2>
+          <p>
+            UniVox PK does not sell student data, personal information, or browsing activity to commercial advertisers, student recruiters, or third-party data brokers.
+          </p>
+        </section>
+
+        <section className="space-y-3">
+          <h2 className="text-xl font-serif font-bold">5. Account & Data Deletion</h2>
+          <p>
+            You can delete your account at any time through your dashboard profile settings. Upon deletion, your personal details are expunged from our database records.
+          </p>
+        </section>
+      </div>
+    </div>
+  );
+}
+

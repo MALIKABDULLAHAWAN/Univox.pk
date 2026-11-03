@@ -1,0 +1,123 @@
+'use client';
+
+import { useState } from 'react';
+import Button from '@/components/ui/Button';
+import TextInput from '@/components/ui/TextInput';
+import { ShieldAlert, CheckCircle2 } from 'lucide-react';
+
+export default function TakedownPage() {
+  const [submitted, setSubmitted] = useState(false);
+  const [formData, setFormData] = useState({
+    name: '',
+    institution: '',
+    officialEmail: '',
+    reviewUrl: '',
+    reason: 'DEFAMATION',
+    details: '',
+  });
+
+  const handleSubmit = (e: React.FormEvent) => {
+    e.preventDefault();
+    setSubmitted(true);
+  };
+
+  if (submitted) {
+    return (
+      <div className="max-w-2xl mx-auto px-4 py-20 text-center space-y-6">
+        <div className="w-16 h-16 rounded-full bg-emerald-100 text-emerald-600 flex items-center justify-center mx-auto">
+          <CheckCircle2 className="w-8 h-8" />
+        </div>
+        <h1 className="text-3xl font-serif font-bold">Request Received</h1>
+        <p className="text-sm text-text-muted max-w-md mx-auto">
+          Your notice has been routed to the UniVox PK Legal & Moderation Board. We review official institutional submissions within 3 business days.
+        </p>
+        <Button href="/" variant="secondary">
+          Return to Home
+        </Button>
+      </div>
+    );
+  }
+
+  return (
+    <div className="max-w-3xl mx-auto px-4 py-12">
+      <div className="flex items-center gap-3 mb-4 text-amber-700 dark:text-amber-400">
+        <ShieldAlert className="w-8 h-8" />
+        <h1 className="text-3xl lg:text-4xl font-serif font-bold text-text">Content & Takedown Request</h1>
+      </div>
+
+      <p className="text-sm text-text-muted mb-8 leading-relaxed">
+        If you are an authorized representative of an academic institution or an individual subject to demonstrable defamation or copyright infringement, please submit formal notice using this form.
+      </p>
+
+      <form onSubmit={handleSubmit} className="bg-surface border border-border rounded-[28px] p-6 lg:p-8 space-y-6 shadow-sm">
+        <div className="grid grid-cols-1 sm:grid-cols-2 gap-4">
+          <TextInput
+            label="Representative Name"
+            placeholder="Dr. / Prof. / Registrar Name"
+            value={formData.name}
+            onChange={(e) => setFormData({ ...formData, name: e.target.value })}
+            required
+          />
+          <TextInput
+            label="Institution / Department"
+            placeholder="e.g. Registrar Office, NUST"
+            value={formData.institution}
+            onChange={(e) => setFormData({ ...formData, institution: e.target.value })}
+            required
+          />
+        </div>
+
+        <TextInput
+          label="Official Institutional Email (@edu.pk)"
+          placeholder="registrar@institution.edu.pk"
+          type="email"
+          value={formData.officialEmail}
+          onChange={(e) => setFormData({ ...formData, officialEmail: e.target.value })}
+          helperText="Requests from non-institutional email addresses require additional identity verification"
+          required
+        />
+
+        <TextInput
+          label="URL of Contested Review or Listing"
+          placeholder="https://univox.pk/universities/1..."
+          type="url"
+          value={formData.reviewUrl}
+          onChange={(e) => setFormData({ ...formData, reviewUrl: e.target.value })}
+          required
+        />
+
+        <div className="flex flex-col gap-1.5">
+          <label className="text-sm font-medium text-text">Primary Grounds for Request</label>
+          <select
+            value={formData.reason}
+            onChange={(e) => setFormData({ ...formData, reason: e.target.value })}
+            className="h-12 px-4 rounded-[12px] bg-surface border border-border text-sm text-text focus:outline-none focus:ring-2 focus:ring-primary"
+          >
+            <option value="DEFAMATION">Unsubstantiated Personal Attack / Slander</option>
+            <option value="FALSE_FACTS">Verifiable Factual Error in Fee / Accreditation Data</option>
+            <option value="PRIVACY_VIOLATION">Disclosure of Non-Public Personal Phone/Address</option>
+            <option value="COPYRIGHT">Copyright or Trademark Infringement</option>
+            <option value="OTHER">Other Institutional Dispute</option>
+          </select>
+        </div>
+
+        <div className="flex flex-col gap-1.5">
+          <label className="text-sm font-medium text-text">Detailed Explanation & Evidentiary Proof</label>
+          <textarea
+            rows={5}
+            placeholder="Please specify which statements are contested and reference official institutional policies or documents..."
+            value={formData.details}
+            onChange={(e) => setFormData({ ...formData, details: e.target.value })}
+            className="w-full p-4 rounded-xl border border-border bg-surface text-text text-sm focus:outline-none focus:ring-2 focus:ring-primary resize-none"
+            required
+          />
+        </div>
+
+        <Button type="submit" variant="primary" className="w-full">
+          Submit Formal Notice
+        </Button>
+      </form>
+    </div>
+  );
+}
+
