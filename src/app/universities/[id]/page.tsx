@@ -47,7 +47,10 @@ export default async function UniversityPage(props: { params: Promise<{ id: stri
   const tab = TABS.find(([id]) => id === searchParams.tab)?.[0] ?? 'overview';
   const base = `/universities/${summary.slug}`;
   const deptQuery = searchParams.dept?.toLowerCase() ?? '';
-  const unchecked = university.fees.some((f) => !f.lastVerified) || university.scholarships.some((s) => !s.sourceUrl);
+  const unchecked = [
+    university.fees.some((f) => !f.lastVerified) && 'Fees',
+    university.scholarships.some((s) => !s.sourceUrl) && 'Scholarships',
+  ].filter(Boolean).join(' and ').replace('and S', 'and s');
   const facts: [string, string | null][] = [
     ['Type', university.sector],
     ['Main campus', `${university.city}, ${university.province}`],
@@ -92,7 +95,7 @@ export default async function UniversityPage(props: { params: Promise<{ id: stri
 
       {unchecked && (
         <UncheckedNote>
-          <strong>Fees and scholarships here aren&apos;t checked yet.</strong> Confirm them with the university before you decide.
+          <strong>{unchecked} here aren&apos;t checked yet.</strong> Confirm them with the university before you decide.
         </UncheckedNote>
       )}
 
