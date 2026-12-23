@@ -107,3 +107,8 @@
     display: none;
   }
 }
+
+/* Preview only: keep Vercel's comment button out of the pictures. */
+vercel-live-feedback {
+  display: none !important;
+}
