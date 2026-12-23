@@ -11,7 +11,7 @@
     "db:push": "prisma db push",
     "db:seed": "prisma db seed",
     "postinstall": "prisma generate",
-    "vercel-build": "prisma generate && prisma db push --skip-generate && prisma db execute --file prisma/lock-down.sql --schema prisma/schema.prisma && prisma db seed && next build"
+    "vercel-build": "node --experimental-strip-types scripts/vercel-build.ts"
   },
   "dependencies": {
     "@prisma/client": "^5.15.0",

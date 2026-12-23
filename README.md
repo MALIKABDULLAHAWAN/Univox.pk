@@ -26,7 +26,14 @@ fees or paid listings means moving to a paid plan.
 
 1. In Supabase, create a project (Mumbai region, to match `vercel.json`). Use a
    database password made of letters and numbers only, so it fits in an address.
-2. In Vercel, import this repository and add these environment variables for
+2. In Vercel, import this repository. Then, from Supabase, **Organization
+   settings**, **Integrations**, install the Vercel integration and connect the
+   Supabase project to the Vercel project. It fills in the database and key
+   settings, so nothing has to be copied. The app reads `POSTGRES_PRISMA_URL`,
+   `POSTGRES_URL_NON_POOLING`, `SUPABASE_URL` and `SUPABASE_SECRET_KEY`, and
+   derives the sign-in secret from the last one.
+
+   To set things by hand instead, add these environment variables for
    Production and Preview:
 
    | Name | Where it comes from |

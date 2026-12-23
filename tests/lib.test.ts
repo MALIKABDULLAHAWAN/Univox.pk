@@ -12,6 +12,7 @@ import { emailMatchesDomains, hashToken, newToken } from '../src/lib/verificatio
 import { screenComment } from '../src/lib/screening.ts';
 import { rateWindow } from '../src/lib/rate-limit.ts';
 import { supabaseStorage } from '../src/lib/supabase-storage.ts';
+import { applyDatabaseEnv, authSecret, pseudonymSecret, supabaseKey } from '../src/lib/server-env.ts';
 import { detectType, sanitizeEvidence, MAX_EVIDENCE_BYTES } from '../src/lib/evidence-files.ts';
 import { passwordProblems } from '../src/lib/password.ts';
 import { safeCallbackPath } from '../src/lib/safe-redirect.ts';
@@ -270,4 +271,37 @@ test('search matches every word, and bad query values are ignored', () => {
 test('unscored universities sort after scored ones', () => {
   const list = [listed('A', {}), listed('B', { score: 40 }), listed('C', { score: 90 })];
   assert.deepEqual(filterUniversities(list, parseFilters({})).map((u) => u.name), ['C', 'B', 'A']);
+});
+
+test('database settings come from the integration unless set by hand', () => {
+  const env: Record<string, string | undefined> = {
+    POSTGRES_PRISMA_URL: 'postgres://user:p%40ss@pooler.example:6543/postgres?sslmode=require&pgbouncer=true',
+    POSTGRES_URL_NON_POOLING: 'postgres://user:p%40ss@pooler.example:5432/postgres?sslmode=require',
+  };
+  applyDatabaseEnv(env);
+  const pooled = new URL(env.DATABASE_URL!);
+  assert.equal(pooled.password, 'p%40ss');
+  assert.equal(pooled.searchParams.get('pgbouncer'), 'true');
+  assert.equal(pooled.searchParams.get('connection_limit'), '1');
+  assert.equal(pooled.searchParams.get('sslmode'), 'require');
+  assert.equal(env.DIRECT_URL, env.POSTGRES_URL_NON_POOLING);
+
+  const byHand: Record<string, string | undefined> = { ...env, DATABASE_URL: 'mine', DIRECT_URL: 'also mine' };
+  applyDatabaseEnv(byHand);
+  assert.equal(byHand.DATABASE_URL, 'mine');
+  assert.equal(byHand.DIRECT_URL, 'also mine');
+});
+
+test('the sign-in secret is derived from the server key when none is set', () => {
+  assert.equal(authSecret({ NEXTAUTH_SECRET: 'chosen', SUPABASE_SECRET_KEY: 'key' }), 'chosen');
+  const derived = authSecret({ SUPABASE_SECRET_KEY: 'key' })!;
+  assert.equal(derived, authSecret({ SUPABASE_SECRET_KEY: 'key' }));
+  assert.notEqual(derived, 'key');
+  assert.notEqual(derived, authSecret({ SUPABASE_SECRET_KEY: 'another' }));
+  assert.equal(Buffer.from(derived, 'base64').length, 32);
+  assert.equal(supabaseKey({ SUPABASE_SERVICE_ROLE_KEY: 'old' }), 'old');
+  // Public values are never a source.
+  assert.equal(authSecret({ NEXT_PUBLIC_SUPABASE_PUBLISHABLE_KEY: 'public' }), undefined);
+  assert.throws(() => pseudonymSecret({ NODE_ENV: 'production' }));
+  assert.equal(pseudonymSecret({ NODE_ENV: 'development' }), 'development-only');
 });
