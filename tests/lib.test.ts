@@ -9,7 +9,15 @@ import {
   type ScoringUniversity,
 } from '../src/lib/ranking.ts';
 import { academicYearFor, hashReview, pseudonymFor, type HashedReview } from '../src/lib/review-rules.ts';
-import { emailMatchesDomains, hashToken, newToken } from '../src/lib/verification.ts';
+import {
+  confirmCode,
+  emailMatchesDomains,
+  normalizeEmail,
+  requestCode,
+  type PendingCode,
+  type VerificationDeps,
+} from '../src/lib/verification.ts';
+import { sendCode } from '../src/lib/mail.ts';
 import { screenComment } from '../src/lib/screening.ts';
 import { rateWindow } from '../src/lib/rate-limit.ts';
 import { supabaseStorage } from '../src/lib/supabase-storage.ts';
@@ -154,11 +162,164 @@ test('only the university domain and its subdomains verify', () => {
   assert.ok(!emailMatchesDomains('a@gmail.com', []));
 });
 
-test('verification tokens are stored only as hashes', () => {
-  const { token, tokenHash, expiresAt } = newToken();
-  assert.equal(tokenHash, hashToken(token));
-  assert.notEqual(tokenHash, token);
-  assert.ok(expiresAt.getTime() > Date.now());
+/** The verification flow with an in-memory database and a sender that only records. */
+function fakeVerification() {
+  const codes = new Map<string, PendingCode & { attempts: number }>();
+  const addresses = new Map<string, string>();
+  const verified = new Set<string>();
+  const counts = new Map<string, number>();
+  const outbox: { email: string; code: string }[] = [];
+  const world = { clock: new Date('2026-12-23T10:00:00Z'), mailWorks: true, codes, verified, outbox, counts };
+  const deps: VerificationDeps = {
+    store: {
+      async saveCode(user, uni, code) {
+        codes.set(`${user}/${uni}`, { ...code, attempts: 0 });
+      },
+      async getCode(user, uni) {
+        return codes.get(`${user}/${uni}`) ?? null;
+      },
+      async useTry(user, uni, max) {
+        const row = codes.get(`${user}/${uni}`);
+        if (!row || row.attempts >= max) return false;
+        row.attempts += 1;
+        return true;
+      },
+      async dropCode(user, uni) {
+        codes.delete(`${user}/${uni}`);
+      },
+      async claim(user, uni, emailHash) {
+        if (addresses.has(emailHash) && addresses.get(emailHash) !== user) return false;
+        addresses.set(emailHash, user);
+        verified.add(`${user}/${uni}`);
+        codes.delete(`${user}/${uni}`);
+        return true;
+      },
+    },
+    async allow(scope, caller, limit) {
+      const count = (counts.get(`${scope}/${caller}`) ?? 0) + 1;
+      counts.set(`${scope}/${caller}`, count);
+      return count <= limit;
+    },
+    async send(email, code) {
+      if (world.mailWorks) outbox.push({ email, code });
+      return world.mailWorks;
+    },
+    secret: 'test-secret',
+    now: () => world.clock,
+  };
+  const ask = (userId: string, email: string) =>
+    requestCode(deps, { userId, ip: '10.0.0.1', universityId: 'nust', domains: ['nust.edu.pk'], email });
+  const type = (userId: string, code: string) => confirmCode(deps, { userId, universityId: 'nust', code });
+  /** Moves past the one-minute gap between sends. */
+  const later = () => {
+    for (const key of counts.keys()) if (key.startsWith('code-gap/')) counts.delete(key);
+  };
+  const wrong = (code: string) => (code === '000000' ? '111111' : '000000');
+  return { ...world, world, ask, type, later, wrong };
+}
+
+test('one spelling per mailbox', () => {
+  assert.equal(normalizeEmail(' Ali.Khan+spam@NUST.edu.pk '), 'ali.khan@nust.edu.pk');
+  assert.equal(normalizeEmail('a@b@nust.edu.pk'), null);
+  assert.equal(normalizeEmail('x@nust.edu.pk, y@evil.com'), null);
+  assert.equal(normalizeEmail('+x@nust.edu.pk'), null);
+});
+
+test('the emailed code verifies the account, and only hashes are kept', async () => {
+  const v = fakeVerification();
+  assert.equal(await v.ask('u1', 'Ali+a@nust.edu.pk'), null);
+  const { email, code } = v.outbox[0];
+  assert.equal(email, 'ali@nust.edu.pk');
+  assert.match(code, /^\d{6}$/);
+  const stored = JSON.stringify([...v.codes.values()]);
+  assert.ok(!stored.includes(code) && !stored.includes('ali'));
+  assert.equal(await v.type('u1', code), null);
+  assert.ok(v.verified.has('u1/nust'));
+  assert.equal((await v.type('u1', code))?.status, 400, 'a code works once');
+});
+
+test('no code goes to an address outside the university', async () => {
+  const v = fakeVerification();
+  for (const email of ['a@gmail.com', 'a@evilnust.edu.pk', 'a@nust.edu.pk.evil.com', 'nonsense']) {
+    assert.equal((await v.ask('u1', email))?.status, 400, email);
+  }
+  assert.equal(v.outbox.length, 0);
+});
+
+test('a code expires after ten minutes and after five wrong tries', async () => {
+  const v = fakeVerification();
+  await v.ask('u1', 'a@nust.edu.pk');
+  v.world.clock = new Date('2026-12-23T10:10:00Z');
+  assert.match((await v.type('u1', v.outbox[0].code))!.error, /expired/);
+
+  v.later();
+  await v.ask('u1', 'a@nust.edu.pk');
+  const { code } = v.outbox[1];
+  for (let i = 0; i < 5; i++) assert.match((await v.type('u1', v.wrong(code)))!.error, /not right/);
+  assert.match((await v.type('u1', code))!.error, /Too many/);
+  assert.ok(!v.verified.has('u1/nust'));
+});
+
+test('a code cannot be used by another account', async () => {
+  const v = fakeVerification();
+  await v.ask('u1', 'a@nust.edu.pk');
+  assert.notEqual(await v.type('u2', v.outbox[0].code), null);
+  assert.equal(v.verified.size, 0);
+});
+
+test('one university address verifies one account', async () => {
+  const v = fakeVerification();
+  await v.ask('u1', 'a@nust.edu.pk');
+  await v.type('u1', v.outbox[0].code);
+  v.later();
+  assert.equal(await v.ask('u2', 'A+again@nust.edu.pk'), null, 'asking does not reveal that it is taken');
+  assert.equal((await v.type('u2', v.outbox[1].code))?.status, 409);
+  assert.ok(!v.verified.has('u2/nust'));
+});
+
+test('sends are limited per minute, per account and per address', async () => {
+  const v = fakeVerification();
+  await v.ask('u1', 'a@nust.edu.pk');
+  assert.equal((await v.ask('u1', 'a@nust.edu.pk'))?.status, 429, 'a minute between codes');
+  for (const userId of ['u2', 'u3']) assert.equal(await v.ask(userId, 'a@nust.edu.pk'), null);
+  assert.equal((await v.ask('u4', 'a@nust.edu.pk'))?.status, 429, 'three an hour to one address');
+
+  const results = [];
+  for (let i = 0; i < 6; i++) {
+    v.later();
+    results.push((await v.ask('u5', `b${i}@nust.edu.pk`))?.status ?? 200);
+  }
+  assert.deepEqual(results, [200, 200, 200, 200, 200, 429], 'five a day for one account');
+});
+
+test('a code that could not be sent is not kept', async () => {
+  const v = fakeVerification();
+  v.world.mailWorks = false;
+  assert.equal((await v.ask('u1', 'a@nust.edu.pk'))?.status, 503);
+  assert.equal(v.codes.size, 0);
+});
+
+test('the Brevo sender posts the code with the key only in a header', async () => {
+  const calls: { url: string; init: RequestInit }[] = [];
+  const before = { ...process.env };
+  process.env.BREVO_API_KEY = 'test-key';
+  process.env.MAIL_FROM = 'sender@example.com';
+  try {
+    const sent = await sendCode('a@nust.edu.pk', '123456', 'NUST', async (url, init) => {
+      calls.push({ url, init });
+      return { ok: true, status: 201 };
+    });
+    assert.ok(sent);
+  } finally {
+    process.env = before;
+  }
+  assert.equal(calls[0].url, 'https://api.brevo.com/v3/smtp/email');
+  assert.equal((calls[0].init.headers as Record<string, string>)['api-key'], 'test-key');
+  const body = JSON.parse(String(calls[0].init.body));
+  assert.deepEqual(body.sender, { email: 'sender@example.com', name: 'UniVox PK' });
+  assert.deepEqual(body.to, [{ email: 'a@nust.edu.pk' }]);
+  assert.match(body.textContent, /123456/);
+  assert.ok(!String(calls[0].init.body).includes('test-key'));
 });
 
 test('screening holds personal details and allegations, and asks to rephrase rudeness', () => {

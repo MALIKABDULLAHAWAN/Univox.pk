@@ -53,8 +53,18 @@ fees or paid listings means moving to a paid plan.
 Preview and production builds share one database. Schema changes that would
 lose data stop the build.
 
-Email verification stays off until `BREVO_API_KEY` and `MAIL_FROM` are set.
-Students verify with a card or voucher photo, which a moderator checks.
+Students verify with a code sent to their university email, or with a card or
+voucher photo that a moderator checks. The email option stays hidden until both
+of these are set, and a redeploy picks them up:
+
+| Variable | Value |
+| --- | --- |
+| `BREVO_API_KEY` | Brevo, **SMTP & API**, **API Keys** |
+| `MAIL_FROM` | A sender address verified in Brevo |
+
+To move from a free mailbox to an address on your own domain, verify it in Brevo
+and change `MAIL_FROM`. Brevo's free plan sends 300 emails a day; the site stops
+at 250. Accepted university domains are in `prisma/seed.ts`.
 
 Free limits to watch: 500 MB database, 1 GB files and 5 GB egress on Supabase
 (a free project pauses after a week without activity); 1 million function calls,
