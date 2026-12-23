@@ -10,7 +10,7 @@ export default function HowVerificationWorks() {
             <li>
               <strong>Verified Affiliation</strong>
               <p className="text-sm text-text-muted mt-1">
-                Students prove enrollment through university email, student card, or fee voucher checked by moderators. Reviews show a "Verified student" badge and a pseudonym; the real identity stays private.
+                Students prove enrollment with a code sent to their university email, or with a student card or fee voucher checked by moderators. Reviews show a "Verified student" badge and a pseudonym; the real identity stays private.
               </p>
             </li>
             <li>

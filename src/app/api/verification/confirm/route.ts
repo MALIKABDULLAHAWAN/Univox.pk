@@ -1,28 +1,18 @@
 import { z } from 'zod';
 import { ApiError, readJson, requireUser, route } from '@/lib/api';
-import { prisma } from '@/lib/prisma';
-import { hashToken } from '@/lib/verification';
+import { confirmCode } from '@/lib/verification';
+import { verificationDeps } from '@/lib/verification-store';
 
-const schema = z.object({ token: z.string().min(1) });
+const schema = z.object({
+  universityId: z.string().min(1),
+  code: z.string().transform((c) => c.replace(/\s/g, '')).pipe(z.string().regex(/^\d{6}$/)),
+});
 
-/**
- * Needs both the mailed token and a session for the same account, so a link sent
- * to you cannot verify someone else's account.
- */
+/** Checks the code typed by the signed-in account that asked for it. */
 export const POST = route(async (request) => {
   const user = await requireUser();
-  const { token } = await readJson(request, schema);
-  const affiliation = await prisma.affiliation.findUnique({ where: { tokenHash: hashToken(token) } });
-  if (!affiliation || affiliation.userId !== user.id || !affiliation.tokenExpiresAt) {
-    throw new ApiError(400, 'This link is not valid for your account');
-  }
-  if (affiliation.tokenExpiresAt < new Date()) throw new ApiError(400, 'This link has expired');
-  const now = new Date();
-  await prisma.$transaction([
-    prisma.affiliation.update({
-      where: { id: affiliation.id },
-      data: { status: 'VERIFIED', decidedAt: now, tokenHash: null, tokenExpiresAt: null },
-    }),
-    prisma.user.update({ where: { id: user.id }, data: { emailVerified: now } }),
-  ]);
+  const { universityId, code } = await readJson(request, schema);
+  const problem = await confirmCode(verificationDeps(''), { userId: user.id, universityId, code });
+  if (problem) throw new ApiError(problem.status, problem.error);
+  return { status: 'VERIFIED' };
 });

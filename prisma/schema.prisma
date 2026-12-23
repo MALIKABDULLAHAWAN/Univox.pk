@@ -207,6 +207,7 @@ model Affiliation {
   status         AffiliationStatus  @default(PENDING)
   /// Department and the proof the student described, for a moderator to check.
   note           String?            @db.Text
+  /// Unused since email codes replaced email links.
   tokenHash      String?            @unique
   tokenExpiresAt DateTime?
   /// Student card or fee voucher image. Deleted once a moderator decides.
@@ -219,6 +220,28 @@ model Affiliation {
   university University @relation(fields: [universityId], references: [id], onDelete: Cascade)
 
   @@unique([userId, universityId])
+}
+
+/// A code waiting to be typed in. Holds only keyed hashes of the address and code.
+model EmailCode {
+  userId       String
+  universityId String
+  emailHash    String
+  codeHash     String
+  attempts     Int      @default(0)
+  expiresAt    DateTime
+
+  @@id([userId, universityId])
+}
+
+/// A university address that has verified an account, so it cannot verify
+/// another. Outlives the account: userId is cleared when it is deleted.
+model VerifiedAddress {
+  emailHash String   @id
+  userId    String?
+  createdAt DateTime @default(now())
+
+  @@index([userId])
 }
 
 model ModerationAction {

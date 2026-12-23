@@ -6,7 +6,6 @@ import { shortName } from '@/lib/labels';
 import { mailConfigured } from '@/lib/mail';
 import { prisma } from '@/lib/prisma';
 import { requirePageUser } from '@/lib/session';
-import { emailMatchesDomains } from '@/lib/verification';
 
 export const dynamic = 'force-dynamic';
 
@@ -28,6 +27,14 @@ export default async function WriteReviewPage(props: { searchParams: Promise<{ u
   const affiliation = university
     ? await prisma.affiliation.findUnique({ where: { userId_universityId: { userId: user.id, universityId: university.id } } })
     : null;
+  const canEmail = mailConfigured();
+  const pendingCode =
+    university && canEmail
+      ? await prisma.emailCode.findFirst({
+          where: { userId: user.id, universityId: university.id, expiresAt: { gt: new Date() } },
+          select: { userId: true },
+        })
+      : null;
 
   return (
     <div className="mx-auto max-w-2xl space-y-4 px-4 py-5">
@@ -72,7 +79,11 @@ export default async function WriteReviewPage(props: { searchParams: Promise<{ u
                   <p className="text-sm font-bold">A moderator is checking your request.</p>
                 )}
                 {affiliation?.status === 'REJECTED' && <p className="text-sm font-bold">Your last request was not approved. You can try again.</p>}
-                <VerifyEnrolment universityId={university.id} emailEligible={mailConfigured() && Boolean(user.email && emailMatchesDomains(user.email, university.emailDomains))} />
+                <VerifyEnrolment
+                  universityId={university.id}
+                  emailDomains={canEmail ? university.emailDomains : []}
+                  codePending={Boolean(pendingCode)}
+                />
               </div>
             )}
           </div>

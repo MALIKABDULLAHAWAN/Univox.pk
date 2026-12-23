@@ -104,7 +104,7 @@ async function main() {
     {
       name: 'COMSATS University Islamabad',
       slug: 'comsats-islamabad',
-      emailDomains: ['comsats.edu.pk'],
+      emailDomains: ['comsats.edu.pk', 'cuilahore.edu.pk'],
       city: 'Islamabad',
       province: 'Federal',
       description: 'Public research university with multiple regional campuses offering affordable high-volume computing and sciences.',
