@@ -1,4 +1,4 @@
-import { shortName } from '@/lib/labels';
+import { monogram } from '@/lib/labels';
 import { cn } from '@/lib/utils';
 
 // Each university keeps one color everywhere. Every pair passes contrast.
@@ -22,7 +22,7 @@ export default function Avatar({ name, slug, size = 'sm' }: { name: string; slug
   const hash = [...slug].reduce((n, c) => (n * 31 + c.charCodeAt(0)) >>> 0, 7);
   return (
     <span aria-hidden className={cn('grid shrink-0 place-items-center font-display font-extrabold tracking-tight', SIZES[size], COLORS[hash % COLORS.length])}>
-      {shortName(name)}
+      {monogram(name)}
     </span>
   );
 }

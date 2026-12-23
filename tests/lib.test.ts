@@ -18,6 +18,7 @@ import { detectType, sanitizeEvidence, MAX_EVIDENCE_BYTES } from '../src/lib/evi
 import { passwordProblems } from '../src/lib/password.ts';
 import { safeCallbackPath } from '../src/lib/safe-redirect.ts';
 import { filterUniversities, parseFilters, type FilterableUniversity } from '../src/lib/filters.ts';
+import { compactPkr, monogram, shortName } from '../src/lib/labels.ts';
 
 const uni = (id: string, fee: number, stars: number[], program = 'BS Computer Science'): ScoringUniversity => ({
   id,
@@ -86,6 +87,16 @@ test('price labels follow the fee, so a dearer university never looks cheaper', 
   assert.equal(tierFromFees([420_000, 420_000]), 'Mid-range');
   assert.equal(tierFromFees([600_000]), 'Premium');
   assert.equal(tierFromFees([]), null);
+});
+
+test('short names and tile letters come from the university name', () => {
+  assert.equal(shortName('National University of Sciences & Technology (NUST)'), 'NUST');
+  assert.equal(shortName('FAST-NUCES'), 'FAST');
+  assert.equal(shortName('COMSATS University Islamabad'), 'COMSATS');
+  assert.equal(monogram('COMSATS University Islamabad'), 'CUI');
+  assert.equal(monogram('GIKI - Ghulam Ishaq Khan Institute'), 'GIKI');
+  assert.equal(compactPkr(1_200_000), '1.2M');
+  assert.equal(compactPkr(95_000), '95k');
 });
 
 test('fees are compared within a program', () => {
