@@ -6,6 +6,7 @@ import { prisma } from '@/lib/prisma';
 import { PUBLIC_DATA, PUBLIC_DATA_SECONDS } from '@/lib/public-cache';
 import { scoreUniversities } from '@/lib/ranking';
 import { CONFIRMATIONS_FOR_BADGE, pseudonymFor } from '@/lib/review-rules';
+import { pseudonymSecret } from '@/lib/server-env';
 
 export function formatPkr(amount: number) {
   return `PKR ${amount.toLocaleString('en-US')}`;
@@ -84,7 +85,7 @@ async function loadPublishedReviews(
   return reviews.map((r) => {
     const pseudonym =
       r.isAnonymous || !r.user.name
-        ? pseudonymFor(r.userId, r.universityId, process.env.NEXTAUTH_SECRET ?? 'development-only')
+        ? pseudonymFor(r.userId, r.universityId, pseudonymSecret())
         : r.user.name;
     return {
       id: r.id,

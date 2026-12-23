@@ -8,6 +8,7 @@ import { mkdir, readFile, unlink, writeFile } from 'node:fs/promises';
 import path from 'node:path';
 import { ApiError } from '@/lib/api';
 import { MAX_EVIDENCE_BYTES, sanitizeEvidence } from '@/lib/evidence-files';
+import { supabaseKey } from '@/lib/server-env';
 import { supabaseStorage } from '@/lib/supabase-storage';
 
 const root = () => path.resolve(/*turbopackIgnore: true*/ process.env.EVIDENCE_DIR ?? '.data/evidence');
@@ -23,9 +24,10 @@ const localStorage = {
 };
 
 function backend() {
-  const { SUPABASE_URL, SUPABASE_SECRET_KEY, SUPABASE_BUCKET, NODE_ENV } = process.env;
-  if (SUPABASE_URL && SUPABASE_SECRET_KEY) {
-    return supabaseStorage({ url: SUPABASE_URL, key: SUPABASE_SECRET_KEY, bucket: SUPABASE_BUCKET || 'evidence' });
+  const { SUPABASE_URL, SUPABASE_BUCKET, NODE_ENV } = process.env;
+  const key = supabaseKey();
+  if (SUPABASE_URL && key) {
+    return supabaseStorage({ url: SUPABASE_URL, key, bucket: SUPABASE_BUCKET || 'evidence' });
   }
   if (NODE_ENV === 'production') throw new ApiError(503, 'File uploads are not set up yet');
   return localStorage;
