@@ -4,6 +4,7 @@ import TopBar from '@/components/layout/TopBar';
 import BottomNav from '@/components/layout/BottomNav';
 import Footer from '@/components/layout/Footer';
 import './globals.css';
+import { isDemo } from '@/lib/preview/demo';
 
 const body = Figtree({ subsets: ['latin'], variable: '--font-body' });
 const display = Bricolage_Grotesque({ subsets: ['latin'], variable: '--font-display' });
@@ -23,6 +24,9 @@ export default function RootLayout({ children }: { children: React.ReactNode }) 
         <script dangerouslySetInnerHTML={{ __html: applyTheme }} />
       </head>
       <body className="bg-background text-text font-sans antialiased pb-24 md:pb-0">
+        {isDemo() && (
+          <p className="bg-accent px-4 py-2 text-center text-xs font-bold text-on-accent">Preview of the new look. Nothing here is saved.</p>
+        )}
         <TopBar />
         <main>{children}</main>
         <Footer />
