@@ -14,7 +14,7 @@ export default function UniversityCard({ university: u, saved = false, signedIn 
       <header className="flex items-center gap-3 p-4">
         <Avatar name={u.name} slug={u.slug} />
         <div className="min-w-0 flex-1">
-          <h3 className="truncate font-display text-base font-bold leading-tight">
+          <h3 className="line-clamp-2 font-display text-base font-bold leading-tight">
             <Link href={href}>{u.name}</Link>
           </h3>
           <p className="truncate text-sm text-text-muted">{u.city}</p>

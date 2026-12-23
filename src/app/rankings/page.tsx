@@ -55,7 +55,7 @@ export default async function RankingsPage(props: { searchParams: Promise<Record
               <span className="w-8 shrink-0 text-center font-display text-lg font-extrabold">{ranks.get(u.id) ?? '–'}</span>
               <Avatar name={u.name} slug={u.slug} />
               <span className="min-w-0 flex-1">
-                <span className="block truncate font-bold">{u.name}</span>
+                <span className="line-clamp-2 font-bold leading-tight">{u.name}</span>
                 <span className="block text-sm text-text-muted">{u.feeRange.replace(' / year', ' a year')}</span>
                 <span className="block text-xs text-text-muted">
                   {u.city} · {u.reviewCount} {u.reviewCount === 1 ? 'review' : 'reviews'}

@@ -9,16 +9,14 @@ export const TIER_LABELS: Record<Tier, string> = {
 
 /** "National University of Sciences & Technology (NUST)" becomes "NUST". */
 export function shortName(name: string) {
-  const inBrackets = name.match(/\(([A-Z]{2,})\)/)?.[1];
-  if (inBrackets) return inBrackets;
-  const [first] = name.split(/\s+-\s+|-|\s+/);
-  if (first.length <= 4) return first;
-  return name
-    .split(/\s+/)
-    .filter((w) => /^[A-Z]/.test(w))
-    .map((w) => (w === w.toUpperCase() ? w : w[0]))
-    .join('')
-    .slice(0, 4);
+  return name.match(/\(([A-Z]{2,})\)/)?.[1] ?? name.split(/\s+-\s+|-|\s+/)[0];
+}
+
+/** The letters in a university's tile: "COMSATS University Islamabad" becomes "CUI". */
+export function monogram(name: string) {
+  const short = shortName(name);
+  if (short.length <= 4) return short;
+  return name.split(/\s+/).map((w) => w[0]).filter((c) => /[A-Z]/.test(c)).join('').slice(0, 4);
 }
 
 /** 1200000 becomes "1.2M", 95000 becomes "95k". */
