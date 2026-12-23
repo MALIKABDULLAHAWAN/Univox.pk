@@ -10,7 +10,8 @@ import {
 import { academicYearFor, hashReview, pseudonymFor, type HashedReview } from '../src/lib/review-rules.ts';
 import { emailMatchesDomains, hashToken, newToken } from '../src/lib/verification.ts';
 import { screenComment } from '../src/lib/screening.ts';
-import { createRateLimiter } from '../src/lib/rate-limit.ts';
+import { rateWindow } from '../src/lib/rate-limit.ts';
+import { supabaseStorage } from '../src/lib/supabase-storage.ts';
 import { detectType, sanitizeEvidence, MAX_EVIDENCE_BYTES } from '../src/lib/evidence-files.ts';
 import { passwordProblems } from '../src/lib/password.ts';
 import { safeCallbackPath } from '../src/lib/safe-redirect.ts';
@@ -142,13 +143,39 @@ test('screening holds personal details and allegations, and asks to rephrase rud
   assert.equal(screenComment('The teacher is stupid').outcome, 'rephrase');
 });
 
-test('rate limiter blocks over the limit and recovers after the window', () => {
-  const allow = createRateLimiter(2, 1000);
-  assert.ok(allow('a', 0));
-  assert.ok(allow('a', 10));
-  assert.ok(!allow('a', 20));
-  assert.ok(allow('b', 20));
-  assert.ok(allow('a', 1500));
+test('rate limit windows are per caller and hide who the caller is', () => {
+  const first = rateWindow('sign-in', 'a@nust.edu.pk', 1000, 5200);
+  assert.equal(first.key, rateWindow('sign-in', 'a@nust.edu.pk', 1000, 5900).key);
+  assert.notEqual(first.key, rateWindow('sign-in', 'a@nust.edu.pk', 1000, 6000).key);
+  assert.notEqual(first.key, rateWindow('sign-in', 'b@nust.edu.pk', 1000, 5200).key);
+  assert.notEqual(first.key, rateWindow('write', 'a@nust.edu.pk', 1000, 5200).key);
+  assert.ok(!first.key.includes('nust'));
+  assert.equal(first.expiresAt.getTime(), 6000);
+});
+
+test('storage calls go to the private bucket with the key only in a header', async () => {
+  const calls: { url: string; init: RequestInit }[] = [];
+  const fake = (async (url: string, init: RequestInit) => {
+    calls.push({ url, init });
+    return new Response('bytes', { status: init.method === 'DELETE' ? 403 : 200 });
+  }) as typeof fetch;
+  const store = supabaseStorage({ url: 'https://x.supabase.co/', key: 'sb_secret_test', bucket: 'evidence' }, fake);
+
+  await store.put('a.jpg', Buffer.from('abc'), 'image/jpeg');
+  assert.equal((await store.get('a.jpg')).toString(), 'bytes');
+  await assert.rejects(store.remove('a.jpg'), /403/);
+
+  assert.deepEqual(calls.map((c) => [c.init.method, c.url]), [
+    ['POST', 'https://x.supabase.co/storage/v1/object/evidence/a.jpg'],
+    ['GET', 'https://x.supabase.co/storage/v1/object/evidence/a.jpg'],
+    ['DELETE', 'https://x.supabase.co/storage/v1/object/evidence'],
+  ]);
+  for (const call of calls) {
+    const headers = call.init.headers as Record<string, string>;
+    assert.equal(headers.apikey, 'sb_secret_test');
+    assert.equal(headers.Authorization, undefined);
+    assert.ok(!call.url.includes('sb_secret'));
+  }
 });
 
 const segment = (marker: number, body: string) => {

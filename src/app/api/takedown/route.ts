@@ -1,9 +1,7 @@
 import { z } from 'zod';
 import { ApiError, clientKey, readJson, route } from '@/lib/api';
 import { prisma } from '@/lib/prisma';
-import { createRateLimiter } from '@/lib/rate-limit';
-
-const allow = createRateLimiter(5, 60 * 60 * 1000);
+import { allowRequest } from '@/lib/limiter';
 
 const schema = z.object({
   name: z.string().trim().min(2).max(120),
@@ -15,6 +13,6 @@ const schema = z.object({
 });
 
 export const POST = route(async (request) => {
-  if (!allow(clientKey(request))) throw new ApiError(429, 'Too many requests. Try again later.');
+  if (!(await allowRequest('takedown', clientKey(request), 5, 60 * 60 * 1000))) throw new ApiError(429, 'Too many requests. Try again later.');
   await prisma.takedownRequest.create({ data: await readJson(request, schema) });
 });

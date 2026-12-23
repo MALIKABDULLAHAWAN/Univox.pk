@@ -3,6 +3,7 @@ import { ApiError, isDuplicate, readJson, requireUser, route } from '@/lib/api';
 import { getUniversitySummaries } from '@/lib/data';
 import { filterUniversities, parseFilters } from '@/lib/filters';
 import { prisma } from '@/lib/prisma';
+import { refreshPublicData } from '@/lib/public-cache';
 
 export const GET = route(async (request) => {
   const filters = parseFilters(Object.fromEntries(request.nextUrl.searchParams));
@@ -22,7 +23,9 @@ export const POST = route(async (request) => {
   const data = await readJson(request, schema);
   const slug = data.name.toLowerCase().replace(/[^a-z0-9]+/g, '-').replace(/^-|-$/g, '');
   try {
-    return { university: await prisma.university.create({ data: { ...data, slug } }) };
+    const university = await prisma.university.create({ data: { ...data, slug } });
+    refreshPublicData();
+    return { university };
   } catch (error) {
     if (isDuplicate(error)) throw new ApiError(409, 'That university already exists');
     throw error;

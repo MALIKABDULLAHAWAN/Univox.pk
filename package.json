@@ -10,7 +10,8 @@
     "typecheck": "tsc --noEmit",
     "db:push": "prisma db push",
     "db:seed": "prisma db seed",
-    "postinstall": "prisma generate"
+    "postinstall": "prisma generate",
+    "vercel-build": "prisma generate && prisma db push --skip-generate && prisma db execute --file prisma/lock-down.sql --schema prisma/schema.prisma && prisma db seed && next build"
   },
   "dependencies": {
     "@prisma/client": "^5.15.0",
@@ -40,6 +41,6 @@
     "seed": "node --experimental-strip-types prisma/seed.ts"
   },
   "engines": {
-    "node": ">=22.12"
+    "node": "22.x"
   }
 }

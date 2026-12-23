@@ -230,7 +230,7 @@ async function main() {
             universityId: uni.id,
             title: s.title,
             coverage: s.coverage,
-            description: `Official financial assistance program for ${uni.name}.`,
+            description: `Financial assistance listed for ${uni.name}. Not yet checked.`,
           },
         });
       }

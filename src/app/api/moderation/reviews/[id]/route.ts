@@ -1,6 +1,7 @@
 import { z } from 'zod';
 import { ApiError, readJson, requireModerator, route } from '@/lib/api';
 import { prisma } from '@/lib/prisma';
+import { refreshPublicData } from '@/lib/public-cache';
 
 const schema = z
   .object({
@@ -33,4 +34,5 @@ export const POST = route<{ params: Promise<{ id: string }> }>(async (request, {
           }),
         ]),
   ]);
+  refreshPublicData();
 });

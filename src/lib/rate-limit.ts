@@ -1,22 +1,11 @@
+import { createHash } from 'node:crypto';
+
 /**
- * In-memory sliding window. Good for a single server process; a serverless or
- * multi-instance deployment needs a shared store instead.
+ * Fixed time windows. The key names the limit, the caller and the window; the
+ * caller (an IP address or email) is stored only as a hash.
  */
-export function createRateLimiter(limit: number, windowMs: number) {
-  const hits = new Map<string, number[]>();
-  return function allow(key: string, now: number = Date.now()): boolean {
-    const recent = (hits.get(key) ?? []).filter((t) => now - t < windowMs);
-    if (recent.length >= limit) {
-      hits.set(key, recent);
-      return false;
-    }
-    recent.push(now);
-    hits.set(key, recent);
-    if (hits.size > 10_000) {
-      for (const [k, times] of hits) {
-        if (times.every((t) => now - t >= windowMs)) hits.delete(k);
-      }
-    }
-    return true;
-  };
+export function rateWindow(scope: string, caller: string, windowMs: number, now: number = Date.now()) {
+  const window = Math.floor(now / windowMs);
+  const who = createHash('sha256').update(caller).digest('hex').slice(0, 32);
+  return { key: `${scope}:${who}:${window}`, expiresAt: new Date((window + 1) * windowMs) };
 }

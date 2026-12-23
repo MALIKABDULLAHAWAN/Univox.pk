@@ -3,7 +3,8 @@
  * removes metadata such as camera location before anything is stored.
  */
 
-export const MAX_EVIDENCE_BYTES = 5 * 1024 * 1024;
+/** Vercel rejects request bodies over 4.5 MB, so files stay under that. */
+export const MAX_EVIDENCE_BYTES = 4 * 1024 * 1024;
 
 export type EvidenceType = 'image/jpeg' | 'image/png';
 

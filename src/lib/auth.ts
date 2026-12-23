@@ -3,9 +3,7 @@ import GoogleProvider from 'next-auth/providers/google';
 import CredentialsProvider from 'next-auth/providers/credentials';
 import bcrypt from 'bcryptjs';
 import { prisma } from '@/lib/prisma';
-import { createRateLimiter } from '@/lib/rate-limit';
-
-const allowSignIn = createRateLimiter(10, 15 * 60 * 1000);
+import { allowRequest } from '@/lib/limiter';
 
 export const googleEnabled = Boolean(process.env.GOOGLE_CLIENT_ID && process.env.GOOGLE_CLIENT_SECRET);
 
@@ -29,7 +27,8 @@ export const authOptions: NextAuthOptions = {
         if (!credentials?.email || !credentials?.password) return null;
         const email = credentials.email.trim().toLowerCase();
         // Keyed by address and caller, so a stranger cannot lock someone else out.
-        if (!allowSignIn(`${request?.headers?.['x-forwarded-for'] ?? 'local'}:${email}`)) return null;
+        const caller = `${request?.headers?.['x-forwarded-for'] ?? 'local'}:${email}`;
+        if (!(await allowRequest('sign-in', caller, 10, 15 * 60 * 1000))) return null;
 
         const user = await prisma.user.findUnique({ where: { email } });
         if (!user || !user.password || user.deletedAt) return null;

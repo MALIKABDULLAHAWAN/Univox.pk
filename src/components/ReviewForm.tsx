@@ -5,6 +5,7 @@ import { Star } from 'lucide-react';
 import Button from '@/components/ui/Button';
 import TextInput from '@/components/ui/TextInput';
 import { apiRequest } from '@/components/api-client';
+import { shrinkImage } from '@/components/shrink-image';
 import { cn } from '@/lib/utils';
 
 const CRITERIA = [
@@ -84,7 +85,7 @@ export default function ReviewForm({ universityId, departments, programs, initia
       let note = 'A moderator will read it before it is shown.';
       if (evidence) {
         const form = new FormData();
-        form.set('file', evidence);
+        form.set('file', await shrinkImage(evidence));
         await apiRequest(`/api/reviews/${reviewId}/evidence`, 'POST', form).catch((err: Error) => {
           note += ` The image was not added: ${err.message}. You can add it from your dashboard.`;
         });

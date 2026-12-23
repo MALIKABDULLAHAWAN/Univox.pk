@@ -1,5 +1,5 @@
 import { NextRequest, NextResponse } from 'next/server';
-import { createRateLimiter } from '@/lib/rate-limit';
+import { allowRequest } from '@/lib/limiter';
 import { getCurrentUser, isModerator } from '@/lib/session';
 
 export class ApiError extends Error {
@@ -8,15 +8,15 @@ export class ApiError extends Error {
   }
 }
 
-const allowWrite = createRateLimiter(30, 60 * 1000);
-/** A 5 MB image plus form fields. */
-const MAX_BODY_BYTES = 6 * 1024 * 1024;
+const WRITES_PER_MINUTE = 30;
+/** A 4 MB image plus form fields. */
+const MAX_BODY_BYTES = 4.5 * 1024 * 1024;
 
 /** Wraps a route so expected failures become JSON errors and the rest are logged. */
 export function route<C>(handler: (request: NextRequest, context: C) => Promise<unknown>) {
   return async (request: NextRequest, context: C) => {
     try {
-      if (request.method !== 'GET') guardWrite(request);
+      if (request.method !== 'GET') await guardWrite(request);
       const result = await handler(request, context);
       return result instanceof NextResponse ? result : NextResponse.json(result ?? { success: true });
     } catch (error) {
@@ -29,13 +29,13 @@ export function route<C>(handler: (request: NextRequest, context: C) => Promise<
   };
 }
 
-function guardWrite(request: NextRequest) {
+async function guardWrite(request: NextRequest) {
   const origin = request.headers.get('origin');
   if (origin && new URL(origin).host !== request.headers.get('host')) {
     throw new ApiError(403, 'Cross-site requests are not allowed');
   }
   if (Number(request.headers.get('content-length') ?? 0) > MAX_BODY_BYTES) throw new ApiError(413, 'That upload is too large');
-  if (!allowWrite(clientKey(request))) throw new ApiError(429, 'Too many requests. Try again in a minute.');
+  if (!(await allowRequest('write', clientKey(request), WRITES_PER_MINUTE, 60 * 1000))) throw new ApiError(429, 'Too many requests. Try again in a minute.');
 }
 
 /** Behind a proxy that sets x-forwarded-for (Vercel does). */

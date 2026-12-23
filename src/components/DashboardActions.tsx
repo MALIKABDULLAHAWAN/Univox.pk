@@ -5,6 +5,7 @@ import { useRouter } from 'next/navigation';
 import { signOut } from 'next-auth/react';
 import Button from '@/components/ui/Button';
 import { apiRequest } from '@/components/api-client';
+import { shrinkImage } from '@/components/shrink-image';
 
 export function EditReview({ reviewId, comment, canAddEvidence }: { reviewId: string; comment: string; canAddEvidence: boolean }) {
   const [editing, setEditing] = useState(false);
@@ -41,7 +42,7 @@ export function EditReview({ reviewId, comment, canAddEvidence }: { reviewId: st
       )}
       {canAddEvidence && (
         <label className="block text-xs text-text-muted">
-          Add evidence (JPEG or PNG, up to 5 MB)
+          Add evidence (JPEG or PNG, up to 4 MB)
           <input
             type="file"
             accept="image/jpeg,image/png"
@@ -49,9 +50,11 @@ export function EditReview({ reviewId, comment, canAddEvidence }: { reviewId: st
             onChange={(e) => {
               const file = e.target.files?.[0];
               if (!file) return;
-              const form = new FormData();
-              form.set('file', file);
-              run(() => apiRequest(`/api/reviews/${reviewId}/evidence`, 'POST', form), 'Evidence added.');
+              run(async () => {
+                const form = new FormData();
+                form.set('file', await shrinkImage(file));
+                await apiRequest(`/api/reviews/${reviewId}/evidence`, 'POST', form);
+              }, 'Evidence added.');
               e.target.value = '';
             }}
           />

@@ -150,6 +150,7 @@ export default async function UniversityPage(props: { params: Promise<{ id: stri
           </section>
           <section className={card}>
             <h2 className="font-serif text-xl font-medium mb-2">Scholarships</h2>
+            <p className="text-xs text-text-muted mb-3">Not yet checked with the university. Confirm before you rely on it.</p>
             {!university.scholarships.length && <p className="text-sm text-text-muted">None listed yet.</p>}
             <ul className="space-y-3">
               {university.scholarships.map((s) => (

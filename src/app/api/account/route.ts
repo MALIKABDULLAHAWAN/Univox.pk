@@ -1,5 +1,6 @@
 import { requireUser, route } from '@/lib/api';
 import { prisma } from '@/lib/prisma';
+import { refreshPublicData } from '@/lib/public-cache';
 import { deleteImage } from '@/lib/storage';
 
 /**
@@ -19,5 +20,6 @@ export const DELETE = route(async () => {
       data: { name: null, email: null, password: null, image: null, emailVerified: null, deletedAt: new Date() },
     }),
   ]);
+  refreshPublicData();
   await Promise.all(proofs.map((p) => deleteImage(p.proofFile!)));
 });

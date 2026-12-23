@@ -5,6 +5,8 @@ generator client {
 datasource db {
   provider = "postgresql"
   url      = env("DATABASE_URL")
+  /// Used for schema changes, which a transaction pooler cannot carry.
+  directUrl = env("DIRECT_URL")
 }
 
 // --- Identity & Access ---
@@ -351,4 +353,12 @@ enum FlagStatus {
   OPEN
   RESOLVED
   DISMISSED
+}
+
+model RateLimit {
+  key       String   @id
+  count     Int
+  expiresAt DateTime
+
+  @@index([expiresAt])
 }

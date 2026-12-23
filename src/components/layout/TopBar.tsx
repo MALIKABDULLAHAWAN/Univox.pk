@@ -2,20 +2,18 @@
 
 import { useEffect, useState } from 'react';
 import Link from 'next/link';
-import { usePathname } from 'next/navigation';
 import { Search } from 'lucide-react';
 import { signOut } from 'next-auth/react';
 
 export default function TopBar() {
   const [signedIn, setSignedIn] = useState<boolean | null>(null);
-  const pathname = usePathname();
 
   useEffect(() => {
     fetch('/api/auth/session')
       .then((r) => r.json())
       .then((s) => setSignedIn(Boolean(s?.user)))
       .catch(() => setSignedIn(false));
-  }, [pathname]);
+  }, []);
 
   return (
     <header className="sticky top-0 z-40 bg-surface/80 backdrop-blur-md border-b border-border h-16 flex items-center justify-between px-4 lg:px-8">

@@ -1,6 +1,7 @@
 import ReviewForm from '@/components/ReviewForm';
 import VerifyEnrolment from '@/components/VerifyEnrolment';
 import Button from '@/components/ui/Button';
+import { mailConfigured } from '@/lib/mail';
 import { prisma } from '@/lib/prisma';
 import { requirePageUser } from '@/lib/session';
 import { emailMatchesDomains } from '@/lib/verification';
@@ -55,7 +56,7 @@ export default async function WriteReviewPage(props: { searchParams: Promise<{ u
                 <p className="text-sm font-medium">A moderator is checking your request.</p>
               )}
               {affiliation?.status === 'REJECTED' && <p className="text-sm font-medium">Your last request was not approved. You can try again.</p>}
-              <VerifyEnrolment universityId={university.id} emailEligible={Boolean(user.email && emailMatchesDomains(user.email, university.emailDomains))} />
+              <VerifyEnrolment universityId={university.id} emailEligible={mailConfigured() && Boolean(user.email && emailMatchesDomains(user.email, university.emailDomains))} />
             </div>
           )}
         </div>

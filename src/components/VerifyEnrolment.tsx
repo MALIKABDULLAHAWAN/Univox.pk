@@ -4,6 +4,7 @@ import { useState } from 'react';
 import { useRouter } from 'next/navigation';
 import Button from '@/components/ui/Button';
 import { apiRequest } from '@/components/api-client';
+import { shrinkImage } from '@/components/shrink-image';
 
 export default function VerifyEnrolment({ universityId, emailEligible }: { universityId: string; emailEligible: boolean }) {
   const [message, setMessage] = useState('');
@@ -15,6 +16,8 @@ export default function VerifyEnrolment({ universityId, emailEligible }: { unive
     setMessage('');
     form.set('universityId', universityId);
     try {
+      const file = form.get('file');
+      if (file instanceof File && file.size) form.set('file', await shrinkImage(file));
       const result = await apiRequest('/api/verification', 'POST', form);
       setMessage(
         result.status === 'EMAIL_SENT'
@@ -55,7 +58,7 @@ export default function VerifyEnrolment({ universityId, emailEligible }: { unive
         <p className="text-sm font-medium">Or have a moderator check your student card or fee voucher</p>
         <input name="note" required minLength={5} aria-label="Department and program" placeholder="Department and program" className="w-full h-11 px-3 rounded-[12px] border border-border bg-surface text-sm" />
         <input name="file" type="file" required accept="image/jpeg,image/png" aria-label="Photo of card or voucher" className="block text-sm" />
-        <p className="text-xs text-text-muted">JPEG or PNG up to 5 MB. Deleted once a moderator has decided.</p>
+        <p className="text-xs text-text-muted">JPEG or PNG up to 4 MB. Deleted once a moderator has decided.</p>
         <Button type="submit" variant="secondary" disabled={busy}>Send for checking</Button>
       </form>
       {message && <p role="status" className="text-sm">{message}</p>}

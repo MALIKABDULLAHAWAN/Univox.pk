@@ -1,7 +1,9 @@
 /** Read side of the app: what pages show, with no account details in it. */
 import { cache } from 'react';
+import { unstable_cache } from 'next/cache';
 import type { Prisma } from '@prisma/client';
 import { prisma } from '@/lib/prisma';
+import { PUBLIC_DATA, PUBLIC_DATA_SECONDS } from '@/lib/public-cache';
 import { scoreUniversities } from '@/lib/ranking';
 import { CONFIRMATIONS_FOR_BADGE, pseudonymFor } from '@/lib/review-rules';
 
@@ -16,8 +18,9 @@ export function formatFeeRange(amounts: number[]) {
   return min === max ? `${formatPkr(min)} / year` : `${formatPkr(min)} to ${formatPkr(max)} / year`;
 }
 
-/** Every university with its score computed from current fees and published reviews. */
-export const getUniversitySummaries = cache(async () => {
+const cached = { tags: [PUBLIC_DATA], revalidate: PUBLIC_DATA_SECONDS };
+
+async function loadUniversitySummaries() {
   const universities = await prisma.university.findMany({
     include: {
       fees: true,
@@ -53,7 +56,10 @@ export const getUniversitySummaries = cache(async () => {
       departments: u.departments.map((d) => d.name),
     };
   });
-});
+}
+
+/** Every university with its score computed from current fees and published reviews. */
+export const getUniversitySummaries = cache(unstable_cache(loadUniversitySummaries, ['university-summaries'], cached));
 
 export type UniversitySummary = Awaited<ReturnType<typeof getUniversitySummaries>>[number];
 
@@ -63,7 +69,7 @@ const reviewInclude = {
   _count: { select: { confirmations: true, evidence: true } },
 } satisfies Prisma.ReviewInclude;
 
-export async function getPublishedReviews(
+async function loadPublishedReviews(
   where: { universityId?: string; departmentId?: string; courseId?: string },
   page: { take?: number; skip?: number } = {}
 ) {
@@ -98,5 +104,7 @@ export async function getPublishedReviews(
     };
   });
 }
+
+export const getPublishedReviews = unstable_cache(loadPublishedReviews, ['published-reviews'], cached);
 
 export type PublicReview = Awaited<ReturnType<typeof getPublishedReviews>>[number];

@@ -1,5 +1,6 @@
 import { ApiError, isDuplicate, requireUser, requireVerified, route } from '@/lib/api';
 import { prisma } from '@/lib/prisma';
+import { refreshPublicData } from '@/lib/public-cache';
 
 export const POST = route<{ params: Promise<{ id: string }> }>(async (_request, { params }) => {
   const { id } = await params;
@@ -14,4 +15,5 @@ export const POST = route<{ params: Promise<{ id: string }> }>(async (_request, 
     if (isDuplicate(error)) throw new ApiError(409, 'You already confirmed this review');
     throw error;
   }
+  refreshPublicData();
 });

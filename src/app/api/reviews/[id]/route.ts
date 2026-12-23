@@ -1,6 +1,7 @@
 import { z } from 'zod';
 import { ApiError, readJson, requireUser, requireVerified, route } from '@/lib/api';
 import { prisma } from '@/lib/prisma';
+import { refreshPublicData } from '@/lib/public-cache';
 import { hashReview, MAX_COMMENT_LENGTH, MIN_COMMENT_LENGTH } from '@/lib/review-rules';
 import { screenComment } from '@/lib/screening';
 
@@ -57,4 +58,5 @@ export const PATCH = route<{ params: Promise<{ id: string }> }>(async (request, 
       },
     }),
   ]);
+  refreshPublicData();
 });

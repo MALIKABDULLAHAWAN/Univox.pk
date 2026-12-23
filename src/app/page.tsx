@@ -33,7 +33,7 @@ export default async function Home() {
           </h1>
 
           <p className="text-text-muted text-base sm:text-lg max-w-2xl mx-auto leading-relaxed">
-            Helping Pakistani applicants choose a university by combining verified fee schedules and transparent scholarships with authentic feedback from enrolled students.
+            Helping Pakistani applicants choose a university by combining fees and scholarships with feedback from verified, enrolled students.
           </p>
 
           {/* Search Box */}
