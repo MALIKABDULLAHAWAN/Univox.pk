@@ -4,12 +4,15 @@ import Avatar from '@/components/Avatar';
 import ReviewList from '@/components/ReviewList';
 import UncheckedNote from '@/components/UncheckedNote';
 import UniversityCard from '@/components/UniversityCard';
+import Button from '@/components/ui/Button';
 import { getPublishedReviews, getUniversitySummaries } from '@/lib/data';
 import { filterUniversities, parseFilters } from '@/lib/filters';
 import { shortName, TIER_LABELS } from '@/lib/labels';
 import { getSaved } from '@/lib/saved';
 
 export const dynamic = 'force-dynamic';
+
+const FEATURED = 12;
 
 export default async function Home() {
   const all = await getUniversitySummaries();
@@ -19,6 +22,7 @@ export default async function Home() {
 
   const programCounts = new Map<string, number>();
   for (const u of all) for (const p of new Set(u.programs)) programCounts.set(p, (programCounts.get(p) ?? 0) + 1);
+  const provinces = [...new Set(all.map((u) => u.province))].sort();
   const programs = [...programCounts].sort((a, b) => b[1] - a[1]).slice(0, 6);
 
   return (
@@ -31,11 +35,17 @@ export default async function Home() {
       </form>
 
       <nav aria-label="Universities" className="scroll-row gap-3">
-        {all.map((u) => (
+        {feed.slice(0, 20).map((u) => (
           <Link key={u.id} href={`/universities/${u.slug}`} className="flex w-[72px] shrink-0 flex-col items-center gap-1.5">
             <Avatar name={u.name} slug={u.slug} size="md" />
             <span className="w-full truncate text-center text-xs font-semibold">{shortName(u.name)}</span>
           </Link>
+        ))}
+      </nav>
+
+      <nav aria-label="Province" className="scroll-row">
+        {provinces.map((province) => (
+          <Link key={province} href={`/universities?province=${encodeURIComponent(province)}`} className="pill">{province}</Link>
         ))}
       </nav>
 
@@ -69,14 +79,19 @@ export default async function Home() {
 
       <section className="space-y-3">
         <div className="flex items-baseline justify-between gap-3">
-          <h2 className="font-display text-xl font-extrabold">Universities</h2>
+          <h2 className="font-display text-xl font-extrabold">{all.length} universities</h2>
           <Link href="/universities" className="text-sm font-bold text-primary">Filter and sort</Link>
         </div>
         <div className="mx-auto grid max-w-xl gap-4 md:max-w-none md:grid-cols-2 lg:grid-cols-3">
-          {feed.map((u) => (
+          {feed.slice(0, FEATURED).map((u) => (
             <UniversityCard key={u.id} university={u} saved={saved.ids.has(u.id)} signedIn={saved.signedIn} />
           ))}
         </div>
+        {all.length > FEATURED && (
+          <div className="flex justify-center pt-3">
+            <Button variant="secondary" size="large" href="/universities">See all {all.length} universities</Button>
+          </div>
+        )}
       </section>
 
       <section className="card space-y-2 p-5 text-sm">

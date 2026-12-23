@@ -1,0 +1,4295 @@
+{
+ "hecList": {
+  "source": "https://www.hec.gov.pk/english/universities/Pages/recognised.aspx",
+  "read": "2026-12-24",
+  "names": 275,
+  "note": "Every name on HEC's recognised list except Global Institute, Lahore, which HEC marks NOC suspended with admissions stopped, and Al-Khair University, which HEC has barred from admissions before and whose current status is not confirmed. Mukabbir, Nippon and Shangla come from HEC's own page for each. Province and sector follow HEC. A source of 'HEC' for a city means HEC's own lists name it. Campus cities come from HEC's page of recognized campuses, leaving out ones it marks closed, upgraded or expired."
+ },
+ "universities": [
+  {
+   "slug": "abasyn-university",
+   "name": "Abasyn University",
+   "hecName": "Abasyn University",
+   "city": "Peshawar",
+   "province": "Khyber Pakhtunkhwa",
+   "sector": "Private",
+   "websiteUrl": "https://abasyn.edu.pk/",
+   "campusCities": [
+    "Islamabad"
+   ],
+   "emailDomains": [],
+   "sources": {
+    "city": "HEC"
+   }
+  },
+  {
+   "slug": "abbottabad-university-of-science-and-technology",
+   "name": "Abbottabad University of Science and Technology (AUST)",
+   "hecName": "Abbottabad University of Science and Technology (AUST)",
+   "city": "Abbottabad",
+   "province": "Khyber Pakhtunkhwa",
+   "sector": "Public",
+   "websiteUrl": "https://aust.edu.pk/",
+   "emailDomains": [
+    "aust.edu.pk"
+   ],
+   "sources": {
+    "city": "https://aust.edu.pk/",
+    "emailDomains": "https://aust.edu.pk/"
+   }
+  },
+  {
+   "slug": "abdul-wali-khan-university-mardan",
+   "name": "Abdul Wali Khan University Mardan (AWKUM)",
+   "hecName": "Abdul Wali Khan University",
+   "city": "Mardan",
+   "province": "Khyber Pakhtunkhwa",
+   "sector": "Public",
+   "websiteUrl": "https://www.awkum.edu.pk/",
+   "emailDomains": [],
+   "sources": {
+    "city": "https://awkum.edu.pk/contact/"
+   }
+  },
+  {
+   "slug": "aga-khan-university",
+   "name": "The Aga Khan University (AKU)",
+   "hecName": "Aga Khan University",
+   "city": "Karachi",
+   "province": "Sindh",
+   "sector": "Private",
+   "websiteUrl": "https://www.aku.edu/",
+   "emailDomains": [
+    "aku.edu"
+   ],
+   "sources": {
+    "city": "https://www.aku.edu/Pages/contact.aspx",
+    "emailDomains": "https://www.aku.edu/Pages/contact.aspx"
+   }
+  },
+  {
+   "slug": "air-university",
+   "name": "Air University",
+   "hecName": "Air University",
+   "city": "Islamabad",
+   "province": "Islamabad",
+   "sector": "Public",
+   "websiteUrl": "https://www.au.edu.pk/",
+   "campusCities": [
+    "Multan",
+    "Kamra",
+    "Kharian",
+    "Lahore",
+    "Karachi"
+   ],
+   "emailDomains": [
+    "students.au.edu.pk"
+   ],
+   "sources": {
+    "city": "https://webdata.au.edu.pk/Pages/About/Contact1.aspx",
+    "emailDomains": "https://webdata.au.edu.pk/Pages/About/Contact1.aspx"
+   }
+  },
+  {
+   "slug": "al-ghazali-university",
+   "name": "Al-Ghazali University",
+   "hecName": "Al-Ghazali University",
+   "city": "Karachi",
+   "province": "Sindh",
+   "sector": "Private",
+   "websiteUrl": null,
+   "emailDomains": [],
+   "sources": {
+    "city": "https://www.result.pk/educom/al-ghazali-university-ug-graduate-fall-2026-admissions-60230.htm"
+   }
+  },
+  {
+   "slug": "al-karam-international-institute",
+   "name": "Al-Karam International Institute",
+   "hecName": "Al-Karam International Institute, Bhera",
+   "city": "Bhera",
+   "province": "Punjab",
+   "sector": "Private",
+   "websiteUrl": "https://akii.edu.pk/",
+   "emailDomains": [
+    "akii.edu.pk"
+   ],
+   "sources": {
+    "city": "https://akii.edu.pk/",
+    "emailDomains": "https://akii.edu.pk/"
+   }
+  },
+  {
+   "slug": "al-kawthar-university",
+   "name": "Al-Kawthar University (ALKU)",
+   "hecName": "Al-Kawthar University, Karachi",
+   "city": "Karachi",
+   "province": "Sindh",
+   "sector": "Private",
+   "websiteUrl": "https://alkawthar.edu.pk/",
+   "emailDomains": [
+    "alkawthar.edu.pk"
+   ],
+   "sources": {
+    "city": "https://alkawthar.edu.pk/contact/",
+    "emailDomains": "https://alkawthar.edu.pk/contact/"
+   }
+  },
+  {
+   "slug": "alhamd-islamic-university",
+   "name": "Alhamd Islamic University (AIU)",
+   "hecName": "Al-Hamd Islamic University",
+   "city": "Quetta",
+   "province": "Balochistan",
+   "sector": "Private",
+   "websiteUrl": "https://aiu.edu.pk/",
+   "campusCities": [
+    "Islamabad"
+   ],
+   "emailDomains": [],
+   "sources": {
+    "city": "https://aiu.edu.pk/"
+   }
+  },
+  {
+   "slug": "ali-institute-of-education",
+   "name": "Ali Institute of Education (AIE)",
+   "hecName": "Ali Institute of Education",
+   "city": "Lahore",
+   "province": "Punjab",
+   "sector": "Private",
+   "websiteUrl": "https://aie.edu.pk/",
+   "emailDomains": [
+    "aie.edu.pk"
+   ],
+   "sources": {
+    "city": "https://aie.edu.pk/contact-us/",
+    "emailDomains": "https://aie.edu.pk/contact-us/"
+   }
+  },
+  {
+   "slug": "allama-iqbal-open-university",
+   "name": "Allama Iqbal Open University (AIOU)",
+   "hecName": "Allama Iqbal Open University",
+   "city": "Islamabad",
+   "province": "Islamabad",
+   "sector": "Public",
+   "websiteUrl": "https://aiou.edu.pk/",
+   "emailDomains": [
+    "aiou.edu.pk"
+   ],
+   "sources": {
+    "city": "https://aiou.edu.pk/",
+    "emailDomains": "https://aiou.edu.pk/"
+   }
+  },
+  {
+   "slug": "aror-university-of-art-architecture-design-and-heritage",
+   "name": "Aror University of Art, Architecture, Design and Heritage",
+   "hecName": "Aror University of Art, Architecture, Design and Heritage, Sukkur",
+   "city": "Sukkur",
+   "province": "Sindh",
+   "sector": "Public",
+   "websiteUrl": "https://aror.edu.pk/",
+   "emailDomains": [
+    "aror.edu.pk"
+   ],
+   "sources": {
+    "city": "https://aror.edu.pk/",
+    "emailDomains": "https://aror.edu.pk/"
+   }
+  },
+  {
+   "slug": "azad-jammu-and-kashmir-university-of-bhimber",
+   "name": "Azad Jammu and Kashmir University of Bhimber",
+   "hecName": "The Azad Jammu & Kashmir University of Bhimber",
+   "city": "Bhimber",
+   "province": "Azad Jammu & Kashmir",
+   "sector": "Public",
+   "websiteUrl": "https://ajkuob.edu.pk/",
+   "emailDomains": [],
+   "sources": {
+    "city": "https://ajkuob.edu.pk/contact"
+   }
+  },
+  {
+   "slug": "baba-guru-nanak-university",
+   "name": "Baba Guru Nanak University (BGNU)",
+   "hecName": "Baba Guru Nanak University, Nankana Sahib",
+   "city": "Nankana Sahib",
+   "province": "Punjab",
+   "sector": "Public",
+   "websiteUrl": "https://bgnu.edu.pk/",
+   "emailDomains": [
+    "bgnu.edu.pk"
+   ],
+   "sources": {
+    "city": "https://bgnu.edu.pk/",
+    "emailDomains": "https://bgnu.edu.pk/"
+   }
+  },
+  {
+   "slug": "bacha-khan-university-charsadda",
+   "name": "Bacha Khan University Charsadda (BKUC)",
+   "hecName": "Bacha Khan University",
+   "city": "Charsadda",
+   "province": "Khyber Pakhtunkhwa",
+   "sector": "Public",
+   "websiteUrl": "https://bkuc.edu.pk/",
+   "emailDomains": [
+    "bkuc.edu.pk"
+   ],
+   "sources": {
+    "city": "https://bkuc.edu.pk/",
+    "emailDomains": "https://bkuc.edu.pk/"
+   }
+  },
+  {
+   "slug": "bahauddin-zakariya-university",
+   "name": "Bahauddin Zakariya University (BZU)",
+   "hecName": "Bahauddin Zakariya University",
+   "city": "Multan",
+   "province": "Punjab",
+   "sector": "Public",
+   "websiteUrl": "https://www.bzu.edu.pk/",
+   "campusCities": [
+    "Vehari",
+    "Lodhran"
+   ],
+   "emailDomains": [
+    "bzu.edu.pk"
+   ],
+   "sources": {
+    "city": "https://www.bzu.edu.pk/",
+    "emailDomains": "https://www.bzu.edu.pk/"
+   }
+  },
+  {
+   "slug": "bahria-university",
+   "name": "Bahria University",
+   "hecName": "Bahria University",
+   "city": "Islamabad",
+   "province": "Islamabad",
+   "sector": "Public",
+   "websiteUrl": "https://www.bahria.edu.pk/",
+   "campusCities": [
+    "Karachi",
+    "Lahore"
+   ],
+   "emailDomains": [
+    "bahria.edu.pk"
+   ],
+   "sources": {
+    "city": "https://www.bahria.edu.pk/",
+    "emailDomains": "https://www.bahria.edu.pk/page/PageTemplate4?pageContentId=3171&websiteId=1"
+   }
+  },
+  {
+   "slug": "balochistan-university-of-engineering-and-technology-khuzdar",
+   "name": "Balochistan University of Engineering and Technology, Khuzdar (BUETK)",
+   "hecName": "Balochistan University of Engineering & Technology",
+   "city": "Khuzdar",
+   "province": "Balochistan",
+   "sector": "Public",
+   "websiteUrl": null,
+   "campusCities": [
+    "Uthal"
+   ],
+   "emailDomains": [
+    "buetk.edu.pk"
+   ],
+   "sources": {
+    "city": "https://www.buetk.edu.pk/?p=2876",
+    "emailDomains": "https://www.buetk.edu.pk/?p=2876"
+   }
+  },
+  {
+   "slug": "balochistan-university-of-information-technology-engineering-and-management-sciences",
+   "name": "Balochistan University of Information Technology, Engineering and Management Sciences (BUITEMS)",
+   "hecName": "Balochistan University of Information Technology, Engineering & Management Sciences (BUITEMS)",
+   "city": "Quetta",
+   "province": "Balochistan",
+   "sector": "Public",
+   "websiteUrl": "https://www.buitms.edu.pk/",
+   "campusCities": [
+    "Zhob"
+   ],
+   "emailDomains": [
+    "buitms.edu.pk"
+   ],
+   "sources": {
+    "city": "https://www.buitms.edu.pk/Contacts",
+    "emailDomains": "https://www.buitms.edu.pk/Contacts"
+   }
+  },
+  {
+   "slug": "baqai-medical-university",
+   "name": "Baqai Medical University (BMU)",
+   "hecName": "Baqai Medical University",
+   "city": "Karachi",
+   "province": "Sindh",
+   "sector": "Private",
+   "websiteUrl": "https://baqai.edu.pk/",
+   "emailDomains": [
+    "baqai.edu.pk"
+   ],
+   "sources": {
+    "city": "https://baqai.edu.pk/",
+    "emailDomains": "https://baqai.edu.pk/"
+   }
+  },
+  {
+   "slug": "beaconhouse-national-university",
+   "name": "Beaconhouse National University (BNU)",
+   "hecName": "Beaconhouse National University",
+   "city": "Lahore",
+   "province": "Punjab",
+   "sector": "Private",
+   "websiteUrl": "https://www.bnu.edu.pk/",
+   "emailDomains": [
+    "bnu.edu.pk"
+   ],
+   "sources": {
+    "city": "https://www.bnu.edu.pk/",
+    "emailDomains": "https://www.bnu.edu.pk/"
+   }
+  },
+  {
+   "slug": "begum-nusrat-bhutto-women-university",
+   "name": "Begum Nusrat Bhutto Women University (BNBWU)",
+   "hecName": "Begum Nustrat Bhutto Women University, Sukkur",
+   "city": "Sukkur",
+   "province": "Sindh",
+   "sector": "Public",
+   "websiteUrl": "https://bnbwu.edu.pk/",
+   "emailDomains": [
+    "bnbwu.edu.pk"
+   ],
+   "sources": {
+    "city": "https://bnbwu.edu.pk/",
+    "emailDomains": "https://bnbwu.edu.pk/"
+   }
+  },
+  {
+   "slug": "benazir-bhutto-shaheed-university-lyari",
+   "name": "Benazir Bhutto Shaheed University Lyari (BBSUL)",
+   "hecName": "Benazir Bhutto Shaheed University Lyari",
+   "city": "Karachi",
+   "province": "Sindh",
+   "sector": "Public",
+   "websiteUrl": "https://bbsul.edu.pk/",
+   "emailDomains": [],
+   "sources": {
+    "city": "https://www.bbsul.edu.pk/About/BBSU"
+   }
+  },
+  {
+   "slug": "benazir-bhutto-shaheed-university-of-technology-and-skill-development",
+   "name": "Benazir Bhutto Shaheed University of Technology and Skill Development (BBSUTSD)",
+   "hecName": "Benazir Bhutto Shaheed University of Technology & Skill Development, Khairpur Mirs",
+   "city": "Khairpur Mirs",
+   "province": "Sindh",
+   "sector": "Public",
+   "websiteUrl": "https://bbsutsd.edu.pk/",
+   "emailDomains": [],
+   "sources": {
+    "city": "https://bbsutsd.edu.pk/contact/"
+   }
+  },
+  {
+   "slug": "bolan-university-of-medical-and-health-sciences",
+   "name": "Bolan University of Medical and Health Sciences (BUMHS)",
+   "hecName": "The Bolan University of Medical and Health Sciences, Quetta",
+   "city": "Quetta",
+   "province": "Balochistan",
+   "sector": "Public",
+   "websiteUrl": "https://bumhs.edu.pk/",
+   "emailDomains": [
+    "bumhs.edu.pk"
+   ],
+   "sources": {
+    "city": "https://bumhs.edu.pk/",
+    "emailDomains": "https://bumhs.edu.pk/"
+   }
+  },
+  {
+   "slug": "brains-institute-peshawar",
+   "name": "Brains Institute Peshawar (BIP)",
+   "hecName": "Brains Institute Peshawar",
+   "city": "Peshawar",
+   "province": "Khyber Pakhtunkhwa",
+   "sector": "Private",
+   "websiteUrl": "https://brains.edu.pk/",
+   "emailDomains": [
+    "brains.edu.pk"
+   ],
+   "sources": {
+    "city": "https://brains.edu.pk/",
+    "emailDomains": "https://brains.edu.pk/"
+   }
+  },
+  {
+   "slug": "capital-university-of-science-and-technology",
+   "name": "Capital University of Science and Technology (CUST)",
+   "hecName": "Capital University of Science & Technology",
+   "city": "Islamabad",
+   "province": "Islamabad",
+   "sector": "Private",
+   "websiteUrl": "https://cust.edu.pk/",
+   "emailDomains": [
+    "cust.edu.pk"
+   ],
+   "sources": {
+    "city": "https://cust.edu.pk/contact/",
+    "emailDomains": "https://cust.edu.pk/contact/"
+   }
+  },
+  {
+   "slug": "cecos-university-of-information-technology-and-emerging-sciences",
+   "name": "CECOS University of Information Technology and Emerging Sciences",
+   "hecName": "CECOS University of Information Technology & Emerging Sciences",
+   "city": "Peshawar",
+   "province": "Khyber Pakhtunkhwa",
+   "sector": "Private",
+   "websiteUrl": "https://www.cecos.edu.pk/",
+   "emailDomains": [
+    "cecos.edu.pk"
+   ],
+   "sources": {
+    "city": "https://www.cecos.edu.pk/",
+    "emailDomains": "https://www.cecos.edu.pk/"
+   }
+  },
+  {
+   "slug": "cholistan-university-of-veterinary-and-animal-sciences",
+   "name": "Cholistan University of Veterinary and Animal Sciences (CUVAS)",
+   "hecName": "Cholistan University of Veterinary and Animal Sciences, Bahawalpur",
+   "city": "Bahawalpur",
+   "province": "Punjab",
+   "sector": "Public",
+   "websiteUrl": "https://cuvas.edu.pk/",
+   "emailDomains": [
+    "cuvas.edu.pk"
+   ],
+   "sources": {
+    "city": "https://cuvas.edu.pk/",
+    "emailDomains": "https://cuvas.edu.pk/"
+   }
+  },
+  {
+   "slug": "city-university-of-science-and-information-technology",
+   "name": "City University of Science and Information Technology (CUSIT)",
+   "hecName": "City University of Science and Information Technology",
+   "city": "Peshawar",
+   "province": "Khyber Pakhtunkhwa",
+   "sector": "Private",
+   "websiteUrl": null,
+   "emailDomains": [],
+   "sources": {
+    "city": "https://io.cityuniversity.edu.pk/gallery.php"
+   }
+  },
+  {
+   "slug": "commecs-institute-of-business-and-emerging-sciences",
+   "name": "Commecs Institute of Business and Emerging Sciences",
+   "hecName": "Commecs Institute of Business & Emerging Sciences",
+   "city": "Karachi",
+   "province": "Sindh",
+   "sector": "Private",
+   "websiteUrl": "https://commecsinstitute.edu.pk/",
+   "emailDomains": [],
+   "sources": {
+    "city": "https://www.ilmkidunya.com/colleges/commecs-institute-of-business-and-emerging-sciences-cibes.aspx"
+   }
+  },
+  {
+   "slug": "comsats-islamabad",
+   "name": "COMSATS University Islamabad (CUI)",
+   "hecName": "COMSATS University, Islamabad",
+   "city": "Islamabad",
+   "province": "Islamabad",
+   "sector": "Public",
+   "websiteUrl": "https://www.comsats.edu.pk/",
+   "campusCities": [
+    "Abbottabad",
+    "Attock",
+    "Lahore",
+    "Wah Cantt",
+    "Vehari",
+    "Sahiwal"
+   ],
+   "emailDomains": null,
+   "sources": {
+    "city": "https://www.comsats.edu.pk/"
+   }
+  },
+  {
+   "slug": "dadabhoy-institute-of-higher-education",
+   "name": "Dadabhoy Institute of Higher Education (DIHE)",
+   "hecName": "Dadabhoy Institute of Higher Education",
+   "city": "Karachi",
+   "province": "Sindh",
+   "sector": "Private",
+   "websiteUrl": "http://www.dadabhoy.edu.pk/",
+   "emailDomains": [
+    "dadabhoy.edu.pk"
+   ],
+   "sources": {
+    "city": "http://www.dadabhoy.edu.pk/",
+    "emailDomains": "http://www.dadabhoy.edu.pk/"
+   }
+  },
+  {
+   "slug": "dar-ul-madina-international-university",
+   "name": "Dar-ul-Madina International University",
+   "hecName": "Dar-ul-Madina International University, Islamabad",
+   "city": "Islamabad",
+   "province": "Islamabad",
+   "sector": "Private",
+   "websiteUrl": "https://dmiu.edu.pk/",
+   "emailDomains": [
+    "dmiu.edu.pk"
+   ],
+   "sources": {
+    "city": "https://dmiu.edu.pk/",
+    "emailDomains": "https://dmiu.edu.pk/"
+   }
+  },
+  {
+   "slug": "dawood-university-of-engineering-and-technology",
+   "name": "Dawood University of Engineering and Technology (DUET)",
+   "hecName": "Dawood University of Engineering & Technology",
+   "city": "Karachi",
+   "province": "Sindh",
+   "sector": "Public",
+   "websiteUrl": "https://duet.edu.pk/",
+   "emailDomains": [
+    "duet.edu.pk"
+   ],
+   "sources": {
+    "city": "https://duet.edu.pk/",
+    "emailDomains": "https://duet.edu.pk/"
+   }
+  },
+  {
+   "slug": "denning-institute-of-technology-and-entrepreneurship",
+   "name": "Denning Institute of Technology and Entrepreneurship",
+   "hecName": "Denning Institute of Technology and Entrepreneurship, Karachi",
+   "city": "Karachi",
+   "province": "Sindh",
+   "sector": "Private",
+   "websiteUrl": null,
+   "emailDomains": [],
+   "sources": {
+    "city": "https://www.pakadmissions.com/denning-institute-of-technology-entrepreneurship-karachi-dite"
+   }
+  },
+  {
+   "slug": "dha-suffa-university",
+   "name": "DHA Suffa University (DSU)",
+   "hecName": "DHA Suffa University",
+   "city": "Karachi",
+   "province": "Sindh",
+   "sector": "Private",
+   "websiteUrl": "https://www.dsu.edu.pk/",
+   "emailDomains": [
+    "dsu.edu.pk"
+   ],
+   "sources": {
+    "city": "https://www.dsu.edu.pk/",
+    "emailDomains": "https://www.dsu.edu.pk/contact-us/"
+   }
+  },
+  {
+   "slug": "dow-university-of-health-sciences",
+   "name": "Dow University of Health Sciences (DUHS)",
+   "hecName": "DOW University of Health Sciences",
+   "city": "Karachi",
+   "province": "Sindh",
+   "sector": "Public",
+   "websiteUrl": "https://www.duhs.edu.pk/",
+   "emailDomains": [
+    "duhs.edu.pk"
+   ],
+   "sources": {
+    "city": "https://www.duhs.edu.pk/admissions-and-programs/",
+    "emailDomains": "https://www.duhs.edu.pk/admissions-and-programs/"
+   }
+  },
+  {
+   "slug": "emaan-institute-of-management-and-sciences",
+   "name": "Emaan Institute of Management and Sciences",
+   "hecName": "Emaan Institute of Management & Sciences, Karachi",
+   "city": "Karachi",
+   "province": "Sindh",
+   "sector": "Private",
+   "websiteUrl": "https://www.emaan.edu.pk/",
+   "emailDomains": [],
+   "sources": {
+    "city": "HEC"
+   }
+  },
+  {
+   "slug": "emerson-university",
+   "name": "Emerson University (EUM)",
+   "hecName": "Emerson University, Multan",
+   "city": "Multan",
+   "province": "Punjab",
+   "sector": "Public",
+   "websiteUrl": "https://eum.edu.pk/",
+   "emailDomains": [
+    "eum.edu.pk"
+   ],
+   "sources": {
+    "city": "https://eum.edu.pk/",
+    "emailDomains": "https://eum.edu.pk/"
+   }
+  },
+  {
+   "slug": "faisalabad-medical-university",
+   "name": "Faisalabad Medical University (FMU)",
+   "hecName": "Faisalabad Medical University, Faisalabad",
+   "city": "Faisalabad",
+   "province": "Punjab",
+   "sector": "Public",
+   "websiteUrl": null,
+   "emailDomains": [],
+   "sources": {
+    "city": "HEC"
+   }
+  },
+  {
+   "slug": "fast-nuces",
+   "name": "National University of Computer and Emerging Sciences (FAST-NUCES)",
+   "hecName": "National University of Computer & Emerging Sciences",
+   "city": "Islamabad",
+   "province": "Islamabad",
+   "sector": "Private",
+   "websiteUrl": "https://nu.edu.pk/",
+   "campusCities": [
+    "Lahore",
+    "Karachi",
+    "Peshawar",
+    "Chiniot"
+   ],
+   "emailDomains": null,
+   "sources": {
+    "city": "https://nu.edu.pk/home/ContactUs"
+   }
+  },
+  {
+   "slug": "fata-university",
+   "name": "FATA University",
+   "hecName": "University of FATA",
+   "city": "Kohat",
+   "province": "Khyber Pakhtunkhwa",
+   "sector": "Public",
+   "websiteUrl": "https://fu.edu.pk/",
+   "emailDomains": [],
+   "sources": {
+    "city": "HEC"
+   }
+  },
+  {
+   "slug": "fatima-jinnah-medical-university",
+   "name": "Fatima Jinnah Medical University (FJMU)",
+   "hecName": "Fatima Jinnah Medical University, Lahore",
+   "city": "Lahore",
+   "province": "Punjab",
+   "sector": "Public",
+   "websiteUrl": "https://fjmu.edu.pk/",
+   "emailDomains": [],
+   "sources": {
+    "city": "https://www.fjmu.edu.pk/contact-us/"
+   }
+  },
+  {
+   "slug": "fatima-jinnah-women-university",
+   "name": "Fatima Jinnah Women University (FJWU)",
+   "hecName": "Fatima Jinnah Women University, Rawalpindi",
+   "city": "Rawalpindi",
+   "province": "Punjab",
+   "sector": "Public",
+   "websiteUrl": "https://fjwu.edu.pk/",
+   "emailDomains": [
+    "fjwu.edu.pk"
+   ],
+   "sources": {
+    "city": "https://fjwu.edu.pk/",
+    "emailDomains": "https://fjwu.edu.pk/"
+   }
+  },
+  {
+   "slug": "federal-urdu-university-of-arts-sciences-and-technology",
+   "name": "Federal Urdu University of Arts, Sciences and Technology (FUUAST)",
+   "hecName": "Federal Urdu University of Arts, Sciences & Technology",
+   "city": "Karachi",
+   "province": "Sindh",
+   "sector": "Public",
+   "websiteUrl": "https://fuuast.edu.pk/",
+   "campusCities": [
+    "Islamabad"
+   ],
+   "emailDomains": [],
+   "sources": {
+    "city": "https://fuuast.edu.pk/contact/"
+   }
+  },
+  {
+   "slug": "forman-christian-college",
+   "name": "Forman Christian College (FCCU)",
+   "hecName": "Forman Christian College",
+   "city": "Lahore",
+   "province": "Punjab",
+   "sector": "Private",
+   "websiteUrl": "https://www.fccollege.edu.pk/",
+   "emailDomains": [],
+   "sources": {
+    "city": "https://www.fccollege.edu.pk/"
+   }
+  },
+  {
+   "slug": "foundation-university-islamabad",
+   "name": "Foundation University Islamabad (FUI)",
+   "hecName": "Foundation University",
+   "city": "Islamabad",
+   "province": "Islamabad",
+   "sector": "Private",
+   "websiteUrl": "https://fui.edu.pk/",
+   "emailDomains": [
+    "fui.edu.pk"
+   ],
+   "sources": {
+    "city": "HEC",
+    "emailDomains": "https://fush.fui.edu.pk/node/567"
+   }
+  },
+  {
+   "slug": "gambat-institute-of-medical-sciences",
+   "name": "Gambat Institute of Medical Sciences (PAQSJIMS)",
+   "hecName": "Gambat Institute of Medical Sciences",
+   "city": "Gambat",
+   "province": "Sindh",
+   "sector": "Public",
+   "websiteUrl": "https://gims.edu.pk/",
+   "emailDomains": [],
+   "sources": {
+    "city": "https://gims.edu.pk/"
+   }
+  },
+  {
+   "slug": "gandhara-university",
+   "name": "Gandhara University",
+   "hecName": "Gandhara University",
+   "city": "Peshawar",
+   "province": "Khyber Pakhtunkhwa",
+   "sector": "Private",
+   "websiteUrl": "https://gandhara.edu.pk/",
+   "emailDomains": [
+    "gandhara.edu.pk"
+   ],
+   "sources": {
+    "city": "https://gandhara.edu.pk/",
+    "emailDomains": "https://gandhara.edu.pk/"
+   }
+  },
+  {
+   "slug": "ghazi-national-institute-of-engineering-and-sciences",
+   "name": "Ghazi National Institute of Engineering and Sciences (GNIES)",
+   "hecName": "Ghazi National Institute of Engineering and Sciences, Dera Ghazi Khan",
+   "city": "Dera Ghazi Khan",
+   "province": "Punjab",
+   "sector": "Private",
+   "websiteUrl": "https://gnies.edu.pk/",
+   "emailDomains": [
+    "gnies.edu.pk"
+   ],
+   "sources": {
+    "city": "https://gnies.edu.pk/",
+    "emailDomains": "https://gnies.edu.pk/"
+   }
+  },
+  {
+   "slug": "ghazi-university",
+   "name": "Ghazi University",
+   "hecName": "Ghazi University, Dera Ghazi Khan",
+   "city": "Dera Ghazi Khan",
+   "province": "Punjab",
+   "sector": "Public",
+   "websiteUrl": "https://www.gudgk.edu.pk/",
+   "emailDomains": [],
+   "sources": {
+    "city": "https://www.gudgk.edu.pk/contact-us"
+   }
+  },
+  {
+   "slug": "gift-university",
+   "name": "GIFT University",
+   "hecName": "GIFT University",
+   "city": "Gujranwala",
+   "province": "Punjab",
+   "sector": "Private",
+   "websiteUrl": "https://gift.edu.pk/",
+   "emailDomains": [],
+   "sources": {
+    "city": "https://gift.edu.pk/contact.php"
+   }
+  },
+  {
+   "slug": "giki-topi",
+   "name": "Ghulam Ishaq Khan Institute of Engineering Sciences and Technology (GIKI)",
+   "hecName": "Ghulam Ishaq Khan Institute of Engineering Sciences & Technology",
+   "city": "Topi, Swabi",
+   "province": "Khyber Pakhtunkhwa",
+   "sector": "Private",
+   "websiteUrl": "https://giki.edu.pk/",
+   "emailDomains": null,
+   "sources": {
+    "city": "HEC"
+   }
+  },
+  {
+   "slug": "gomal-university",
+   "name": "Gomal University",
+   "hecName": "Gomal University",
+   "city": "Dera Ismail Khan",
+   "province": "Khyber Pakhtunkhwa",
+   "sector": "Public",
+   "websiteUrl": "https://www.gu.edu.pk/",
+   "campusCities": [
+    "Tank"
+   ],
+   "emailDomains": [],
+   "sources": {
+    "city": "https://www.gu.edu.pk/"
+   }
+  },
+  {
+   "slug": "government-college-university-faisalabad",
+   "name": "Government College University, Faisalabad (GCUF)",
+   "hecName": "Government College University, Faisalabad",
+   "city": "Faisalabad",
+   "province": "Punjab",
+   "sector": "Public",
+   "websiteUrl": "https://gcuf.edu.pk/",
+   "emailDomains": [],
+   "sources": {
+    "city": "https://gcuf.edu.pk/"
+   }
+  },
+  {
+   "slug": "government-college-university-hyderabad",
+   "name": "Government College University, Hyderabad (GCUH)",
+   "hecName": "Government College University, Hyderabad",
+   "city": "Hyderabad",
+   "province": "Sindh",
+   "sector": "Public",
+   "websiteUrl": "https://gcuh.edu.pk/",
+   "emailDomains": [],
+   "sources": {
+    "city": "https://gcuh.edu.pk/"
+   }
+  },
+  {
+   "slug": "government-college-university-lahore",
+   "name": "Government College University, Lahore (GCU Lahore)",
+   "hecName": "Government College University, Lahore",
+   "city": "Lahore",
+   "province": "Punjab",
+   "sector": "Public",
+   "websiteUrl": "https://gcu.edu.pk/",
+   "emailDomains": [
+    "gcu.edu.pk"
+   ],
+   "sources": {
+    "city": "https://gcu.edu.pk/",
+    "emailDomains": "https://gcu.edu.pk/"
+   }
+  },
+  {
+   "slug": "government-college-women-university-faisalabad",
+   "name": "Government College Women University, Faisalabad (GCWUF)",
+   "hecName": "Government College Women University, Faisalabad",
+   "city": "Faisalabad",
+   "province": "Punjab",
+   "sector": "Public",
+   "websiteUrl": "https://gcwuf.edu.pk/",
+   "emailDomains": [
+    "gcwuf.edu.pk"
+   ],
+   "sources": {
+    "city": "https://gcwuf.edu.pk/",
+    "emailDomains": "https://gcwuf.edu.pk/"
+   }
+  },
+  {
+   "slug": "government-college-women-university-sialkot",
+   "name": "Government College Women University, Sialkot (GCWUS)",
+   "hecName": "Government College for Women University, Sialkot",
+   "city": "Sialkot",
+   "province": "Punjab",
+   "sector": "Public",
+   "websiteUrl": "https://gcwus.edu.pk/",
+   "emailDomains": [],
+   "sources": {
+    "city": "https://gcwus.edu.pk/"
+   }
+  },
+  {
+   "slug": "government-sadiq-college-women-university-bahawalpur",
+   "name": "The Government Sadiq College Women University, Bahawalpur (GSCWU)",
+   "hecName": "Government Sadiq College Women University",
+   "city": "Bahawalpur",
+   "province": "Punjab",
+   "sector": "Public",
+   "websiteUrl": "https://gscwu.edu.pk/",
+   "emailDomains": [
+    "gscwu.edu.pk"
+   ],
+   "sources": {
+    "city": "https://gscwu.edu.pk/",
+    "emailDomains": "https://gscwu.edu.pk/"
+   }
+  },
+  {
+   "slug": "grand-asian-university-sialkot",
+   "name": "Grand Asian University Sialkot (GAUS)",
+   "hecName": "The Grand Asian University, Sialkot",
+   "city": "Sialkot",
+   "province": "Punjab",
+   "sector": "Private",
+   "websiteUrl": "https://gaus.edu.pk/",
+   "emailDomains": [
+    "gaus.edu.pk"
+   ],
+   "sources": {
+    "city": "https://gaus.edu.pk/",
+    "emailDomains": "https://gaus.edu.pk/"
+   }
+  },
+  {
+   "slug": "green-international-university",
+   "name": "Green International University (GIU)",
+   "hecName": "The Green International University, Lahore",
+   "city": "Lahore",
+   "province": "Punjab",
+   "sector": "Private",
+   "websiteUrl": "https://www.giu.edu.pk/",
+   "emailDomains": [],
+   "sources": {
+    "city": "https://www.giu.edu.pk/"
+   }
+  },
+  {
+   "slug": "greenwich-university",
+   "name": "Greenwich University",
+   "hecName": "Greenwich University",
+   "city": "Karachi",
+   "province": "Sindh",
+   "sector": "Private",
+   "websiteUrl": "https://greenwich.edu.pk/",
+   "emailDomains": [
+    "greenwich.edu.pk"
+   ],
+   "sources": {
+    "city": "https://greenwich.edu.pk/",
+    "emailDomains": "https://greenwich.edu.pk/"
+   }
+  },
+  {
+   "slug": "habib-university",
+   "name": "Habib University",
+   "hecName": "Habib University",
+   "city": "Karachi",
+   "province": "Sindh",
+   "sector": "Private",
+   "websiteUrl": "https://habib.edu.pk/",
+   "emailDomains": [
+    "habib.edu.pk"
+   ],
+   "sources": {
+    "city": "https://habib.edu.pk/contact-us/",
+    "emailDomains": "https://habib.edu.pk/contact-us/"
+   }
+  },
+  {
+   "slug": "hajvery-university",
+   "name": "Hajvery University",
+   "hecName": "Hajvery University",
+   "city": "Lahore",
+   "province": "Punjab",
+   "sector": "Private",
+   "websiteUrl": "https://hup.edu.pk/",
+   "emailDomains": [
+    "hup.edu.pk"
+   ],
+   "sources": {
+    "city": "https://hup.edu.pk/",
+    "emailDomains": "https://hup.edu.pk/"
+   }
+  },
+  {
+   "slug": "hamdard-university",
+   "name": "Hamdard University",
+   "hecName": "Hamdard University",
+   "city": "Karachi",
+   "province": "Sindh",
+   "sector": "Private",
+   "websiteUrl": "https://hamdard.edu.pk/",
+   "campusCities": [
+    "Islamabad"
+   ],
+   "emailDomains": [
+    "hamdard.edu.pk"
+   ],
+   "sources": {
+    "city": "https://hamdard.edu.pk/",
+    "emailDomains": "https://hamdard.edu.pk/"
+   }
+  },
+  {
+   "slug": "hands-institute-of-development-studies",
+   "name": "HANDS Institute of Development Studies",
+   "hecName": "Hands-Institute of Development Studies, Karachi",
+   "city": "Karachi",
+   "province": "Sindh",
+   "sector": "Private",
+   "websiteUrl": null,
+   "emailDomains": [],
+   "sources": {
+    "city": "https://www.pakadmissions.com/hands-institute-of-development-studies-karachi-hands"
+   }
+  },
+  {
+   "slug": "hazara-university-mansehra",
+   "name": "Hazara University Mansehra",
+   "hecName": "Hazara University",
+   "city": "Mansehra",
+   "province": "Khyber Pakhtunkhwa",
+   "sector": "Public",
+   "websiteUrl": "https://hu.edu.pk/",
+   "campusCities": [
+    "Battagram"
+   ],
+   "emailDomains": [],
+   "sources": {
+    "city": "https://hu.edu.pk/"
+   }
+  },
+  {
+   "slug": "health-services-academy",
+   "name": "Health Services Academy (HSA)",
+   "hecName": "Health Services Academy (HSA), Islamabad",
+   "city": "Islamabad",
+   "province": "Islamabad",
+   "sector": "Public",
+   "websiteUrl": null,
+   "emailDomains": [],
+   "sources": {
+    "city": "https://hsa.edu.pk/wp-content/uploads/2023/01/Dr-Shafqat-Shehzad.pdf"
+   }
+  },
+  {
+   "slug": "hitec-university",
+   "name": "HITEC University",
+   "hecName": "HITEC University",
+   "city": "Taxila",
+   "province": "Punjab",
+   "sector": "Private",
+   "websiteUrl": "https://www.hitecuni.edu.pk/",
+   "emailDomains": [
+    "hitecuni.edu.pk"
+   ],
+   "sources": {
+    "city": "https://www.hitecuni.edu.pk/",
+    "emailDomains": "https://www.hitecuni.edu.pk/"
+   }
+  },
+  {
+   "slug": "hyderabad-institute-for-technology-and-management-sciences",
+   "name": "Hyderabad Institute for Technology and Management Sciences (HITMS)",
+   "hecName": "Hyderabad Institute for Technology & Management Sciences",
+   "city": "Hyderabad",
+   "province": "Sindh",
+   "sector": "Public",
+   "websiteUrl": "https://hitms.edu.pk/",
+   "emailDomains": [
+    "hitms.edu.pk"
+   ],
+   "sources": {
+    "city": "https://hitms.edu.pk/",
+    "emailDomains": "https://hitms.edu.pk/"
+   }
+  },
+  {
+   "slug": "iba-karachi",
+   "name": "Institute of Business Administration, Karachi (IBA)",
+   "hecName": "Institute of Business Administration",
+   "city": "Karachi",
+   "province": "Sindh",
+   "sector": "Public",
+   "websiteUrl": "https://www.iba.edu.pk/",
+   "emailDomains": null,
+   "sources": {
+    "city": "https://www.iba.edu.pk/iba-phone-directory.php"
+   }
+  },
+  {
+   "slug": "ibadat-international-university",
+   "name": "Ibadat International University",
+   "hecName": "Ibadat International University, Islamabad",
+   "city": "Islamabad",
+   "province": "Islamabad",
+   "sector": "Private",
+   "websiteUrl": null,
+   "emailDomains": [],
+   "sources": {
+    "city": "https://iiui.edu.pk/?p=1142"
+   }
+  },
+  {
+   "slug": "ibn-e-sina-university",
+   "name": "Ibn-e-Sina University",
+   "hecName": "Ibn-e-Sina University, Mirpurkhas",
+   "city": "Mirpurkhas",
+   "province": "Sindh",
+   "sector": "Private",
+   "websiteUrl": null,
+   "emailDomains": [],
+   "sources": {
+    "city": "https://www.pakadmissions.com/ibn-e-sina-university-mirpurkhas-isu"
+   }
+  },
+  {
+   "slug": "ilma-university",
+   "name": "ILMA University",
+   "hecName": "ILMA University",
+   "city": "Karachi",
+   "province": "Sindh",
+   "sector": "Private",
+   "websiteUrl": "https://ilmauniversity.edu.pk/",
+   "emailDomains": [
+    "ilmauniversity.edu.pk"
+   ],
+   "sources": {
+    "city": "https://ilmauniversity.edu.pk/",
+    "emailDomains": "https://ilmauniversity.edu.pk/"
+   }
+  },
+  {
+   "slug": "imperial-college-of-business-studies",
+   "name": "Imperial College of Business Studies (ICBS)",
+   "hecName": "Imperial College of Business Studies",
+   "city": "Lahore",
+   "province": "Punjab",
+   "sector": "Private",
+   "websiteUrl": "https://www.imperial.edu.pk/",
+   "emailDomains": [
+    "imperial.edu.pk"
+   ],
+   "sources": {
+    "city": "https://www.imperial.edu.pk/",
+    "emailDomains": "https://www.imperial.edu.pk/"
+   }
+  },
+  {
+   "slug": "indus-university",
+   "name": "Indus University",
+   "hecName": "Indus University",
+   "city": "Karachi",
+   "province": "Sindh",
+   "sector": "Private",
+   "websiteUrl": "https://indus.edu.pk/",
+   "emailDomains": [
+    "indus.edu.pk"
+   ],
+   "sources": {
+    "city": "https://indus.edu.pk/",
+    "emailDomains": "https://indus.edu.pk/"
+   }
+  },
+  {
+   "slug": "indus-valley-school-of-art-and-architecture",
+   "name": "Indus Valley School of Art and Architecture (IVS)",
+   "hecName": "Indus Valley School of Art & Architecture",
+   "city": "Karachi",
+   "province": "Sindh",
+   "sector": "Private",
+   "websiteUrl": null,
+   "emailDomains": [
+    "ivs.edu.pk"
+   ],
+   "sources": {
+    "city": "HEC",
+    "emailDomains": "https://ivs.edu.pk/"
+   }
+  },
+  {
+   "slug": "information-technology-university-of-the-punjab",
+   "name": "Information Technology University of the Punjab (ITU)",
+   "hecName": "Information Technology University of the Punjab",
+   "city": "Lahore",
+   "province": "Punjab",
+   "sector": "Public",
+   "websiteUrl": "https://itu.edu.pk/",
+   "emailDomains": [
+    "itu.edu.pk"
+   ],
+   "sources": {
+    "city": "https://itu.edu.pk/",
+    "emailDomains": "https://itu.edu.pk/"
+   }
+  },
+  {
+   "slug": "institute-for-art-and-culture",
+   "name": "Institute for Art and Culture (IAC)",
+   "hecName": "Institute for Art and Culture",
+   "city": "Lahore",
+   "province": "Punjab",
+   "sector": "Private",
+   "websiteUrl": "https://iac.edu.pk/",
+   "emailDomains": [
+    "iac.edu.pk"
+   ],
+   "sources": {
+    "city": "https://iac.edu.pk/",
+    "emailDomains": "https://iac.edu.pk/"
+   }
+  },
+  {
+   "slug": "institute-of-business-management",
+   "name": "Institute of Business Management (IoBM)",
+   "hecName": "Institute of Business Management",
+   "city": "Karachi",
+   "province": "Sindh",
+   "sector": "Private",
+   "websiteUrl": "https://www.iobm.edu.pk/",
+   "emailDomains": [
+    "iobm.edu.pk"
+   ],
+   "sources": {
+    "city": "https://www.iobm.edu.pk/",
+    "emailDomains": "https://www.iobm.edu.pk/"
+   }
+  },
+  {
+   "slug": "institute-of-management-sciences-lahore",
+   "name": "Institute of Management Sciences, Lahore (IMS)",
+   "hecName": "Institute of Management Sciences",
+   "city": "Lahore",
+   "province": "Punjab",
+   "sector": "Private",
+   "websiteUrl": "https://pakaims.edu.pk/",
+   "emailDomains": [
+    "pakaims.edu.pk"
+   ],
+   "sources": {
+    "city": "https://pakaims.edu.pk/",
+    "emailDomains": "https://pakaims.edu.pk/"
+   }
+  },
+  {
+   "slug": "institute-of-management-sciences-peshawar",
+   "name": "Institute of Management Sciences, Peshawar (IMSciences)",
+   "hecName": "Institute of Management Science",
+   "city": "Peshawar",
+   "province": "Khyber Pakhtunkhwa",
+   "sector": "Public",
+   "websiteUrl": "https://imsciences.edu.pk/",
+   "emailDomains": [
+    "imsciences.edu.pk"
+   ],
+   "sources": {
+    "city": "https://imsciences.edu.pk/contact-us/",
+    "emailDomains": "https://imsciences.edu.pk/contact-us/"
+   }
+  },
+  {
+   "slug": "institute-of-space-technology",
+   "name": "Institute of Space Technology (IST)",
+   "hecName": "Institute of Space Technology",
+   "city": "Islamabad",
+   "province": "Islamabad",
+   "sector": "Public",
+   "websiteUrl": "https://www.ist.edu.pk/",
+   "campusCities": [
+    "Kahuta",
+    "Karachi"
+   ],
+   "emailDomains": [],
+   "sources": {
+    "city": "https://www.ist.edu.pk/"
+   }
+  },
+  {
+   "slug": "international-institute-of-science-arts-and-technology",
+   "name": "International Institute of Science, Arts and Technology (IISAT)",
+   "hecName": "International Institute of Science, Arts and Technology, Gujranwala",
+   "city": "Gujranwala",
+   "province": "Punjab",
+   "sector": "Private",
+   "websiteUrl": "https://iisat.edu.pk/",
+   "emailDomains": [],
+   "sources": {
+    "city": "https://www.pakadmissions.com/international-institute-of-science-arts-and-technology-gujranwala-iisat-admissions-2026"
+   }
+  },
+  {
+   "slug": "international-islamic-university-islamabad",
+   "name": "International Islamic University, Islamabad (IIUI)",
+   "hecName": "International Islamic University",
+   "city": "Islamabad",
+   "province": "Islamabad",
+   "sector": "Public",
+   "websiteUrl": "https://www.iiu.edu.pk/",
+   "emailDomains": [
+    "iiu.edu.pk"
+   ],
+   "sources": {
+    "city": "https://www.iiu.edu.pk/",
+    "emailDomains": "https://www.iiu.edu.pk/index.php?page_id=2925"
+   }
+  },
+  {
+   "slug": "iqra-national-university",
+   "name": "Iqra National University (INU)",
+   "hecName": "Iqra National University",
+   "city": "Peshawar",
+   "province": "Khyber Pakhtunkhwa",
+   "sector": "Private",
+   "websiteUrl": "https://inu.edu.pk/",
+   "campusCities": [
+    "Swat"
+   ],
+   "emailDomains": [
+    "inu.edu.pk"
+   ],
+   "sources": {
+    "city": "https://inu.edu.pk/",
+    "emailDomains": "https://inu.edu.pk/"
+   }
+  },
+  {
+   "slug": "iqra-university",
+   "name": "Iqra University",
+   "hecName": "Iqra University",
+   "city": "Karachi",
+   "province": "Sindh",
+   "sector": "Private",
+   "websiteUrl": "https://iqra.edu.pk/",
+   "campusCities": [
+    "Islamabad",
+    "Hyderabad"
+   ],
+   "emailDomains": [
+    "iqra.edu.pk"
+   ],
+   "sources": {
+    "city": "https://iqra.edu.pk/",
+    "emailDomains": "https://iqra.edu.pk/"
+   }
+  },
+  {
+   "slug": "islamabad-university-of-health-sciences-and-emerging-technologies",
+   "name": "Islamabad University of Health Sciences and Emerging Technologies",
+   "hecName": "Islamabad University of Health Sciences and Emerging Technologies (IUHT), Islamabad",
+   "city": "Islamabad",
+   "province": "Islamabad",
+   "sector": "Private",
+   "websiteUrl": null,
+   "emailDomains": [],
+   "sources": {
+    "city": "https://www.pakadmissions.com/islamabad-university-of-health-sciences-and-emerging-technologies-iuht"
+   }
+  },
+  {
+   "slug": "islamia-college-peshawar",
+   "name": "Islamia College Peshawar",
+   "hecName": "Islamia College Peshawar",
+   "city": "Peshawar",
+   "province": "Khyber Pakhtunkhwa",
+   "sector": "Public",
+   "websiteUrl": "https://icp.edu.pk/",
+   "emailDomains": [],
+   "sources": {
+    "city": "https://icp.edu.pk/"
+   }
+  },
+  {
+   "slug": "islamia-university-of-bahawalpur",
+   "name": "The Islamia University of Bahawalpur (IUB)",
+   "hecName": "Islamia University",
+   "city": "Bahawalpur",
+   "province": "Punjab",
+   "sector": "Public",
+   "websiteUrl": "https://www.iub.edu.pk/",
+   "campusCities": [
+    "Rahim Yar Khan",
+    "Bahawalnagar"
+   ],
+   "emailDomains": [
+    "iub.edu.pk"
+   ],
+   "sources": {
+    "city": "https://www.iub.edu.pk/contact",
+    "emailDomains": "https://www.iub.edu.pk/contact"
+   }
+  },
+  {
+   "slug": "isra-university",
+   "name": "Isra University",
+   "hecName": "Isra University",
+   "city": "Hyderabad",
+   "province": "Sindh",
+   "sector": "Private",
+   "websiteUrl": "https://isra.edu.pk/",
+   "campusCities": [
+    "Islamabad",
+    "Karachi"
+   ],
+   "emailDomains": [
+    "isra.edu.pk"
+   ],
+   "sources": {
+    "city": "https://isra.edu.pk/",
+    "emailDomains": "https://isra.edu.pk/"
+   }
+  },
+  {
+   "slug": "jinnah-sindh-medical-university",
+   "name": "Jinnah Sindh Medical University (JSMU)",
+   "hecName": "Jinnah Sindh Medical University",
+   "city": "Karachi",
+   "province": "Sindh",
+   "sector": "Public",
+   "websiteUrl": "https://jsmu.edu.pk/",
+   "emailDomains": [],
+   "sources": {
+    "city": "https://jsmu.edu.pk/"
+   }
+  },
+  {
+   "slug": "jinnah-university-for-women",
+   "name": "Jinnah University for Women (JUW)",
+   "hecName": "Jinnah University for Women",
+   "city": "Karachi",
+   "province": "Sindh",
+   "sector": "Private",
+   "websiteUrl": "https://juw.edu.pk/",
+   "emailDomains": [],
+   "sources": {
+    "city": "https://www.juw.edu.pk/about-us/"
+   }
+  },
+  {
+   "slug": "kalam-bibi-international-women-institute",
+   "name": "Kalam Bibi International Women Institute",
+   "hecName": "Kalam Bibi International Women Institute, Bannu",
+   "city": "Bannu",
+   "province": "Khyber Pakhtunkhwa",
+   "sector": "Public",
+   "websiteUrl": null,
+   "emailDomains": [],
+   "sources": {
+    "city": "https://www.pakadmissions.com/kalam-bibi-international-women-institute-bannu-kbiwi-ug-fall-admission-2026"
+   }
+  },
+  {
+   "slug": "karachi-institute-of-economics-and-technology",
+   "name": "Karachi Institute of Economics and Technology (KIET)",
+   "hecName": "Karachi Institute of Economics & Technology",
+   "city": "Karachi",
+   "province": "Sindh",
+   "sector": "Private",
+   "websiteUrl": "https://kiet.edu.pk/",
+   "emailDomains": [],
+   "sources": {
+    "city": "https://kiet.edu.pk/"
+   }
+  },
+  {
+   "slug": "karachi-institute-of-technology-and-entrepreneurship",
+   "name": "Karachi Institute of Technology and Entrepreneurship (KITE)",
+   "hecName": "Karachi Institute of Technology and Entrepreneurship (KITE), Karachi",
+   "city": "Karachi",
+   "province": "Sindh",
+   "sector": "Private",
+   "websiteUrl": null,
+   "emailDomains": [],
+   "sources": {
+    "city": "HEC"
+   }
+  },
+  {
+   "slug": "karachi-metropolitan-university",
+   "name": "Karachi Metropolitan University (KMU)",
+   "hecName": "Karachi Metropolitan University, Karachi",
+   "city": "Karachi",
+   "province": "Sindh",
+   "sector": "Public",
+   "websiteUrl": "https://thekmu.edu.pk/",
+   "emailDomains": [],
+   "sources": {
+    "city": "https://thekmu.edu.pk/"
+   }
+  },
+  {
+   "slug": "karachi-school-of-business-and-leadership",
+   "name": "Karachi School of Business and Leadership (KSBL)",
+   "hecName": "Karachi School of Business and Leadership",
+   "city": "Karachi",
+   "province": "Sindh",
+   "sector": "Private",
+   "websiteUrl": "https://ksbl.edu.pk/",
+   "emailDomains": [
+    "ksbl.edu.pk"
+   ],
+   "sources": {
+    "city": "https://www.ksbl.edu.pk/contact-us/",
+    "emailDomains": "https://www.ksbl.edu.pk/contact-us/"
+   }
+  },
+  {
+   "slug": "karakoram-international-university",
+   "name": "Karakoram International University (KIU)",
+   "hecName": "Karakurum International University",
+   "city": "Gilgit",
+   "province": "Gilgit-Baltistan",
+   "sector": "Public",
+   "websiteUrl": "https://www.kiu.edu.pk/",
+   "campusCities": [
+    "Hunza",
+    "Chilas",
+    "Ghizer"
+   ],
+   "emailDomains": [],
+   "sources": {
+    "city": "https://www.kiu.edu.pk/contact"
+   }
+  },
+  {
+   "slug": "kasb-institute-of-technology",
+   "name": "KASB Institute of Technology (KASBIT)",
+   "hecName": "KASB Institute of Technology",
+   "city": "Karachi",
+   "province": "Sindh",
+   "sector": "Private",
+   "websiteUrl": "https://kasbit.edu.pk/",
+   "emailDomains": [
+    "kasbit.edu.pk"
+   ],
+   "sources": {
+    "city": "https://kasbit.edu.pk/",
+    "emailDomains": "https://kasbit.edu.pk/"
+   }
+  },
+  {
+   "slug": "khushal-khan-khattak-university",
+   "name": "Khushal Khan Khattak University",
+   "hecName": "Khushal Khan Khattak University",
+   "city": "Karak",
+   "province": "Khyber Pakhtunkhwa",
+   "sector": "Public",
+   "websiteUrl": "https://kkkuk.edu.pk/",
+   "emailDomains": [
+    "kkkuk.edu.pk"
+   ],
+   "sources": {
+    "city": "https://kkkuk.edu.pk/",
+    "emailDomains": "https://kkkuk.edu.pk/"
+   }
+  },
+  {
+   "slug": "khwaja-fareed-university-of-engineering-and-information-technology",
+   "name": "Khwaja Fareed University of Engineering and Information Technology (KFUEIT)",
+   "hecName": "Khawaja Freed University of Engineering & Information Technology, Rahim Yar Khan",
+   "city": "Rahim Yar Khan",
+   "province": "Punjab",
+   "sector": "Public",
+   "websiteUrl": "https://kfueit.edu.pk/",
+   "emailDomains": [
+    "kfueit.edu.pk"
+   ],
+   "sources": {
+    "city": "https://kfueit.edu.pk/",
+    "emailDomains": "https://kfueit.edu.pk/"
+   }
+  },
+  {
+   "slug": "khyber-medical-university",
+   "name": "Khyber Medical University (KMU)",
+   "hecName": "Khyber Medical University",
+   "city": "Peshawar",
+   "province": "Khyber Pakhtunkhwa",
+   "sector": "Public",
+   "websiteUrl": "https://kmu.edu.pk/",
+   "emailDomains": [],
+   "sources": {
+    "city": "https://kmu.edu.pk/"
+   }
+  },
+  {
+   "slug": "king-edward-medical-university",
+   "name": "King Edward Medical University (KEMU)",
+   "hecName": "King Edward Medical University",
+   "city": "Lahore",
+   "province": "Punjab",
+   "sector": "Public",
+   "websiteUrl": "https://kemu.edu.pk/",
+   "emailDomains": [
+    "kemu.edu.pk"
+   ],
+   "sources": {
+    "city": "https://kemu.edu.pk/",
+    "emailDomains": "https://kemu.edu.pk/"
+   }
+  },
+  {
+   "slug": "kinnaird-college-for-women",
+   "name": "Kinnaird College for Women",
+   "hecName": "Kinnaird College for Women",
+   "city": "Lahore",
+   "province": "Punjab",
+   "sector": "Public",
+   "websiteUrl": "https://kinnaird.edu.pk/",
+   "emailDomains": [
+    "kinnaird.edu.pk"
+   ],
+   "sources": {
+    "city": "https://kinnaird.edu.pk/",
+    "emailDomains": "https://kinnaird.edu.pk/"
+   }
+  },
+  {
+   "slug": "kohat-university-of-science-and-technology",
+   "name": "Kohat University of Science and Technology (KUST)",
+   "hecName": "Kohat University of Science and Technology",
+   "city": "Kohat",
+   "province": "Khyber Pakhtunkhwa",
+   "sector": "Public",
+   "websiteUrl": null,
+   "campusCities": [
+    "Hangu"
+   ],
+   "emailDomains": [],
+   "sources": {
+    "city": "HEC"
+   }
+  },
+  {
+   "slug": "kohsar-university-murree",
+   "name": "Kohsar University Murree",
+   "hecName": "Kohsar University, Murree",
+   "city": "Murree",
+   "province": "Punjab",
+   "sector": "Public",
+   "websiteUrl": "https://kum.edu.pk/",
+   "emailDomains": [],
+   "sources": {
+    "city": "https://kum.edu.pk/"
+   }
+  },
+  {
+   "slug": "lahore-college-for-women-university",
+   "name": "Lahore College for Women University (LCWU)",
+   "hecName": "Lahore College for Women University",
+   "city": "Lahore",
+   "province": "Punjab",
+   "sector": "Public",
+   "websiteUrl": "https://lcwu.edu.pk/",
+   "emailDomains": [],
+   "sources": {
+    "city": "https://lcwu.edu.pk/"
+   }
+  },
+  {
+   "slug": "lahore-garrison-university",
+   "name": "Lahore Garrison University (LGU)",
+   "hecName": "Lahore Garrison University",
+   "city": "Lahore",
+   "province": "Punjab",
+   "sector": "Private",
+   "websiteUrl": "https://lgu.edu.pk/",
+   "emailDomains": [],
+   "sources": {
+    "city": "https://lgu.edu.pk/contact"
+   }
+  },
+  {
+   "slug": "lahore-leads-university",
+   "name": "Lahore Leads University (LLU)",
+   "hecName": "Lahore Leads University",
+   "city": "Lahore",
+   "province": "Punjab",
+   "sector": "Private",
+   "websiteUrl": "https://leads.edu.pk/",
+   "emailDomains": [
+    "leads.edu.pk"
+   ],
+   "sources": {
+    "city": "https://leads.edu.pk/",
+    "emailDomains": "https://leads.edu.pk/contact-us/"
+   }
+  },
+  {
+   "slug": "lahore-school-of-economics",
+   "name": "Lahore School of Economics",
+   "hecName": "Lahore School of Economics",
+   "city": "Lahore",
+   "province": "Punjab",
+   "sector": "Private",
+   "websiteUrl": "https://www.lahoreschool.edu.pk/",
+   "emailDomains": [
+    "lahoreschool.edu.pk"
+   ],
+   "sources": {
+    "city": "https://lahoreschoolofeconomics.edu.pk/contactUs",
+    "emailDomains": "https://lahoreschoolofeconomics.edu.pk/contactUs"
+   }
+  },
+  {
+   "slug": "lahore-university-of-biological-and-applied-sciences",
+   "name": "Lahore University of Biological and Applied Sciences (UBAS)",
+   "hecName": "Lahore University of Biological and Applied Sciences, Lahore",
+   "city": "Lahore",
+   "province": "Punjab",
+   "sector": "Private",
+   "websiteUrl": "https://ubas.edu.pk/",
+   "emailDomains": [
+    "ubas.edu.pk"
+   ],
+   "sources": {
+    "city": "https://ubas.edu.pk/contact/",
+    "emailDomains": "https://ubas.edu.pk/contact/"
+   }
+  },
+  {
+   "slug": "lasbela-university-of-agriculture-water-and-marine-sciences",
+   "name": "Lasbela University of Agriculture, Water and Marine Sciences (LUAWMS)",
+   "hecName": "Lasbela University of Agriculture, Water & Marine Sciences",
+   "city": "Uthal",
+   "province": "Balochistan",
+   "sector": "Public",
+   "websiteUrl": "https://luawms.edu.pk/",
+   "campusCities": [
+    "Wadh",
+    "Dera Murad Jamali"
+   ],
+   "emailDomains": [],
+   "sources": {
+    "city": "https://luawms.edu.pk/Administration/ContactUs"
+   }
+  },
+  {
+   "slug": "liaquat-university-of-medical-and-health-sciences",
+   "name": "Liaquat University of Medical and Health Sciences (LUMHS)",
+   "hecName": "Liaquat University of Medical & Health Sciences",
+   "city": "Jamshoro",
+   "province": "Sindh",
+   "sector": "Public",
+   "websiteUrl": "https://www.lumhs.edu.pk/",
+   "emailDomains": [
+    "lumhs.edu.pk"
+   ],
+   "sources": {
+    "city": "https://www.lumhs.edu.pk/",
+    "emailDomains": "https://www.lumhs.edu.pk/"
+   }
+  },
+  {
+   "slug": "lums-lahore",
+   "name": "Lahore University of Management Sciences (LUMS)",
+   "hecName": "Lahore University of Management Sciences",
+   "city": "Lahore",
+   "province": "Punjab",
+   "sector": "Private",
+   "websiteUrl": "https://lums.edu.pk/",
+   "emailDomains": null,
+   "sources": {
+    "city": "https://lums.edu.pk/"
+   }
+  },
+  {
+   "slug": "malir-university-of-science-and-technology",
+   "name": "Malir University of Science and Technology",
+   "hecName": "Malir University of Science & Technology, Karachi",
+   "city": "Karachi",
+   "province": "Sindh",
+   "sector": "Private",
+   "websiteUrl": "https://maliruniversity.edu.pk/",
+   "emailDomains": [
+    "maliruniversity.edu.pk"
+   ],
+   "sources": {
+    "city": "https://maliruniversity.edu.pk/contact-us/",
+    "emailDomains": "https://maliruniversity.edu.pk/contact-us/"
+   }
+  },
+  {
+   "slug": "mehran-university-of-engineering-and-technology",
+   "name": "Mehran University of Engineering and Technology (MUET)",
+   "hecName": "Mehran University of Engineering & Technology",
+   "city": "Jamshoro",
+   "province": "Sindh",
+   "sector": "Public",
+   "websiteUrl": "https://www.muet.edu.pk/",
+   "campusCities": [
+    "Khairpur"
+   ],
+   "emailDomains": [],
+   "sources": {
+    "city": "https://www.muet.edu.pk/"
+   }
+  },
+  {
+   "slug": "metropolitan-university-karachi",
+   "name": "Metropolitan University Karachi (MUK)",
+   "hecName": "Metropolitan University Karachi",
+   "city": "Karachi",
+   "province": "Sindh",
+   "sector": "Private",
+   "websiteUrl": "https://muk.edu.pk/",
+   "emailDomains": [],
+   "sources": {
+    "city": "https://muk.edu.pk/"
+   }
+  },
+  {
+   "slug": "millennium-institute-of-technology-and-entrepreneurship",
+   "name": "Millennium Institute of Technology and Entrepreneurship (MITE)",
+   "hecName": "Millennium Institute of Technology and Entrepreneurship, Karachi",
+   "city": "Karachi",
+   "province": "Sindh",
+   "sector": "Private",
+   "websiteUrl": "https://mite.edu.pk/",
+   "emailDomains": [
+    "mite.edu.pk"
+   ],
+   "sources": {
+    "city": "https://mite.edu.pk/",
+    "emailDomains": "https://mite.edu.pk/"
+   }
+  },
+  {
+   "slug": "minhaj-university-lahore",
+   "name": "Minhaj University Lahore (MUL)",
+   "hecName": "Minhaj University",
+   "city": "Lahore",
+   "province": "Punjab",
+   "sector": "Private",
+   "websiteUrl": "https://www.mul.edu.pk/",
+   "emailDomains": [
+    "mul.edu.pk"
+   ],
+   "sources": {
+    "city": "https://www.mul.edu.pk/",
+    "emailDomains": "https://www.mul.edu.pk/"
+   }
+  },
+  {
+   "slug": "mir-chakar-khan-rind-university-of-technology",
+   "name": "Mir Chakar Khan Rind University of Technology",
+   "hecName": "Mir Chakar Khan Rind University of Technology, Dera Ghazi Khan",
+   "city": "Dera Ghazi Khan",
+   "province": "Punjab",
+   "sector": "Public",
+   "websiteUrl": "https://mcut.edu.pk/",
+   "emailDomains": [
+    "mcut.edu.pk"
+   ],
+   "sources": {
+    "city": "https://mcut.edu.pk/",
+    "emailDomains": "https://mcut.edu.pk/"
+   }
+  },
+  {
+   "slug": "mir-chakar-khan-rind-university-sibi",
+   "name": "Mir Chakar Khan Rind University, Sibi (MCKRU)",
+   "hecName": "Mir Chakar Khan Rind University, Sibi Balochistan",
+   "city": "Sibi",
+   "province": "Balochistan",
+   "sector": "Public",
+   "websiteUrl": "https://mckru.edu.pk/",
+   "emailDomains": [
+    "mckru.edu.pk"
+   ],
+   "sources": {
+    "city": "https://mckru.edu.pk/",
+    "emailDomains": "https://mckru.edu.pk/"
+   }
+  },
+  {
+   "slug": "mirpur-university-of-science-and-technology",
+   "name": "Mirpur University of Science and Technology (MUST)",
+   "hecName": "Mirpur University of Science & Technology",
+   "city": "Mirpur",
+   "province": "Azad Jammu & Kashmir",
+   "sector": "Public",
+   "websiteUrl": "https://www.must.edu.pk/",
+   "emailDomains": [],
+   "sources": {
+    "city": "https://www.must.edu.pk/"
+   }
+  },
+  {
+   "slug": "mohi-ud-din-islamic-university",
+   "name": "Mohi-ud-Din Islamic University (MIU)",
+   "hecName": "Mohi-ud-Din Islamic University",
+   "city": "Nerian Sharif",
+   "province": "Azad Jammu & Kashmir",
+   "sector": "Private",
+   "websiteUrl": "https://miu.edu.pk/",
+   "campusCities": [
+    "Mirpur"
+   ],
+   "emailDomains": [
+    "miu.edu.pk"
+   ],
+   "sources": {
+    "city": "https://miu.edu.pk/",
+    "emailDomains": "https://miu.edu.pk/"
+   }
+  },
+  {
+   "slug": "muhammad-ali-jinnah-university",
+   "name": "Muhammad Ali Jinnah University (MAJU)",
+   "hecName": "Muhammad Ali Jinnah University",
+   "city": "Karachi",
+   "province": "Sindh",
+   "sector": "Private",
+   "websiteUrl": "https://jinnah.edu/",
+   "emailDomains": [
+    "jinnah.edu"
+   ],
+   "sources": {
+    "city": "https://jinnah.edu/",
+    "emailDomains": "https://jinnah.edu/"
+   }
+  },
+  {
+   "slug": "muhammad-nawaz-shareef-university-of-agriculture-multan",
+   "name": "Muhammad Nawaz Shareef University of Agriculture, Multan (MNSUAM)",
+   "hecName": "Muhammad Nawaz Shareef University of Agriculture",
+   "city": "Multan",
+   "province": "Punjab",
+   "sector": "Public",
+   "websiteUrl": "https://www.mnsuam.edu.pk/",
+   "emailDomains": [
+    "mnsuam.edu.pk"
+   ],
+   "sources": {
+    "city": "https://www.mnsuam.edu.pk/",
+    "emailDomains": "https://www.mnsuam.edu.pk/"
+   }
+  },
+  {
+   "slug": "muhammad-nawaz-sharif-university-of-engineering-and-technology-multan",
+   "name": "Muhammad Nawaz Sharif University of Engineering and Technology, Multan (MNS-UET)",
+   "hecName": "Muhammad Nawaz Sharif University of Engineering & Technology",
+   "city": "Multan",
+   "province": "Punjab",
+   "sector": "Public",
+   "websiteUrl": "https://mnsuet.edu.pk/",
+   "emailDomains": [],
+   "sources": {
+    "city": "https://mnsuet.edu.pk/"
+   }
+  },
+  {
+   "slug": "mukabbir-university-of-science-and-technology",
+   "name": "Mukabbir University of Science and Technology",
+   "hecName": "Mukabbir University of Science & Technology, Gujrat",
+   "city": "Gujrat",
+   "province": "Punjab",
+   "sector": "Private",
+   "websiteUrl": "https://mukabbiruniversity.edu.pk/",
+   "emailDomains": [
+    "mukabbiruniversity.edu.pk"
+   ],
+   "sources": {
+    "city": "https://mukabbiruniversity.edu.pk/",
+    "emailDomains": "https://mukabbiruniversity.edu.pk/"
+   }
+  },
+  {
+   "slug": "multan-university-of-science-and-technology",
+   "name": "Multan University of Science and Technology (MUST)",
+   "hecName": "Multan University of Science & Technology, Multan",
+   "city": "Multan",
+   "province": "Punjab",
+   "sector": "Private",
+   "websiteUrl": "https://multanust.edu.pk/",
+   "emailDomains": [
+    "multanust.edu.pk"
+   ],
+   "sources": {
+    "city": "https://multanust.edu.pk/",
+    "emailDomains": "https://multanust.edu.pk/"
+   }
+  },
+  {
+   "slug": "my-university",
+   "name": "MY University (MYU)",
+   "hecName": "MY University",
+   "city": "Islamabad",
+   "province": "Islamabad",
+   "sector": "Private",
+   "websiteUrl": "https://myu.edu.pk/",
+   "emailDomains": [
+    "myu.edu.pk"
+   ],
+   "sources": {
+    "city": "https://myu.edu.pk/",
+    "emailDomains": "https://myu.edu.pk/"
+   }
+  },
+  {
+   "slug": "namal-university",
+   "name": "Namal University",
+   "hecName": "Namal University, Mainwali",
+   "city": "Mianwali",
+   "province": "Punjab",
+   "sector": "Private",
+   "websiteUrl": "https://namal.edu.pk/",
+   "emailDomains": [
+    "namal.edu.pk"
+   ],
+   "sources": {
+    "city": "https://namal.edu.pk/",
+    "emailDomains": "https://namal.edu.pk/"
+   }
+  },
+  {
+   "slug": "national-college-of-arts",
+   "name": "National College of Arts (NCA)",
+   "hecName": "National College of Arts",
+   "city": "Lahore",
+   "province": "Punjab",
+   "sector": "Public",
+   "websiteUrl": "https://www.nca.edu.pk/",
+   "campusCities": [
+    "Rawalpindi"
+   ],
+   "emailDomains": [
+    "nca.edu.pk"
+   ],
+   "sources": {
+    "city": "https://www.nca.edu.pk/",
+    "emailDomains": "https://www.nca.edu.pk/"
+   }
+  },
+  {
+   "slug": "national-college-of-business-administration-and-economics",
+   "name": "National College of Business Administration and Economics (NCBAE)",
+   "hecName": "National College of Business Administration & Economics",
+   "city": "Lahore",
+   "province": "Punjab",
+   "sector": "Private",
+   "websiteUrl": "https://ncbae.edu.pk/",
+   "campusCities": [
+    "Multan",
+    "Bahawalpur",
+    "Rahim Yar Khan"
+   ],
+   "emailDomains": [
+    "ncbae.edu.pk"
+   ],
+   "sources": {
+    "city": "https://www.ncbae.edu.pk/contact-us",
+    "emailDomains": "https://www.ncbae.edu.pk/contact-us"
+   }
+  },
+  {
+   "slug": "national-defence-university",
+   "name": "National Defence University (NDU)",
+   "hecName": "National Defense University",
+   "city": "Islamabad",
+   "province": "Islamabad",
+   "sector": "Public",
+   "websiteUrl": "https://ndu.edu.pk/",
+   "emailDomains": [
+    "ndu.edu.pk"
+   ],
+   "sources": {
+    "city": "https://ndu.edu.pk/",
+    "emailDomains": "https://ndu.edu.pk/admissions.php"
+   }
+  },
+  {
+   "slug": "national-excellence-institute",
+   "name": "National Excellence Institute (NEI)",
+   "hecName": "National Excellence Institute (NEI), Rawalpindi",
+   "city": "Rawalpindi",
+   "province": "Punjab",
+   "sector": "Private",
+   "websiteUrl": null,
+   "emailDomains": [],
+   "sources": {
+    "city": "https://www.pakadmissions.com/national-excellence-institute-nei"
+   }
+  },
+  {
+   "slug": "national-institute-of-technology-lahore",
+   "name": "National Institute of Technology, Lahore (NIT)",
+   "hecName": "National Institute of Technology, Lahore",
+   "city": "Lahore",
+   "province": "Punjab",
+   "sector": "Private",
+   "websiteUrl": "https://www.nit.edu.pk/",
+   "emailDomains": [
+    "nit.edu.pk"
+   ],
+   "sources": {
+    "city": "https://www.nit.edu.pk/",
+    "emailDomains": "https://www.nit.edu.pk/"
+   }
+  },
+  {
+   "slug": "national-skills-university-islamabad",
+   "name": "National Skills University Islamabad (NSU)",
+   "hecName": "National Skills University, Islamabad",
+   "city": "Islamabad",
+   "province": "Islamabad",
+   "sector": "Public",
+   "websiteUrl": "https://nsu.edu.pk/",
+   "emailDomains": [
+    "nsu.edu.pk"
+   ],
+   "sources": {
+    "city": "https://nsu.edu.pk/",
+    "emailDomains": "https://nsu.edu.pk/"
+   }
+  },
+  {
+   "slug": "national-textile-university",
+   "name": "National Textile University (NTU)",
+   "hecName": "National Textile University",
+   "city": "Faisalabad",
+   "province": "Punjab",
+   "sector": "Public",
+   "websiteUrl": "https://www.ntu.edu.pk/",
+   "campusCities": [
+    "Karachi"
+   ],
+   "emailDomains": [],
+   "sources": {
+    "city": "https://www.ntu.edu.pk/contact-us.php"
+   }
+  },
+  {
+   "slug": "national-university-of-medical-sciences",
+   "name": "National University of Medical Sciences (NUMS)",
+   "hecName": "National University of Medical Sciences",
+   "city": "Rawalpindi",
+   "province": "Punjab",
+   "sector": "Public",
+   "websiteUrl": "https://numspak.edu.pk/",
+   "emailDomains": [],
+   "sources": {
+    "city": "https://numspak.edu.pk/contact"
+   }
+  },
+  {
+   "slug": "national-university-of-modern-languages",
+   "name": "National University of Modern Languages (NUML)",
+   "hecName": "National University of Modern Languages",
+   "city": "Islamabad",
+   "province": "Islamabad",
+   "sector": "Public",
+   "websiteUrl": "https://numl.edu.pk/",
+   "campusCities": [
+    "Lahore",
+    "Faisalabad",
+    "Peshawar",
+    "Multan",
+    "Karachi",
+    "Hyderabad",
+    "Quetta",
+    "Rawalpindi",
+    "Mirpur"
+   ],
+   "emailDomains": [
+    "numl.edu.pk"
+   ],
+   "sources": {
+    "city": "https://numl.edu.pk/",
+    "emailDomains": "https://numl.edu.pk/"
+   }
+  },
+  {
+   "slug": "national-university-of-pakistan",
+   "name": "National University of Pakistan (NUP)",
+   "hecName": "National University of Pakistan",
+   "city": "Rawalpindi",
+   "province": "Punjab",
+   "sector": "Public",
+   "websiteUrl": "https://nup.edu.pk/",
+   "emailDomains": [],
+   "sources": {
+    "city": "HEC"
+   }
+  },
+  {
+   "slug": "national-university-of-technology",
+   "name": "National University of Technology (NUTECH)",
+   "hecName": "National University of Technology (NUTECH), Islamabad",
+   "city": "Islamabad",
+   "province": "Islamabad",
+   "sector": "Public",
+   "websiteUrl": "https://nutech.edu.pk/",
+   "emailDomains": [],
+   "sources": {
+    "city": "https://nutech.edu.pk/"
+   }
+  },
+  {
+   "slug": "nazeer-hussain-university",
+   "name": "Nazeer Hussain University (NHU)",
+   "hecName": "The Nazeer Hussain University",
+   "city": "Karachi",
+   "province": "Sindh",
+   "sector": "Private",
+   "websiteUrl": "https://nhu.edu.pk/",
+   "emailDomains": [
+    "nhu.edu.pk"
+   ],
+   "sources": {
+    "city": "https://nhu.edu.pk/",
+    "emailDomains": "https://nhu.edu.pk/"
+   }
+  },
+  {
+   "slug": "ned-university-of-engineering-and-technology",
+   "name": "NED University of Engineering and Technology (NED)",
+   "hecName": "NED University of Engineering & Technology",
+   "city": "Karachi",
+   "province": "Sindh",
+   "sector": "Public",
+   "websiteUrl": "https://www.neduet.edu.pk/",
+   "campusCities": [
+    "Mithi"
+   ],
+   "emailDomains": [
+    "neduet.edu.pk"
+   ],
+   "sources": {
+    "city": "https://www.neduet.edu.pk/",
+    "emailDomains": "https://www.neduet.edu.pk/"
+   }
+  },
+  {
+   "slug": "newports-institute-of-communications-and-economics",
+   "name": "Newports Institute of Communications and Economics",
+   "hecName": "Newport Institute of Communications & Economics",
+   "city": "Karachi",
+   "province": "Sindh",
+   "sector": "Private",
+   "websiteUrl": "https://newports.edu.pk/",
+   "emailDomains": [
+    "newports.edu.pk"
+   ],
+   "sources": {
+    "city": "https://newports.edu.pk/",
+    "emailDomains": "https://newports.edu.pk/"
+   }
+  },
+  {
+   "slug": "nfc-institute-of-engineering-and-technology",
+   "name": "NFC Institute of Engineering and Technology (NFC-IET)",
+   "hecName": "NFC Institute of Engineering & Technology",
+   "city": "Multan",
+   "province": "Punjab",
+   "sector": "Public",
+   "websiteUrl": "https://nfciet.edu.pk/",
+   "emailDomains": [
+    "nfciet.edu.pk"
+   ],
+   "sources": {
+    "city": "https://nfciet.edu.pk/",
+    "emailDomains": "https://nfciet.edu.pk/"
+   }
+  },
+  {
+   "slug": "nippon-institute-of-advanced-sciences",
+   "name": "Nippon Institute of Advanced Sciences (NIAS)",
+   "hecName": "Nippon Institute of Advanced Sciences, Sheikhupura",
+   "city": "Sheikhupura",
+   "province": "Punjab",
+   "sector": "Private",
+   "websiteUrl": "https://www.nias.edu.pk/",
+   "emailDomains": [],
+   "sources": {
+    "city": "https://www.nias.edu.pk/"
+   }
+  },
+  {
+   "slug": "nishtar-medical-university",
+   "name": "Nishtar Medical University (NMU)",
+   "hecName": "Nishtar Medical University, Multan",
+   "city": "Multan",
+   "province": "Punjab",
+   "sector": "Public",
+   "websiteUrl": "https://nmu.edu.pk/",
+   "emailDomains": [
+    "nmu.edu.pk"
+   ],
+   "sources": {
+    "city": "https://nmu.edu.pk/",
+    "emailDomains": "https://nmu.edu.pk/"
+   }
+  },
+  {
+   "slug": "northern-university",
+   "name": "Northern University",
+   "hecName": "Northern University",
+   "city": "Nowshera",
+   "province": "Khyber Pakhtunkhwa",
+   "sector": "Private",
+   "websiteUrl": "https://northern.edu.pk/",
+   "emailDomains": [
+    "northern.edu.pk"
+   ],
+   "sources": {
+    "city": "https://northern.edu.pk/",
+    "emailDomains": "https://northern.edu.pk/"
+   }
+  },
+  {
+   "slug": "nur-international-university",
+   "name": "NUR International University (NIU)",
+   "hecName": "Nur International University",
+   "city": "Lahore",
+   "province": "Punjab",
+   "sector": "Private",
+   "websiteUrl": "https://niu.edu.pk/",
+   "emailDomains": [
+    "niu.edu.pk"
+   ],
+   "sources": {
+    "city": "https://niu.edu.pk/",
+    "emailDomains": "https://niu.edu.pk/"
+   }
+  },
+  {
+   "slug": "nust-islamabad",
+   "name": "National University of Sciences and Technology (NUST)",
+   "hecName": "National University of Sciences & Technology",
+   "city": "Islamabad",
+   "province": "Islamabad",
+   "sector": "Public",
+   "websiteUrl": "https://nust.edu.pk/",
+   "campusCities": [
+    "Quetta"
+   ],
+   "emailDomains": null,
+   "sources": {
+    "city": "https://nust.edu.pk/"
+   }
+  },
+  {
+   "slug": "paf-air-war-college-institute",
+   "name": "PAF Air War College Institute (AWCI)",
+   "hecName": "PAF Air War College Institute, Karachi",
+   "city": "Karachi",
+   "province": "Sindh",
+   "sector": "Public",
+   "websiteUrl": null,
+   "emailDomains": [],
+   "sources": {
+    "city": "HEC"
+   }
+  },
+  {
+   "slug": "pak-austria-fachhochschule-institute-of-applied-sciences-and-technology",
+   "name": "Pak-Austria Fachhochschule Institute of Applied Sciences and Technology (PAF-IAST)",
+   "hecName": "Pak-Austria Fachhochschule Institute of Applied Sciences and Technology, Haripur",
+   "city": "Haripur",
+   "province": "Khyber Pakhtunkhwa",
+   "sector": "Public",
+   "websiteUrl": "https://paf-iast.edu.pk/",
+   "emailDomains": [],
+   "sources": {
+    "city": "https://paf-iast.edu.pk/"
+   }
+  },
+  {
+   "slug": "pakistan-global-institute",
+   "name": "Pakistan Global Institute",
+   "hecName": "Pakistan Global Institute, Rawat",
+   "city": "Rawat, Rawalpindi",
+   "province": "Punjab",
+   "sector": "Private",
+   "websiteUrl": null,
+   "emailDomains": [],
+   "sources": {
+    "city": "HEC"
+   }
+  },
+  {
+   "slug": "pakistan-institute-of-development-economics",
+   "name": "Pakistan Institute of Development Economics (PIDE)",
+   "hecName": "Pakistan Institute of Development Economics",
+   "city": "Islamabad",
+   "province": "Islamabad",
+   "sector": "Public",
+   "websiteUrl": "https://pide.org.pk/",
+   "emailDomains": [],
+   "sources": {
+    "city": "https://pide.org.pk/"
+   }
+  },
+  {
+   "slug": "pakistan-institute-of-engineering-and-applied-sciences",
+   "name": "Pakistan Institute of Engineering and Applied Sciences (PIEAS)",
+   "hecName": "Pakistan Institute of Engineering & Applied Sciences",
+   "city": "Islamabad",
+   "province": "Islamabad",
+   "sector": "Public",
+   "websiteUrl": "https://pieas.edu.pk/",
+   "emailDomains": [
+    "pieas.edu.pk"
+   ],
+   "sources": {
+    "city": "https://pieas.edu.pk/",
+    "emailDomains": "https://pieas.edu.pk/"
+   }
+  },
+  {
+   "slug": "pakistan-institute-of-fashion-and-design",
+   "name": "Pakistan Institute of Fashion and Design (PIFD)",
+   "hecName": "Pakistan Institute of Fashion & Design",
+   "city": "Lahore",
+   "province": "Punjab",
+   "sector": "Public",
+   "websiteUrl": "https://pifd.edu.pk/",
+   "emailDomains": [
+    "pifd.edu.pk"
+   ],
+   "sources": {
+    "city": "https://pifd.edu.pk/",
+    "emailDomains": "https://pifd.edu.pk/"
+   }
+  },
+  {
+   "slug": "pakistan-military-academy",
+   "name": "Pakistan Military Academy",
+   "hecName": "Pakistan Military Academy",
+   "city": "Abbottabad",
+   "province": "Khyber Pakhtunkhwa",
+   "sector": "Public",
+   "websiteUrl": null,
+   "emailDomains": [],
+   "sources": {
+    "city": "https://en.wikipedia.org/wiki/Pakistan_Military_Academy"
+   }
+  },
+  {
+   "slug": "pakistan-naval-academy",
+   "name": "Pakistan Naval Academy",
+   "hecName": "Pakistan Naval Academy",
+   "city": "Karachi",
+   "province": "Sindh",
+   "sector": "Public",
+   "websiteUrl": null,
+   "emailDomains": [],
+   "sources": {
+    "city": "https://en.wikipedia.org/wiki/Pakistan_Naval_Academy"
+   }
+  },
+  {
+   "slug": "peoples-university-of-medical-and-health-sciences-for-women",
+   "name": "Peoples University of Medical and Health Sciences for Women (PUMHS)",
+   "hecName": "Peoples University of Medical & Health Sciences for Women",
+   "city": "Nawabshah",
+   "province": "Sindh",
+   "sector": "Public",
+   "websiteUrl": "https://pumhs.edu.pk/",
+   "emailDomains": [],
+   "sources": {
+    "city": "https://pumhs.edu.pk/"
+   }
+  },
+  {
+   "slug": "pir-mehr-ali-shah-arid-agriculture-university",
+   "name": "Pir Mehr Ali Shah Arid Agriculture University (PMAS-AAUR)",
+   "hecName": "Pir Mehr Ali Shah Arid Agriculture University",
+   "city": "Rawalpindi",
+   "province": "Punjab",
+   "sector": "Public",
+   "websiteUrl": "https://www.uaar.edu.pk/",
+   "emailDomains": [],
+   "sources": {
+    "city": "https://www.uaar.edu.pk/"
+   }
+  },
+  {
+   "slug": "preston-institute-of-management-sciences-and-technology",
+   "name": "Preston Institute of Management Sciences and Technology (PIMSAT)",
+   "hecName": "Preston Institute of Management, Science & Technology",
+   "city": "Karachi",
+   "province": "Sindh",
+   "sector": "Private",
+   "websiteUrl": "https://pimsat-khi.edu.pk/",
+   "emailDomains": [
+    "pimsat-khi.edu.pk"
+   ],
+   "sources": {
+    "city": "https://pimsat-khi.edu.pk/",
+    "emailDomains": "https://pimsat-khi.edu.pk/"
+   }
+  },
+  {
+   "slug": "preston-university-karachi",
+   "name": "Preston University, Karachi",
+   "hecName": "Preston University, Karachi",
+   "city": "Karachi",
+   "province": "Sindh",
+   "sector": "Private",
+   "websiteUrl": null,
+   "emailDomains": [],
+   "sources": {
+    "city": "HEC"
+   }
+  },
+  {
+   "slug": "preston-university-kohat",
+   "name": "Preston University, Kohat",
+   "hecName": "Preston University, Kohat",
+   "city": "Kohat",
+   "province": "Khyber Pakhtunkhwa",
+   "sector": "Private",
+   "websiteUrl": "https://www.preston.edu.pk/",
+   "campusCities": [
+    "Islamabad"
+   ],
+   "emailDomains": [
+    "preston.edu.pk"
+   ],
+   "sources": {
+    "city": "HEC",
+    "emailDomains": "https://www.preston.edu.pk/"
+   }
+  },
+  {
+   "slug": "punjab-tianjin-university-of-technology",
+   "name": "Punjab Tianjin University of Technology (PTUT)",
+   "hecName": "Punjab Tianjin University of Technology, Lahore",
+   "city": "Lahore",
+   "province": "Punjab",
+   "sector": "Public",
+   "websiteUrl": "https://ptut.edu.pk/",
+   "emailDomains": [],
+   "sources": {
+    "city": "https://ptut.edu.pk/contact/"
+   }
+  },
+  {
+   "slug": "qarshi-university",
+   "name": "Qarshi University",
+   "hecName": "Qarshi University",
+   "city": "Lahore",
+   "province": "Punjab",
+   "sector": "Private",
+   "websiteUrl": "https://qu.edu.pk/",
+   "emailDomains": [
+    "qu.edu.pk"
+   ],
+   "sources": {
+    "city": "https://qu.edu.pk/",
+    "emailDomains": "https://qu.edu.pk/"
+   }
+  },
+  {
+   "slug": "quaid-e-awam-university-of-engineering-science-and-technology",
+   "name": "Quaid-e-Awam University of Engineering, Science and Technology (QUEST)",
+   "hecName": "Quaid-e-Awam University of Engineering, Sciences & Technology",
+   "city": "Nawabshah",
+   "province": "Sindh",
+   "sector": "Public",
+   "websiteUrl": "https://quest.edu.pk/",
+   "campusCities": [
+    "Larkana"
+   ],
+   "emailDomains": [
+    "quest.edu.pk"
+   ],
+   "sources": {
+    "city": "https://quest.edu.pk/",
+    "emailDomains": "https://quest.edu.pk/"
+   }
+  },
+  {
+   "slug": "quaid-i-azam-university",
+   "name": "Quaid-i-Azam University (QAU)",
+   "hecName": "Quaid-i-Azam University",
+   "city": "Islamabad",
+   "province": "Islamabad",
+   "sector": "Public",
+   "websiteUrl": "https://qau.edu.pk/",
+   "emailDomains": [],
+   "sources": {
+    "city": "https://qau.edu.pk/"
+   }
+  },
+  {
+   "slug": "qurtuba-university-of-science-and-information-technology",
+   "name": "Qurtuba University of Science and Information Technology",
+   "hecName": "Qurtaba University of Science & Information Technology",
+   "city": "Dera Ismail Khan",
+   "province": "Khyber Pakhtunkhwa",
+   "sector": "Private",
+   "websiteUrl": "https://qurtuba.edu.pk/",
+   "campusCities": [
+    "Peshawar"
+   ],
+   "emailDomains": [],
+   "sources": {
+    "city": "https://qurtuba.edu.pk/"
+   }
+  },
+  {
+   "slug": "rashid-latif-khan-university",
+   "name": "Rashid Latif Khan University (RLKU)",
+   "hecName": "Rashid Latif Khan University, Lahore",
+   "city": "Lahore",
+   "province": "Punjab",
+   "sector": "Private",
+   "websiteUrl": null,
+   "emailDomains": [
+    "rlku.edu.pk"
+   ],
+   "sources": {
+    "city": "https://rlku.edu.pk/about-rlku/faq.php",
+    "emailDomains": "https://rlku.edu.pk/about-rlku/faq.php"
+   }
+  },
+  {
+   "slug": "rawalpindi-medical-university",
+   "name": "Rawalpindi Medical University (RMU)",
+   "hecName": "Rawalpindi Medical University",
+   "city": "Rawalpindi",
+   "province": "Punjab",
+   "sector": "Public",
+   "websiteUrl": "https://rmur.edu.pk/",
+   "emailDomains": [
+    "rmur.edu.pk"
+   ],
+   "sources": {
+    "city": "https://rmur.edu.pk/",
+    "emailDomains": "https://rmur.edu.pk/"
+   }
+  },
+  {
+   "slug": "rawalpindi-women-university",
+   "name": "Rawalpindi Women University (RWU)",
+   "hecName": "Rawalpindi Women University, Rawalpindi",
+   "city": "Rawalpindi",
+   "province": "Punjab",
+   "sector": "Public",
+   "websiteUrl": "https://rwu.edu.pk/",
+   "emailDomains": [
+    "rwu.edu.pk"
+   ],
+   "sources": {
+    "city": "https://rwu.edu.pk/contact/",
+    "emailDomains": "https://rwu.edu.pk/contact/"
+   }
+  },
+  {
+   "slug": "riphah-international-university",
+   "name": "Riphah International University",
+   "hecName": "Riphah International University",
+   "city": "Islamabad",
+   "province": "Islamabad",
+   "sector": "Private",
+   "websiteUrl": "https://www.riphah.edu.pk/",
+   "campusCities": [
+    "Lahore",
+    "Faisalabad",
+    "Peshawar"
+   ],
+   "emailDomains": [],
+   "sources": {
+    "city": "https://www.riphah.edu.pk/"
+   }
+  },
+  {
+   "slug": "saifee-burhani-university",
+   "name": "Saifee Burhani University",
+   "hecName": "Saifee Burhani University, Karachi",
+   "city": "Karachi",
+   "province": "Sindh",
+   "sector": "Private",
+   "websiteUrl": null,
+   "emailDomains": [],
+   "sources": {
+    "city": "https://www.pakadmissions.com/saifee-burhani-university-karachi-sbu"
+   }
+  },
+  {
+   "slug": "salim-habib-university",
+   "name": "Salim Habib University (SHU)",
+   "hecName": "Salim Habib University (Former Barret Hodgson University), Karachi",
+   "city": "Karachi",
+   "province": "Sindh",
+   "sector": "Private",
+   "websiteUrl": "https://shu.edu.pk/",
+   "emailDomains": [],
+   "sources": {
+    "city": "https://shu.edu.pk/"
+   }
+  },
+  {
+   "slug": "sardar-bahadur-khan-womens-university",
+   "name": "Sardar Bahadur Khan Women's University (SBKWU)",
+   "hecName": "Sardar Bahadur Khan Women University",
+   "city": "Quetta",
+   "province": "Balochistan",
+   "sector": "Public",
+   "websiteUrl": "https://www.sbkwu.edu.pk/",
+   "campusCities": [
+    "Pishin",
+    "Noshki",
+    "Khuzdar"
+   ],
+   "emailDomains": [],
+   "sources": {
+    "city": "https://www.sbkwu.edu.pk/"
+   }
+  },
+  {
+   "slug": "sarhad-university-of-science-and-information-technology",
+   "name": "Sarhad University of Science and Information Technology (SUIT)",
+   "hecName": "Sarhad University of Science & Information Technology",
+   "city": "Peshawar",
+   "province": "Khyber Pakhtunkhwa",
+   "sector": "Private",
+   "websiteUrl": "https://suit.edu.pk/",
+   "emailDomains": [
+    "suit.edu.pk"
+   ],
+   "sources": {
+    "city": "https://suit.edu.pk/",
+    "emailDomains": "https://suit.edu.pk/"
+   }
+  },
+  {
+   "slug": "shah-abdul-latif-university-khairpur",
+   "name": "Shah Abdul Latif University, Khairpur (SALU)",
+   "hecName": "Shah Abdul Latif University",
+   "city": "Khairpur",
+   "province": "Sindh",
+   "sector": "Public",
+   "websiteUrl": "https://salu.edu.pk/",
+   "campusCities": [
+    "Ghotki",
+    "Shahdadkot"
+   ],
+   "emailDomains": [
+    "salu.edu.pk"
+   ],
+   "sources": {
+    "city": "https://salu.edu.pk/",
+    "emailDomains": "https://salu.edu.pk/"
+   }
+  },
+  {
+   "slug": "shaheed-allah-buksh-soomro-university-of-art-design-and-heritages",
+   "name": "Shaheed Allah Buksh Soomro University of Art, Design and Heritages",
+   "hecName": "Shaheed Allah Buksh Soomro University of Arts, Design and Heritages, Jamshoro",
+   "city": "Jamshoro",
+   "province": "Sindh",
+   "sector": "Public",
+   "websiteUrl": "https://sabsu.edu.pk/",
+   "emailDomains": [
+    "sabsu.edu.pk"
+   ],
+   "sources": {
+    "city": "https://sabsu.edu.pk/",
+    "emailDomains": "https://sabsu.edu.pk/"
+   }
+  },
+  {
+   "slug": "shaheed-benazir-bhutto-city-university",
+   "name": "Shaheed Benazir Bhutto City University (SBBCU)",
+   "hecName": "Shaheed Benazir Bhutto City University",
+   "city": "Karachi",
+   "province": "Sindh",
+   "sector": "Private",
+   "websiteUrl": "https://www.sbbcu.edu.pk/",
+   "emailDomains": [],
+   "sources": {
+    "city": "https://www.sbbcu.edu.pk/"
+   }
+  },
+  {
+   "slug": "shaheed-benazir-bhutto-dewan-university",
+   "name": "Shaheed Benazir Bhutto Dewan University (SBBDU)",
+   "hecName": "Shaheed Benazir Bhutto Dewan University",
+   "city": "Karachi",
+   "province": "Sindh",
+   "sector": "Private",
+   "websiteUrl": "https://sbbdewanuniversity.edu.pk/",
+   "emailDomains": [
+    "sbbdewanuniversity.edu.pk"
+   ],
+   "sources": {
+    "city": "https://sbbdewanuniversity.edu.pk/",
+    "emailDomains": "https://sbbdewanuniversity.edu.pk/"
+   }
+  },
+  {
+   "slug": "shaheed-benazir-bhutto-university-of-veterinary-and-animal-sciences",
+   "name": "Shaheed Benazir Bhutto University of Veterinary and Animal Sciences (SBBUVAS)",
+   "hecName": "Shaheed Benazir Bhutto University of Veterinary & Animal Sciences",
+   "city": "Sakrand",
+   "province": "Sindh",
+   "sector": "Public",
+   "websiteUrl": "https://sbbuvas.edu.pk/",
+   "emailDomains": [],
+   "sources": {
+    "city": "https://www.sbbuvas.edu.pk/programdvm.php"
+   }
+  },
+  {
+   "slug": "shaheed-benazir-bhutto-university-shaheed-benazirabad",
+   "name": "Shaheed Benazir Bhutto University, Shaheed Benazirabad",
+   "hecName": "Shaheed Benazir Bhutto University, Shaheed Benazirabad",
+   "city": "Nawabshah",
+   "province": "Sindh",
+   "sector": "Public",
+   "websiteUrl": "https://www.sbbusba.edu.pk/",
+   "campusCities": [
+    "Naushahro Feroze"
+   ],
+   "emailDomains": [
+    "sbbusba.edu.pk"
+   ],
+   "sources": {
+    "city": "https://www.sbbusba.edu.pk/",
+    "emailDomains": "https://www.sbbusba.edu.pk/"
+   }
+  },
+  {
+   "slug": "shaheed-benazir-bhutto-university-sheringal",
+   "name": "Shaheed Benazir Bhutto University, Sheringal",
+   "hecName": "Shaheed Benazir Bhutto University",
+   "city": "Sheringal, Upper Dir",
+   "province": "Khyber Pakhtunkhwa",
+   "sector": "Public",
+   "websiteUrl": "https://www.sbbu.edu.pk/",
+   "campusCities": [
+    "Wari"
+   ],
+   "emailDomains": [],
+   "sources": {
+    "city": "HEC"
+   }
+  },
+  {
+   "slug": "shaheed-benazir-bhutto-women-university-peshawar",
+   "name": "Shaheed Benazir Bhutto Women University, Peshawar",
+   "hecName": "Shaheed Benazir Bhutto Women University",
+   "city": "Peshawar",
+   "province": "Khyber Pakhtunkhwa",
+   "sector": "Public",
+   "websiteUrl": "https://sbbwu.edu.pk/",
+   "emailDomains": [],
+   "sources": {
+    "city": "https://sbbwu.edu.pk/"
+   }
+  },
+  {
+   "slug": "shaheed-mohtarma-benazir-bhutto-medical-university",
+   "name": "Shaheed Mohtarma Benazir Bhutto Medical University (SMBBMU)",
+   "hecName": "Shaheed Mohtarma Benazir Bhutto Medical University",
+   "city": "Larkana",
+   "province": "Sindh",
+   "sector": "Public",
+   "websiteUrl": "https://smbbmu.edu.pk/",
+   "emailDomains": [],
+   "sources": {
+    "city": "https://smbbmu.edu.pk/"
+   }
+  },
+  {
+   "slug": "shaheed-zulfikar-ali-bhutto-institute-of-science-and-technology",
+   "name": "Shaheed Zulfikar Ali Bhutto Institute of Science and Technology (SZABIST)",
+   "hecName": "Shaheed Zulfikar Ali Bhutto Institute of Science & Technology",
+   "city": "Karachi",
+   "province": "Sindh",
+   "sector": "Private",
+   "websiteUrl": "https://szabist.edu.pk/",
+   "campusCities": [
+    "Islamabad",
+    "Larkana",
+    "Hyderabad",
+    "Gharo"
+   ],
+   "emailDomains": [],
+   "sources": {
+    "city": "https://admissions.szabist.edu.pk/contactus.aspx"
+   }
+  },
+  {
+   "slug": "shaheed-zulfiqar-ali-bhutto-medical-university",
+   "name": "Shaheed Zulfiqar Ali Bhutto Medical University (SZABMU)",
+   "hecName": "Shaheed Zulfiqar Ali Bhutto Medical University",
+   "city": "Islamabad",
+   "province": "Islamabad",
+   "sector": "Public",
+   "websiteUrl": "http://www.szabmu.edu.pk/",
+   "emailDomains": [],
+   "sources": {
+    "city": "http://www.szabmu.edu.pk/"
+   }
+  },
+  {
+   "slug": "shaheed-zulfiqar-ali-bhutto-university-of-law",
+   "name": "The Shaheed Zulfiqar Ali Bhutto University of Law (SZABUL)",
+   "hecName": "Shaheed Zulfiqar Ali Bhutto University of Law",
+   "city": "Karachi",
+   "province": "Sindh",
+   "sector": "Public",
+   "websiteUrl": "https://szabul.edu.pk/",
+   "emailDomains": [],
+   "sources": {
+    "city": "https://szabul.edu.pk/"
+   }
+  },
+  {
+   "slug": "shaikh-ayaz-university",
+   "name": "The Shaikh Ayaz University",
+   "hecName": "The Shaikh Ayaz University, Shikarpur Sindh",
+   "city": "Shikarpur",
+   "province": "Sindh",
+   "sector": "Public",
+   "websiteUrl": "https://saus.edu.pk/",
+   "emailDomains": [],
+   "sources": {
+    "city": "https://saus.edu.pk/"
+   }
+  },
+  {
+   "slug": "shifa-tameer-e-millat-university",
+   "name": "Shifa Tameer-e-Millat University (STMU)",
+   "hecName": "Shifa Tameer-e-Millat University",
+   "city": "Islamabad",
+   "province": "Islamabad",
+   "sector": "Private",
+   "websiteUrl": "https://www.stmu.edu.pk/",
+   "emailDomains": [],
+   "sources": {
+    "city": "https://stmu.edu.pk/stmu-contact/"
+   }
+  },
+  {
+   "slug": "sindh-agriculture-university-tandojam",
+   "name": "Sindh Agriculture University, Tandojam (SAU)",
+   "hecName": "Sindh Agriculture University, Tandojam",
+   "city": "Tandojam",
+   "province": "Sindh",
+   "sector": "Public",
+   "websiteUrl": "https://sau.edu.pk/",
+   "campusCities": [
+    "Umerkot"
+   ],
+   "emailDomains": [],
+   "sources": {
+    "city": "https://sau.edu.pk/"
+   }
+  },
+  {
+   "slug": "sindh-institute-of-management-and-technology",
+   "name": "Sindh Institute of Management and Technology (SIMT)",
+   "hecName": "Sindh Institute of Management & Technology",
+   "city": "Karachi",
+   "province": "Sindh",
+   "sector": "Private",
+   "websiteUrl": "https://simat.edu.pk/",
+   "emailDomains": [
+    "simat.edu.pk"
+   ],
+   "sources": {
+    "city": "https://simat.edu.pk/",
+    "emailDomains": "https://simat.edu.pk/"
+   }
+  },
+  {
+   "slug": "sindh-institute-of-medical-sciences",
+   "name": "Sindh Institute of Medical Sciences (SIMS)",
+   "hecName": "Sindh Institute of Medical Sciences",
+   "city": "Karachi",
+   "province": "Sindh",
+   "sector": "Private",
+   "websiteUrl": "https://sims.siut.edu.pk/",
+   "emailDomains": [],
+   "sources": {
+    "city": "https://sims.siut.edu.pk/"
+   }
+  },
+  {
+   "slug": "sindh-institute-of-physical-medicine-and-rehabilitation",
+   "name": "Sindh Institute of Physical Medicine and Rehabilitation (SIPMR)",
+   "hecName": "The Sindh Institute of Physical Medicine and Rehabilitation, Karachi",
+   "city": "Karachi",
+   "province": "Sindh",
+   "sector": "Public",
+   "websiteUrl": "https://sipmr.edu.pk/",
+   "emailDomains": [],
+   "sources": {
+    "city": "https://www.pakadmissions.com/sindh-institute-of-physical-medicine-and-rehabilitation-karachi-sipmr-spring-admissions-2026"
+   }
+  },
+  {
+   "slug": "sindh-madressatul-islam-university",
+   "name": "Sindh Madressatul Islam University (SMIU)",
+   "hecName": "Sindh Madresatul Islam University",
+   "city": "Karachi",
+   "province": "Sindh",
+   "sector": "Public",
+   "websiteUrl": "https://www.smiu.edu.pk/",
+   "emailDomains": [
+    "smiu.edu.pk"
+   ],
+   "sources": {
+    "city": "https://www.smiu.edu.pk/",
+    "emailDomains": "https://www.smiu.edu.pk/"
+   }
+  },
+  {
+   "slug": "sir-syed-case-institute-of-technology",
+   "name": "Sir Syed CASE Institute of Technology",
+   "hecName": "Sir Syed (CASE) Institute of Technology, Islamabad",
+   "city": "Islamabad",
+   "province": "Islamabad",
+   "sector": "Private",
+   "websiteUrl": "https://case.edu.pk/",
+   "emailDomains": [
+    "case.edu.pk"
+   ],
+   "sources": {
+    "city": "https://case.edu.pk/",
+    "emailDomains": "https://case.edu.pk/"
+   }
+  },
+  {
+   "slug": "sir-syed-university-of-engineering-and-technology",
+   "name": "Sir Syed University of Engineering and Technology (SSUET)",
+   "hecName": "Sir Syed University of Engineering & Technology",
+   "city": "Karachi",
+   "province": "Sindh",
+   "sector": "Private",
+   "websiteUrl": "https://ssuet.edu.pk/",
+   "emailDomains": [],
+   "sources": {
+    "city": "HEC"
+   }
+  },
+  {
+   "slug": "sohail-university",
+   "name": "Sohail University",
+   "hecName": "Sohail University, Karachi",
+   "city": "Karachi",
+   "province": "Sindh",
+   "sector": "Private",
+   "websiteUrl": "https://sohailuniversity.edu.pk/",
+   "emailDomains": [
+    "sohailuniversity.edu.pk"
+   ],
+   "sources": {
+    "city": "https://sohailuniversity.edu.pk/",
+    "emailDomains": "https://sohailuniversity.edu.pk/"
+   }
+  },
+  {
+   "slug": "south-punjab-institute-of-science-and-technology",
+   "name": "South Punjab Institute of Science and Technology",
+   "hecName": "South Punjab Institute of Science and Technology, Dera Ghazi Khan",
+   "city": "Dera Ghazi Khan",
+   "province": "Punjab",
+   "sector": "Private",
+   "websiteUrl": null,
+   "emailDomains": [],
+   "sources": {
+    "city": "HEC"
+   }
+  },
+  {
+   "slug": "sukkur-iba-university",
+   "name": "Sukkur IBA University",
+   "hecName": "Sukkur IBA University",
+   "city": "Sukkur",
+   "province": "Sindh",
+   "sector": "Public",
+   "websiteUrl": "https://www.iba-suk.edu.pk/",
+   "campusCities": [
+    "Kandhkot",
+    "Khairpur"
+   ],
+   "emailDomains": [
+    "iba-suk.edu.pk"
+   ],
+   "sources": {
+    "city": "https://www.iba-suk.edu.pk/",
+    "emailDomains": "https://www.iba-suk.edu.pk/"
+   }
+  },
+  {
+   "slug": "superior-university",
+   "name": "Superior University",
+   "hecName": "The Superior University",
+   "city": "Lahore",
+   "province": "Punjab",
+   "sector": "Private",
+   "websiteUrl": "https://superior.edu.pk/",
+   "campusCities": [
+    "Okara",
+    "Sargodha",
+    "Rahim Yar Khan",
+    "Faisalabad"
+   ],
+   "emailDomains": [],
+   "sources": {
+    "city": "HEC"
+   }
+  },
+  {
+   "slug": "textile-institute-of-pakistan",
+   "name": "Textile Institute of Pakistan (TIP)",
+   "hecName": "Textile Institute of Pakistan",
+   "city": "Karachi",
+   "province": "Sindh",
+   "sector": "Private",
+   "websiteUrl": "https://tip.edu.pk/",
+   "emailDomains": [],
+   "sources": {
+    "city": "https://tip.edu.pk/connect/"
+   }
+  },
+  {
+   "slug": "thal-university-bhakkar",
+   "name": "Thal University Bhakkar",
+   "hecName": "Thal University, Bhakkar",
+   "city": "Bhakkar",
+   "province": "Punjab",
+   "sector": "Public",
+   "websiteUrl": "https://tu.edu.pk/",
+   "emailDomains": [],
+   "sources": {
+    "city": "https://tu.edu.pk/"
+   }
+  },
+  {
+   "slug": "times-university-multan",
+   "name": "TIMES University, Multan",
+   "hecName": "TIMES University, Multan",
+   "city": "Multan",
+   "province": "Punjab",
+   "sector": "Private",
+   "websiteUrl": "https://www.tum.edu.pk/",
+   "emailDomains": [
+    "tum.edu.pk"
+   ],
+   "sources": {
+    "city": "https://www.tum.edu.pk/",
+    "emailDomains": "https://www.tum.edu.pk/"
+   }
+  },
+  {
+   "slug": "uet-lahore",
+   "name": "University of Engineering and Technology, Lahore (UET Lahore)",
+   "hecName": "University of Engineering & Technology",
+   "city": "Lahore",
+   "province": "Punjab",
+   "sector": "Public",
+   "websiteUrl": "https://uet.edu.pk/",
+   "campusCities": [
+    "Kala Shah Kaku",
+    "Faisalabad",
+    "Gujranwala",
+    "Narowal"
+   ],
+   "emailDomains": null,
+   "sources": {
+    "city": "https://uet.edu.pk/"
+   }
+  },
+  {
+   "slug": "uit-university",
+   "name": "UIT University (UITU)",
+   "hecName": "UIT University, Karachi",
+   "city": "Karachi",
+   "province": "Sindh",
+   "sector": "Private",
+   "websiteUrl": "https://www.uitu.edu.pk/",
+   "emailDomains": [
+    "uitu.edu.pk"
+   ],
+   "sources": {
+    "city": "https://www.uitu.edu.pk/",
+    "emailDomains": "https://www.uitu.edu.pk/"
+   }
+  },
+  {
+   "slug": "university-of-agriculture-dera-ismail-khan",
+   "name": "The University of Agriculture, Dera Ismail Khan (UAD)",
+   "hecName": "The University of Agriculture, D. I. Khan",
+   "city": "Dera Ismail Khan",
+   "province": "Khyber Pakhtunkhwa",
+   "sector": "Public",
+   "websiteUrl": "https://uad.edu.pk/",
+   "emailDomains": [
+    "uad.edu.pk"
+   ],
+   "sources": {
+    "city": "https://uad.edu.pk/",
+    "emailDomains": "https://uad.edu.pk/"
+   }
+  },
+  {
+   "slug": "university-of-agriculture-faisalabad",
+   "name": "University of Agriculture, Faisalabad (UAF)",
+   "hecName": "University of Agriculture",
+   "city": "Faisalabad",
+   "province": "Punjab",
+   "sector": "Public",
+   "websiteUrl": "https://web.uaf.edu.pk/",
+   "campusCities": [
+    "Toba Tek Singh",
+    "Depalpur",
+    "Burewala"
+   ],
+   "emailDomains": [],
+   "sources": {
+    "city": "https://web.uaf.edu.pk/"
+   }
+  },
+  {
+   "slug": "university-of-agriculture-peshawar",
+   "name": "The University of Agriculture, Peshawar (UAP)",
+   "hecName": "Khyber Pakhtunkhwa Agricultural University",
+   "city": "Peshawar",
+   "province": "Khyber Pakhtunkhwa",
+   "sector": "Public",
+   "websiteUrl": "https://aup.edu.pk/",
+   "emailDomains": [
+    "aup.edu.pk"
+   ],
+   "sources": {
+    "city": "https://aup.edu.pk/",
+    "emailDomains": "https://aup.edu.pk/"
+   }
+  },
+  {
+   "slug": "university-of-agriculture-swat",
+   "name": "The University of Agriculture, Swat (UOAS)",
+   "hecName": "The University of Agriculture, Swat",
+   "city": "Swat",
+   "province": "Khyber Pakhtunkhwa",
+   "sector": "Public",
+   "websiteUrl": "https://uoas.edu.pk/",
+   "emailDomains": [
+    "uoas.edu.pk"
+   ],
+   "sources": {
+    "city": "HEC",
+    "emailDomains": "https://uoas.edu.pk/"
+   }
+  },
+  {
+   "slug": "university-of-art-and-culture-jamshoro",
+   "name": "University of Art and Culture, Jamshoro (UAC)",
+   "hecName": "University of Art and Culture, Jamshoro",
+   "city": "Jamshoro",
+   "province": "Sindh",
+   "sector": "Private",
+   "websiteUrl": "https://uac.edu.pk/",
+   "emailDomains": [],
+   "sources": {
+    "city": "https://uac.edu.pk/"
+   }
+  },
+  {
+   "slug": "university-of-azad-jammu-and-kashmir",
+   "name": "The University of Azad Jammu and Kashmir",
+   "hecName": "University of Azad Jammu & Kashmir",
+   "city": "Muzaffarabad",
+   "province": "Azad Jammu & Kashmir",
+   "sector": "Public",
+   "websiteUrl": null,
+   "campusCities": [
+    "Athmuqam"
+   ],
+   "emailDomains": [],
+   "sources": {
+    "city": "https://uajk.edu.pk/wp-content/uploads/2024/08/Admission-Notice-Fall-2024-1.pdf"
+   }
+  },
+  {
+   "slug": "university-of-balochistan",
+   "name": "University of Balochistan",
+   "hecName": "University of Balochistan",
+   "city": "Quetta",
+   "province": "Balochistan",
+   "sector": "Public",
+   "websiteUrl": null,
+   "campusCities": [
+    "Mastung"
+   ],
+   "emailDomains": [],
+   "sources": {
+    "city": "https://wikiwand.com/simple/University_of_Balochistan"
+   }
+  },
+  {
+   "slug": "university-of-baltistan-skardu",
+   "name": "University of Baltistan, Skardu (UOBS)",
+   "hecName": "University of Baltistan, Skardu",
+   "city": "Skardu",
+   "province": "Gilgit-Baltistan",
+   "sector": "Public",
+   "websiteUrl": "https://uobs.edu.pk/",
+   "emailDomains": [
+    "uobs.edu.pk"
+   ],
+   "sources": {
+    "city": "https://uobs.edu.pk/",
+    "emailDomains": "https://uobs.edu.pk/"
+   }
+  },
+  {
+   "slug": "university-of-buner",
+   "name": "University of Buner (UoB)",
+   "hecName": "University of Buner",
+   "city": "Buner",
+   "province": "Khyber Pakhtunkhwa",
+   "sector": "Public",
+   "websiteUrl": "https://ubuner.edu.pk/",
+   "emailDomains": [
+    "ubuner.edu.pk"
+   ],
+   "sources": {
+    "city": "HEC",
+    "emailDomains": "https://ubuner.edu.pk/"
+   }
+  },
+  {
+   "slug": "university-of-central-punjab",
+   "name": "University of Central Punjab (UCP)",
+   "hecName": "University of Central Punjab",
+   "city": "Lahore",
+   "province": "Punjab",
+   "sector": "Private",
+   "websiteUrl": "https://ucp.edu.pk/",
+   "emailDomains": [
+    "ucp.edu.pk"
+   ],
+   "sources": {
+    "city": "https://ucp.edu.pk/",
+    "emailDomains": "https://ucp.edu.pk/"
+   }
+  },
+  {
+   "slug": "university-of-chakwal",
+   "name": "University of Chakwal (UOC)",
+   "hecName": "University of Chakwal, Chakwal",
+   "city": "Chakwal",
+   "province": "Punjab",
+   "sector": "Public",
+   "websiteUrl": "https://uoc.edu.pk/",
+   "emailDomains": [],
+   "sources": {
+    "city": "https://uoc.edu.pk/offices-and-resources.php"
+   }
+  },
+  {
+   "slug": "university-of-chenab",
+   "name": "The University of Chenab",
+   "hecName": "University of Chenab, Gujrat",
+   "city": "Gujrat",
+   "province": "Punjab",
+   "sector": "Private",
+   "websiteUrl": "https://uchenab.edu.pk/",
+   "emailDomains": [
+    "uchenab.edu.pk"
+   ],
+   "sources": {
+    "city": "https://uchenab.edu.pk/",
+    "emailDomains": "https://uchenab.edu.pk/"
+   }
+  },
+  {
+   "slug": "university-of-child-health-sciences-lahore",
+   "name": "University of Child Health Sciences, Lahore (UCHS)",
+   "hecName": "University of Child Health Sciences, Lahore",
+   "city": "Lahore",
+   "province": "Punjab",
+   "sector": "Public",
+   "websiteUrl": "https://uchs.edu.pk/",
+   "emailDomains": [
+    "uchs.edu.pk"
+   ],
+   "sources": {
+    "city": "https://uchs.edu.pk/contact/",
+    "emailDomains": "https://uchs.edu.pk/contact/"
+   }
+  },
+  {
+   "slug": "university-of-chitral",
+   "name": "University of Chitral",
+   "hecName": "University of Chitral",
+   "city": "Chitral",
+   "province": "Khyber Pakhtunkhwa",
+   "sector": "Public",
+   "websiteUrl": "https://www.uoch.edu.pk/",
+   "emailDomains": [],
+   "sources": {
+    "city": "HEC"
+   }
+  },
+  {
+   "slug": "university-of-education",
+   "name": "University of Education",
+   "hecName": "University of Education",
+   "city": "Lahore",
+   "province": "Punjab",
+   "sector": "Public",
+   "websiteUrl": "https://ue.edu.pk/",
+   "campusCities": [
+    "Dera Ghazi Khan",
+    "Faisalabad",
+    "Jauharabad",
+    "Multan",
+    "Vehari",
+    "Attock"
+   ],
+   "emailDomains": [
+    "ue.edu.pk"
+   ],
+   "sources": {
+    "city": "https://ue.edu.pk/contactus.php",
+    "emailDomains": "https://ue.edu.pk/contactus.php"
+   }
+  },
+  {
+   "slug": "university-of-engineering-and-applied-sciences-swat",
+   "name": "University of Engineering and Applied Sciences, Swat (UEAS)",
+   "hecName": "University of Engineering and Applied Sciences, Swat",
+   "city": "Swat",
+   "province": "Khyber Pakhtunkhwa",
+   "sector": "Public",
+   "websiteUrl": "https://ueas.edu.pk/",
+   "emailDomains": [
+    "ueas.edu.pk"
+   ],
+   "sources": {
+    "city": "HEC",
+    "emailDomains": "https://ueas.edu.pk/"
+   }
+  },
+  {
+   "slug": "university-of-engineering-and-technology-mardan",
+   "name": "University of Engineering and Technology Mardan (UET Mardan)",
+   "hecName": "University of Engineering & Technology (UET), Mardan",
+   "city": "Mardan",
+   "province": "Khyber Pakhtunkhwa",
+   "sector": "Public",
+   "websiteUrl": "https://uetmardan.edu.pk/",
+   "emailDomains": [
+    "uetmardan.edu.pk"
+   ],
+   "sources": {
+    "city": "https://uetmardan.edu.pk/",
+    "emailDomains": "https://uetmardan.edu.pk/"
+   }
+  },
+  {
+   "slug": "university-of-engineering-and-technology-peshawar",
+   "name": "University of Engineering and Technology, Peshawar (UET Peshawar)",
+   "hecName": "University of Engineering & Technology",
+   "city": "Peshawar",
+   "province": "Khyber Pakhtunkhwa",
+   "sector": "Public",
+   "websiteUrl": "https://www.uetpeshawar.edu.pk/",
+   "campusCities": [
+    "Abbottabad",
+    "Bannu",
+    "Jalozai",
+    "Kohat"
+   ],
+   "emailDomains": [
+    "uetpeshawar.edu.pk"
+   ],
+   "sources": {
+    "city": "https://www.uetpeshawar.edu.pk/",
+    "emailDomains": "https://www.uetpeshawar.edu.pk/"
+   }
+  },
+  {
+   "slug": "university-of-engineering-and-technology-taxila",
+   "name": "University of Engineering and Technology, Taxila (UET Taxila)",
+   "hecName": "University of Engineering & Technology, Taxila",
+   "city": "Taxila",
+   "province": "Punjab",
+   "sector": "Public",
+   "websiteUrl": "https://www.uettaxila.edu.pk/",
+   "emailDomains": [
+    "uettaxila.edu.pk"
+   ],
+   "sources": {
+    "city": "https://www.uettaxila.edu.pk/ContactUs.aspx",
+    "emailDomains": "https://www.uettaxila.edu.pk/ContactUs.aspx"
+   }
+  },
+  {
+   "slug": "university-of-faisalabad",
+   "name": "The University of Faisalabad (TUF)",
+   "hecName": "The University of Faisalabad",
+   "city": "Faisalabad",
+   "province": "Punjab",
+   "sector": "Private",
+   "websiteUrl": "https://tuf.edu.pk/",
+   "emailDomains": [],
+   "sources": {
+    "city": "https://tuf.edu.pk/contact"
+   }
+  },
+  {
+   "slug": "university-of-gujrat",
+   "name": "University of Gujrat (UOG)",
+   "hecName": "University of Gujrat",
+   "city": "Gujrat",
+   "province": "Punjab",
+   "sector": "Public",
+   "websiteUrl": "https://uog.edu.pk/",
+   "emailDomains": [
+    "uog.edu.pk"
+   ],
+   "sources": {
+    "city": "https://uog.edu.pk/",
+    "emailDomains": "https://uog.edu.pk/"
+   }
+  },
+  {
+   "slug": "university-of-gwadar",
+   "name": "University of Gwadar",
+   "hecName": "University of Gwadar",
+   "city": "Gwadar",
+   "province": "Balochistan",
+   "sector": "Public",
+   "websiteUrl": "https://ug.edu.pk/",
+   "emailDomains": [
+    "ug.edu.pk"
+   ],
+   "sources": {
+    "city": "https://ug.edu.pk/",
+    "emailDomains": "https://ug.edu.pk/"
+   }
+  },
+  {
+   "slug": "university-of-haripur",
+   "name": "The University of Haripur (UoH)",
+   "hecName": "University of Haripur",
+   "city": "Haripur",
+   "province": "Khyber Pakhtunkhwa",
+   "sector": "Public",
+   "websiteUrl": "https://uoh.edu.pk/",
+   "emailDomains": [
+    "uoh.edu.pk"
+   ],
+   "sources": {
+    "city": "https://uoh.edu.pk/",
+    "emailDomains": "https://uoh.edu.pk/"
+   }
+  },
+  {
+   "slug": "university-of-health-sciences-lahore",
+   "name": "University of Health Sciences, Lahore (UHS)",
+   "hecName": "University of Health Sciences",
+   "city": "Lahore",
+   "province": "Punjab",
+   "sector": "Public",
+   "websiteUrl": "https://www.uhs.edu.pk/",
+   "emailDomains": [],
+   "sources": {
+    "city": "HEC"
+   }
+  },
+  {
+   "slug": "university-of-home-economics-lahore",
+   "name": "University of Home Economics Lahore (UHE)",
+   "hecName": "University of Home Economics, Lahore",
+   "city": "Lahore",
+   "province": "Punjab",
+   "sector": "Public",
+   "websiteUrl": "https://uhe.edu.pk/",
+   "emailDomains": [
+    "uhe.edu.pk"
+   ],
+   "sources": {
+    "city": "https://uhe.edu.pk/",
+    "emailDomains": "https://uhe.edu.pk/"
+   }
+  },
+  {
+   "slug": "university-of-jhang",
+   "name": "University of Jhang",
+   "hecName": "University of Jhang",
+   "city": "Jhang",
+   "province": "Punjab",
+   "sector": "Public",
+   "websiteUrl": "https://uoj.edu.pk/",
+   "emailDomains": [],
+   "sources": {
+    "city": "HEC"
+   }
+  },
+  {
+   "slug": "university-of-kamalia",
+   "name": "University of Kamalia (UKM)",
+   "hecName": "University of Kamalia",
+   "city": "Kamalia",
+   "province": "Punjab",
+   "sector": "Public",
+   "websiteUrl": "https://ukm.edu.pk/",
+   "emailDomains": [
+    "ukm.edu.pk"
+   ],
+   "sources": {
+    "city": "https://ukm.edu.pk/",
+    "emailDomains": "https://ukm.edu.pk/"
+   }
+  },
+  {
+   "slug": "university-of-karachi",
+   "name": "University of Karachi",
+   "hecName": "University of Karachi",
+   "city": "Karachi",
+   "province": "Sindh",
+   "sector": "Public",
+   "websiteUrl": "https://uok.edu.pk/",
+   "emailDomains": [
+    "uok.edu.pk"
+   ],
+   "sources": {
+    "city": "https://uok.edu.pk/",
+    "emailDomains": "https://uok.edu.pk/"
+   }
+  },
+  {
+   "slug": "university-of-kotli",
+   "name": "University of Kotli",
+   "hecName": "University of Kotli",
+   "city": "Kotli",
+   "province": "Azad Jammu & Kashmir",
+   "sector": "Public",
+   "websiteUrl": "https://uokajk.edu.pk/",
+   "emailDomains": [
+    "uokajk.edu.pk"
+   ],
+   "sources": {
+    "city": "https://uokajk.edu.pk/",
+    "emailDomains": "https://uokajk.edu.pk/"
+   }
+  },
+  {
+   "slug": "university-of-lahore",
+   "name": "The University of Lahore (UOL)",
+   "hecName": "University of Lahore",
+   "city": "Lahore",
+   "province": "Punjab",
+   "sector": "Private",
+   "websiteUrl": null,
+   "campusCities": [
+    "Sargodha"
+   ],
+   "emailDomains": [],
+   "sources": {
+    "city": "HEC"
+   }
+  },
+  {
+   "slug": "university-of-lakki-marwat",
+   "name": "University of Lakki Marwat (ULM)",
+   "hecName": "University of Lakki Marwat",
+   "city": "Lakki Marwat",
+   "province": "Khyber Pakhtunkhwa",
+   "sector": "Public",
+   "websiteUrl": "https://ulm.edu.pk/",
+   "emailDomains": [
+    "ulm.edu.pk"
+   ],
+   "sources": {
+    "city": "https://ulm.edu.pk/",
+    "emailDomains": "https://ulm.edu.pk/"
+   }
+  },
+  {
+   "slug": "university-of-larkano",
+   "name": "The University of Larkano",
+   "hecName": "The University of Larkano",
+   "city": "Larkana",
+   "province": "Sindh",
+   "sector": "Public",
+   "websiteUrl": "https://uolrk.edu.pk/",
+   "emailDomains": [],
+   "sources": {
+    "city": "HEC"
+   }
+  },
+  {
+   "slug": "university-of-layyah",
+   "name": "University of Layyah",
+   "hecName": "University of Layyah",
+   "city": "Layyah",
+   "province": "Punjab",
+   "sector": "Public",
+   "websiteUrl": "https://ul.edu.pk/",
+   "emailDomains": [
+    "ul.edu.pk"
+   ],
+   "sources": {
+    "city": "https://ul.edu.pk/",
+    "emailDomains": "https://ul.edu.pk/"
+   }
+  },
+  {
+   "slug": "university-of-loralai",
+   "name": "University of Loralai (UOLI)",
+   "hecName": "University of Loralai",
+   "city": "Loralai",
+   "province": "Balochistan",
+   "sector": "Public",
+   "websiteUrl": "https://uoli.edu.pk/",
+   "emailDomains": [],
+   "sources": {
+    "city": "HEC"
+   }
+  },
+  {
+   "slug": "university-of-makran-panjgur",
+   "name": "University of Makran, Panjgur",
+   "hecName": "University of Makran, Panjgur",
+   "city": "Panjgur",
+   "province": "Balochistan",
+   "sector": "Public",
+   "websiteUrl": "https://uomp.edu.pk/",
+   "emailDomains": [
+    "uomp.edu.pk"
+   ],
+   "sources": {
+    "city": "https://uomp.edu.pk/",
+    "emailDomains": "https://uomp.edu.pk/"
+   }
+  },
+  {
+   "slug": "university-of-malakand",
+   "name": "University of Malakand (UOM)",
+   "hecName": "University of Malakand",
+   "city": "Chakdara",
+   "province": "Khyber Pakhtunkhwa",
+   "sector": "Public",
+   "websiteUrl": "https://www.uom.edu.pk/",
+   "campusCities": [
+    "Batkhela"
+   ],
+   "emailDomains": [
+    "uom.edu.pk"
+   ],
+   "sources": {
+    "city": "https://www.uom.edu.pk/",
+    "emailDomains": "https://www.uom.edu.pk/"
+   }
+  },
+  {
+   "slug": "university-of-management-and-technology",
+   "name": "University of Management and Technology (UMT)",
+   "hecName": "University of Management & Technology",
+   "city": "Lahore",
+   "province": "Punjab",
+   "sector": "Private",
+   "websiteUrl": "https://www.umt.edu.pk/",
+   "campusCities": [
+    "Sialkot"
+   ],
+   "emailDomains": [],
+   "sources": {
+    "city": "https://www.umt.edu.pk/contact-us.aspx"
+   }
+  },
+  {
+   "slug": "university-of-mianwali",
+   "name": "University of Mianwali (UMW)",
+   "hecName": "University of Mianwali",
+   "city": "Mianwali",
+   "province": "Punjab",
+   "sector": "Public",
+   "websiteUrl": "https://umw.edu.pk/",
+   "emailDomains": [
+    "umw.edu.pk"
+   ],
+   "sources": {
+    "city": "https://umw.edu.pk/",
+    "emailDomains": "https://umw.edu.pk/"
+   }
+  },
+  {
+   "slug": "university-of-modern-sciences-tando-muhammad-khan",
+   "name": "The University of Modern Sciences, Tando Muhammad Khan",
+   "hecName": "University of Modern Sciences, Tando Muhammad Khan",
+   "city": "Tando Muhammad Khan",
+   "province": "Sindh",
+   "sector": "Private",
+   "websiteUrl": "https://ums.edu.pk/",
+   "emailDomains": [
+    "ums.edu.pk"
+   ],
+   "sources": {
+    "city": "https://ums.edu.pk/",
+    "emailDomains": "https://ums.edu.pk/"
+   }
+  },
+  {
+   "slug": "university-of-narowal",
+   "name": "University of Narowal (UON)",
+   "hecName": "University of Narowal",
+   "city": "Narowal",
+   "province": "Punjab",
+   "sector": "Public",
+   "websiteUrl": "https://uon.edu.pk/",
+   "emailDomains": [],
+   "sources": {
+    "city": "https://uon.edu.pk/"
+   }
+  },
+  {
+   "slug": "university-of-okara",
+   "name": "University of Okara",
+   "hecName": "University of Okara",
+   "city": "Okara",
+   "province": "Punjab",
+   "sector": "Public",
+   "websiteUrl": "https://uo.edu.pk/",
+   "emailDomains": [
+    "uo.edu.pk"
+   ],
+   "sources": {
+    "city": "https://uo.edu.pk/",
+    "emailDomains": "https://uo.edu.pk/"
+   }
+  },
+  {
+   "slug": "university-of-peshawar",
+   "name": "University of Peshawar (UoP)",
+   "hecName": "University of Peshawar",
+   "city": "Peshawar",
+   "province": "Khyber Pakhtunkhwa",
+   "sector": "Public",
+   "websiteUrl": "http://www.uop.edu.pk/",
+   "emailDomains": [
+    "uop.edu.pk"
+   ],
+   "sources": {
+    "city": "http://www.uop.edu.pk/",
+    "emailDomains": "http://www.uop.edu.pk/"
+   }
+  },
+  {
+   "slug": "university-of-poonch-rawalakot",
+   "name": "University of Poonch, Rawalakot (UPR)",
+   "hecName": "University of Poonch",
+   "city": "Rawalakot",
+   "province": "Azad Jammu & Kashmir",
+   "sector": "Public",
+   "websiteUrl": "https://upr.edu.pk/",
+   "campusCities": [
+    "Kahuta Haveli"
+   ],
+   "emailDomains": [
+    "upr.edu.pk"
+   ],
+   "sources": {
+    "city": "https://upr.edu.pk/",
+    "emailDomains": "https://upr.edu.pk/"
+   }
+  },
+  {
+   "slug": "university-of-rasul-mandi-bahauddin",
+   "name": "University of Rasul, Mandi Bahauddin",
+   "hecName": "Punjab University of Technology, Rasul-Mandi Bahauddin",
+   "city": "Mandi Bahauddin",
+   "province": "Punjab",
+   "sector": "Public",
+   "websiteUrl": null,
+   "emailDomains": [],
+   "sources": {
+    "city": "https://www.hec.gov.pk//english/universities/Pages/Punjab/University of Rasul-Mandi Bahauddin.aspx"
+   }
+  },
+  {
+   "slug": "university-of-sahiwal",
+   "name": "University of Sahiwal",
+   "hecName": "University of Sahiwal",
+   "city": "Sahiwal",
+   "province": "Punjab",
+   "sector": "Public",
+   "websiteUrl": "https://uosahiwal.edu.pk/",
+   "emailDomains": [
+    "uosahiwal.edu.pk"
+   ],
+   "sources": {
+    "city": "https://uosahiwal.edu.pk/",
+    "emailDomains": "https://uosahiwal.edu.pk/"
+   }
+  },
+  {
+   "slug": "university-of-sargodha",
+   "name": "University of Sargodha (UOS)",
+   "hecName": "University of Sargodha",
+   "city": "Sargodha",
+   "province": "Punjab",
+   "sector": "Public",
+   "websiteUrl": "https://su.edu.pk/",
+   "emailDomains": [],
+   "sources": {
+    "city": "https://su.edu.pk/"
+   }
+  },
+  {
+   "slug": "university-of-science-and-technology-bannu",
+   "name": "University of Science and Technology Bannu (USTB)",
+   "hecName": "University of Science & Technology",
+   "city": "Bannu",
+   "province": "Khyber Pakhtunkhwa",
+   "sector": "Public",
+   "websiteUrl": "https://ustb.edu.pk/",
+   "emailDomains": [
+    "ustb.edu.pk"
+   ],
+   "sources": {
+    "city": "https://ustb.edu.pk/",
+    "emailDomains": "https://ustb.edu.pk/"
+   }
+  },
+  {
+   "slug": "university-of-science-and-technology-lahore",
+   "name": "University of Science and Technology, Lahore",
+   "hecName": "University of Science and Technology, Lahore",
+   "city": "Lahore",
+   "province": "Punjab",
+   "sector": "Private",
+   "websiteUrl": null,
+   "emailDomains": [],
+   "sources": {
+    "city": "HEC"
+   }
+  },
+  {
+   "slug": "university-of-shangla",
+   "name": "University of Shangla",
+   "hecName": "University of Shangla",
+   "city": "Shangla",
+   "province": "Khyber Pakhtunkhwa",
+   "sector": "Public",
+   "websiteUrl": null,
+   "emailDomains": [],
+   "sources": {
+    "city": "https://www.pakadmissions.com/university-of-shangla-ushangla"
+   }
+  },
+  {
+   "slug": "university-of-sialkot",
+   "name": "University of Sialkot (USKT)",
+   "hecName": "University of Sialkot, Sialkot",
+   "city": "Sialkot",
+   "province": "Punjab",
+   "sector": "Private",
+   "websiteUrl": "https://uskt.edu.pk/",
+   "emailDomains": [
+    "uskt.edu.pk"
+   ],
+   "sources": {
+    "city": "https://uskt.edu.pk/",
+    "emailDomains": "https://uskt.edu.pk/"
+   }
+  },
+  {
+   "slug": "university-of-sindh",
+   "name": "University of Sindh",
+   "hecName": "University of Sindh",
+   "city": "Jamshoro",
+   "province": "Sindh",
+   "sector": "Public",
+   "websiteUrl": "https://usindh.edu.pk/",
+   "campusCities": [
+    "Mirpurkhas",
+    "Badin",
+    "Dadu"
+   ],
+   "emailDomains": [
+    "usindh.edu.pk"
+   ],
+   "sources": {
+    "city": "https://usindh.edu.pk/",
+    "emailDomains": "https://usindh.edu.pk/"
+   }
+  },
+  {
+   "slug": "university-of-south-asia",
+   "name": "University of South Asia",
+   "hecName": "University of South Asia",
+   "city": "Lahore",
+   "province": "Punjab",
+   "sector": "Private",
+   "websiteUrl": "https://usa.edu.pk/",
+   "emailDomains": [],
+   "sources": {
+    "city": "https://usa.edu.pk/"
+   }
+  },
+  {
+   "slug": "university-of-southern-punjab",
+   "name": "University of Southern Punjab",
+   "hecName": "University of Southern Punjab",
+   "city": "Multan",
+   "province": "Punjab",
+   "sector": "Private",
+   "websiteUrl": "https://isp.edu.pk/",
+   "emailDomains": [],
+   "sources": {
+    "city": "https://isp.edu.pk/"
+   }
+  },
+  {
+   "slug": "university-of-sufism-and-modern-sciences-bhitshah",
+   "name": "University of Sufism and Modern Sciences, Bhitshah (USMS)",
+   "hecName": "University of Sufism and Modern Sciences, Bhitshah Sindh",
+   "city": "Bhit Shah",
+   "province": "Sindh",
+   "sector": "Public",
+   "websiteUrl": null,
+   "emailDomains": [],
+   "sources": {
+    "city": "https://usms.edu.pk/controller.html"
+   }
+  },
+  {
+   "slug": "university-of-swabi",
+   "name": "University of Swabi",
+   "hecName": "University of Swabi",
+   "city": "Swabi",
+   "province": "Khyber Pakhtunkhwa",
+   "sector": "Public",
+   "websiteUrl": "https://www.uoswabi.edu.pk/",
+   "emailDomains": [
+    "uoswabi.edu.pk"
+   ],
+   "sources": {
+    "city": "HEC",
+    "emailDomains": "https://www.uoswabi.edu.pk/"
+   }
+  },
+  {
+   "slug": "university-of-swat",
+   "name": "University of Swat",
+   "hecName": "University of Swat",
+   "city": "Swat",
+   "province": "Khyber Pakhtunkhwa",
+   "sector": "Public",
+   "websiteUrl": "https://uswat.edu.pk/",
+   "emailDomains": [
+    "uswat.edu.pk"
+   ],
+   "sources": {
+    "city": "HEC",
+    "emailDomains": "https://uswat.edu.pk/"
+   }
+  },
+  {
+   "slug": "university-of-technology-nowshera",
+   "name": "University of Technology, Nowshera",
+   "hecName": "Shuhada-e-Army Public School University of Technology, Nowshera",
+   "city": "Nowshera",
+   "province": "Khyber Pakhtunkhwa",
+   "sector": "Public",
+   "websiteUrl": "https://uotnowshera.edu.pk/",
+   "emailDomains": [
+    "uotnowshera.edu.pk"
+   ],
+   "sources": {
+    "city": "https://uotnowshera.edu.pk/",
+    "emailDomains": "https://uotnowshera.edu.pk/"
+   }
+  },
+  {
+   "slug": "university-of-the-punjab",
+   "name": "University of the Punjab",
+   "hecName": "University of the Punjab",
+   "city": "Lahore",
+   "province": "Punjab",
+   "sector": "Public",
+   "websiteUrl": "https://pu.edu.pk/",
+   "campusCities": [
+    "Gujranwala",
+    "Jhelum"
+   ],
+   "emailDomains": [
+    "pu.edu.pk"
+   ],
+   "sources": {
+    "city": "https://pu.edu.pk/page/show/contact-us.html",
+    "emailDomains": "https://pu.edu.pk/page/show/contact-us.html"
+   }
+  },
+  {
+   "slug": "university-of-turbat",
+   "name": "University of Turbat (UoT)",
+   "hecName": "University of Turbat",
+   "city": "Turbat",
+   "province": "Balochistan",
+   "sector": "Public",
+   "websiteUrl": "https://uot.edu.pk/",
+   "campusCities": [
+    "Panjgur"
+   ],
+   "emailDomains": [
+    "uot.edu.pk"
+   ],
+   "sources": {
+    "city": "https://uot.edu.pk/",
+    "emailDomains": "https://uot.edu.pk/"
+   }
+  },
+  {
+   "slug": "university-of-veterinary-and-animal-sciences-lahore",
+   "name": "University of Veterinary and Animal Sciences, Lahore (UVAS)",
+   "hecName": "University of Veterinary & Animal Sciences",
+   "city": "Lahore",
+   "province": "Punjab",
+   "sector": "Public",
+   "websiteUrl": null,
+   "campusCities": [
+    "Pattoki",
+    "Jhang",
+    "Narowal"
+   ],
+   "emailDomains": [],
+   "sources": {
+    "city": "https://www.wikiwand.com/en/articles/University_of_Veterinary_and_Animal_Sciences"
+   }
+  },
+  {
+   "slug": "university-of-wah",
+   "name": "University of Wah",
+   "hecName": "University of Wah",
+   "city": "Wah Cantt",
+   "province": "Punjab",
+   "sector": "Private",
+   "websiteUrl": "https://www.uow.edu.pk/",
+   "emailDomains": [
+    "uow.edu.pk"
+   ],
+   "sources": {
+    "city": "https://www.uow.edu.pk/",
+    "emailDomains": "https://www.uow.edu.pk/"
+   }
+  },
+  {
+   "slug": "virtual-university-of-pakistan",
+   "name": "Virtual University of Pakistan",
+   "hecName": "Virtual University of Pakistan",
+   "city": "Lahore",
+   "province": "Punjab",
+   "sector": "Public",
+   "websiteUrl": "https://www.vu.edu.pk/",
+   "emailDomains": [
+    "vu.edu.pk"
+   ],
+   "sources": {
+    "city": "HEC",
+    "emailDomains": "https://www.vu.edu.pk/contact"
+   }
+  },
+  {
+   "slug": "women-university-mardan",
+   "name": "Women University Mardan",
+   "hecName": "Women University Mardan",
+   "city": "Mardan",
+   "province": "Khyber Pakhtunkhwa",
+   "sector": "Public",
+   "websiteUrl": "https://wumardan.edu.pk/",
+   "emailDomains": [
+    "wumardan.edu.pk"
+   ],
+   "sources": {
+    "city": "https://wumardan.edu.pk/",
+    "emailDomains": "https://wumardan.edu.pk/"
+   }
+  },
+  {
+   "slug": "women-university-multan",
+   "name": "The Women University, Multan",
+   "hecName": "The Women University",
+   "city": "Multan",
+   "province": "Punjab",
+   "sector": "Public",
+   "websiteUrl": "https://wum.edu.pk/",
+   "emailDomains": [
+    "wum.edu.pk"
+   ],
+   "sources": {
+    "city": "https://wum.edu.pk/contact-us",
+    "emailDomains": "https://wum.edu.pk/contact-us"
+   }
+  },
+  {
+   "slug": "women-university-of-azad-jammu-and-kashmir-bagh",
+   "name": "Women University of Azad Jammu and Kashmir Bagh (WUAJK)",
+   "hecName": "Women University of Azad Jammu & Kashmir",
+   "city": "Bagh",
+   "province": "Azad Jammu & Kashmir",
+   "sector": "Public",
+   "websiteUrl": "https://wuajk.edu.pk/",
+   "emailDomains": [
+    "wuajk.edu.pk"
+   ],
+   "sources": {
+    "city": "https://wuajk.edu.pk/",
+    "emailDomains": "https://wuajk.edu.pk/"
+   }
+  },
+  {
+   "slug": "women-university-swabi",
+   "name": "Women University Swabi (WUS)",
+   "hecName": "Woman University Swabi",
+   "city": "Swabi",
+   "province": "Khyber Pakhtunkhwa",
+   "sector": "Public",
+   "websiteUrl": "https://wus.edu.pk/",
+   "emailDomains": [],
+   "sources": {
+    "city": "https://wus.edu.pk/"
+   }
+  },
+  {
+   "slug": "ziauddin-university",
+   "name": "Ziauddin University",
+   "hecName": "Zia-ud-Din University",
+   "city": "Karachi",
+   "province": "Sindh",
+   "sector": "Private",
+   "websiteUrl": "https://zu.edu.pk/",
+   "campusCities": [
+    "Sukkur"
+   ],
+   "emailDomains": [
+    "zu.edu.pk"
+   ],
+   "sources": {
+    "city": "https://zu.edu.pk/",
+    "emailDomains": "https://zu.edu.pk/admissions-team/"
+   }
+  }
+ ]
+}

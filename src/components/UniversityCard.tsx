@@ -17,14 +17,14 @@ export default function UniversityCard({ university: u, saved = false, signedIn 
           <h3 className="line-clamp-2 font-display text-base font-bold leading-tight">
             <Link href={href}>{u.name}</Link>
           </h3>
-          <p className="truncate text-sm text-text-muted">{u.city}</p>
+          <p className="truncate text-sm text-text-muted">{u.city}{u.campusCities.length ? ` +${u.campusCities.length} more` : ''}{u.sector ? ` · ${u.sector}` : ''}</p>
         </div>
         <SaveButton universityId={u.id} initialSaved={saved} signedIn={signedIn} compact />
       </header>
 
       <Link href={href} className="mx-3 block flex-1 rounded-2xl bg-surface-muted p-4">
         <p className="font-display text-2xl font-extrabold leading-tight tracking-tight">{u.feeRange.replace(' / year', '')}</p>
-        <p className="text-sm text-text-muted">{u.minFee === null ? '' : 'a year, listed fee'}</p>
+        <p className="text-sm text-text-muted">{u.minFee === null ? '' : u.feesChecked ? 'a year, from the university' : 'a year, not checked yet'}</p>
         <div className="mt-3 flex flex-wrap items-center gap-2">
           <TierBadge tier={u.tier} />
           <span className="text-xs font-semibold text-text-muted">

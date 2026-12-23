@@ -2,6 +2,9 @@ import Link from 'next/link';
 import Avatar from '@/components/Avatar';
 import ReviewForm from '@/components/ReviewForm';
 import VerifyEnrolment from '@/components/VerifyEnrolment';
+import Button from '@/components/ui/Button';
+import { getUniversitySummaries } from '@/lib/data';
+import { filterUniversities, parseFilters } from '@/lib/filters';
 import { shortName } from '@/lib/labels';
 import { mailConfigured } from '@/lib/mail';
 import { prisma } from '@/lib/prisma';
@@ -9,12 +12,14 @@ import { requirePageUser } from '@/lib/session';
 
 export const dynamic = 'force-dynamic';
 
-export default async function WriteReviewPage(props: { searchParams: Promise<{ university?: string; department?: string; course?: string }> }) {
+const PICKER_SIZE = 24;
+
+export default async function WriteReviewPage(props: { searchParams: Promise<{ university?: string; department?: string; course?: string; q?: string }> }) {
   const searchParams = await props.searchParams;
   const query = new URLSearchParams(searchParams as Record<string, string>).toString();
   const user = await requirePageUser(query ? `/review/new?${query}` : '/review/new');
 
-  const universities = await prisma.university.findMany({ orderBy: { name: 'asc' }, select: { slug: true, name: true } });
+  const matches = searchParams.university ? [] : filterUniversities(await getUniversitySummaries(), parseFilters({ q: searchParams.q }));
   const university = searchParams.university
     ? await prisma.university.findUnique({
         where: { slug: searchParams.university },
@@ -43,8 +48,13 @@ export default async function WriteReviewPage(props: { searchParams: Promise<{ u
       {!university ? (
         <>
           <p className="font-semibold">Where do you study?</p>
+          <form action="/review/new" method="get" role="search" className="flex gap-2">
+            <input name="q" type="search" defaultValue={searchParams.q} aria-label="Find your university" placeholder="Name, short name or city" className="field min-w-0 flex-1" />
+            <Button type="submit" variant="secondary">Search</Button>
+          </form>
+          {!matches.length && <p className="text-text-muted">No university matches. Try its short name or city.</p>}
           <ul className="grid grid-cols-2 gap-3 sm:grid-cols-3">
-            {universities.map((u) => (
+            {matches.slice(0, PICKER_SIZE).map((u) => (
               <li key={u.slug}>
                 <Link href={`/review/new?university=${u.slug}`} className="card flex h-full flex-col items-center gap-2 p-4 text-center hover:border-primary">
                   <Avatar name={u.name} slug={u.slug} size="md" />
@@ -54,6 +64,7 @@ export default async function WriteReviewPage(props: { searchParams: Promise<{ u
               </li>
             ))}
           </ul>
+          {matches.length > PICKER_SIZE && <p className="text-sm text-text-muted">Showing {PICKER_SIZE} of {matches.length}. Search to find yours.</p>}
         </>
       ) : (
         <>
