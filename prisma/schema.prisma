@@ -73,9 +73,13 @@ model University {
   slug         String   @unique
   city         String
   province     String
+  /// "Public" or "Private", as HEC lists it.
+  sector       String?
   description  String?  @db.Text
   logoUrl      String?
   websiteUrl   String?
+  /// Other cities with a campus HEC recognizes.
+  campusCities String[] @default([])
   /// Domains whose mailboxes prove enrolment, for example nust.edu.pk.
   emailDomains String[] @default([])
   lastUpdated  DateTime @default(now())
@@ -292,6 +296,10 @@ model Fee {
   amount       Int
   currency     String    @default("PKR")
   period       String    @default("YEAR")
+  /// The intake or year the schedule is for, for example "Fall 2026".
+  academicYear String?
+  /// What the amount covers and how it was added up.
+  note         String?
   sourceUrl    String?
   /// Empty until someone checks the amount against the official schedule.
   lastVerified DateTime?
@@ -305,6 +313,8 @@ model Scholarship {
   title        String
   description  String? @db.Text
   coverage     String?
+  /// The university page this was read on. Empty when nobody has checked it.
+  sourceUrl    String?
 
   university University @relation(fields: [universityId], references: [id], onDelete: Cascade)
 }

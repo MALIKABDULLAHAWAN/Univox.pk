@@ -23,6 +23,7 @@ const TABS = [
 ] as const;
 
 const card = 'card p-5';
+const HEC_LIST = 'https://www.hec.gov.pk/english/universities/pages/recognised.aspx';
 
 export default async function UniversityPage(props: { params: Promise<{ id: string }>; searchParams: Promise<{ tab?: string; dept?: string }> }) {
   const params = await props.params;
@@ -45,6 +46,12 @@ export default async function UniversityPage(props: { params: Promise<{ id: stri
   const tab = TABS.find(([id]) => id === searchParams.tab)?.[0] ?? 'overview';
   const base = `/universities/${summary.slug}`;
   const deptQuery = searchParams.dept?.toLowerCase() ?? '';
+  const unchecked = university.fees.some((f) => !f.lastVerified) || university.scholarships.some((s) => !s.sourceUrl);
+  const facts: [string, string | null][] = [
+    ['Type', university.sector],
+    ['Main campus', `${university.city}, ${university.province}`],
+    ['Also in', university.campusCities.join(', ')],
+  ];
   const stats = [
     [String(summary.reviewCount), summary.reviewCount === 1 ? 'review' : 'reviews'],
     [summary.minFee === null ? '–' : compactPkr(summary.minFee), 'PKR a year, from'],
@@ -68,7 +75,7 @@ export default async function UniversityPage(props: { params: Promise<{ id: stri
         <div>
           <h1 className="font-display text-2xl font-extrabold leading-tight">{summary.name}</h1>
           <p className="mt-1 flex flex-wrap items-center gap-2 text-sm text-text-muted">
-            {summary.city} <TierBadge tier={summary.tier} />
+            {summary.city}{summary.sector ? ` · ${summary.sector}` : ''} <TierBadge tier={summary.tier} />
           </p>
         </div>
         <div className="flex flex-wrap items-start gap-2">
@@ -82,7 +89,11 @@ export default async function UniversityPage(props: { params: Promise<{ id: stri
         </div>
       </header>
 
-      <UncheckedNote />
+      {unchecked && (
+        <UncheckedNote>
+          <strong>Fees and scholarships here aren&apos;t checked yet.</strong> Confirm them with the university before you decide.
+        </UncheckedNote>
+      )}
 
       <nav aria-label="University sections" className="sticky top-16 z-30 grid grid-cols-4 border-b border-border bg-background">
         {TABS.map(([id, label]) => (
@@ -100,17 +111,28 @@ export default async function UniversityPage(props: { params: Promise<{ id: stri
 
       {tab === 'overview' && (
         <div className="space-y-4">
-          {university.description && (
-            <section className={card}>
-              <h2 className="sr-only">About</h2>
-              <p className="leading-relaxed">{university.description}</p>
+          <section className={card}>
+            <h2 className="sr-only">About</h2>
+            {university.description && <p className="mb-3 leading-relaxed">{university.description}</p>}
+            <dl className="divide-y divide-border">
+              {facts.map(([label, value]) => value && (
+                <div key={label} className="flex justify-between gap-4 py-2 text-sm">
+                  <dt className="shrink-0 text-text-muted">{label}</dt>
+                  <dd className="text-right font-semibold">{value}</dd>
+                </div>
+              ))}
+            </dl>
+            <div className="mt-2 flex flex-wrap gap-x-5">
               {university.websiteUrl && (
-                <a href={university.websiteUrl} target="_blank" rel="noreferrer" className="mt-2 inline-flex min-h-11 items-center gap-1 text-sm font-bold text-primary">
+                <a href={university.websiteUrl} target="_blank" rel="noreferrer" className="inline-flex min-h-11 items-center gap-1 text-sm font-bold text-primary">
                   Official website <ExternalLink className="h-3.5 w-3.5" aria-hidden />
                 </a>
               )}
-            </section>
-          )}
+              <a href={HEC_LIST} target="_blank" rel="noreferrer" className="inline-flex min-h-11 items-center gap-1 text-sm font-bold text-primary">
+                Check its status with HEC <ExternalLink className="h-3.5 w-3.5" aria-hidden />
+              </a>
+            </div>
+          </section>
           <section className={card}>
             <h2 className="mb-3 font-display text-lg font-extrabold">Score</h2>
             {summary.breakdown ? (
@@ -148,12 +170,14 @@ export default async function UniversityPage(props: { params: Promise<{ id: stri
         <div className="space-y-4">
           <section className={card}>
             <h2 className="font-display text-lg font-extrabold">Program fees</h2>
-            {!university.fees.length && <p className="text-sm text-text-muted">No fees listed yet.</p>}
+            {!university.fees.length && <p className="mt-2 text-sm text-text-muted">No fee listed yet. We add one only when the university publishes it.</p>}
             <ul className="divide-y divide-border">
               {university.fees.map((fee) => (
                 <li key={fee.id} className="py-4">
                   <div className="font-semibold">{fee.programName}</div>
                   <div className="font-display text-xl font-extrabold">{formatPkr(fee.amount)} <span className="text-sm font-semibold text-text-muted">a year</span></div>
+                  {fee.academicYear && <div className="text-sm font-semibold">{fee.academicYear}</div>}
+                  {fee.note && <div className="text-sm text-text-muted">{fee.note}</div>}
                   <div className="text-xs text-text-muted">
                     {fee.lastVerified
                       ? `Last checked ${fee.lastVerified.toLocaleDateString('en-GB', { day: 'numeric', month: 'short', year: 'numeric' })}`
@@ -170,13 +194,18 @@ export default async function UniversityPage(props: { params: Promise<{ id: stri
           </section>
           <section className={card}>
             <h2 className="font-display text-lg font-extrabold">Scholarships</h2>
-            <p className="mb-3 text-xs text-text-muted">Not checked with the university. Confirm before you rely on one.</p>
+            {university.scholarships.some((s) => !s.sourceUrl) && <p className="mb-3 text-xs text-text-muted">Not checked with the university. Confirm before you rely on one.</p>}
             {!university.scholarships.length && <p className="text-sm text-text-muted">None listed yet.</p>}
             <ul className="space-y-3">
               {university.scholarships.map((s) => (
                 <li key={s.id}>
                   <div className="font-semibold">{s.title}</div>
                   <div className="text-sm text-text-muted">{s.coverage}</div>
+                  {s.sourceUrl && (
+                    <a href={s.sourceUrl} target="_blank" rel="noreferrer" className="inline-flex min-h-11 items-center gap-1 text-sm font-bold text-primary">
+                      Read it on the university site <ExternalLink className="h-3.5 w-3.5" aria-hidden />
+                    </a>
+                  )}
                 </li>
               ))}
             </ul>
@@ -186,7 +215,8 @@ export default async function UniversityPage(props: { params: Promise<{ id: stri
 
       {tab === 'departments' && (
         <div className="space-y-3">
-          <form action={base} method="get" className="flex gap-2">
+          {!university.departments.length && <p className={`${card} text-sm text-text-muted`}>No departments listed yet.</p>}
+          <form action={base} method="get" className={university.departments.length ? 'flex gap-2' : 'hidden'}>
             <input type="hidden" name="tab" value="departments" />
             <input name="dept" defaultValue={searchParams.dept} aria-label="Search departments" placeholder="e.g. Computer Science" className="field min-w-0 flex-1" />
             <Button type="submit" variant="secondary">Search</Button>

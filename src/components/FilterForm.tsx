@@ -1,12 +1,12 @@
 import Link from 'next/link';
 import { SlidersHorizontal } from 'lucide-react';
 import Button from '@/components/ui/Button';
-import type { Filters } from '@/lib/filters';
+import type { filterOptions, Filters } from '@/lib/filters';
 import { TIER_LABELS } from '@/lib/labels';
 
 /** A plain GET form: works without JavaScript and keeps the filters in the URL. */
-export default function FilterForm({ action, filters, cities, programs }: { action: string; filters: Filters; cities: string[]; programs: string[] }) {
-  const active = [filters.q, filters.city, filters.program, filters.tier, filters.budget].filter(Boolean).length + (filters.sort === 'score' ? 0 : 1);
+export default function FilterForm({ action, filters, cities, provinces, programs }: { action: string; filters: Filters } & ReturnType<typeof filterOptions>) {
+  const active = [filters.q, filters.city, filters.province, filters.sector, filters.program, filters.tier, filters.budget].filter(Boolean).length + (filters.sort === 'score' ? 0 : 1);
   return (
     <details className="card mb-4">
       <summary className="flex min-h-14 cursor-pointer list-none items-center gap-2 px-4 font-bold">
@@ -24,6 +24,21 @@ export default function FilterForm({ action, filters, cities, programs }: { acti
           <select name="city" defaultValue={filters.city} className="field">
             <option value="">All cities</option>
             {cities.map((c) => <option key={c} value={c}>{c}</option>)}
+          </select>
+        </label>
+        <label className="text-sm font-semibold">
+          Province or region
+          <select name="province" defaultValue={filters.province} className="field">
+            <option value="">All of Pakistan</option>
+            {provinces.map((p) => <option key={p} value={p}>{p}</option>)}
+          </select>
+        </label>
+        <label className="text-sm font-semibold">
+          Public or private
+          <select name="sector" defaultValue={filters.sector} className="field">
+            <option value="">Both</option>
+            <option value="Public">Public</option>
+            <option value="Private">Private</option>
           </select>
         </label>
         <label className="text-sm font-semibold">

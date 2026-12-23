@@ -89,7 +89,8 @@ flowchart LR
 
 ## Before launch
 
-- **Fees** in the seed have not been checked against official schedules. The site says so on each one.
+- **Universities** come from `prisma/universities.json`: every institution on HEC's recognized list, with the page each fact was read on. Edit that file and deploy to add or correct one. A university is never removed by a deploy.
+- **Fees** without a date have not been checked against official schedules. The site says so on each one.
 - **Email verification** prints its link to the server log in development and needs an email provider in production.
 - **Not built yet:** Urdu interface and right-to-left layout, magic-link sign-in, AI comment screening, instructor pages, theme toggle, Lighthouse CI, end-to-end tests.
 - Get legal advice on the terms, privacy and takedown pages.

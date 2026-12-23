@@ -5,6 +5,7 @@ import Avatar from '@/components/Avatar';
 import TierBadge from '@/components/TierBadge';
 import UncheckedNote from '@/components/UncheckedNote';
 import { getUniversitySummaries, type UniversitySummary } from '@/lib/data';
+import { citiesOf } from '@/lib/filters';
 
 export const dynamic = 'force-dynamic';
 export const metadata: Metadata = { title: 'Compare · UniVox PK' };
@@ -12,7 +13,7 @@ export const metadata: Metadata = { title: 'Compare · UniVox PK' };
 export default async function ComparePage(props: { searchParams: Promise<{ u?: string | string[] }> }) {
   const searchParams = await props.searchParams;
   const all = await getUniversitySummaries();
-  const slugs = [searchParams.u ?? []].flat();
+  const slugs = [...new Set([searchParams.u ?? []].flat().filter(Boolean))];
   const chosen = slugs.flatMap((slug) => all.find((u) => u.slug === slug) ?? []).slice(0, 3);
   const bestScore = Math.max(...chosen.map((u) => u.score ?? -1));
   const lowestFee = Math.min(...chosen.map((u) => u.minFee ?? Infinity));
@@ -33,7 +34,8 @@ export default async function ComparePage(props: { searchParams: Promise<{ u?: s
     ['Price', (u) => <TierBadge tier={u.tier} />],
     ['Verified reviews', (u) => u.reviewCount],
     ['Scholarships', (u) => u.scholarshipTag ?? 'None listed'],
-    ['City', (u) => u.city],
+    ['Type', (u) => u.sector ?? 'Not listed'],
+    ['City', (u) => citiesOf(u).join(', ')],
   ];
 
   return (
@@ -43,11 +45,14 @@ export default async function ComparePage(props: { searchParams: Promise<{ u?: s
       <UncheckedNote className="mb-4" />
 
       <form action="/compare" method="get" className="card mb-6 p-4">
-        <div className="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-2 mb-4">
-          {all.map((u) => (
-            <label key={u.id} className="flex items-center gap-2 min-h-11 text-sm">
-              <input type="checkbox" name="u" value={u.slug} defaultChecked={chosen.includes(u)} className="w-5 h-5 accent-primary" />
-              {u.name}
+        <div className="mb-4 grid grid-cols-1 gap-3 lg:grid-cols-3">
+          {['First', 'Second', 'Third'].map((place, i) => (
+            <label key={`${place}-${chosen[i]?.slug}`} className="min-w-0 text-sm font-semibold">
+              {place} university
+              <select name="u" defaultValue={chosen[i]?.slug ?? ''} className="field">
+                <option value="">Choose one</option>
+                {all.map((u) => <option key={u.id} value={u.slug}>{u.name}</option>)}
+              </select>
             </label>
           ))}
         </div>
