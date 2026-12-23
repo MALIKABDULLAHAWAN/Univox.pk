@@ -1,8 +1,9 @@
 import type { Metadata } from 'next';
 import Link from 'next/link';
 import Button from '@/components/ui/Button';
-import ScoreRing from '@/components/ui/ScoreRing';
+import Avatar from '@/components/Avatar';
 import TierBadge from '@/components/TierBadge';
+import UncheckedNote from '@/components/UncheckedNote';
 import { getUniversitySummaries, type UniversitySummary } from '@/lib/data';
 
 export const dynamic = 'force-dynamic';
@@ -18,10 +19,10 @@ export default async function ComparePage(props: { searchParams: Promise<{ u?: s
 
   const rows: [string, (u: UniversitySummary) => React.ReactNode][] = [
     ['Score', (u) => (
-      <div className="flex flex-col items-center gap-1">
-        <ScoreRing score={u.score ?? undefined} reviewCount={u.reviewCount} size="sm" />
-        {chosen.length > 1 && u.score === bestScore && <span className="text-xs font-bold text-primary">Highest</span>}
-      </div>
+      <>
+        {u.score === null ? <span className="text-text-muted">No score yet</span> : <span className="font-display text-xl font-extrabold">{u.score}</span>}
+        {chosen.length > 1 && u.score !== null && u.score === bestScore && <span className="block text-xs font-bold text-primary">Highest</span>}
+      </>
     )],
     ['Yearly fee', (u) => (
       <>
@@ -29,18 +30,19 @@ export default async function ComparePage(props: { searchParams: Promise<{ u?: s
         {chosen.length > 1 && u.minFee === lowestFee && <span className="block text-xs font-bold text-primary">Lowest</span>}
       </>
     )],
-    ['Budget tier', (u) => <TierBadge tier={u.tier} />],
+    ['Price', (u) => <TierBadge tier={u.tier} />],
     ['Verified reviews', (u) => u.reviewCount],
     ['Scholarships', (u) => u.scholarshipTag ?? 'None listed'],
     ['City', (u) => u.city],
   ];
 
   return (
-    <div className="max-w-[1280px] mx-auto px-4 lg:px-8 py-8">
-      <h1 className="text-3xl font-serif font-bold">Compare Universities</h1>
-      <p className="text-sm text-text-muted mb-6">Pick up to 3.</p>
+    <div className="max-w-[1080px] mx-auto px-4 py-5">
+      <h1 className="text-3xl font-display font-bold">Compare Universities</h1>
+      <p className="text-sm text-text-muted mb-4">Pick up to 3.</p>
+      <UncheckedNote className="mb-4" />
 
-      <form action="/compare" method="get" className="mb-8 p-5 bg-surface border border-border rounded-[24px]">
+      <form action="/compare" method="get" className="card mb-6 p-4">
         <div className="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-2 mb-4">
           {all.map((u) => (
             <label key={u.id} className="flex items-center gap-2 min-h-11 text-sm">
@@ -55,14 +57,17 @@ export default async function ComparePage(props: { searchParams: Promise<{ u?: s
       {slugs.length > 3 && <p role="status" className="text-sm mb-4">Only the first 3 are shown.</p>}
 
       {chosen.length > 0 && (
-        <div className="overflow-x-auto bg-surface border border-border rounded-[24px] p-4">
+        <div className="card overflow-x-auto p-4">
           <table className="w-full text-sm text-center">
             <thead>
               <tr>
                 <th scope="col" className="text-left">Aspect</th>
                 {chosen.map((u) => (
                   <th key={u.id} scope="col" className="p-2 align-bottom">
-                    <Link href={`/universities/${u.slug}`} className="hover:text-primary">{u.name}</Link>
+                    <Link href={`/universities/${u.slug}`} className="flex flex-col items-center gap-2 text-xs">
+                      <Avatar name={u.name} slug={u.slug} />
+                      {u.name}
+                    </Link>
                   </th>
                 ))}
               </tr>

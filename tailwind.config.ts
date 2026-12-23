@@ -1,5 +1,7 @@
 import type { Config } from 'tailwindcss';
 
+const token = (name: string) => `rgb(var(--${name}) / <alpha-value>)`;
+
 const config: Config = {
   content: [
     './src/pages/**/*.{js,ts,jsx,tsx,mdx}',
@@ -9,19 +11,23 @@ const config: Config = {
   theme: {
     extend: {
       colors: {
-        background: 'hsl(var(--background) / <alpha-value>)',
-        surface: 'hsl(var(--surface) / <alpha-value>)',
-        'surface-muted': 'hsl(var(--surface-muted) / <alpha-value>)',
-        border: 'hsl(var(--border) / <alpha-value>)',
-        text: 'hsl(var(--text) / <alpha-value>)',
-        'text-muted': 'hsl(var(--text-muted) / <alpha-value>)',
-        primary: 'hsl(var(--primary) / <alpha-value>)',
-        'primary-soft': 'hsl(var(--primary-soft) / <alpha-value>)',
-        accent: 'hsl(var(--accent) / <alpha-value>)',
+        background: token('background'),
+        surface: token('surface'),
+        'surface-muted': token('surface-muted'),
+        border: token('border'),
+        text: token('text'),
+        'text-muted': token('text-muted'),
+        primary: token('primary'),
+        'on-primary': token('on-primary'),
+        'primary-soft': token('primary-soft'),
+        accent: token('accent'),
+        'on-accent': token('on-accent'),
+        star: token('star'),
+        danger: token('danger'),
       },
       fontFamily: {
-        sans: ['var(--font-inter)', 'sans-serif'],
-        serif: ['var(--font-instrument-serif)', 'serif'],
+        sans: ['var(--font-body)', 'system-ui', 'sans-serif'],
+        display: ['var(--font-display)', 'system-ui', 'sans-serif'],
       },
     },
   },

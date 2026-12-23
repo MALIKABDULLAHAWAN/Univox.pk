@@ -29,14 +29,14 @@ const TextInput = forwardRef<HTMLInputElement, TextInputProps>(({
         id={inputId}
         disabled={disabled}
         className={cn(
-          'h-12 px-4 rounded-[12px] bg-surface border text-text placeholder:text-text-muted transition-colors focus:outline-none focus:ring-2 focus:ring-primary disabled:opacity-50 disabled:cursor-not-allowed',
-          errorText ? 'border-red-500 focus:ring-red-500' : 'border-border',
+          'field disabled:opacity-50 disabled:cursor-not-allowed',
+          errorText && 'border-danger',
           className
         )}
         {...props}
       />
       {errorText ? (
-        <p className="text-xs text-red-600">{errorText}</p>
+        <p className="text-xs text-danger">{errorText}</p>
       ) : helperText ? (
         <p className="text-xs text-text-muted">{helperText}</p>
       ) : null}

@@ -8,7 +8,7 @@ import { prisma } from '@/lib/prisma';
 
 export const dynamic = 'force-dynamic';
 
-const card = 'bg-surface border border-border rounded-[24px] p-6';
+const card = 'card p-6';
 
 export default async function DepartmentPage(props: { params: Promise<{ id: string; deptId: string }>; searchParams: Promise<{ view?: string }> }) {
   const params = await props.params;
@@ -36,13 +36,13 @@ export default async function DepartmentPage(props: { params: Promise<{ id: stri
       </nav>
       <header className={`${card} flex flex-wrap items-center justify-between gap-4`}>
         <div>
-          <h1 className="text-2xl font-serif font-bold">{department.name}</h1>
+          <h1 className="text-2xl font-display font-bold">{department.name}</h1>
           <p className="text-sm text-text-muted">{reviews.length} verified reviews</p>
         </div>
         <Button href={`/review/new?university=${params.id}&department=${department.id}`}>Write a Review</Button>
       </header>
       <section className={card}>
-        <h2 className="font-serif text-xl font-medium mb-4">Ratings out of 5</h2>
+        <h2 className="font-display text-xl font-medium mb-4">Ratings out of 5</h2>
         <Criteria reviews={reviews} />
       </section>
       <section className="space-y-3">
@@ -73,7 +73,7 @@ export default async function DepartmentPage(props: { params: Promise<{ id: stri
         )}
       </section>
       <section>
-        <h2 className="font-serif text-xl font-medium mb-3">Department reviews</h2>
+        <h2 className="font-display text-xl font-medium mb-3">Department reviews</h2>
         <ReviewList reviews={reviews} />
       </section>
     </div>

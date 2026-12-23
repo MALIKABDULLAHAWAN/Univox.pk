@@ -1,35 +1,55 @@
 import Link from 'next/link';
-import ScoreRing from '@/components/ui/ScoreRing';
+import { GraduationCap, PenLine, Scale } from 'lucide-react';
+import Avatar from '@/components/Avatar';
+import SaveButton from '@/components/SaveButton';
 import TierBadge from '@/components/TierBadge';
 import type { UniversitySummary } from '@/lib/data';
 
-export default function UniversityCard({ university: u }: { university: UniversitySummary }) {
+/** One university as a post in a feed: who, the price, then what you can do. */
+export default function UniversityCard({ university: u, saved = false, signedIn = false }: { university: UniversitySummary; saved?: boolean; signedIn?: boolean }) {
+  const href = `/universities/${u.slug}`;
+  const action = 'flex min-h-12 flex-1 items-center justify-center gap-1.5 text-sm font-semibold hover:bg-surface-muted';
   return (
-    <div className="bg-surface border border-border rounded-[24px] p-6 shadow-sm hover:shadow-md transition-all flex flex-col justify-between">
-      <div>
-        <div className="flex justify-between items-start gap-3">
-          <div>
-            <h3 className="text-xl font-serif font-medium mb-1">
-              <Link href={`/universities/${u.slug}`} className="hover:text-primary">{u.name}</Link>
-            </h3>
-            <p className="text-text-muted text-sm">{u.city}</p>
-          </div>
+    <article className="card flex min-w-0 flex-col overflow-hidden">
+      <header className="flex items-center gap-3 p-4">
+        <Avatar name={u.name} slug={u.slug} />
+        <div className="min-w-0 flex-1">
+          <h3 className="line-clamp-2 font-display text-base font-bold leading-tight">
+            <Link href={href}>{u.name}</Link>
+          </h3>
+          <p className="truncate text-sm text-text-muted">{u.city}</p>
+        </div>
+        <SaveButton universityId={u.id} initialSaved={saved} signedIn={signedIn} compact />
+      </header>
+
+      <Link href={href} className="mx-3 block flex-1 rounded-2xl bg-surface-muted p-4">
+        <p className="font-display text-2xl font-extrabold leading-tight tracking-tight">{u.feeRange.replace(' / year', '')}</p>
+        <p className="text-sm text-text-muted">{u.minFee === null ? '' : 'a year, listed fee'}</p>
+        <div className="mt-3 flex flex-wrap items-center gap-2">
           <TierBadge tier={u.tier} />
+          <span className="text-xs font-semibold text-text-muted">
+            {u.score === null ? 'No score yet' : `Score ${u.score}/100`}
+          </span>
         </div>
-        <div className="flex items-center gap-4 my-6">
-          <ScoreRing score={u.score ?? undefined} reviewCount={u.reviewCount} />
-          <div>
-            <div className="text-sm font-medium text-text">{u.feeRange}</div>
-            <div className="text-xs text-text-muted">{u.reviewCount} verified {u.reviewCount === 1 ? 'review' : 'reviews'}</div>
-          </div>
-        </div>
-      </div>
-      <div className="pt-4 border-t border-border flex justify-between items-center gap-3 text-xs text-text-muted">
-        <span>{u.scholarshipTag ?? 'No scholarship listed'}</span>
-        <Link href={`/compare?u=${u.slug}`} className="text-primary font-medium whitespace-nowrap min-h-11 inline-flex items-center">
-          Compare
+        {u.scholarshipTag && (
+          <p className="mt-3 flex items-start gap-1.5 text-sm">
+            <GraduationCap className="mt-0.5 h-4 w-4 shrink-0 text-primary" aria-hidden />
+            {u.scholarshipTag}
+          </p>
+        )}
+      </Link>
+
+      <footer className="mt-3 flex border-t border-border">
+        <Link href={`${href}?tab=reviews`} className={action}>
+          {u.reviewCount} {u.reviewCount === 1 ? 'review' : 'reviews'}
         </Link>
-      </div>
-    </div>
+        <Link href={`/compare?u=${u.slug}`} className={action}>
+          <Scale className="h-4 w-4" aria-hidden /> Compare
+        </Link>
+        <Link href={`/review/new?university=${u.slug}`} className={action}>
+          <PenLine className="h-4 w-4" aria-hidden /> Review
+        </Link>
+      </footer>
+    </article>
   );
 }

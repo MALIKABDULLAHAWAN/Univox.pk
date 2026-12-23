@@ -6,7 +6,7 @@ import { Bookmark } from 'lucide-react';
 import Button from '@/components/ui/Button';
 import { apiRequest } from '@/components/api-client';
 
-export default function SaveButton({ universityId, initialSaved, signedIn }: { universityId: string; initialSaved: boolean; signedIn: boolean }) {
+export default function SaveButton({ universityId, initialSaved, signedIn, compact = false }: { universityId: string; initialSaved: boolean; signedIn: boolean; compact?: boolean }) {
   const [saved, setSaved] = useState(initialSaved);
   const [error, setError] = useState('');
   const router = useRouter();
@@ -25,13 +25,21 @@ export default function SaveButton({ universityId, initialSaved, signedIn }: { u
     }
   };
 
+  const icon = <Bookmark className={`h-5 w-5 ${saved ? 'fill-primary text-primary' : ''}`} aria-hidden />;
+
   return (
-    <div>
-      <Button type="button" variant="secondary" onClick={toggle} aria-pressed={saved}>
-        <Bookmark className={`w-4 h-4 mr-2 ${saved ? 'fill-primary text-primary' : ''}`} />
-        {saved ? 'Saved' : 'Save'}
-      </Button>
-      {error && <p role="alert" className="text-xs text-red-600 mt-1">{error}</p>}
+    <div className="shrink-0">
+      {compact ? (
+        <button type="button" onClick={toggle} aria-pressed={saved} aria-label={saved ? 'Remove from saved' : 'Save'} className="grid h-11 w-11 place-items-center rounded-full hover:bg-surface-muted">
+          {icon}
+        </button>
+      ) : (
+        <Button type="button" variant="secondary" onClick={toggle} aria-pressed={saved} className="gap-2">
+          {icon}
+          {saved ? 'Saved' : 'Save'}
+        </Button>
+      )}
+      {error && <p role="alert" className="text-xs text-danger mt-1">{error}</p>}
     </div>
   );
 }

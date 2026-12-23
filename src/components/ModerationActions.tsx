@@ -35,9 +35,9 @@ export function ReviewDecision({ reviewId, hash }: { reviewId: string; hash: str
       <div className="flex flex-wrap gap-2">
         <Button type="button" disabled={busy} onClick={() => act('approve')}>Approve</Button>
         <Button type="button" variant="secondary" disabled={busy} onClick={() => act('request-evidence')}>Ask for evidence</Button>
-        <Button type="button" variant="secondary" disabled={busy} onClick={() => act('remove')} className="text-red-600">Remove</Button>
+        <Button type="button" variant="secondary" disabled={busy} onClick={() => act('remove')} className="text-danger">Remove</Button>
       </div>
-      {error && <p role="alert" className="text-sm text-red-600">{error}</p>}
+      {error && <p role="alert" className="text-sm text-danger">{error}</p>}
     </div>
   );
 }
@@ -49,7 +49,7 @@ export function AffiliationDecision({ affiliationId }: { affiliationId: string }
     <div className="flex flex-wrap items-center gap-2">
       <Button type="button" disabled={busy} onClick={() => act('approve')}>Verify</Button>
       <Button type="button" variant="secondary" disabled={busy} onClick={() => act('reject')}>Reject</Button>
-      {error && <p role="alert" className="text-sm text-red-600">{error}</p>}
+      {error && <p role="alert" className="text-sm text-danger">{error}</p>}
     </div>
   );
 }

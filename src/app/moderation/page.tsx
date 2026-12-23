@@ -5,7 +5,7 @@ import { isModerator, requirePageUser } from '@/lib/session';
 
 export const dynamic = 'force-dynamic';
 
-const card = 'bg-surface border border-border rounded-[24px] p-6 space-y-3';
+const card = 'card p-6 space-y-3';
 
 export default async function ModerationPage() {
   const user = await requirePageUser('/moderation');
@@ -29,16 +29,16 @@ export default async function ModerationPage() {
 
   return (
     <div className="max-w-[960px] mx-auto px-4 lg:px-8 py-8 space-y-8">
-      <h1 className="text-3xl font-serif font-bold">Moderation Queue</h1>
+      <h1 className="text-3xl font-display font-bold">Moderation Queue</h1>
 
       <section className="space-y-4">
-        <h2 className="text-xl font-serif">Reviews ({reviews.length})</h2>
+        <h2 className="text-xl font-display">Reviews ({reviews.length})</h2>
         {reviews.map((r) => (
           <article key={r.id} className={card}>
             <p className="text-sm font-medium">{r.university.name} · {r.program} · {r.overallRating}/5 · {r.status === 'PENDING' ? 'New or edited' : 'Published, flagged'}</p>
             <p className="text-sm whitespace-pre-line break-words">{r.comment}</p>
-            {r.screeningNotes.length > 0 && <p className="text-sm text-amber-700">Check: {r.screeningNotes.join('; ')}</p>}
-            {r.flags.map((f) => <p key={f.id} className="text-sm text-red-600">Flag: {f.reason.replace('_', ' ').toLowerCase()} {f.comment}</p>)}
+            {r.screeningNotes.length > 0 && <p className="text-sm text-star">Check: {r.screeningNotes.join('; ')}</p>}
+            {r.flags.map((f) => <p key={f.id} className="text-sm text-danger">Flag: {f.reason.replace('_', ' ').toLowerCase()} {f.comment}</p>)}
             {r.evidence.map((e, i) => (
               <a key={e.id} href={`/api/evidence/${e.id}`} target="_blank" rel="noreferrer" className="inline-block mr-3 text-sm text-primary">Evidence {i + 1}</a>
             ))}
@@ -49,7 +49,7 @@ export default async function ModerationPage() {
       </section>
 
       <section className="space-y-4">
-        <h2 className="text-xl font-serif">Enrolment checks ({affiliations.length})</h2>
+        <h2 className="text-xl font-display">Enrolment checks ({affiliations.length})</h2>
         {affiliations.map((a) => (
           <article key={a.id} className={card}>
             <p className="text-sm font-medium">{a.university.name}</p>
@@ -62,7 +62,7 @@ export default async function ModerationPage() {
       </section>
 
       <section className="space-y-4">
-        <h2 className="text-xl font-serif">Takedown requests ({takedowns.length})</h2>
+        <h2 className="text-xl font-display">Takedown requests ({takedowns.length})</h2>
         {takedowns.map((t) => (
           <article key={t.id} className={card}>
             <p className="text-sm font-medium">{t.institution} · {t.name} · {t.officialEmail}</p>

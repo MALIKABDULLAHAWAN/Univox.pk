@@ -5,6 +5,7 @@ import {
   calculateCombinedScore,
   normalizeFeeToScore,
   scoreUniversities,
+  tierFromFees,
   type ScoringUniversity,
 } from '../src/lib/ranking.ts';
 import { academicYearFor, hashReview, pseudonymFor, type HashedReview } from '../src/lib/review-rules.ts';
@@ -17,6 +18,7 @@ import { detectType, sanitizeEvidence, MAX_EVIDENCE_BYTES } from '../src/lib/evi
 import { passwordProblems } from '../src/lib/password.ts';
 import { safeCallbackPath } from '../src/lib/safe-redirect.ts';
 import { filterUniversities, parseFilters, type FilterableUniversity } from '../src/lib/filters.ts';
+import { compactPkr, monogram, shortName } from '../src/lib/labels.ts';
 
 const uni = (id: string, fee: number, stars: number[], program = 'BS Computer Science'): ScoringUniversity => ({
   id,
@@ -72,11 +74,29 @@ test('no score without a fee, because cost cannot be judged', () => {
 
 test('with equal reviews the cheaper university ranks higher and tiers differ', () => {
   const stars = [4, 4, 4, 4, 4];
-  const results = scoreUniversities([uni('cheap', 100, stars), uni('mid', 300, stars), uni('dear', 900, stars)]);
+  const results = scoreUniversities([uni('cheap', 100_000, stars), uni('mid', 400_000, stars), uni('dear', 900_000, stars)]);
   assert.ok(results.get('cheap')!.score! > results.get('dear')!.score!);
   assert.equal(results.get('cheap')!.tier, 'Budget-friendly');
   assert.equal(results.get('mid')!.tier, 'Mid-range');
   assert.equal(results.get('dear')!.tier, 'Premium');
+});
+
+test('price labels follow the fee, so a dearer university never looks cheaper', () => {
+  assert.equal(tierFromFees([95_000]), 'Budget-friendly');
+  assert.equal(tierFromFees([380_000, 380_000]), 'Mid-range');
+  assert.equal(tierFromFees([420_000, 420_000]), 'Mid-range');
+  assert.equal(tierFromFees([600_000]), 'Premium');
+  assert.equal(tierFromFees([]), null);
+});
+
+test('short names and tile letters come from the university name', () => {
+  assert.equal(shortName('National University of Sciences & Technology (NUST)'), 'NUST');
+  assert.equal(shortName('FAST-NUCES'), 'FAST');
+  assert.equal(shortName('COMSATS University Islamabad'), 'COMSATS');
+  assert.equal(monogram('COMSATS University Islamabad'), 'CUI');
+  assert.equal(monogram('GIKI - Ghulam Ishaq Khan Institute'), 'GIKI');
+  assert.equal(compactPkr(1_200_000), '1.2M');
+  assert.equal(compactPkr(95_000), '95k');
 });
 
 test('fees are compared within a program', () => {

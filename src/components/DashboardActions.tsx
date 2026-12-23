@@ -84,14 +84,14 @@ export function DeleteAccount() {
         <>
           <p className="text-sm">Your name, email and saved list will be erased. Published reviews stay under a pseudonym. This cannot be undone.</p>
           <div className="flex gap-2">
-            <Button type="button" onClick={remove} className="bg-red-700 hover:bg-red-800">Delete my account</Button>
+            <Button type="button" onClick={remove} className="bg-danger hover:bg-danger/90">Delete my account</Button>
             <Button type="button" variant="secondary" onClick={() => setConfirming(false)}>Keep it</Button>
           </div>
         </>
       ) : (
         <Button type="button" variant="secondary" onClick={() => setConfirming(true)}>Delete account</Button>
       )}
-      {error && <p role="alert" className="text-sm text-red-600">{error}</p>}
+      {error && <p role="alert" className="text-sm text-danger">{error}</p>}
     </div>
   );
 }

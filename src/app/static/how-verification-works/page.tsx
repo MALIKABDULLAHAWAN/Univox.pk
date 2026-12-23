@@ -1,11 +1,11 @@
 export default function HowVerificationWorks() {
   return (
     <div className="max-w-2xl mx-auto px-4 py-12">
-      <h1 className="text-4xl font-serif font-bold mb-8">How Verification Works</h1>
+      <h1 className="text-4xl font-display font-bold mb-8">How Verification Works</h1>
       
       <div className="space-y-10">
         <div className="space-y-4">
-          <h2 className="text-2xl font-serif font-bold mb-4">Four Layers of Trust</h2>
+          <h2 className="text-2xl font-display font-bold mb-4">Four Layers of Trust</h2>
           <ol className="list-decimal list-inside space-y-6 text-text leading-relaxed">
             <li>
               <strong>Verified Affiliation</strong>
@@ -35,14 +35,14 @@ export default function HowVerificationWorks() {
         </div>
 
         <div className="space-y-4">
-          <h2 className="text-2xl font-serif font-bold mb-4">Tamper Evidence, Not Blockchain</h2>
+          <h2 className="text-2xl font-display font-bold mb-4">Tamper Evidence, Not Blockchain</h2>
           <p className="text-text leading-relaxed">
             Each review revision stores a SHA-256 hash of its content and a timestamp. Edits create a new revision rather than overwriting the old one. This gives an auditable history at no extra cost, and the site describes it that way.
           </p>
         </div>
 
         <div className="space-y-4">
-          <h2 className="text-2xl font-serif font-bold mb-4">Rules That Limit Abuse</h2>
+          <h2 className="text-2xl font-display font-bold mb-4">Rules That Limit Abuse</h2>
           <ul className="list-disc list-inside text-sm text-text-muted space-y-2">
             <li>One review per student per university per academic year</li>
             <li>No average score is shown until a university has at least 5 verified reviews</li>

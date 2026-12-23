@@ -25,15 +25,15 @@ export default async function CoursePage(props: { params: Promise<{ id: string; 
         <Link href={`${base}/departments/${params.deptId}`}>{course.department.name}</Link> <span>/</span>
         <span className="text-text">{course.code}</span>
       </nav>
-      <header className="bg-surface border border-border rounded-[24px] p-6 flex flex-wrap items-center justify-between gap-4">
+      <header className="card p-6 flex flex-wrap items-center justify-between gap-4">
         <div>
-          <h1 className="text-2xl font-serif font-bold">{course.code}: {course.title}</h1>
+          <h1 className="text-2xl font-display font-bold">{course.code}: {course.title}</h1>
           <p className="text-sm text-text-muted">{reviews.length} verified reviews</p>
         </div>
         <Button href={`/review/new?university=${params.id}&department=${course.departmentId}&course=${course.id}`}>Review this course</Button>
       </header>
-      <section className="bg-surface border border-border rounded-[24px] p-6">
-        <h2 className="font-serif text-xl font-medium mb-4">Ratings out of 5</h2>
+      <section className="card p-6">
+        <h2 className="font-display text-xl font-medium mb-4">Ratings out of 5</h2>
         <Criteria reviews={reviews} />
       </section>
       <ReviewList reviews={reviews} />

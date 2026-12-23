@@ -1,31 +1,31 @@
 import type { Metadata } from 'next';
-import { Inter, Instrument_Serif } from 'next/font/google';
+import { Bricolage_Grotesque, Figtree } from 'next/font/google';
 import TopBar from '@/components/layout/TopBar';
 import BottomNav from '@/components/layout/BottomNav';
+import Footer from '@/components/layout/Footer';
 import './globals.css';
 
-const inter = Inter({ subsets: ['latin'], variable: '--font-inter' });
-const instrumentSerif = Instrument_Serif({ 
-  subsets: ['latin'], 
-  weight: ['400'], 
-  variable: '--font-instrument-serif' 
-});
+const body = Figtree({ subsets: ['latin'], variable: '--font-body' });
+const display = Bricolage_Grotesque({ subsets: ['latin'], variable: '--font-display' });
 
 export const metadata: Metadata = {
   title: 'UniVox PK',
-  description: 'Verified student reviews and budget-adjusted university rankings for Pakistan.',
+  description: 'University fees and reviews from verified students in Pakistan.',
 };
 
-export default function RootLayout({
-  children,
-}: {
-  children: React.ReactNode;
-}) {
+// Runs before paint so a chosen theme never flashes the other one.
+const applyTheme = `try{var t=localStorage.getItem('theme');if(t==='light'||t==='dark')document.documentElement.dataset.theme=t}catch(e){}`;
+
+export default function RootLayout({ children }: { children: React.ReactNode }) {
   return (
-    <html lang="en" className={`${inter.variable} ${instrumentSerif.variable}`}>
-      <body className="bg-background text-text font-sans antialiased pb-16 md:pb-0">
+    <html lang="en" className={`${body.variable} ${display.variable}`} suppressHydrationWarning>
+      <head>
+        <script dangerouslySetInnerHTML={{ __html: applyTheme }} />
+      </head>
+      <body className="bg-background text-text font-sans antialiased pb-24 md:pb-0">
         <TopBar />
-        {children}
+        <main>{children}</main>
+        <Footer />
         <BottomNav />
       </body>
     </html>

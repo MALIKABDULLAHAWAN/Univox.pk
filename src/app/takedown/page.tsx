@@ -32,10 +32,10 @@ export default function TakedownPage() {
   if (submitted) {
     return (
       <div className="max-w-2xl mx-auto px-4 py-20 text-center space-y-6">
-        <div className="w-16 h-16 rounded-full bg-emerald-100 text-emerald-600 flex items-center justify-center mx-auto">
+        <div className="w-16 h-16 rounded-full bg-primary-soft text-primary flex items-center justify-center mx-auto">
           <CheckCircle2 className="w-8 h-8" />
         </div>
-        <h1 className="text-3xl font-serif font-bold">Request Received</h1>
+        <h1 className="text-3xl font-display font-bold">Request Received</h1>
         <p className="text-sm text-text-muted max-w-md mx-auto">
           Your notice is in the moderation queue.
         </p>
@@ -48,16 +48,16 @@ export default function TakedownPage() {
 
   return (
     <div className="max-w-3xl mx-auto px-4 py-12">
-      <div className="flex items-center gap-3 mb-4 text-amber-700 dark:text-amber-400">
+      <div className="flex items-center gap-3 mb-4 text-star">
         <ShieldAlert className="w-8 h-8" />
-        <h1 className="text-3xl lg:text-4xl font-serif font-bold text-text">Content & Takedown Request</h1>
+        <h1 className="text-3xl lg:text-4xl font-display font-bold text-text">Content & Takedown Request</h1>
       </div>
 
       <p className="text-sm text-text-muted mb-8 leading-relaxed">
         If you are an authorized representative of an academic institution or an individual subject to demonstrable defamation or copyright infringement, please submit formal notice using this form.
       </p>
 
-      <form onSubmit={handleSubmit} className="bg-surface border border-border rounded-[28px] p-6 lg:p-8 space-y-6 shadow-sm">
+      <form onSubmit={handleSubmit} className="card p-6 lg:p-8 space-y-6 shadow-sm">
         <div className="grid grid-cols-1 sm:grid-cols-2 gap-4">
           <TextInput
             label="Representative Name"
@@ -121,7 +121,7 @@ export default function TakedownPage() {
           />
         </div>
 
-        {error && <p role="alert" className="text-sm text-red-600">{error}</p>}
+        {error && <p role="alert" className="text-sm text-danger">{error}</p>}
 
         <Button type="submit" variant="primary" className="w-full">
           Submit Formal Notice

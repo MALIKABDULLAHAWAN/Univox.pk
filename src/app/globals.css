@@ -2,33 +2,108 @@
 @tailwind components;
 @tailwind utilities;
 
+/* Colors are RGB channels so Tailwind can add opacity. Cobalt leads, lime marks
+   the one action we want, and everything else stays neutral. */
 :root {
-  --background: 40 25% 98%;
-  --surface: 0 0% 100%;
-  --surface-muted: 40 20% 95%;
-  --border: 40 15% 88%;
-  --text: 160 25% 10%;
-  --text-muted: 160 10% 38%;
-  --primary: 162 70% 22%;
-  --primary-soft: 162 45% 94%;
-  --accent: 38 92% 50%;
+  --background: 244 244 248;
+  --surface: 255 255 255;
+  --surface-muted: 235 236 243;
+  --border: 223 224 233;
+  --text: 15 16 22;
+  --text-muted: 82 85 102;
+  --primary: 47 62 240;
+  --on-primary: 255 255 255;
+  --primary-soft: 231 233 255;
+  --accent: 212 245 60;
+  --on-accent: 20 23 10;
+  --star: 180 82 0;
+  --danger: 190 24 66;
+  color-scheme: light;
+}
+
+:root[data-theme='dark'] {
+  --background: 10 10 14;
+  --surface: 21 22 28;
+  --surface-muted: 32 34 43;
+  --border: 45 48 61;
+  --text: 244 244 247;
+  --text-muted: 168 171 186;
+  --primary: 146 155 255;
+  --on-primary: 12 13 32;
+  --primary-soft: 32 36 84;
+  --accent: 212 245 60;
+  --on-accent: 20 23 10;
+  --star: 255 168 61;
+  --danger: 255 128 152;
+  color-scheme: dark;
 }
 
 @media (prefers-color-scheme: dark) {
-  :root {
-    --background: 165 22% 7%;
-    --surface: 165 18% 10%;
-    --surface-muted: 165 16% 13%;
-    --border: 165 12% 20%;
-    --text: 40 20% 94%;
-    --text-muted: 165 8% 66%;
-    --primary: 160 55% 52%;
-    --primary-soft: 162 30% 16%;
-    --accent: 40 95% 58%;
+  :root:not([data-theme='light']) {
+    --background: 10 10 14;
+    --surface: 21 22 28;
+    --surface-muted: 32 34 43;
+    --border: 45 48 61;
+    --text: 244 244 247;
+    --text-muted: 168 171 186;
+    --primary: 146 155 255;
+    --on-primary: 12 13 32;
+    --primary-soft: 32 36 84;
+    --star: 255 168 61;
+    --danger: 255 128 152;
+    color-scheme: dark;
   }
 }
 
-body {
-  background: hsl(var(--background));
-  color: hsl(var(--text));
+@layer base {
+  body {
+    background: rgb(var(--background));
+    color: rgb(var(--text));
+  }
+  h1,
+  h2,
+  h3 {
+    text-wrap: balance;
+  }
+  :focus-visible {
+    outline: 3px solid rgb(var(--primary));
+    outline-offset: 2px;
+  }
+}
+
+@layer components {
+  .card {
+    @apply rounded-3xl border border-border bg-surface;
+  }
+  .field {
+    @apply w-full min-h-12 rounded-2xl border border-text-muted/60 bg-surface px-4 text-base text-text placeholder:text-text-muted;
+  }
+  .pill {
+    @apply inline-flex min-h-11 items-center gap-1.5 whitespace-nowrap rounded-full border border-border bg-surface px-4 text-sm font-semibold hover:border-primary;
+  }
+  .scroll-row {
+    @apply -mx-4 flex gap-2 overflow-x-auto px-4 pb-1;
+    scrollbar-width: none;
+  }
+  .scroll-row::-webkit-scrollbar {
+    display: none;
+  }
+}
+
+.theme-sun {
+  display: none;
+}
+:root[data-theme='dark'] .theme-sun {
+  display: block;
+}
+:root[data-theme='dark'] .theme-moon {
+  display: none;
+}
+@media (prefers-color-scheme: dark) {
+  :root:not([data-theme='light']) .theme-sun {
+    display: block;
+  }
+  :root:not([data-theme='light']) .theme-moon {
+    display: none;
+  }
 }

@@ -7,7 +7,7 @@ import { isModerator, requirePageUser } from '@/lib/session';
 
 export const dynamic = 'force-dynamic';
 
-const card = 'bg-surface border border-border rounded-[24px] p-6 space-y-3';
+const card = 'card p-6 space-y-3';
 const STATUS = { PENDING: 'Waiting for a moderator', PUBLISHED: 'Published', REJECTED: 'Removed', FLAGGED: 'Flagged' };
 
 export default async function DashboardPage() {
@@ -34,7 +34,7 @@ export default async function DashboardPage() {
     <div className="max-w-[960px] mx-auto px-4 lg:px-8 py-8 space-y-6">
       <div className="flex flex-wrap items-center justify-between gap-3">
         <div>
-          <h1 className="text-3xl font-serif font-bold">Dashboard</h1>
+          <h1 className="text-3xl font-display font-bold">Dashboard</h1>
           <p className="text-sm text-text-muted">{user.name} · Credibility: {credibility}</p>
         </div>
         <div className="flex gap-2">
@@ -44,7 +44,7 @@ export default async function DashboardPage() {
       </div>
 
       <section className={card}>
-        <h2 className="text-xl font-serif font-medium">Verification</h2>
+        <h2 className="text-xl font-display font-medium">Verification</h2>
         {!affiliations.length && <p className="text-sm text-text-muted">You have not verified a university yet.</p>}
         {affiliations.map((a) => (
           <p key={a.id} className="text-sm">
@@ -55,7 +55,7 @@ export default async function DashboardPage() {
       </section>
 
       <section className="space-y-4">
-        <h2 className="text-xl font-serif font-medium">My reviews</h2>
+        <h2 className="text-xl font-display font-medium">My reviews</h2>
         {!reviews.length && <p className="text-sm text-text-muted">You have not written any reviews yet.</p>}
         {reviews.map((r) => (
           <article key={r.id} className={card}>
@@ -76,7 +76,7 @@ export default async function DashboardPage() {
       </section>
 
       <section className={card}>
-        <h2 className="text-xl font-serif font-medium">Account</h2>
+        <h2 className="text-xl font-display font-medium">Account</h2>
         <DeleteAccount />
       </section>
     </div>
