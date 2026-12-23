@@ -56,8 +56,8 @@ export default function VerifyEnrolment({ universityId, emailEligible }: { unive
       >
         <input type="hidden" name="method" value="MODERATOR" />
         <p className="text-sm font-medium">Or have a moderator check your student card or fee voucher</p>
-        <input name="note" required minLength={5} aria-label="Department and program" placeholder="Department and program" className="w-full h-11 px-3 rounded-[12px] border border-border bg-surface text-sm" />
-        <input name="file" type="file" required accept="image/jpeg,image/png" aria-label="Photo of card or voucher" className="block text-sm" />
+        <input name="note" required minLength={5} aria-label="Department and program" placeholder="Department and program" className="field" />
+        <input name="file" type="file" required accept="image/jpeg,image/png" aria-label="Photo of card or voucher" className="block w-full text-sm file:mr-3 file:min-h-11 file:rounded-full file:border-0 file:bg-primary-soft file:px-4 file:font-bold file:text-primary" />
         <p className="text-xs text-text-muted">JPEG or PNG up to 4 MB. Deleted once a moderator has decided.</p>
         <Button type="submit" variant="secondary" disabled={busy}>Send for checking</Button>
       </form>

@@ -1,6 +1,8 @@
+import Link from 'next/link';
+import Avatar from '@/components/Avatar';
 import ReviewForm from '@/components/ReviewForm';
 import VerifyEnrolment from '@/components/VerifyEnrolment';
-import Button from '@/components/ui/Button';
+import { shortName } from '@/lib/labels';
 import { mailConfigured } from '@/lib/mail';
 import { prisma } from '@/lib/prisma';
 import { requirePageUser } from '@/lib/session';
@@ -28,38 +30,53 @@ export default async function WriteReviewPage(props: { searchParams: Promise<{ u
     : null;
 
   return (
-    <div className="max-w-2xl mx-auto px-4 py-8 space-y-6">
-      <h1 className="text-3xl font-serif font-bold">Write a review</h1>
-      <form action="/review/new" method="get" className="flex gap-2">
-        <select name="university" defaultValue={university?.slug ?? ''} required aria-label="University" className="flex-1 min-w-0 h-11 px-3 rounded-[12px] bg-surface border border-border text-sm">
-          <option value="" disabled>Which university do you attend?</option>
-          {universities.map((u) => <option key={u.slug} value={u.slug}>{u.name}</option>)}
-        </select>
-        <Button type="submit" variant="secondary">Choose</Button>
-      </form>
+    <div className="mx-auto max-w-2xl space-y-4 px-4 py-5">
+      <h1 className="font-display text-3xl font-extrabold">Write a review</h1>
 
-      {university && (
-        <div className="bg-surface border border-border rounded-[24px] p-6">
-          {affiliation?.status === 'VERIFIED' ? (
-            <ReviewForm
-              universityId={university.id}
-              departments={university.departments}
-              programs={[...new Set(university.fees.map((f) => f.programName))]}
-              initialDepartment={searchParams.department ?? ''}
-              initialCourse={searchParams.course ?? ''}
-            />
-          ) : (
-            <div className="space-y-4">
-              <h2 className="text-xl font-serif font-bold">First, verify that you study here</h2>
-              <p className="text-sm text-text-muted">Your identity is never shown with your review.</p>
-              {affiliation?.status === 'PENDING' && affiliation.method === 'MODERATOR' && (
-                <p className="text-sm font-medium">A moderator is checking your request.</p>
-              )}
-              {affiliation?.status === 'REJECTED' && <p className="text-sm font-medium">Your last request was not approved. You can try again.</p>}
-              <VerifyEnrolment universityId={university.id} emailEligible={mailConfigured() && Boolean(user.email && emailMatchesDomains(user.email, university.emailDomains))} />
-            </div>
-          )}
-        </div>
+      {!university ? (
+        <>
+          <p className="font-semibold">Where do you study?</p>
+          <ul className="grid grid-cols-2 gap-3 sm:grid-cols-3">
+            {universities.map((u) => (
+              <li key={u.slug}>
+                <Link href={`/review/new?university=${u.slug}`} className="card flex h-full flex-col items-center gap-2 p-4 text-center hover:border-primary">
+                  <Avatar name={u.name} slug={u.slug} size="md" />
+                  <span className="font-display font-extrabold">{shortName(u.name)}</span>
+                  <span className="text-xs text-text-muted">{u.name}</span>
+                </Link>
+              </li>
+            ))}
+          </ul>
+        </>
+      ) : (
+        <>
+          <div className="card flex items-center gap-3 p-3">
+            <Avatar name={university.name} slug={university.slug} />
+            <p className="min-w-0 flex-1 text-sm font-bold">{university.name}</p>
+            <Link href="/review/new" className="inline-flex min-h-11 items-center px-2 text-sm font-bold text-primary">Change</Link>
+          </div>
+          <div className="card p-5">
+            {affiliation?.status === 'VERIFIED' ? (
+              <ReviewForm
+                universityId={university.id}
+                departments={university.departments}
+                programs={[...new Set(university.fees.map((f) => f.programName))]}
+                initialDepartment={searchParams.department ?? ''}
+                initialCourse={searchParams.course ?? ''}
+              />
+            ) : (
+              <div className="space-y-4">
+                <h2 className="font-display text-xl font-extrabold">First, show that you study here</h2>
+                <p className="text-sm text-text-muted">Your review can stay under a pseudonym.</p>
+                {affiliation?.status === 'PENDING' && affiliation.method === 'MODERATOR' && (
+                  <p className="text-sm font-bold">A moderator is checking your request.</p>
+                )}
+                {affiliation?.status === 'REJECTED' && <p className="text-sm font-bold">Your last request was not approved. You can try again.</p>}
+                <VerifyEnrolment universityId={university.id} emailEligible={mailConfigured() && Boolean(user.email && emailMatchesDomains(user.email, university.emailDomains))} />
+              </div>
+            )}
+          </div>
+        </>
       )}
     </div>
   );

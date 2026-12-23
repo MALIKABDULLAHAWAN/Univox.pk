@@ -1,12 +1,14 @@
 import Link from 'next/link';
 import { notFound } from 'next/navigation';
-import { ExternalLink } from 'lucide-react';
-import Button from '@/components/ui/Button';
-import ScoreRing from '@/components/ui/ScoreRing';
+import { ExternalLink, PenLine, Scale } from 'lucide-react';
+import Avatar from '@/components/Avatar';
 import ReviewList from '@/components/ReviewList';
 import SaveButton from '@/components/SaveButton';
 import TierBadge from '@/components/TierBadge';
+import UncheckedNote from '@/components/UncheckedNote';
+import Button from '@/components/ui/Button';
 import { formatPkr, getPublishedReviews, getUniversitySummaries } from '@/lib/data';
+import { compactPkr } from '@/lib/labels';
 import { prisma } from '@/lib/prisma';
 import { MIN_REVIEWS_THRESHOLD } from '@/lib/ranking';
 import { getCurrentUser } from '@/lib/session';
@@ -14,13 +16,13 @@ import { getCurrentUser } from '@/lib/session';
 export const dynamic = 'force-dynamic';
 
 const TABS = [
-  ['overview', 'Overview'],
-  ['reviews', 'Student Reviews'],
-  ['fees', 'Fees & Scholarships'],
+  ['overview', 'About'],
+  ['reviews', 'Reviews'],
+  ['fees', 'Fees'],
   ['departments', 'Departments'],
 ] as const;
 
-const card = 'bg-surface border border-border rounded-[24px] p-6';
+const card = 'card p-5';
 
 export default async function UniversityPage(props: { params: Promise<{ id: string }>; searchParams: Promise<{ tab?: string; dept?: string }> }) {
   const params = await props.params;
@@ -43,34 +45,53 @@ export default async function UniversityPage(props: { params: Promise<{ id: stri
   const tab = TABS.find(([id]) => id === searchParams.tab)?.[0] ?? 'overview';
   const base = `/universities/${summary.slug}`;
   const deptQuery = searchParams.dept?.toLowerCase() ?? '';
+  const stats = [
+    [String(summary.reviewCount), summary.reviewCount === 1 ? 'review' : 'reviews'],
+    [summary.minFee === null ? '–' : compactPkr(summary.minFee), 'PKR a year, from'],
+    [summary.score === null ? '–' : String(summary.score), summary.score === null ? 'no score yet' : 'score out of 100'],
+  ];
 
   return (
-    <div className="max-w-[1280px] mx-auto px-4 lg:px-8 py-8">
-      <header className={`${card} mb-6 flex flex-col md:flex-row md:items-center justify-between gap-6`}>
-        <div>
-          <div className="flex items-center gap-3 flex-wrap mb-1">
-            <TierBadge tier={summary.tier} />
-            <span className="text-sm text-text-muted">{summary.city}</span>
-          </div>
-          <h1 className="text-2xl lg:text-3xl font-serif font-bold">{summary.name}</h1>
-          <p className="text-sm text-text-muted mt-1">{summary.feeRange}</p>
+    <div className="mx-auto max-w-2xl space-y-4 px-4 py-5">
+      <header className="space-y-4">
+        <div className="flex items-center gap-4">
+          <Avatar name={summary.name} slug={summary.slug} size="lg" />
+          <dl className="grid min-w-0 flex-1 grid-cols-3 gap-1 text-center">
+            {stats.map(([value, label]) => (
+              <div key={label} className="flex min-w-0 flex-col-reverse">
+                <dt className="text-xs leading-tight text-text-muted">{label}</dt>
+                <dd className="font-display text-2xl font-extrabold tracking-tight">{value}</dd>
+              </div>
+            ))}
+          </dl>
         </div>
-        <div className="flex flex-wrap items-center gap-3">
-          <ScoreRing score={summary.score ?? undefined} reviewCount={summary.reviewCount} size="lg" />
-          <span className="text-sm font-bold">{summary.reviewCount} verified reviews</span>
-          <Button href={`/review/new?university=${summary.slug}`}>Write a Review</Button>
-          <Button href={`/compare?u=${summary.slug}`} variant="secondary">Compare</Button>
+        <div>
+          <h1 className="font-display text-2xl font-extrabold leading-tight">{summary.name}</h1>
+          <p className="mt-1 flex flex-wrap items-center gap-2 text-sm text-text-muted">
+            {summary.city} <TierBadge tier={summary.tier} />
+          </p>
+        </div>
+        <div className="flex flex-wrap items-start gap-2">
+          <Button href={`/review/new?university=${summary.slug}`} className="min-w-[180px] flex-1 gap-2">
+            <PenLine className="h-4 w-4" aria-hidden /> Write a review
+          </Button>
           <SaveButton universityId={summary.id} initialSaved={saved} signedIn={Boolean(user)} />
+          <Button href={`/compare?u=${summary.slug}`} variant="secondary" className="gap-2">
+            <Scale className="h-4 w-4" aria-hidden /> Compare
+          </Button>
         </div>
       </header>
 
-      <nav aria-label="University sections" className="flex gap-2 border-b border-border mb-6 overflow-x-auto">
+      <UncheckedNote />
+
+      <nav aria-label="University sections" className="sticky top-16 z-30 grid grid-cols-4 border-b border-border bg-background">
         {TABS.map(([id, label]) => (
           <Link
             key={id}
             href={`${base}?tab=${id}`}
+            scroll={false}
             aria-current={tab === id ? 'page' : undefined}
-            className={`px-5 py-3 text-sm font-medium border-b-2 whitespace-nowrap ${tab === id ? 'border-primary text-primary' : 'border-transparent text-text-muted'}`}
+            className={`flex min-h-12 items-center justify-center border-b-[3px] text-sm font-bold ${tab === id ? 'border-text text-text' : 'border-transparent text-text-muted'}`}
           >
             {label}
           </Link>
@@ -78,24 +99,24 @@ export default async function UniversityPage(props: { params: Promise<{ id: stri
       </nav>
 
       {tab === 'overview' && (
-        <div className="space-y-6">
+        <div className="space-y-4">
           {university.description && (
             <section className={card}>
-              <h2 className="font-serif text-xl font-medium mb-3">About</h2>
+              <h2 className="sr-only">About</h2>
               <p className="leading-relaxed">{university.description}</p>
               {university.websiteUrl && (
-                <a href={university.websiteUrl} target="_blank" rel="noreferrer" className="inline-flex items-center gap-1 text-sm text-primary mt-3">
-                  Official website <ExternalLink className="w-3 h-3" />
+                <a href={university.websiteUrl} target="_blank" rel="noreferrer" className="mt-2 inline-flex min-h-11 items-center gap-1 text-sm font-bold text-primary">
+                  Official website <ExternalLink className="h-3.5 w-3.5" aria-hidden />
                 </a>
               )}
             </section>
           )}
           <section className={card}>
-            <h2 className="font-serif text-xl font-medium mb-4">Score Breakdown</h2>
+            <h2 className="mb-3 font-display text-lg font-extrabold">Score</h2>
             {summary.breakdown ? (
               <ul className="space-y-4">
                 {[
-                  ['Cost and affordability (30%)', summary.breakdown.cost],
+                  ['Cost (30%)', summary.breakdown.cost],
                   ['Student reviews (35%)', summary.breakdown.reviews],
                   ['Scholarships (15%)', summary.breakdown.scholarships],
                   ['Facilities (20%)', summary.breakdown.infrastructure],
@@ -103,59 +124,58 @@ export default async function UniversityPage(props: { params: Promise<{ id: stri
                   <li key={label as string}>
                     <div className="flex justify-between text-sm">
                       <span>{label}</span>
-                      <span className="font-bold text-primary">{value}/100</span>
+                      <span className="font-bold">{value}/100</span>
                     </div>
-                    <div className="h-2.5 bg-surface-muted rounded-full overflow-hidden">
-                      <div className="h-full bg-primary" style={{ width: `${value}%` }} />
+                    <div className="h-2.5 overflow-hidden rounded-full bg-surface-muted">
+                      <div className="h-full rounded-full bg-primary" style={{ width: `${value}%` }} />
                     </div>
                   </li>
                 ))}
               </ul>
             ) : (
-              <p className="text-sm text-text-muted">A score appears once {MIN_REVIEWS_THRESHOLD} verified students have reviewed, if a fee is listed.</p>
+              <p className="text-sm text-text-muted">No score yet. It appears once {MIN_REVIEWS_THRESHOLD} verified students have reviewed, if a fee is listed.</p>
             )}
+            <Link href="/rankings/method" className="mt-2 inline-flex min-h-11 items-center text-sm font-bold text-primary">How scores work</Link>
           </section>
         </div>
       )}
 
-      {tab === 'reviews' && <ReviewList reviews={await getPublishedReviews({ universityId: summary.id }, { take: 100 })} />}
+      {tab === 'reviews' && (
+        <ReviewList reviews={await getPublishedReviews({ universityId: summary.id }, { take: 100 })} writeHref={`/review/new?university=${summary.slug}`} />
+      )}
 
       {tab === 'fees' && (
-        <div className="space-y-6">
+        <div className="space-y-4">
           <section className={card}>
-            <h2 className="font-serif text-xl font-medium mb-2">Program fees</h2>
+            <h2 className="font-display text-lg font-extrabold">Program fees</h2>
             {!university.fees.length && <p className="text-sm text-text-muted">No fees listed yet.</p>}
             <ul className="divide-y divide-border">
               {university.fees.map((fee) => (
-                <li key={fee.id} className="py-4 flex flex-col sm:flex-row sm:items-center justify-between gap-2">
-                  <div>
-                    <div className="font-medium">{fee.programName}</div>
-                    <div className="text-xs text-text-muted">
-                      {fee.lastVerified
-                        ? `Last verified ${fee.lastVerified.toLocaleDateString('en-GB', { day: 'numeric', month: 'short', year: 'numeric' })}`
-                        : 'Not yet checked against the official schedule'}
-                    </div>
+                <li key={fee.id} className="py-4">
+                  <div className="font-semibold">{fee.programName}</div>
+                  <div className="font-display text-xl font-extrabold">{formatPkr(fee.amount)} <span className="text-sm font-semibold text-text-muted">a year</span></div>
+                  <div className="text-xs text-text-muted">
+                    {fee.lastVerified
+                      ? `Last checked ${fee.lastVerified.toLocaleDateString('en-GB', { day: 'numeric', month: 'short', year: 'numeric' })}`
+                      : 'Not checked against the official schedule'}
                   </div>
-                  <div className="flex items-center gap-4">
-                    <span className="font-bold text-primary">{formatPkr(fee.amount)} / year</span>
-                    {fee.sourceUrl && (
-                      <a href={fee.sourceUrl} target="_blank" rel="noreferrer" className="text-xs text-text-muted inline-flex items-center gap-1 min-h-11">
-                        Source <ExternalLink className="w-3 h-3" />
-                      </a>
-                    )}
-                  </div>
+                  {fee.sourceUrl && (
+                    <a href={fee.sourceUrl} target="_blank" rel="noreferrer" className="inline-flex min-h-11 items-center gap-1 text-sm font-bold text-primary">
+                      Check on the university site <ExternalLink className="h-3.5 w-3.5" aria-hidden />
+                    </a>
+                  )}
                 </li>
               ))}
             </ul>
           </section>
           <section className={card}>
-            <h2 className="font-serif text-xl font-medium mb-2">Scholarships</h2>
-            <p className="text-xs text-text-muted mb-3">Not yet checked with the university. Confirm before you rely on it.</p>
+            <h2 className="font-display text-lg font-extrabold">Scholarships</h2>
+            <p className="mb-3 text-xs text-text-muted">Not checked with the university. Confirm before you rely on one.</p>
             {!university.scholarships.length && <p className="text-sm text-text-muted">None listed yet.</p>}
             <ul className="space-y-3">
               {university.scholarships.map((s) => (
                 <li key={s.id}>
-                  <div className="font-medium">{s.title}</div>
+                  <div className="font-semibold">{s.title}</div>
                   <div className="text-sm text-text-muted">{s.coverage}</div>
                 </li>
               ))}
@@ -165,17 +185,17 @@ export default async function UniversityPage(props: { params: Promise<{ id: stri
       )}
 
       {tab === 'departments' && (
-        <div className="space-y-4">
+        <div className="space-y-3">
           <form action={base} method="get" className="flex gap-2">
             <input type="hidden" name="tab" value="departments" />
-            <input name="dept" defaultValue={searchParams.dept} aria-label="Search departments" placeholder="e.g. Computer Science" className="flex-1 h-11 px-4 rounded-[12px] bg-surface border border-border" />
+            <input name="dept" defaultValue={searchParams.dept} aria-label="Search departments" placeholder="e.g. Computer Science" className="field min-w-0 flex-1" />
             <Button type="submit" variant="secondary">Search</Button>
           </form>
           {university.departments
             .filter((d) => d.name.toLowerCase().includes(deptQuery))
             .map((d) => (
               <Link key={d.id} href={`${base}/departments/${d.slug}`} className={`${card} block hover:border-primary`}>
-                <h3 className="font-medium">{d.name}</h3>
+                <h3 className="font-semibold">{d.name}</h3>
                 <p className="text-xs text-text-muted">{d._count.reviews} verified reviews</p>
               </Link>
             ))}

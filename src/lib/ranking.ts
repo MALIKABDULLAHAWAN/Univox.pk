@@ -114,31 +114,19 @@ function costScore(uni: ScoringUniversity, all: ScoringUniversity[]): number | n
   return average(scores);
 }
 
-/** Budget tier from the fee percentile: bottom third, middle third, top third. */
-export function tierFromScore(feeScore: number | null): Tier | null {
-  if (feeScore === null) return null;
-  if (feeScore >= 200 / 3) return 'Budget-friendly';
-  if (feeScore >= 100 / 3) return 'Mid-range';
+/** Yearly fee where each price band starts, in PKR. */
+export const PRICE_BANDS = { mid: 250_000, high: 600_000 } as const;
+
+/**
+ * The price label goes by the listed yearly fees themselves, so a dearer
+ * university never gets a cheaper label than a cheaper one.
+ */
+export function tierFromFees(amounts: number[]): Tier | null {
+  if (!amounts.length) return null;
+  const typical = average(amounts);
+  if (typical < PRICE_BANDS.mid) return 'Budget-friendly';
+  if (typical < PRICE_BANDS.high) return 'Mid-range';
   return 'Premium';
-}
-
-/** Share of comparable fees strictly cheaper than this one, 0-100. */
-function percentile(amount: number, amounts: number[]): number {
-  if (amounts.length < 2) return 50;
-  const below = amounts.filter((a) => a < amount).length;
-  return (below / (amounts.length - 1)) * 100;
-}
-
-function budgetTier(uni: ScoringUniversity, all: ScoringUniversity[]): Tier | null {
-  if (uni.fees.length === 0) return null;
-  const allAmounts = all.flatMap((u) => u.fees.map((f) => f.amount));
-  const places = uni.fees.map((fee) => {
-    const same = all.flatMap((u) =>
-      u.fees.filter((f) => programKey(f.programName) === programKey(fee.programName)).map((f) => f.amount)
-    );
-    return percentile(fee.amount, same.length > 1 ? same : allAmounts);
-  });
-  return tierFromScore(100 - average(places));
 }
 
 /**
@@ -170,7 +158,7 @@ export function scoreUniversities(universities: ScoringUniversity[]): Map<string
     const reviewCount = uni.ratings.length;
     const ratings = voices.get(uni.id)!;
     const students = ratings.length;
-    const tier = budgetTier(uni, universities);
+    const tier = tierFromFees(uni.fees.map((f) => f.amount));
     const cost = costScore(uni, universities);
 
     if (students < MIN_REVIEWS_THRESHOLD || cost === null) {

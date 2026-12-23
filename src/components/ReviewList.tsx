@@ -1,12 +1,22 @@
+import Link from 'next/link';
+import { PenLine } from 'lucide-react';
 import ReviewCard from '@/components/ReviewCard';
 import type { PublicReview } from '@/lib/data';
 
-export default function ReviewList({ reviews, showUniversity }: { reviews: PublicReview[]; showUniversity?: boolean }) {
+export default function ReviewList({ reviews, showUniversity, writeHref = '/review/new' }: { reviews: PublicReview[]; showUniversity?: boolean; writeHref?: string }) {
   if (!reviews.length) {
-    return <p className="text-sm text-text-muted p-6 bg-surface border border-border rounded-[24px]">No published reviews yet.</p>;
+    return (
+      <div className="card flex flex-col items-center gap-3 p-6 text-center">
+        <p className="font-display text-lg font-extrabold">No published reviews yet</p>
+        <p className="text-sm text-text-muted">Reviews show here after a moderator has read them.</p>
+        <Link href={writeHref} className="inline-flex min-h-12 items-center gap-2 rounded-full bg-accent px-6 font-bold text-on-accent">
+          <PenLine className="h-4 w-4" aria-hidden /> Write a review
+        </Link>
+      </div>
+    );
   }
   return (
-    <div className="space-y-4">
+    <div className="space-y-3">
       {reviews.map((review) => (
         <ReviewCard key={review.id} review={review} showUniversity={showUniversity} />
       ))}

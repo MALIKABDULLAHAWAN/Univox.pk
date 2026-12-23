@@ -10,15 +10,15 @@ type ButtonProps = {
 } & React.ButtonHTMLAttributes<HTMLButtonElement>;
 
 const variantStyles = {
-  primary: 'bg-primary text-white hover:bg-primary/90',
-  secondary: 'border border-border text-text hover:bg-surface-muted',
+  primary: 'bg-primary text-on-primary hover:bg-primary/90',
+  secondary: 'border border-border bg-surface text-text hover:bg-surface-muted',
   ghost: 'text-primary hover:bg-primary-soft',
 };
 
 const sizeStyles = {
-  large: 'h-12 px-8 text-base',
-  default: 'h-10 px-6 text-sm',
-  compact: 'h-8 px-4 text-xs',
+  large: 'h-14 px-8 text-base',
+  default: 'h-11 px-5 text-sm',
+  compact: 'h-9 px-4 text-xs',
 };
 
 export default function Button({
@@ -30,7 +30,7 @@ export default function Button({
   ...props
 }: ButtonProps) {
   const classes = cn(
-    'inline-flex items-center justify-center rounded-full font-medium transition-colors focus:outline-none focus-visible:ring-2 focus-visible:ring-primary disabled:opacity-50 disabled:cursor-not-allowed',
+    'inline-flex items-center justify-center rounded-full font-bold transition-colors disabled:opacity-50 disabled:cursor-not-allowed',
     variantStyles[variant],
     sizeStyles[size],
     className

@@ -1,10 +1,11 @@
 import type { Metadata } from 'next';
 import Link from 'next/link';
+import Avatar from '@/components/Avatar';
 import FilterForm from '@/components/FilterForm';
-import TierBadge from '@/components/TierBadge';
-import ScoreRing from '@/components/ui/ScoreRing';
+import UncheckedNote from '@/components/UncheckedNote';
 import { getUniversitySummaries } from '@/lib/data';
 import { filterUniversities, parseFilters } from '@/lib/filters';
+import { TIER_LABELS } from '@/lib/labels';
 import { MIN_REVIEWS_THRESHOLD } from '@/lib/ranking';
 
 export const dynamic = 'force-dynamic';
@@ -18,41 +19,61 @@ export default async function RankingsPage(props: { searchParams: Promise<Record
   // A rank is a place among all scored universities, so filtering does not renumber it.
   const order = all.filter((u) => u.score !== null).sort((a, b) => b.score! - a.score!);
   const ranks = new Map(order.map((u) => [u.id, order.findIndex((o) => o.score === u.score) + 1]));
+  const sortLink = (sort: string) => {
+    const query = new URLSearchParams();
+    for (const [key, value] of Object.entries(searchParams)) if (typeof value === 'string') query.set(key, value);
+    query.set('sort', sort);
+    return `/rankings?${query}`;
+  };
 
   return (
-    <div className="max-w-[960px] mx-auto px-4 lg:px-8 py-8">
-      <h1 className="text-3xl font-serif font-bold mb-2">Budget-Adjusted Rankings</h1>
-      <p className="text-text-muted mb-6">
-        A university is ranked once {MIN_REVIEWS_THRESHOLD} verified students have reviewed it.{' '}
-        <Link href="/rankings/method" className="text-primary">How this score works</Link>
+    <div className="mx-auto max-w-2xl px-4 py-5">
+      <h1 className="font-display text-3xl font-extrabold">Rankings</h1>
+      <p className="mb-4 mt-1 text-sm text-text-muted">
+        A university gets a rank once {MIN_REVIEWS_THRESHOLD} verified students have reviewed it.{' '}
+        <Link href="/rankings/method" className="font-bold text-primary">How scores work</Link>
       </p>
+
+      <nav aria-label="Sort by" className="scroll-row mb-3">
+        {([['score', 'Score'], ['fee', 'Lowest fee'], ['reviews', 'Most reviews'], ['name', 'A to Z']] as const).map(([sort, label]) => (
+          <Link key={sort} href={sortLink(sort)} aria-current={filters.sort === sort ? 'true' : undefined} className={filters.sort === sort ? 'pill border-text bg-text text-background hover:border-text' : 'pill'}>
+            {label}
+          </Link>
+        ))}
+      </nav>
       <FilterForm
         action="/rankings"
         filters={filters}
         cities={[...new Set(all.map((u) => u.city))].sort()}
         programs={[...new Set(all.flatMap((u) => u.programs))].sort()}
       />
-      <ol className="space-y-4">
+
+      <ol className="card divide-y divide-border overflow-hidden">
         {results.map((u) => (
-          <li key={u.id} className="bg-surface border border-border rounded-[24px] p-5 flex items-center gap-4">
-            <span className="w-10 text-center font-bold text-primary">{ranks.has(u.id) ? `#${ranks.get(u.id)}` : 'New'}</span>
-            <ScoreRing score={u.score ?? undefined} reviewCount={u.reviewCount} size="sm" />
-            <div className="flex-1 min-w-0">
-              <h2 className="font-semibold">
-                <Link href={`/universities/${u.slug}`} className="hover:text-primary">{u.name}</Link>
-              </h2>
-              <p className="text-sm text-text-muted">{u.city} · {u.feeRange} · {u.reviewCount} reviews</p>
-              {u.breakdown && (
-                <p className="text-xs text-text-muted">
-                  Cost {u.breakdown.cost} · Reviews {u.breakdown.reviews} · Scholarships {u.breakdown.scholarships} · Facilities {u.breakdown.infrastructure}
-                </p>
-              )}
-            </div>
-            <TierBadge tier={u.tier} />
+          <li key={u.id}>
+            <Link href={`/universities/${u.slug}`} className="flex items-center gap-3 p-3 hover:bg-surface-muted">
+              <span className="w-8 shrink-0 text-center font-display text-lg font-extrabold">{ranks.get(u.id) ?? '–'}</span>
+              <Avatar name={u.name} slug={u.slug} />
+              <span className="min-w-0 flex-1">
+                <span className="block truncate font-bold">{u.name}</span>
+                <span className="block text-sm text-text-muted">{u.feeRange.replace(' / year', ' a year')}</span>
+                <span className="block text-xs text-text-muted">
+                  {u.city} · {u.reviewCount} {u.reviewCount === 1 ? 'review' : 'reviews'}
+                  {u.tier ? ` · ${TIER_LABELS[u.tier]}` : ''}
+                </span>
+                {u.breakdown && (
+                  <span className="block text-xs text-text-muted">
+                    Cost {u.breakdown.cost} · Reviews {u.breakdown.reviews} · Scholarships {u.breakdown.scholarships} · Facilities {u.breakdown.infrastructure}
+                  </span>
+                )}
+              </span>
+              {u.score !== null && <span className="rounded-full bg-accent px-3 py-1 font-display font-extrabold text-on-accent">{u.score}</span>}
+            </Link>
           </li>
         ))}
       </ol>
-      {!results.length && <p className="text-center text-text-muted py-12">No university matches these filters.</p>}
+      {!results.length && <p className="py-12 text-center text-text-muted">No university matches these filters.</p>}
+      <UncheckedNote className="mt-4" />
     </div>
   );
 }

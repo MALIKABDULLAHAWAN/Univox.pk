@@ -34,9 +34,9 @@ export default function AuthForm({ mode, callbackUrl, google, initialError }: { 
   const other = `${signup ? '/auth/signin' : '/auth/signup'}?callbackUrl=${encodeURIComponent(callbackUrl)}`;
 
   return (
-    <div className="max-w-md mx-auto my-12 bg-surface border border-border rounded-[32px] p-8 shadow-lg space-y-6">
-      <h1 className="text-2xl font-serif font-bold">{signup ? 'Create account' : 'Sign in'}</h1>
-      {error && <p role="alert" className="bg-red-50 text-red-700 rounded-[12px] p-3 text-sm">{error}</p>}
+    <div className="card mx-4 my-8 max-w-md space-y-5 p-6 sm:mx-auto">
+      <h1 className="text-2xl font-display font-bold">{signup ? 'Create account' : 'Sign in'}</h1>
+      {error && <p role="alert" className="rounded-2xl border border-danger p-3 text-sm text-danger">{error}</p>}
       <form onSubmit={submit} className="space-y-4">
         {signup && <TextInput label="Display name" required minLength={2} maxLength={60} value={name} onChange={(e) => setName(e.target.value)} />}
         <TextInput label="Email" type="email" required autoComplete="email" value={email} onChange={(e) => setEmail(e.target.value)} helperText={signup ? 'A university address lets you verify by email.' : undefined} />

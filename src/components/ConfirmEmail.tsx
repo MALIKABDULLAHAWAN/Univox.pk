@@ -30,7 +30,7 @@ export default function ConfirmEmail({ token }: { token: string }) {
   return (
     <div className="space-y-3">
       <Button type="button" onClick={confirm}>Confirm I study here</Button>
-      {error && <p role="alert" className="text-sm text-red-600">{error}</p>}
+      {error && <p role="alert" className="text-sm text-danger">{error}</p>}
     </div>
   );
 }

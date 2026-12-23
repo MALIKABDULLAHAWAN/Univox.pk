@@ -101,14 +101,14 @@ export default function ReviewForm({ universityId, departments, programs, initia
   if (done) {
     return (
       <div className="text-center space-y-4" role="status">
-        <h2 className="text-2xl font-serif font-bold">Review submitted</h2>
+        <h2 className="text-2xl font-display font-bold">Review submitted</h2>
         <p className="text-text-muted">{done}</p>
         <Button href="/dashboard">Go to your dashboard</Button>
       </div>
     );
   }
 
-  const select = 'w-full h-11 px-3 rounded-[12px] bg-surface border border-border text-sm';
+  const select = 'field mt-1';
 
   return (
     <form onSubmit={submit} className="space-y-6">
@@ -134,9 +134,9 @@ export default function ReviewForm({ universityId, departments, programs, initia
 
       <div className="space-y-2">
         {CRITERIA.map(([key, label]) => (
-          <fieldset key={key} className="flex flex-wrap items-center justify-between gap-2">
+          <fieldset key={key} className="flex flex-col gap-1 sm:flex-row sm:items-center sm:justify-between">
             <legend className="sr-only">{label}</legend>
-            <span className="text-sm font-medium" aria-hidden>{label}</span>
+            <span className="text-sm font-bold" aria-hidden>{label}</span>
             <div className="flex">
               {[1, 2, 3, 4, 5].map((star) => (
                 <button
@@ -145,9 +145,9 @@ export default function ReviewForm({ universityId, departments, programs, initia
                   aria-label={`${label}: ${star} of 5`}
                   aria-pressed={data.ratings[key] === star}
                   onClick={() => setData({ ...data, ratings: { ...data.ratings, [key]: star } })}
-                  className="w-11 h-11 flex items-center justify-center"
+                  className="grid h-12 w-12 place-items-center rounded-full hover:bg-surface-muted"
                 >
-                  <Star className={cn('w-6 h-6', star <= (data.ratings[key] ?? 0) ? 'fill-accent text-accent' : 'text-text-muted')} />
+                  <Star className={cn('h-8 w-8', star <= (data.ratings[key] ?? 0) ? 'fill-star text-star' : 'text-text-muted')} aria-hidden />
                 </button>
               ))}
             </div>
@@ -157,18 +157,18 @@ export default function ReviewForm({ universityId, departments, programs, initia
 
       <label className="block text-sm font-medium">
         Your review (at least 50 characters)
-        <textarea required minLength={50} maxLength={5000} value={data.comment} onChange={(e) => setData({ ...data, comment: e.target.value })} className="w-full h-40 p-4 mt-1 rounded-2xl border border-border bg-surface" />
+        <textarea required minLength={50} maxLength={5000} value={data.comment} onChange={(e) => setData({ ...data, comment: e.target.value })} className="field mt-1 h-40 py-3" />
         <span className="text-xs text-text-muted">{data.comment.trim().length} characters</span>
       </label>
       <label className="block text-sm">
         Evidence, optional (JPEG or PNG). Only moderators see it.
-        <input type="file" accept="image/jpeg,image/png" onChange={(e) => setEvidence(e.target.files?.[0] ?? null)} className="block mt-1" />
+        <input type="file" accept="image/jpeg,image/png" onChange={(e) => setEvidence(e.target.files?.[0] ?? null)} className="mt-1 block w-full text-sm file:mr-3 file:min-h-11 file:rounded-full file:border-0 file:bg-primary-soft file:px-4 file:font-bold file:text-primary" />
       </label>
       <label className="flex items-center gap-3 min-h-11 text-sm">
         <input type="checkbox" checked={data.isAnonymous} onChange={(e) => setData({ ...data, isAnonymous: e.target.checked })} className="w-5 h-5 accent-primary" />
         Post under a pseudonym (recommended)
       </label>
-      {error && <p role="alert" className="text-sm text-red-600">{error}</p>}
+      {error && <p role="alert" className="text-sm text-danger">{error}</p>}
       <Button type="submit" size="large" disabled={busy}>{busy ? 'Submitting...' : 'Submit review'}</Button>
     </form>
   );

@@ -2,50 +2,41 @@
 
 import Link from 'next/link';
 import { usePathname } from 'next/navigation';
-import { Home, Award, Plus, Bookmark, User } from 'lucide-react';
+import { Bookmark, Home, Plus, Trophy, User } from 'lucide-react';
 import { cn } from '@/lib/utils';
+
+const TABS = [
+  { name: 'Home', href: '/', icon: Home },
+  { name: 'Ranks', href: '/rankings', icon: Trophy },
+  { name: 'Review', href: '/review/new', icon: Plus, post: true },
+  { name: 'Saved', href: '/saved', icon: Bookmark },
+  { name: 'Me', href: '/dashboard', icon: User },
+];
 
 export default function BottomNav() {
   const pathname = usePathname();
 
-  const tabs = [
-    { name: 'Home', href: '/', icon: Home },
-    { name: 'Ranks', href: '/rankings', icon: Award },
-    { name: 'Review', href: '/review/new', icon: Plus, isAction: true },
-    { name: 'Saved', href: '/saved', icon: Bookmark },
-    { name: 'Me', href: '/dashboard', icon: User },
-  ];
-
   return (
-    <nav aria-label="Bottom Navigation" className="md:hidden fixed bottom-0 left-0 right-0 z-40 bg-surface border-t border-border h-16 px-4 flex items-center justify-around">
-      {tabs.map((tab) => {
-        const Icon = tab.icon;
-        const isActive = pathname === tab.href;
-
-        if (tab.isAction) {
-          return (
-            <Link
-              key={tab.name}
-              href={tab.href}
-              aria-label={tab.name}
-              className="w-12 h-12 rounded-full bg-accent text-white flex items-center justify-center shadow-lg hover:scale-105 transition-transform -mt-4"
-            >
-              <Icon className="w-6 h-6" />
-            </Link>
-          );
-        }
-
+    <nav aria-label="Bottom" className="fixed inset-x-0 bottom-0 z-40 grid grid-cols-5 border-t border-border bg-surface pb-[env(safe-area-inset-bottom)] md:hidden">
+      {TABS.map(({ name, href, icon: Icon, post }) => {
+        const active = pathname === href;
         return (
           <Link
-            key={tab.name}
-            href={tab.href}
-            className={cn(
-              'flex flex-col items-center justify-center w-12 h-full gap-1 text-xs font-medium transition-colors',
-              isActive ? 'text-primary' : 'text-text-muted hover:text-text'
-            )}
+            key={name}
+            href={href}
+            aria-current={active ? 'page' : undefined}
+            className={cn('flex h-[68px] flex-col items-center justify-center gap-1 text-[11px] font-semibold', active || post ? 'text-text' : 'text-text-muted')}
           >
-            <Icon className="w-5 h-5" />
-            <span>{tab.name}</span>
+            {post ? (
+              <span className="grid h-9 w-14 place-items-center rounded-2xl bg-accent text-on-accent">
+                <Icon className="h-6 w-6" strokeWidth={3} />
+              </span>
+            ) : (
+              <span className={cn('grid h-9 w-14 place-items-center rounded-2xl', active && 'bg-primary-soft text-primary')}>
+                <Icon className="h-6 w-6" strokeWidth={active ? 2.5 : 2} />
+              </span>
+            )}
+            {name}
           </Link>
         );
       })}
