@@ -1,0 +1,606 @@
+{
+ "university": "fast-nuces",
+ "programs": [
+  {
+   "slug": "bs-computer-science",
+   "name": "BS Computer Science",
+   "level": "Bachelor",
+   "offeredBy": null,
+   "catalogueYear": null,
+   "totalCredits": 134,
+   "note": "The university calls this a tentative study plan. Electives are chosen from a list. The internship can be taken in any semester from the 3rd to the 8th; it is listed under semester 8 here.",
+   "source": "https://www.nu.edu.pk/Program/BS(CS)",
+   "checked": "2026-12-24",
+   "semesters": [
+    {
+     "semester": 1,
+     "courses": [
+      {"code": "SS1019", "title": "Understanding of Sirat-Un-Nabi PBUH", "credits": "NC+0"},
+      {"code": "MT1003", "title": "Calculus and Analytical Geometry", "credits": "3+0"},
+      {"code": "CL1000", "title": "Introduction to Information and Communication Technology", "credits": "0+1"},
+      {"code": "CS1002", "title": "Programming Fundamentals", "credits": "3+1"},
+      {"code": "SS1012", "title": "Functional English", "credits": "2+1"},
+      {"code": "SS1013", "title": "Ideology and Constitution of Pakistan", "credits": "2+0"},
+      {"code": "SS1007", "title": "Islamic Studies/Ethics", "credits": "2+0"}
+     ]
+    },
+    {
+     "semester": 2,
+     "courses": [
+      {"code": "SS1015", "title": "Pakistan Studies", "credits": "2+0"},
+      {"code": "MTxxxx", "title": "Qualitative Reasoning I", "credits": "3+0"},
+      {"code": "NSxxxx", "title": "Natural Science Elective", "credits": "3+0"},
+      {"code": "CS1004", "title": "Object Oriented Programming", "credits": "3+1"},
+      {"code": "SS1014", "title": "Expository Writing", "credits": "2+1"},
+      {"code": "SS1021", "title": "Understanding of Holy Quran I", "credits": "1+0"},
+      {"code": "SS1022", "title": "Understanding of Holy Quran II", "credits": "1+0"}
+     ]
+    },
+    {
+     "semester": 3,
+     "courses": [
+      {"code": "MTxxxx", "title": "Qualitative Reasoning II", "credits": "3+0"},
+      {"code": "EE1005", "title": "Digital Logic Design", "credits": "3+1"},
+      {"code": "CS2001", "title": "Data Structures", "credits": "3+1"},
+      {"code": "MG4011", "title": "Entrepreneurship", "credits": "3+0"},
+      {"code": "AHX21", "title": "Arts and Humanities Elective I", "credits": "2+0"},
+      {"code": "SSX31", "title": "SS Elective I", "credits": "3+0"}
+     ]
+    },
+    {
+     "semester": 4,
+     "courses": [
+      {"code": "MT1004", "title": "Linear Algebra", "credits": "3+0"},
+      {"code": "EE2003", "title": "Computer Organization and Assembly Language", "credits": "3+1"},
+      {"code": "CS2006", "title": "Operating Systems", "credits": "3+1"},
+      {"code": "CS3004", "title": "Software Design and Analysis", "credits": "3+0"},
+      {"code": "CS3005", "title": "Theory of Automata", "credits": "3+0"},
+      {"code": "SS2043", "title": "Civics and Community Engagement", "credits": "2+0"}
+     ]
+    },
+    {
+     "semester": 5,
+     "courses": [
+      {"code": "CSX01", "title": "CS Elective I", "credits": "3+0"},
+      {"code": "CS3001", "title": "Computer Networks", "credits": "3+1"},
+      {"code": "CS2009", "title": "Design and Analysis of Algorithms", "credits": "3+0"},
+      {"code": "IDSxxxx", "title": "Inter-Disciplinary Elective I", "credits": "3+0"},
+      {"code": "AI2002", "title": "Artificial Intelligence", "credits": "3+1"}
+     ]
+    },
+    {
+     "semester": 6,
+     "courses": [
+      {"code": "CSX02", "title": "CS Elective II", "credits": "3+0"},
+      {"code": "CSX03", "title": "CS Elective III", "credits": "3+0"},
+      {"code": "CS2005", "title": "Database Systems", "credits": "3+1"},
+      {"code": "CS3009", "title": "Software Engineering", "credits": "3+0"},
+      {"code": "CS3002", "title": "Information Security", "credits": "3+0"}
+     ]
+    },
+    {
+     "semester": 7,
+     "courses": [
+      {"code": "CSX04", "title": "CS Elective IV", "credits": "3+0"},
+      {"code": "CSX05", "title": "CS Elective V", "credits": "3+0"},
+      {"code": "IDSxxxx", "title": "Inter-Disciplinary Elective II", "credits": "3+0"},
+      {"code": "CS4091", "title": "Final Year Project I", "credits": "0+3"},
+      {"code": "CS4075", "title": "Cloud Computing", "credits": "3+0"}
+     ]
+    },
+    {
+     "semester": 8,
+     "courses": [
+      {"code": "CSxxxx", "title": "CS Elective VI", "credits": "3+0"},
+      {"code": "CSX07", "title": "CS Elective VII", "credits": "3+0"},
+      {"code": "CSX08", "title": "CS Elective VIII", "credits": "3+0"},
+      {"code": "CS4092", "title": "Final Year Project II", "credits": "0+3"},
+      {"code": "CSxxxx", "title": "Professional Certification", "credits": "3+0"},
+      {"code": "CS2019", "title": "Computing Internship", "credits": "0+1"}
+     ]
+    }
+   ]
+  },
+  {
+   "slug": "bs-software-engineering",
+   "name": "BS Software Engineering",
+   "level": "Bachelor",
+   "offeredBy": null,
+   "catalogueYear": null,
+   "totalCredits": 134,
+   "note": "The university calls this a tentative study plan. Electives are chosen from a list. The internship can be taken in any semester from the 3rd to the 8th; it is listed under semester 8 here.",
+   "source": "https://www.nu.edu.pk/Program/BS(SE)",
+   "checked": "2026-12-24",
+   "semesters": [
+    {
+     "semester": 1,
+     "courses": [
+      {"code": "NSxxxx", "title": "Natural Science Elective", "credits": "3+0"},
+      {"code": "MT1003", "title": "Calculus and Analytical Geometry", "credits": "3+0"},
+      {"code": "CL1000", "title": "Intro. to Info. and Communication Technology", "credits": "0+1"},
+      {"code": "CS1002", "title": "Programming Fundamentals", "credits": "3+1"},
+      {"code": "SS1013", "title": "Ideology and Constitution of Pakistan", "credits": "2+0"},
+      {"code": "SS1012", "title": "Functional English", "credits": "2+1"},
+      {"code": "AHX21", "title": "Arts & Humanities Elective", "credits": "2+0"}
+     ]
+    },
+    {
+     "semester": 2,
+     "courses": [
+      {"code": "SS1015", "title": "Pakistan Studies", "credits": "2+0"},
+      {"code": "MTxxxx", "title": "Qualitative Reasoning I", "credits": "3+0"},
+      {"code": "EE1005", "title": "Digital Logic Design", "credits": "3+1"},
+      {"code": "CS1004", "title": "Object Oriented Programming", "credits": "3+1"},
+      {"code": "SS1014", "title": "Expository Writing", "credits": "2+1"},
+      {"code": "SS1021", "title": "Understanding of Holy Quran I", "credits": "1+0"},
+      {"code": "SS1022", "title": "Understanding of Holy Quran II", "credits": "1+0"}
+     ]
+    },
+    {
+     "semester": 3,
+     "courses": [
+      {"code": "SS1019", "title": "Understanding of Sirat-Un-Nabi PBUH", "credits": "NC+0"},
+      {"code": "MTxxxx", "title": "Qualitative Reasoning II", "credits": "3+0"},
+      {"code": "EE2003", "title": "Computer Organization and Assembly Language", "credits": "3+1"},
+      {"code": "CS2001", "title": "Data Structures", "credits": "3+1"},
+      {"code": "SS2043", "title": "Civics and Community Engagement", "credits": "2+0"},
+      {"code": "SE1001", "title": "Introduction to Software Engineering", "credits": "3+0"},
+      {"code": "SS1007", "title": "Islamic Studies/Ethics", "credits": "2+0"}
+     ]
+    },
+    {
+     "semester": 4,
+     "courses": [
+      {"code": "MT1004", "title": "Linear Algebra", "credits": "3+0"},
+      {"code": "CS2006", "title": "Operating Systems", "credits": "3+1"},
+      {"code": "MG4011", "title": "Entrepreneurship", "credits": "3+0"},
+      {"code": "SE2001", "title": "Software Requirements Engineering", "credits": "3+0"},
+      {"code": "SSX31", "title": "SS Elective I", "credits": "3+0"}
+     ]
+    },
+    {
+     "semester": 5,
+     "courses": [
+      {"code": "AI2002", "title": "Artificial Intelligence", "credits": "3+1"},
+      {"code": "CS3001", "title": "Computer Networks", "credits": "3+1"},
+      {"code": "CS2009", "title": "Design and Analysis of Algorithms", "credits": "3+0"},
+      {"code": "SE2002", "title": "Software Design and Architecture", "credits": "3+0"},
+      {"code": "IDSxxxx", "title": "Inter-Disciplinary Elective I", "credits": "3+0"}
+     ]
+    },
+    {
+     "semester": 6,
+     "courses": [
+      {"code": "SEX01", "title": "SE Elective I", "credits": "3+0"},
+      {"code": "CS3002", "title": "Information Security", "credits": "3+0"},
+      {"code": "CS2005", "title": "Database Systems", "credits": "3+1"},
+      {"code": "SE3005", "title": "Software Construction & Development", "credits": "3+0"},
+      {"code": "SE3002", "title": "Software Quality Engineering", "credits": "3+0"}
+     ]
+    },
+    {
+     "semester": 7,
+     "courses": [
+      {"code": "SEX02", "title": "SE Elective II", "credits": "3+0"},
+      {"code": "SEX0", "title": "SE Elective III", "credits": "3+0"},
+      {"code": "CS4075", "title": "Cloud Computing", "credits": "3+0"},
+      {"code": "SE4091", "title": "Final Year Project I", "credits": "0+3"},
+      {"code": "CS4001", "title": "Professional Certification", "credits": "3+0"}
+     ]
+    },
+    {
+     "semester": 8,
+     "courses": [
+      {"code": "SEX04", "title": "SE Elective IV", "credits": "3+0"},
+      {"code": "SEX05", "title": "SE Elective V", "credits": "3+0"},
+      {"code": "IDSxxxx", "title": "Inter-Disciplinary Elective II", "credits": "3+0"},
+      {"code": "SE4091", "title": "Final Year Project II", "credits": "0+3"},
+      {"code": "SE4092", "title": "Fundamentals of Software Project Management", "credits": "3+0"},
+      {"code": "SSxxxx", "title": "Computing Internship", "credits": "0+1"}
+     ]
+    }
+   ]
+  },
+  {
+   "slug": "bs-artificial-intelligence",
+   "name": "BS Artificial Intelligence",
+   "level": "Bachelor",
+   "offeredBy": null,
+   "catalogueYear": null,
+   "totalCredits": 134,
+   "note": "The university calls this a tentative study plan. Electives are chosen from a list. The internship can be taken in any semester from the 3rd to the 8th; it is listed under semester 8 here.",
+   "source": "https://www.nu.edu.pk/Program/BS(AI)",
+   "checked": "2026-12-24",
+   "semesters": [
+    {
+     "semester": 1,
+     "courses": [
+      {"code": "SS1019", "title": "Understanding Sirat-Un-Nabi (PBUH)", "credits": "NC+0"},
+      {"code": "MT1003", "title": "Calculus and Analytical Geometry", "credits": "3+0"},
+      {"code": "CL1000", "title": "Introduction to Information and Communication Technology", "credits": "0+1"},
+      {"code": "CS1002", "title": "Programming Fundamentals", "credits": "3+1"},
+      {"code": "SS1012", "title": "Functional English", "credits": "2+1"},
+      {"code": "SS1013", "title": "Ideology and Constitution of Pakistan", "credits": "2+0"},
+      {"code": "SS1007", "title": "Islamic Studies/Ethics", "credits": "2+0"}
+     ]
+    },
+    {
+     "semester": 2,
+     "courses": [
+      {"code": "SS1015", "title": "Pakistan Studies", "credits": "2+0"},
+      {"code": "MTxxxx", "title": "Qualitative Reasoning I", "credits": "3+0"},
+      {"code": "EE1005", "title": "Digital Logic Design", "credits": "3+1"},
+      {"code": "CS1004", "title": "Object Oriented Programming", "credits": "3+1"},
+      {"code": "SS1014", "title": "Expository Writing", "credits": "2+1"},
+      {"code": "SS1021", "title": "Understanding of Holy Quran I", "credits": "1+0"},
+      {"code": null, "title": "Understanding of Holy Quran II", "credits": "1+0"}
+     ]
+    },
+    {
+     "semester": 3,
+     "courses": [
+      {"code": "MTxxxx", "title": "Qualitative Reasoning II", "credits": "3+0"},
+      {"code": "NSxxxx", "title": "Natural Science Elective", "credits": "3+0"},
+      {"code": "CS2001", "title": "Data Structures", "credits": "3+1"},
+      {"code": "AI2001", "title": "Programming for AI", "credits": "2+1"},
+      {"code": "SSX31", "title": "SS Elective I", "credits": "3+0"},
+      {"code": "SS2043", "title": "Civics and Community Engagement", "credits": "2+0"}
+     ]
+    },
+    {
+     "semester": 4,
+     "courses": [
+      {"code": "MT1004", "title": "Linear Algebra", "credits": "3+0"},
+      {"code": "EE2003", "title": "Computer Organization and Assembly Language", "credits": "3+1"},
+      {"code": "CS2005", "title": "Database Systems", "credits": "3+1"},
+      {"code": "CS2004", "title": "Fundamentals of Software Engineering", "credits": "3+0"},
+      {"code": "AHX21", "title": "Arts and Humanities Elective I", "credits": "2+0"},
+      {"code": "MG4011", "title": "Entrepreneurship", "credits": "3+0"}
+     ]
+    },
+    {
+     "semester": 5,
+     "courses": [
+      {"code": "AI2002", "title": "Artificial Intelligence", "credits": "3+1"},
+      {"code": "CS2006", "title": "Operating Systems", "credits": "3+1"},
+      {"code": "CS2009", "title": "Design and Analysis of Algorithms", "credits": "3+0"},
+      {"code": "AI3001", "title": "Knowledge Representation & Reasoning", "credits": "3+0"},
+      {"code": "IDSxxxx", "title": "Inter-Disciplinary Elective I", "credits": "3+0"}
+     ]
+    },
+    {
+     "semester": 6,
+     "courses": [
+      {"code": "AIX01", "title": "AI Elective I", "credits": "3+0"},
+      {"code": "CS3001", "title": "Computer Networks", "credits": "3+1"},
+      {"code": "AI3006", "title": "Neural Learning", "credits": "3+0"},
+      {"code": "AI4002", "title": "Computer Vision", "credits": "3+0"},
+      {"code": "IDSxxxx", "title": "Inter-Disciplinary Elective II", "credits": "3+0"}
+     ]
+    },
+    {
+     "semester": 7,
+     "courses": [
+      {"code": "AIX02", "title": "AI Elective II", "credits": "3+0"},
+      {"code": "CS4075", "title": "Cloud Computing", "credits": "3+0"},
+      {"code": "CS3002", "title": "Information Security", "credits": "3+0"},
+      {"code": "AI4091", "title": "Final Year Project I", "credits": "0+3"},
+      {"code": "AI3007", "title": "AI Engineering", "credits": "3+0"}
+     ]
+    },
+    {
+     "semester": 8,
+     "courses": [
+      {"code": "AIX03", "title": "AI Elective III", "credits": "3+0"},
+      {"code": "AIX04", "title": "AI Elective IV", "credits": "3+0"},
+      {"code": "AI4092", "title": "Final Year Project II", "credits": "0+3"},
+      {"code": "AIX05", "title": "AI Elective V", "credits": "3+0"},
+      {"code": "CSxxxx", "title": "Professional Certification", "credits": "3+0"},
+      {"code": "CS2019", "title": "Computing Internship", "credits": "0+1"}
+     ]
+    }
+   ]
+  },
+  {
+   "slug": "bs-data-science",
+   "name": "BS Data Science",
+   "level": "Bachelor",
+   "offeredBy": null,
+   "catalogueYear": null,
+   "totalCredits": 134,
+   "note": "The university calls this a tentative study plan. Electives are chosen from a list. The internship can be taken in any semester from the 3rd to the 8th; it is listed under semester 8 here. The page prints code CS2005 for both Data Structures and Database Systems.",
+   "source": "https://www.nu.edu.pk/Program/BS(DS)",
+   "checked": "2026-12-24",
+   "semesters": [
+    {
+     "semester": 1,
+     "courses": [
+      {"code": "SS1019", "title": "Understanding of Sirat-Un-Nabi PBUH", "credits": "NC+0"},
+      {"code": "MT1003", "title": "Calculus and Analytical Geometry", "credits": "3+0"},
+      {"code": "CL1000", "title": "Introduction to Information and Communication Technology", "credits": "0+1"},
+      {"code": "CS1002", "title": "Programming Fundamentals", "credits": "3+1"},
+      {"code": "SS1012", "title": "Functional English", "credits": "2+1"},
+      {"code": "SS1013", "title": "Ideology and Constitution of Pakistan", "credits": "2+0"},
+      {"code": "SS1007", "title": "Islamic Studies/Ethics", "credits": "2+0"}
+     ]
+    },
+    {
+     "semester": 2,
+     "courses": [
+      {"code": "SS1015", "title": "Pakistan Studies", "credits": "2+0"},
+      {"code": "MTxxxx", "title": "Qualitative Reasoning I", "credits": "3+0"},
+      {"code": "EE1005", "title": "Digital Logic Design", "credits": "3+1"},
+      {"code": "CS1004", "title": "Object Oriented Programming", "credits": "3+1"},
+      {"code": "SS1014", "title": "Expository Writing", "credits": "2+1"},
+      {"code": "SS1021", "title": "Understanding of Holy Quran I", "credits": "1+0"},
+      {"code": "SS1022", "title": "Understanding of Holy Quran II", "credits": "1+0"}
+     ]
+    },
+    {
+     "semester": 3,
+     "courses": [
+      {"code": "MTxxxx", "title": "Qualitative Reasoning II", "credits": "3+0"},
+      {"code": "NSxxxx", "title": "Natural Science Elective", "credits": "3+0"},
+      {"code": "CS2005", "title": "Data Structures", "credits": "3+1"},
+      {"code": "DS2005", "title": "Introduction to Data Science", "credits": "2+1"},
+      {"code": "SSX31", "title": "SS Elective I", "credits": "3+0"},
+      {"code": "SS2043", "title": "Civics and Community Engagement", "credits": "2+0"}
+     ]
+    },
+    {
+     "semester": 4,
+     "courses": [
+      {"code": "MT1004", "title": "Linear Algebra", "credits": "3+0"},
+      {"code": "CS2005", "title": "Database Systems", "credits": "3+1"},
+      {"code": "EE2003", "title": "Computer Organization and Assembly Language", "credits": "3+1"},
+      {"code": "CS2004", "title": "Fundamentals of Software Engineering", "credits": "3+0"},
+      {"code": "AHX21", "title": "Arts and Humanities Elective I", "credits": "2+0"},
+      {"code": "MG4011", "title": "Entrepreneurship", "credits": "3+0"}
+     ]
+    },
+    {
+     "semester": 5,
+     "courses": [
+      {"code": "AI2002", "title": "Artificial Intelligence", "credits": "3+1"},
+      {"code": "CS2006", "title": "Operating Systems", "credits": "3+1"},
+      {"code": "CS2009", "title": "Design and Analysis of Algorithms", "credits": "3+0"},
+      {"code": "DS3001", "title": "Data Analysis and Visualization", "credits": "3+0"},
+      {"code": "IDSxxxx", "title": "Inter-Disciplinary Elective I", "credits": "3+0"}
+     ]
+    },
+    {
+     "semester": 6,
+     "courses": [
+      {"code": "DSX01", "title": "DS Elective I", "credits": "3+0"},
+      {"code": "DS3006", "title": "Computational Statistics", "credits": "3+0"},
+      {"code": "CS3001", "title": "Computer Networks", "credits": "3+0"},
+      {"code": "DS3004", "title": "Data Warehousing and Business Intelligence", "credits": "3+1"},
+      {"code": "IDSxxxx", "title": "Inter-Disciplinary Elective II", "credits": "3+0"}
+     ]
+    },
+    {
+     "semester": 7,
+     "courses": [
+      {"code": "DSX02", "title": "DS Elective II", "credits": "3+0"},
+      {"code": "CS3002", "title": "Information Security", "credits": "3+0"},
+      {"code": "CS4075", "title": "Cloud Computing", "credits": "3+0"},
+      {"code": "DS4091", "title": "Final Year Project I", "credits": "0+3"},
+      {"code": "DS3005", "title": "Data Mining", "credits": "3+0"}
+     ]
+    },
+    {
+     "semester": 8,
+     "courses": [
+      {"code": "DSX03", "title": "DS Elective III", "credits": "3+0"},
+      {"code": "DSX04", "title": "DS Elective IV", "credits": "3+0"},
+      {"code": "DSX05", "title": "DS Elective V", "credits": "3+0"},
+      {"code": "DS4092", "title": "Final Year Project II", "credits": "0+3"},
+      {"code": "CSxxxx", "title": "Professional Certification", "credits": "3+0"},
+      {"code": "CSxxxx", "title": "Computing Internship", "credits": "0+1"}
+     ]
+    }
+   ]
+  },
+  {
+   "slug": "bs-electrical-engineering",
+   "name": "BS Electrical Engineering",
+   "level": "Bachelor",
+   "offeredBy": null,
+   "catalogueYear": null,
+   "totalCredits": 140,
+   "note": "The university calls this a tentative study plan. Depth and flexible electives are chosen from a list.",
+   "source": "https://www.nu.edu.pk/Program/BS(EE)",
+   "checked": "2026-12-24",
+   "semesters": [
+    {
+     "semester": 1,
+     "courses": [
+      {"code": "CS1009", "title": "Applications of ICT", "credits": "2+1"},
+      {"code": "MT1001", "title": "Applied Calculus", "credits": "3+0"},
+      {"code": "ME1001", "title": "Engineering Drawing", "credits": "0+1"},
+      {"code": "SS1005", "title": "English Language Skills", "credits": "3+0"},
+      {"code": "MG1008", "title": "Occupational Health and Safety", "credits": "1+0"},
+      {"code": "SS1015", "title": "Pakistan Studies", "credits": "2+0"},
+      {"code": "NS1002", "title": "Physics for Engineers", "credits": "3+1"}
+     ]
+    },
+    {
+     "semester": 2,
+     "courses": [
+      {"code": "SS2043", "title": "Civics and Community Engagement", "credits": "2+0"},
+      {"code": "MT1006", "title": "Differential Equation", "credits": "3+0"},
+      {"code": "EE1006", "title": "Engineering Workshop", "credits": "0+1"},
+      {"code": "SS1013", "title": "Ideology and Constitution of Pakistan", "credits": "2+0"},
+      {"code": "EE1001", "title": "Linear Circuit Analysis", "credits": "3+1"},
+      {"code": "CS1011", "title": "Programming for Engineers", "credits": "3+1"},
+      {"code": "SS1021", "title": "Understanding of Holy Quran I", "credits": "1+0"},
+      {"code": "SS1022", "title": "Understanding of Holy Quran II", "credits": "1+0"}
+     ]
+    },
+    {
+     "semester": 3,
+     "courses": [
+      {"code": "MT2013", "title": "Complex Variables and Transform", "credits": "3+0"},
+      {"code": "EE1005", "title": "Digital Logic Design", "credits": "3+1"},
+      {"code": "EE1004", "title": "Electronic Devices and Circuits", "credits": "3+1"},
+      {"code": "SS1007", "title": "Islamic Studies/Ethics", "credits": "2+0"},
+      {"code": "MT1004", "title": "Linear Algebra", "credits": "3+0"},
+      {"code": "CS2021", "title": "Object Oriented Data Structures", "credits": "3+1"},
+      {"code": "SS1019", "title": "Understanding of Sirat-un-Nabi (PBUH)", "credits": "NC+0"}
+     ]
+    },
+    {
+     "semester": 4,
+     "courses": [
+      {"code": "EE2004", "title": "Electrical Network Analysis", "credits": "3+1"},
+      {"code": "MT2014", "title": "Multivariable Calculus", "credits": "3+0"},
+      {"code": "MT2005", "title": "Probability and Statistics", "credits": "3+0"},
+      {"code": "EE2017", "title": "Signals and Systems", "credits": "3+1"},
+      {"code": "SS2012", "title": "Technical and Business Writing", "credits": "3+0"}
+     ]
+    },
+    {
+     "semester": 5,
+     "courses": [
+      {"code": "EE3011", "title": "Analogue and Digital Communication", "credits": "3+1"},
+      {"code": "EE3015", "title": "Electromagnetic Theory", "credits": "3+0"},
+      {"code": "EE2016", "title": "Electro Mechanical Systems", "credits": "3+1"},
+      {"code": "EE3012", "title": "Microprocessor Interfacing and Programming", "credits": "3+1"},
+      {"code": "MDX01", "title": "Multi-Disciplinary Engineering Elective", "credits": "3+0"}
+     ]
+    },
+    {
+     "semester": 6,
+     "courses": [
+      {"code": "DCX01", "title": "Depth Core I", "credits": "3+1"},
+      {"code": "MG2002", "title": "Engineering Economics", "credits": "2+0"},
+      {"code": "EE3013", "title": "Feedback Control Systems", "credits": "3+1"},
+      {"code": "EE3014", "title": "Power Distribution and Utilization", "credits": "3+1"},
+      {"code": "DCX02", "title": "Depth Core II", "credits": "3+1"}
+     ]
+    },
+    {
+     "semester": 7,
+     "courses": [
+      {"code": "DCX03", "title": "Depth Elective III", "credits": "3+1"},
+      {"code": "DEX04", "title": "Depth Elective IV", "credits": "3+1"},
+      {"code": "MG3036", "title": "Engineering Management", "credits": "2+0"},
+      {"code": "EE4091", "title": "Final Year Project I", "credits": "3+0"},
+      {"code": "FEX01", "title": "Flexible Elective I", "credits": "3+0"}
+     ]
+    },
+    {
+     "semester": 8,
+     "courses": [
+      {"code": "DEX05", "title": "Depth Elective V", "credits": "3+1"},
+      {"code": "SS2013", "title": "Entrepreneurship", "credits": "2+0"},
+      {"code": "EE4092", "title": "Final Year Project II", "credits": "3+0"},
+      {"code": "FEX02", "title": "Flexible Elective II", "credits": "3+1"},
+      {"code": "FEX03", "title": "Flexible Elective III", "credits": "3+0"}
+     ]
+    }
+   ]
+  },
+  {
+   "slug": "bba",
+   "name": "BBA",
+   "level": "Bachelor",
+   "offeredBy": null,
+   "catalogueYear": null,
+   "totalCredits": 136,
+   "note": "Electives are chosen from a list. The internship can be taken after the 4th and before the 8th semester; the page lists it under semester 8.",
+   "source": "https://www.nu.edu.pk/Program/BBA",
+   "checked": "2026-12-24",
+   "semesters": [
+    {
+     "semester": 1,
+     "courses": [
+      {"code": "AF1003", "title": "Introduction to Financial Accounting", "credits": "3+1"},
+      {"code": "CS1001", "title": "IT in Business", "credits": "2+1"},
+      {"code": "MG1001", "title": "Fundamental of Management", "credits": "3+0"},
+      {"code": "SS1007", "title": "Islamic Studies/Ethics", "credits": "2+0"},
+      {"code": "SS1016", "title": "English I", "credits": "2+1"},
+      {"code": "SS2019/SS2018", "title": "Psychology/Sociology", "credits": "2+0"},
+      {"code": "SS1019", "title": "Understanding Sirat-un-Nabi", "credits": "NC+0"}
+     ]
+    },
+    {
+     "semester": 2,
+     "courses": [
+      {"code": "MG1002", "title": "Marketing Management", "credits": "3+0"},
+      {"code": "MG2008", "title": "Data Analysis for Business I", "credits": "3+0"},
+      {"code": "MG2012", "title": "Business Economics", "credits": "3+0"},
+      {"code": "MG1011", "title": "Business Mathematics", "credits": "3+0"},
+      {"code": "SS1024", "title": "English II", "credits": "2+1"},
+      {"code": "SS1015", "title": "Pakistan Studies", "credits": "2+0"}
+     ]
+    },
+    {
+     "semester": 3,
+     "courses": [
+      {"code": "AF2004", "title": "Business Finance", "credits": "3+0"},
+      {"code": "AF2005", "title": "Cost and Management Accounting", "credits": "3+0"},
+      {"code": "MG2001", "title": "Organizational Behaviour", "credits": "3+0"},
+      {"code": "MG2015", "title": "Data Analysis for Business II", "credits": "2+1"},
+      {"code": "SS1013", "title": "Ideology and Constitution of Pakistan", "credits": "2+0"},
+      {"code": "SS2041", "title": "Critical Thinking", "credits": "2+0"},
+      {"code": "SS2043", "title": "Civics and Community Engagement", "credits": "2+0"}
+     ]
+    },
+    {
+     "semester": 4,
+     "courses": [
+      {"code": "CS2016", "title": "Programming for Business", "credits": "3+1"},
+      {"code": "MG2003", "title": "Consumer Behaviour", "credits": "3+0"},
+      {"code": "MG2010", "title": "Business Communication", "credits": "3+0"},
+      {"code": "MG2011", "title": "Environmental Science and Sustainability for Business", "credits": "3+0"},
+      {"code": "SS1021", "title": "Understanding of Holy Quran I", "credits": "1+0"},
+      {"code": "SS1022", "title": "Understanding of Holy Quran II", "credits": "1+0"}
+     ]
+    },
+    {
+     "semester": 5,
+     "courses": [
+      {"code": "AF3001", "title": "Financial Management", "credits": "3+1"},
+      {"code": "BA2006", "title": "Fundamentals of Business Analytics", "credits": "3+0"},
+      {"code": "CS3003", "title": "Management Information Systems", "credits": "3+1"},
+      {"code": "MG3004", "title": "Human Resource Management", "credits": "3+0"},
+      {"code": "MG4011", "title": "Entrepreneurship", "credits": "3+0"}
+     ]
+    },
+    {
+     "semester": 6,
+     "courses": [
+      {"code": "MGX01", "title": "MG Elective I", "credits": "3+0"},
+      {"code": "MG3006", "title": "Operations Management", "credits": "3+0"},
+      {"code": "MG3010", "title": "Methods in Business Research", "credits": "3+1"},
+      {"code": "MG3014", "title": "Advanced Business Communication", "credits": "3+0"},
+      {"code": "MG3038", "title": "Digital Media Marketing", "credits": "3+0"},
+      {"code": "MG3002", "title": "Business Law", "credits": "3+0"}
+     ]
+    },
+    {
+     "semester": 7,
+     "courses": [
+      {"code": "MGX02", "title": "MG Elective II", "credits": "3+0"},
+      {"code": "MGX03", "title": "MG Elective III", "credits": "3+0"},
+      {"code": "MGX04", "title": "MG Elective IV", "credits": "3+0"},
+      {"code": "MG4091", "title": "Final Year Project I", "credits": "0+3"},
+      {"code": "MG4003", "title": "Strategic Management", "credits": "3+0"}
+     ]
+    },
+    {
+     "semester": 8,
+     "courses": [
+      {"code": "MGX05", "title": "MG Elective V", "credits": "3+0"},
+      {"code": "MGX06", "title": "MG Elective VI", "credits": "3+0"},
+      {"code": "MG3032", "title": "Project Management", "credits": "3+0"},
+      {"code": "MG4065", "title": "Artificial Intelligence in Business", "credits": "3+0"},
+      {"code": "MG4092", "title": "Final Year Project II", "credits": "0+3"},
+      {"code": "MG4052", "title": "Internship", "credits": "3+0"}
+     ]
+    }
+   ]
+  }
+ ]
+}

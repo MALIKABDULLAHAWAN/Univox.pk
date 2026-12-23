@@ -1,0 +1,552 @@
+{
+ "university": "bahria-university",
+ "programs": [
+  {
+   "slug": "bs-computer-science",
+   "name": "BS Computer Science",
+   "level": "Bachelor",
+   "offeredBy": "Department of Computer Science, Islamabad E-8 Campus",
+   "catalogueYear": null,
+   "totalCredits": 132,
+   "note": "No batch year is printed. Specialization electives are 3+0 or 2+1 depending on the course. Non-Muslim students take Ethics in place of Islamic Studies.",
+   "source": "https://www.bahria.edu.pk/Home/AcademicRoadmapDetails?roadmapId=41",
+   "checked": "2026-12-24",
+   "semesters": [
+    {
+     "semester": 1,
+     "courses": [
+      {"code": "GSC 114", "title": "Applied Physics", "credits": "2"},
+      {"code": "GSL 113", "title": "Applied Physics Lab", "credits": "1"},
+      {"code": "CSC 114", "title": "Introduction to Information & Communication Technology", "credits": "2"},
+      {"code": "CSL 114", "title": "Introduction to Information & Communication Technology Lab", "credits": "1"},
+      {"code": "CSC 113", "title": "Computer Programming", "credits": "3"},
+      {"code": "CSC 113", "title": "Computer Programming Lab", "credits": "1"},
+      {"code": "GSC 221", "title": "Discrete Mathematics", "credits": "3"},
+      {"code": "ISL 101 / HSS 116", "title": "Islamic Studies / Ethics", "credits": "2"},
+      {"code": "ENG 101", "title": "Functional English", "credits": "3"}
+     ]
+    },
+    {
+     "semester": 2,
+     "courses": [
+      {"code": "GSC 122", "title": "Probability and Statistics", "credits": "3"},
+      {"code": "CSC 210", "title": "Object Oriented Programming", "credits": "3"},
+      {"code": "CSC 210", "title": "Object Oriented Programming Lab", "credits": "1"},
+      {"code": "CEN 122", "title": "Digital Design", "credits": "2"},
+      {"code": "CEL 122", "title": "Digital Design Lab", "credits": "1"},
+      {"code": "GSC 110", "title": "Applied Calculus and Analytical Geometry", "credits": "3"},
+      {"code": "CSC 309", "title": "Professional Practices", "credits": "3"},
+      {"code": "PAK 103", "title": "Pakistan Studies & Global Perspective", "credits": "2"},
+      {"code": "ISL 203", "title": "Fehm-e-Quran – I", "credits": "1"}
+     ]
+    },
+    {
+     "semester": 3,
+     "courses": [
+      {"code": "HSS 219", "title": "Civic and Community Engagement", "credits": "2"},
+      {"code": "GSC 121", "title": "Linear Algebra", "credits": "3"},
+      {"code": "HSS 423", "title": "Entrepreneurship", "credits": "2"},
+      {"code": "CSC 320", "title": "Operating System", "credits": "3"},
+      {"code": "CSL 320", "title": "Operating System Lab", "credits": "1"},
+      {"code": "CSC 221", "title": "Data Structure & Algorithm", "credits": "3"},
+      {"code": "CSL 221", "title": "Data Structure & Algorithm Lab", "credits": "1"},
+      {"code": "CSC 220", "title": "Database Management Systems", "credits": "3"},
+      {"code": "CSL 220", "title": "Database Management Systems Lab", "credits": "1"}
+     ]
+    },
+    {
+     "semester": 4,
+     "courses": [
+      {"code": "ECO457 / CSE 304 / MGT 435", "title": "Optional Economics / Digital Marketing & E-Commerce / Project Management", "credits": "3"},
+      {"code": "CEN 327", "title": "Computer Organization & Architecture", "credits": "2"},
+      {"code": "CEL 327", "title": "Computer Organization & Architecture Lab", "credits": "1"},
+      {"code": "ENG 123", "title": "Expository Writing", "credits": "3"},
+      {"code": "SEN 220", "title": "Software Engineering", "credits": "3"},
+      {"code": "CSC 321", "title": "Design and Analysis of Algorithms", "credits": "3"},
+      {"code": "PAK 109", "title": "Ideology & Constitution of Pakistan", "credits": "2"},
+      {"code": "ISL 204", "title": "Fehmul Quran II", "credits": "1"}
+     ]
+    },
+    {
+     "semester": 5,
+     "courses": [
+      {"code": "CSC 315", "title": "Theory of Automata", "credits": "3"},
+      {"code": "CSC 407", "title": "Information Security", "credits": "3"},
+      {"code": "CEN 223", "title": "Computer Communication & Networks", "credits": "3"},
+      {"code": "CEL 223", "title": "Computer Communication & Networks Lab", "credits": "1"},
+      {"code": "HSS 222", "title": "Social Sciences", "credits": "2"},
+      {"code": "AIC 201", "title": "Artificial Intelligence", "credits": "3"},
+      {"code": "AIL 201", "title": "Artificial Intelligence Lab", "credits": "1"},
+      {"code": null, "title": "IDS Optional", "credits": "3"}
+     ]
+    },
+    {
+     "semester": 6,
+     "courses": [
+      {"code": null, "title": "Specialization Elective I", "credits": "3"},
+      {"code": null, "title": "Specialization Elective II", "credits": "3"},
+      {"code": null, "title": "Specialization Elective III", "credits": "3"},
+      {"code": null, "title": "Specialization Elective IV", "credits": "3"},
+      {"code": null, "title": "Professional Certification", "credits": "3"},
+      {"code": "CSC 490", "title": "Introduction to Cloud Computing", "credits": "3"}
+     ]
+    },
+    {
+     "semester": 7,
+     "courses": [
+      {"code": null, "title": "Specialization Elective V", "credits": "3"},
+      {"code": null, "title": "Specialization Elective VI", "credits": "3"},
+      {"code": null, "title": "Specialization Elective VII", "credits": "3"},
+      {"code": null, "title": "Specialization Elective VIII", "credits": "3"},
+      {"code": "FYP 400", "title": "Final Year Project - I", "credits": "3"}
+     ]
+    },
+    {
+     "semester": 8,
+     "courses": [
+      {"code": "FYP 400", "title": "Final Year Project - II", "credits": "3"},
+      {"code": "SDW 498", "title": "Field Experience / Internship", "credits": "3"}
+     ]
+    }
+   ]
+  },
+  {
+   "slug": "bachelor-of-software-engineering",
+   "name": "Bachelor of Software Engineering (BSE)",
+   "level": "Bachelor",
+   "offeredBy": "Department of Software Engineering, Islamabad H-11 Campus",
+   "catalogueYear": null,
+   "totalCredits": null,
+   "note": "No batch year is printed. The university lists this degree as 139 credit hours, but the semesters on its roadmap add up to 140. Electives are chosen from a list. Fehmul Quran is for Muslim students; non-Muslim students take Ethics in place of Islamic Studies and an approved elective in place of Fehmul Quran.",
+   "source": "https://bahria.edu.pk/Home/AcademicRoadmapDetails?roadmapId=37",
+   "checked": "2026-12-24",
+   "semesters": [
+    {
+     "semester": 1,
+     "courses": [
+      {"code": "ICT 301", "title": "Applications of ICT", "credits": "2+1"},
+      {"code": "CSC 113", "title": "Computer Programming", "credits": "3+1"},
+      {"code": "ENG 101", "title": "Functional English", "credits": "3"},
+      {"code": "GSC 114", "title": "Applied Physics", "credits": "2+1"},
+      {"code": "ENV 101", "title": "Occupational Health and Safety", "credits": "1"},
+      {"code": "PAK 105", "title": "Pakistan Studies", "credits": "2"}
+     ]
+    },
+    {
+     "semester": 2,
+     "courses": [
+      {"code": "CSC 115", "title": "Discrete Structures", "credits": "3"},
+      {"code": "CSC 210", "title": "Object-Oriented Programming", "credits": "3+1"},
+      {"code": "SEN 120", "title": "Introduction to Software Engineering", "credits": "3"},
+      {"code": "ENG 134", "title": "Effective Communication Skills", "credits": "2"},
+      {"code": "ISL 101", "title": "Islamic Studies / Ethics", "credits": "2"},
+      {"code": "MAT 115", "title": "Calculus and Analytical Geometry", "credits": "3"},
+      {"code": "ISL 203", "title": "Fehmul Quran – I", "credits": "1"}
+     ]
+    },
+    {
+     "semester": 3,
+     "courses": [
+      {"code": "CSC 221", "title": "Data Structures & Algorithms", "credits": "3+1"},
+      {"code": "SEN 211", "title": "Software Requirement Engineering", "credits": "3"},
+      {"code": "GSC 122", "title": "Probability & Statistics", "credits": "3"},
+      {"code": "MGT 213", "title": "Project Management", "credits": "2"},
+      {"code": "CEN 220", "title": "Computer Architecture and Logic Design", "credits": "3+1"},
+      {"code": "PAK 105", "title": "Social Science Elective", "credits": "2"},
+      {"code": "ISL 204", "title": "Fahm-e-Quran – II", "credits": "1"}
+     ]
+    },
+    {
+     "semester": 4,
+     "courses": [
+      {"code": "CSC 320", "title": "Operating Systems", "credits": "3+1"},
+      {"code": "CSC 220", "title": "Database Management System", "credits": "3+1"},
+      {"code": "CSC 321", "title": "Design and Analysis of Algorithms", "credits": "3"},
+      {"code": "SEN 221", "title": "Software Design & Architecture", "credits": "2+1"},
+      {"code": "GSC 121", "title": "Linear Algebra", "credits": "3"},
+      {"code": "HSS 219", "title": "Civics and Community Engagement", "credits": "2"}
+     ]
+    },
+    {
+     "semester": 5,
+     "courses": [
+      {"code": "CEN 223", "title": "Computer Communication & Networks", "credits": "3+1"},
+      {"code": "SEN 323", "title": "Formal Methods in Software Engineering", "credits": "3"},
+      {"code": "SEN 311", "title": "Software Construction", "credits": "2+1"},
+      {"code": "CSC 325", "title": "Artificial Intelligence", "credits": "3+1"},
+      {"code": null, "title": "MDEE-I", "credits": "3"},
+      {"code": "PAK 109", "title": "Ideology and Constitution of Pakistan", "credits": "2"}
+     ]
+    },
+    {
+     "semester": 6,
+     "courses": [
+      {"code": "SEN 321", "title": "Software Quality Engineering", "credits": "3"},
+      {"code": "SEN 320", "title": "Human Computer Interaction", "credits": "3"},
+      {"code": "ENG 123", "title": "Expository Writing", "credits": "3"},
+      {"code": null, "title": "Engineering Elective-I", "credits": "3"},
+      {"code": null, "title": "Engineering Elective-II", "credits": "3"},
+      {"code": "SEN 401", "title": "Cloud Computing", "credits": "2+1"}
+     ]
+    },
+    {
+     "semester": 7,
+     "courses": [
+      {"code": "FTP 400", "title": "Final Year Project I", "credits": "0+3"},
+      {"code": "SEN 410", "title": "Software Project Management", "credits": "3"},
+      {"code": "CSC 407", "title": "Information Security", "credits": "3"},
+      {"code": "GSC 321", "title": "Numerical Analysis", "credits": "2+1"},
+      {"code": null, "title": "Engineering Elective-III", "credits": "3"},
+      {"code": "HSS 423", "title": "Entrepreneurship", "credits": "2"}
+     ]
+    },
+    {
+     "semester": 8,
+     "courses": [
+      {"code": "FYP 400", "title": "Final Year Project II", "credits": "4"},
+      {"code": null, "title": "Engineering Elective-IV", "credits": "3"},
+      {"code": null, "title": "Engineering Elective-V", "credits": "4"},
+      {"code": null, "title": "MDEE-II", "credits": "3"}
+     ]
+    }
+   ]
+  },
+  {
+   "slug": "bs-artificial-intelligence",
+   "name": "BS Artificial Intelligence",
+   "level": "Bachelor",
+   "offeredBy": "Department of Computer Science, Islamabad E-8 Campus",
+   "catalogueYear": null,
+   "totalCredits": 136,
+   "note": "No batch year is printed. The page gives Semester 4 as 19 credit hours, but the courses it lists there add up to 18; it also repeats some course codes, so confirm those with the department. Domain electives are chosen from a list. Fehmul Quran is for Muslim students; non-Muslim students take Ethics in place of Islamic Studies and an approved course in place of Fehmul Quran.",
+   "source": "https://bahria.edu.pk/Home/AcademicRoadmapDetails?roadmapId=44",
+   "checked": "2026-12-24",
+   "semesters": [
+    {
+     "semester": 1,
+     "courses": [
+      {"code": "GSC 114", "title": "Applied Physics", "credits": "2"},
+      {"code": "GSL 113", "title": "Applied Physics Lab", "credits": "1"},
+      {"code": "CSC 114", "title": "Introduction to Information & Communication Technology", "credits": "2"},
+      {"code": "CSL 114", "title": "Introduction to Information & Communication Technology Lab", "credits": "1"},
+      {"code": "CSC 113", "title": "Computer Programming", "credits": "3"},
+      {"code": "CSC 113", "title": "Computer Programming Lab", "credits": "1"},
+      {"code": "GSC 221", "title": "Discrete Mathematics", "credits": "3"},
+      {"code": "ISL 101", "title": "Islamic Studies", "credits": "2"},
+      {"code": "CSC 308", "title": "Professional Practices and Ethics", "credits": "2"}
+     ]
+    },
+    {
+     "semester": 2,
+     "courses": [
+      {"code": "CEN 122", "title": "Digital Design", "credits": "2"},
+      {"code": "CEL 122", "title": "Digital Design Lab", "credits": "1"},
+      {"code": "CSC 210", "title": "Object Oriented Programming", "credits": "3"},
+      {"code": "CSC 210", "title": "Object Oriented Programming Lab", "credits": "1"},
+      {"code": "GSC 221", "title": "Probability and Statistics", "credits": "3"},
+      {"code": "GSC 110", "title": "Applied Calculus and Analytical Geometry", "credits": "3"},
+      {"code": "ENG 101", "title": "Functional English", "credits": "3"},
+      {"code": "PAK 103", "title": "Pakistan Studies & Global Perspective", "credits": "2"}
+     ]
+    },
+    {
+     "semester": 3,
+     "courses": [
+      {"code": "CEN 323", "title": "Computer Organization & Assembly Language", "credits": "2"},
+      {"code": "CEN 323", "title": "Computer Organization & Assembly Language Lab", "credits": "1"},
+      {"code": "CSC 221", "title": "Data Structures and Algorithms", "credits": "3"},
+      {"code": "CSC 221", "title": "Data Structures and Algorithms Lab", "credits": "1"},
+      {"code": "AIC 202", "title": "Programming for Artificial Intelligence", "credits": "2"},
+      {"code": "AIC 202", "title": "Programming for Artificial Intelligence Lab", "credits": "1"},
+      {"code": "GSC 221", "title": "Linear Algebra", "credits": "3"},
+      {"code": "ENG 134", "title": "Communication Skills", "credits": "2"},
+      {"code": "HSS 219", "title": "Civic and Community Engagement", "credits": "2"},
+      {"code": "ISL 203", "title": "Fehmul Quran – I", "credits": "0+1"}
+     ]
+    },
+    {
+     "semester": 4,
+     "courses": [
+      {"code": "CEN 222", "title": "Data Communication and Networking", "credits": "2"},
+      {"code": "CEN 222", "title": "Data Communication and Networking Lab", "credits": "1"},
+      {"code": "AIC 201", "title": "Artificial Intelligence", "credits": "3"},
+      {"code": "AIC 201", "title": "Artificial Intelligence Lab", "credits": "1"},
+      {"code": "CSC 220", "title": "Database Management Systems", "credits": "2"},
+      {"code": "CSC 220", "title": "Database Management Systems Lab", "credits": "1"},
+      {"code": "HSS 423", "title": "Entrepreneurship", "credits": "3"},
+      {"code": null, "title": "Social Sciences Elective", "credits": "2"},
+      {"code": null, "title": "Ideology and Constitution of Pakistan", "credits": "2"},
+      {"code": "ISL 204", "title": "Fehmul Quran – II", "credits": "0+1"}
+     ]
+    },
+    {
+     "semester": 5,
+     "courses": [
+      {"code": "AIC 203", "title": "Knowledge Representation & Reasoning", "credits": "3"},
+      {"code": "AIC 301", "title": "Machine Learning", "credits": "2"},
+      {"code": "AIC 301", "title": "Machine Learning Lab", "credits": "1"},
+      {"code": "GSC 211", "title": "Multivariable Calculus", "credits": "3"},
+      {"code": "CSC 321", "title": "Design and Analysis of Algorithms", "credits": "3"},
+      {"code": null, "title": "Domain Elective 1", "credits": "2+1"},
+      {"code": null, "title": "Domain Elective 2", "credits": "3 (3+0 or 2+1)"}
+     ]
+    },
+    {
+     "semester": 6,
+     "courses": [
+      {"code": "AIC 401", "title": "Deep Learning", "credits": "2"},
+      {"code": "AIC 401", "title": "Deep Learning Lab", "credits": "1"},
+      {"code": "CSC 320", "title": "Operating Systems", "credits": "3"},
+      {"code": "CSC 320", "title": "Operating Systems Lab", "credits": "1"},
+      {"code": "SEN 220", "title": "Software Engineering", "credits": "3"},
+      {"code": null, "title": "Domain Elective 3", "credits": "2+1"},
+      {"code": null, "title": "Domain Elective 4", "credits": "3 (3+0 or 2+1)"}
+     ]
+    },
+    {
+     "semester": 7,
+     "courses": [
+      {"code": "FYP 400", "title": "Final Year Project – I", "credits": "3"},
+      {"code": "AIC 302", "title": "Parallel & Distributed Computing", "credits": "2"},
+      {"code": "AIL 302", "title": "Parallel & Distributed Computing Lab", "credits": "1"},
+      {"code": "AIC 304", "title": "Computer Vision", "credits": "2"},
+      {"code": "AIC 304", "title": "Computer Vision Lab", "credits": "1"},
+      {"code": "ENG 123", "title": "Expository Writing", "credits": "3"},
+      {"code": null, "title": "Domain Elective", "credits": "3"}
+     ]
+    },
+    {
+     "semester": 8,
+     "courses": [
+      {"code": "FYP 400", "title": "Final Year Project", "credits": "3"},
+      {"code": "CSC 407", "title": "Information Security", "credits": "3"},
+      {"code": null, "title": "Elective Supporting", "credits": "3"},
+      {"code": null, "title": "Domain Elective 6", "credits": "2+1"},
+      {"code": null, "title": "Domain Elective 7", "credits": "3 (3+0 or 2+1)"}
+     ]
+    }
+   ]
+  },
+  {
+   "slug": "bachelor-of-electrical-engineering",
+   "name": "Bachelor of Electrical Engineering (BEE)",
+   "level": "Bachelor",
+   "offeredBy": "Department of Electrical Engineering, Islamabad H-11 Campus",
+   "catalogueYear": null,
+   "totalCredits": 140,
+   "note": "No batch year is printed. Electives are chosen from a list. ICS students also take a non-credit Chemistry course (GSC 340) in Semester 1. Fehmul Quran is for Muslim students; non-Muslim students take an interdisciplinary course in place of Fehm-e-Quran II.",
+   "source": "https://bahria.edu.pk/Home/AcademicRoadmapDetails?roadmapId=33",
+   "checked": "2026-12-24",
+   "semesters": [
+    {
+     "semester": 1,
+     "courses": [
+      {"code": "EEL 121", "title": "Engineering Drawing & CAD", "credits": "0+1"},
+      {"code": "CSC 111", "title": "Introduction to Computing", "credits": "1+0"},
+      {"code": "CSL 111", "title": "Introduction to Computing Lab", "credits": "0+1"},
+      {"code": "ENG 101", "title": "Functional English", "credits": "3+0"},
+      {"code": null, "title": "Culture Elective-I", "credits": "2+0"},
+      {"code": null, "title": "MDEE-I", "credits": "2+0"},
+      {"code": "GSC 113", "title": "Applied Physics", "credits": "3+0"},
+      {"code": "GSL 113", "title": "Applied Physics Lab", "credits": "0+1"},
+      {"code": "EEL 112", "title": "Workshop Practice Lab", "credits": "0+1"},
+      {"code": "ENV 101", "title": "Occupational Health and Safety", "credits": "1+0"}
+     ]
+    },
+    {
+     "semester": 2,
+     "courses": [
+      {"code": "GSC 110", "title": "Applied Calculus & Analytical Geometry", "credits": "3+0"},
+      {"code": "ENG 123", "title": "Expository Writing", "credits": "3+0"},
+      {"code": null, "title": "Basic Computing Elective", "credits": "2+0"},
+      {"code": null, "title": "Basic Computing Elective Lab", "credits": "0+1"},
+      {"code": "EEN 110", "title": "Linear Circuit Analysis", "credits": "3+0"},
+      {"code": "EEL 110", "title": "Linear Circuit Analysis Lab", "credits": "0+1"},
+      {"code": "CEN 120", "title": "Digital Logic Design", "credits": "3+0"},
+      {"code": "CEL 120", "title": "Digital Logic Design Lab", "credits": "0+1"},
+      {"code": "ISL 203", "title": "Fehmul Quran – I", "credits": "0+1"}
+     ]
+    },
+    {
+     "semester": 3,
+     "courses": [
+      {"code": "GSC 123", "title": "Linear Algebra and Differential Equations", "credits": "3+0"},
+      {"code": "EEN 224", "title": "Electronic Devices and Circuits", "credits": "3+0"},
+      {"code": "EEL 224", "title": "Electronic Devices and Circuits Lab", "credits": "0+1"},
+      {"code": "EEN 211", "title": "Electrical Network Analysis", "credits": "3+0"},
+      {"code": "EEL 211", "title": "Electrical Network Analysis Lab", "credits": "0+1"},
+      {"code": null, "title": "CIS Elective-I", "credits": "3+0"},
+      {"code": null, "title": "CIS Elective-I Lab", "credits": "0+1"},
+      {"code": "GSC 220", "title": "Complex Variables and Transforms", "credits": "3+0"}
+     ]
+    },
+    {
+     "semester": 4,
+     "courses": [
+      {"code": "PAK 109", "title": "Ideology & Constitution of Pakistan", "credits": "2+0"},
+      {"code": "CEN 440", "title": "Embedded System Design", "credits": "3+0"},
+      {"code": "CEN 440", "title": "Embedded System Design Lab", "credits": "0+1"},
+      {"code": "EEN 313", "title": "Signals and Systems", "credits": "3+0"},
+      {"code": "EEN 313", "title": "Signals and Systems Lab", "credits": "0+1"},
+      {"code": "EEN 226", "title": "Probability Methods in Engineering", "credits": "3+0"},
+      {"code": null, "title": "Social Science Elective-I", "credits": "2+0"},
+      {"code": null, "title": "Culture Elective-II", "credits": "2+0"},
+      {"code": "ISL 204", "title": "Fehm-e-Quran – II / Interdisciplinary Course", "credits": "0+1"}
+     ]
+    },
+    {
+     "semester": 5,
+     "courses": [
+      {"code": "EEN 311", "title": "Electromagnetic Field Theory", "credits": "3+0"},
+      {"code": "CSC 411", "title": "Artificial Intelligence", "credits": "2+0"},
+      {"code": "CSL 411", "title": "Artificial Intelligence Lab", "credits": "0+1"},
+      {"code": null, "title": "Math / Natural Science Elective", "credits": "3+0"},
+      {"code": "EET 321", "title": "Communication Systems", "credits": "3+0"},
+      {"code": "EET 321", "title": "Communication Systems Lab", "credits": "0+1"},
+      {"code": "EEN 312", "title": "Electrical Machines", "credits": "3+0"},
+      {"code": "EEN 312", "title": "Electrical Machines Lab", "credits": "0+1"}
+     ]
+    },
+    {
+     "semester": 6,
+     "courses": [
+      {"code": "EEN 412", "title": "Linear Control Systems", "credits": "3+0"},
+      {"code": "EEN 412", "title": "Linear Control Systems Lab", "credits": "0+1"},
+      {"code": "EEXXXX", "title": "Depth Elective (Core) I", "credits": "3+0"},
+      {"code": "EEXXXX", "title": "Depth Elective (Core) I Lab", "credits": "0+1"},
+      {"code": "EEXXXX", "title": "Depth Elective (Core) II", "credits": "3+0"},
+      {"code": "EEXXXX", "title": "Depth Elective (Core) II Lab", "credits": "0+1"},
+      {"code": "EEN 433", "title": "Power Distribution and Utilization", "credits": "3+0"},
+      {"code": "EEN 433", "title": "Power Distribution and Utilization Lab", "credits": "0+1"},
+      {"code": "PAK 105", "title": "Pakistan Studies", "credits": "2+0"}
+     ]
+    },
+    {
+     "semester": 7,
+     "courses": [
+      {"code": "ESC 496", "title": "Project-I", "credits": "0+2"},
+      {"code": "ENG 321", "title": "Technical Writing & Presentation Skills", "credits": "3+0"},
+      {"code": null, "title": "Professional Practice / Management Elective-I", "credits": "2+0"},
+      {"code": "EEXXX", "title": "Depth Elective-III", "credits": "3+0"},
+      {"code": "EEXXX", "title": "Depth Elective-III Lab", "credits": "0+1"},
+      {"code": "EEXXX", "title": "Depth Elective-IV", "credits": "3+0"},
+      {"code": "EEXXX", "title": "Depth Elective-IV Lab", "credits": "0+1"},
+      {"code": null, "title": "MDEE-II", "credits": "3+0"}
+     ]
+    },
+    {
+     "semester": 8,
+     "courses": [
+      {"code": "ESC 497", "title": "Project-II", "credits": "0+4"},
+      {"code": null, "title": "Social Science Elective-II", "credits": "2+0"},
+      {"code": null, "title": "Professional Practice / Management Elective-II", "credits": "2+0"},
+      {"code": null, "title": "Depth Elective-V", "credits": "3+0"},
+      {"code": null, "title": "Depth Elective-VI", "credits": "3+0"},
+      {"code": null, "title": "CIS Elective-III", "credits": "3+0"}
+     ]
+    }
+   ]
+  },
+  {
+   "slug": "bba",
+   "name": "Bachelor of Business Administration (BBA)",
+   "level": "Bachelor",
+   "offeredBy": "Department of Marketing & Business, Islamabad E-8 Campus",
+   "catalogueYear": null,
+   "totalCredits": 133,
+   "note": "No batch year is printed. Electives depend on the specialization. The internship can be done any time after Semester 5. Students must also complete certifications worth 3 credit hours over the four years. Fahm-e-Quran is for Muslim students; non-Muslim students may take approved General Education credits instead.",
+   "source": "https://bahria.edu.pk/Home/AcademicRoadmapDetails?roadmapId=27",
+   "checked": "2026-12-24",
+   "semesters": [
+    {
+     "semester": 1,
+     "courses": [
+      {"code": "ENG 101", "title": "Functional English", "credits": "3"},
+      {"code": "MKT 110", "title": "Principles of Marketing", "credits": "3"},
+      {"code": "MGT 111", "title": "Principles of Management", "credits": "3"},
+      {"code": "QUR 111", "title": "Quantitative Reasoning - I", "credits": "3"},
+      {"code": "GEO 207 / GEL 207", "title": "Applications of Information and Communication Technologies", "credits": "2+1"},
+      {"code": "PAK 109", "title": "Ideology and Constitution of Pakistan", "credits": "2"}
+     ]
+    },
+    {
+     "semester": 2,
+     "courses": [
+      {"code": "ENG 123", "title": "Expository Writing", "credits": "3"},
+      {"code": "SOC 110 / ETH 102", "title": "Islamic Studies / Ethics", "credits": "2"},
+      {"code": "ECO 520", "title": "Economics", "credits": "3"},
+      {"code": "ENV 120", "title": "Introduction to Environment and Sustainability", "credits": "3"},
+      {"code": "QUR 112", "title": "Quantitative Reasoning - II", "credits": "3"},
+      {"code": "ACC 101", "title": "Principles of Accounting", "credits": "3"},
+      {"code": "ISL 203", "title": "Fahm-e-Quran – I", "credits": "1"}
+     ]
+    },
+    {
+     "semester": 3,
+     "courses": [
+      {"code": null, "title": "Foreign Language", "credits": "2"},
+      {"code": "QTM 205", "title": "Statistical Inference & Quantitative Research", "credits": "3"},
+      {"code": "ACC 102", "title": "Financial Accounting", "credits": "3"},
+      {"code": "ENG 214", "title": "Business Communication", "credits": "3"},
+      {"code": "MKT 231", "title": "Marketing Management", "credits": "3"},
+      {"code": "PAK 105", "title": "Pakistan Studies", "credits": "2"},
+      {"code": "ISL 204", "title": "Fahm-e-Quran – II", "credits": "1"}
+     ]
+    },
+    {
+     "semester": 4,
+     "courses": [
+      {"code": "HSS 301", "title": "Social & Psychological Development", "credits": "2"},
+      {"code": "HSS 131", "title": "Data Analytics", "credits": "3"},
+      {"code": "MGT 242", "title": "Organizational Theory & Behaviour", "credits": "3"},
+      {"code": "MGT 363", "title": "Entrepreneurship", "credits": "2"},
+      {"code": "FIN 501", "title": "Business Finance", "credits": "3"},
+      {"code": "HSS 219", "title": "Civic and Community Engagement", "credits": "2"}
+     ]
+    },
+    {
+     "semester": 5,
+     "courses": [
+      {"code": "MGT 435", "title": "Project Management", "credits": "3"},
+      {"code": "ACC 203", "title": "Cost Accounting", "credits": "3"},
+      {"code": "FIN 202", "title": "Financial Management", "credits": "3"},
+      {"code": "DMS 201", "title": "Digital Marketing & Social Media Strategy", "credits": "3"},
+      {"code": "SCM 360", "title": "Supply Chain Management", "credits": "3"},
+      {"code": "HRM 353", "title": "Human Resource Management", "credits": "3"}
+     ]
+    },
+    {
+     "semester": 6,
+     "courses": [
+      {"code": "ACC 304", "title": "Managerial Accounting", "credits": "3"},
+      {"code": "EDB 301", "title": "E-Commerce and Digital Business", "credits": "3"},
+      {"code": "OPM 360", "title": "Operations & Production Management", "credits": "3"},
+      {"code": "MGT 301", "title": "Business Law", "credits": "3"},
+      {"code": null, "title": "Elective-I", "credits": "3"},
+      {"code": null, "title": "Elective-II", "credits": "3"}
+     ]
+    },
+    {
+     "semester": 7,
+     "courses": [
+      {"code": "BRM 401", "title": "Business Research Methods", "credits": "3"},
+      {"code": "FIN 649", "title": "Islamic Banking and Finance", "credits": "3"},
+      {"code": "AIB 402", "title": "AI in Business", "credits": "3"},
+      {"code": null, "title": "Elective-III", "credits": "3"},
+      {"code": null, "title": "Elective-IV", "credits": "3"}
+     ]
+    },
+    {
+     "semester": 8,
+     "courses": [
+      {"code": "MGT 463", "title": "Corporate Skills", "credits": "3"},
+      {"code": null, "title": "Elective-V", "credits": "3"},
+      {"code": null, "title": "Elective-VI", "credits": "3"},
+      {"code": "RGS 490", "title": "Capstone Project", "credits": "3"},
+      {"code": "SDW 498", "title": "Internship / Field Experience", "credits": "3"}
+     ]
+    }
+   ]
+  }
+ ]
+}

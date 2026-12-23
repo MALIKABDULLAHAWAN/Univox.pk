@@ -1,5 +1,6 @@
 import { PrismaClient } from '@prisma/client';
 import { loadDirectory, syncDirectory } from './directory.ts';
+import { loadPrograms, syncPrograms } from './programs.ts';
 
 const prisma = new PrismaClient();
 
@@ -7,7 +8,7 @@ const prisma = new PrismaClient();
  * Starting data. universities.json holds every university HEC recognizes, with
  * the page each fact was read on. The seven below add departments and older fees.
  *
- * The fee amounts and scholarship notes below have NOT been checked against the
+ * The remaining fee amounts and scholarship notes below have NOT been checked against the
  * official schedules, so fees are stored with no "last verified" date and the site
  * says so. No reviews, scores or accounts are seeded: scores are computed from
  * real reviews.
@@ -27,10 +28,7 @@ async function main() {
       province: 'Punjab',
       description: 'Pakistan’s leading private research university renowned for business, humanities, and computer science.',
       websiteUrl: 'https://lums.edu.pk',
-      fees: [
-        { program: 'BS Computer Science', amount: 1200000, source: 'https://lums.edu.pk/admissions/undergraduate-fees' },
-        { program: 'BSc (Hons) Accounting and Finance', amount: 1250000, source: 'https://lums.edu.pk/admissions/undergraduate-fees' },
-      ],
+      fees: [], // Checked ones are in universities.json.
       scholarships: [
         { title: 'National Outreach Programme (NOP)', coverage: '100% full-ride tuition, hostel & stipend' },
         { title: 'Merit Scholarship', coverage: 'Up to 100% tuition for top 100 admitted applicants' },
@@ -48,10 +46,7 @@ async function main() {
       province: 'Federal',
       description: 'Premier national science and engineering research institution ranked among Asia’s top universities.',
       websiteUrl: 'https://nust.edu.pk',
-      fees: [
-        { program: 'BS Computer Science', amount: 420000, source: 'https://nust.edu.pk/admissions/fee-structure' },
-        { program: 'BS Electrical Engineering', amount: 420000, source: 'https://nust.edu.pk/admissions/fee-structure' },
-      ],
+      fees: [], // Checked ones are in universities.json.
       scholarships: [
         { title: 'HEC Need Based Scholarship', coverage: '100% tuition coverage for deserving families' },
         { title: 'NUST Internal Need Trust', coverage: 'Interest-free deferred payment and fee waivers' },
@@ -69,10 +64,7 @@ async function main() {
       province: 'Khyber Pakhtunkhwa',
       description: 'Dedicated residential engineering and computing institute known for high-caliber alumni and intensive campus culture.',
       websiteUrl: 'https://giki.edu.pk',
-      fees: [
-        { program: 'BS Artificial Intelligence', amount: 850000, source: 'https://giki.edu.pk/admissions' },
-        { program: 'BS Mechanical Engineering', amount: 850000, source: 'https://giki.edu.pk/admissions' },
-      ],
+      fees: [], // Checked ones are in universities.json.
       scholarships: [
         { title: 'Khyber Pakhtunkhwa Chief Minister Scholarship', coverage: 'Full financial aid for provincial residents' },
         { title: 'GIKI Alumni Need-based Aid', coverage: '50% to 100% tuition support' },
@@ -90,10 +82,7 @@ async function main() {
       province: 'Punjab',
       description: 'Pioneering computer science and software engineering university famous for producing top industry engineers.',
       websiteUrl: 'https://nu.edu.pk',
-      fees: [
-        { program: 'BS Software Engineering', amount: 380000, source: 'https://nu.edu.pk/admissions/fees' },
-        { program: 'BS Data Science', amount: 380000, source: 'https://nu.edu.pk/admissions/fees' },
-      ],
+      fees: [], // Checked ones are in universities.json.
       scholarships: [
         { title: 'FAST Financial Assistance Program', coverage: 'Need-based concession up to 75%' },
         { title: 'Merit Concession', coverage: 'Full semester waiver for batch top rankers' },
@@ -131,9 +120,7 @@ async function main() {
       province: 'Sindh',
       description: 'One of the oldest and most respected business and social science colleges in South Asia.',
       websiteUrl: 'https://iba.edu.pk',
-      fees: [
-        { program: 'BBA', amount: 750000, source: 'https://iba.edu.pk/financial-aid' },
-      ],
+      fees: [], // Checked ones are in universities.json.
       scholarships: [
         { title: 'National Talent Hunt Program (NTHP)', coverage: 'Full sponsorship for talented underprivileged students' },
       ],
@@ -240,6 +227,7 @@ async function main() {
   }
 
   await syncDirectory(prisma, loadDirectory());
+  await syncPrograms(prisma, loadPrograms());
 
   const adminEmail = process.env.SEED_ADMIN_EMAIL?.trim().toLowerCase();
   if (adminEmail) {

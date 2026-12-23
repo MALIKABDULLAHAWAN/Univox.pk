@@ -1,0 +1,100 @@
+{
+ "university": "comsats-islamabad",
+ "programs": [
+  {
+   "slug": "bs-software-engineering",
+   "name": "BS Software Engineering",
+   "level": "Bachelor",
+   "offeredBy": "Published on the Lahore campus Computer Science site",
+   "catalogueYear": "Spring 2022 onwards",
+   "totalCredits": 133,
+   "note": "A tentative plan for students who started from Spring 2022; newer batches may follow a different scheme. The page prints no credit hours for the elective slots. Pre-medical students must also pass two non-credit courses, Mathematics 1 (Semester 1) and Calculus 1 (Semester 2), within one year.",
+   "source": "https://lahore.comsats.edu.pk/cs/Files/BSSE-structure-SP22-Onwards.pdf",
+   "checked": "2026-12-24",
+   "semesters": [
+    {
+     "semester": 1,
+     "courses": [
+      {"code": "CSC101", "title": "Introduction to ICT", "credits": "3 (2-1)"},
+      {"code": "HUM100", "title": "English Comprehension and Composition", "credits": "3 (3-0)"},
+      {"code": "HUM110", "title": "Islamic Studies", "credits": "3 (3-0)"},
+      {"code": "HUM111", "title": "Pakistan Studies", "credits": "3 (3-0)"},
+      {"code": "PHY121", "title": "Applied Physics for Engineers", "credits": "4 (3-1)"}
+     ]
+    },
+    {
+     "semester": 2,
+     "courses": [
+      {"code": "CSC103", "title": "Programming Fundamentals", "credits": "4 (3-1)"},
+      {"code": "HUM102", "title": "Report Writing Skills", "credits": "3 (3-0)"},
+      {"code": "CSC291", "title": "Software Engineering Concepts", "credits": "3 (3-0)"},
+      {"code": "CSC102", "title": "Discrete Structures", "credits": "3 (3-0)"},
+      {"code": null, "title": "University Electives 1/4", "credits": null}
+     ]
+    },
+    {
+     "semester": 3,
+     "courses": [
+      {"code": "CSC241", "title": "Object Oriented Programming", "credits": "4 (3-1)"},
+      {"code": "CSE302", "title": "Software Quality Engineering", "credits": "3 (3-0)"},
+      {"code": "MTH231", "title": "Linear Algebra", "credits": "3 (3-0)"},
+      {"code": "MTH104", "title": "Calculus and Analytic Geometry", "credits": "3 (3-0)"},
+      {"code": null, "title": "University Electives 2/4", "credits": null}
+     ]
+    },
+    {
+     "semester": 4,
+     "courses": [
+      {"code": "CSC211", "title": "Data Structures and Algorithms", "credits": "4 (3-1)"},
+      {"code": "CSC340", "title": "Computer Networks", "credits": "4 (3-1)"},
+      {"code": "CSE303", "title": "Software Design and Architecture", "credits": "3 (2-1)"},
+      {"code": "HUM103", "title": "Communication Skills", "credits": "3 (3-0)"},
+      {"code": "MTH262", "title": "Statistics and Probability Theory", "credits": "3 (3-0)"}
+     ]
+    },
+    {
+     "semester": 5,
+     "courses": [
+      {"code": "CSC270", "title": "Database Systems", "credits": "4 (3-1)"},
+      {"code": "CSC323", "title": "Principles of Operating Systems", "credits": "4 (3-1)"},
+      {"code": "CSC410", "title": "Professional Practices", "credits": "3 (3-0)"},
+      {"code": "CSE305", "title": "Software Requirement Engineering", "credits": "3 (3-0)"},
+      {"code": null, "title": "Software Engineering Supporting Courses 1/3", "credits": null},
+      {"code": null, "title": "Software Engineering Elective Courses 1/5", "credits": null}
+     ]
+    },
+    {
+     "semester": 6,
+     "courses": [
+      {"code": "CSE325", "title": "Software Construction and Development", "credits": "3 (3-0)"},
+      {"code": "CSE327", "title": "Software Re-Engineering", "credits": "3 (3-0)"},
+      {"code": "CSC336", "title": "Web Technologies", "credits": "3 (2-1)"},
+      {"code": "CSC432", "title": "Information Security", "credits": "3 (3-0)"},
+      {"code": null, "title": "Software Engineering Elective Courses 2/5", "credits": null},
+      {"code": null, "title": "Software Engineering Elective Courses 3/5", "credits": null}
+     ]
+    },
+    {
+     "semester": 7,
+     "courses": [
+      {"code": "CSC356", "title": "Human Computer Interaction", "credits": "3 (2-1)"},
+      {"code": "CSE494", "title": "Software Project Management", "credits": "3 (3-0)"},
+      {"code": "CSE498", "title": "Senior Design Project I", "credits": "2 (0-2)"},
+      {"code": null, "title": "Software Engineering Supporting Courses 2/3", "credits": null},
+      {"code": null, "title": "Software Engineering Elective Courses 4/5", "credits": null}
+     ]
+    },
+    {
+     "semester": 8,
+     "courses": [
+      {"code": "CSE499", "title": "Senior Design Project II", "credits": "4 (0-4)"},
+      {"code": null, "title": "University Electives 3/4", "credits": null},
+      {"code": null, "title": "University Electives 4/4", "credits": null},
+      {"code": null, "title": "Software Engineering Supporting Courses 3/3", "credits": null},
+      {"code": null, "title": "Computer Science Elective Courses 5/5", "credits": null}
+     ]
+    }
+   ]
+  }
+ ]
+}

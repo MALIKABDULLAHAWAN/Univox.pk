@@ -1,0 +1,105 @@
+{
+ "university": "nust-islamabad",
+ "programs": [
+  {
+   "slug": "bs-computer-science-balochistan-campus",
+   "name": "BS Computer Science (Balochistan Campus)",
+   "level": "Bachelor",
+   "offeredBy": "NUST Balochistan Campus",
+   "catalogueYear": null,
+   "totalCredits": 137,
+   "note": "Applies to the NUST Balochistan Campus only; the Islamabad campus has its own plan. A 3-credit field experience/internship is counted in the 137 total but not placed in a semester. Pre-medical students follow a different first year.",
+   "source": "https://nbc.nust.edu.pk/department-page/cs-tentative-study-plan/",
+   "checked": "2026-12-24",
+   "semesters": [
+    {
+     "semester": 1,
+     "courses": [
+      {"code": "CS-110", "title": "Fundamentals of Computer Programming", "credits": "3+1"},
+      {"code": "MATH-101", "title": "Calculus & Analytical Geometry", "credits": "3+0"},
+      {"code": "MATH-161", "title": "Discrete Mathematics", "credits": "3+0"},
+      {"code": "HU-114", "title": "Functional English", "credits": "3+0"},
+      {"code": "CS-108", "title": "Application of Information & Communication Technologies", "credits": "2+1"},
+      {"code": "HU-131", "title": "Understanding of Quran-I", "credits": "0+1"}
+     ]
+    },
+    {
+     "semester": 2,
+     "courses": [
+      {"code": "CS-220", "title": "Database Systems", "credits": "3+1"},
+      {"code": "MATH-222", "title": "Linear Algebra", "credits": "3+0"},
+      {"code": "MATH-234", "title": "Multivariable Calculus", "credits": "3+0"},
+      {"code": "CS-212", "title": "Object Oriented Programming (OOP)", "credits": "3+1"},
+      {"code": "EE-223", "title": "Digital Logic Design", "credits": "2+1"},
+      {"code": "HU-132", "title": "Understanding of Quran-II", "credits": "0+1"}
+     ]
+    },
+    {
+     "semester": 3,
+     "courses": [
+      {"code": "MATH-361", "title": "Probability & Statistics", "credits": "3+0"},
+      {"code": "CS-353", "title": "Information Security", "credits": "2+1"},
+      {"code": "HU-101", "title": "Islamic Studies", "credits": "2+0"},
+      {"code": "CS-272", "title": "Artificial Intelligence", "credits": "2+1"},
+      {"code": "EE-347", "title": "Computer Networks", "credits": "2+1"},
+      {"code": "CS-250", "title": "Data Structures & Algorithms", "credits": "3+1"}
+     ]
+    },
+    {
+     "semester": 4,
+     "courses": [
+      {"code": "CS-352", "title": "Theory of Automata and Formal Languages", "credits": "3+0"},
+      {"code": "PHY-102", "title": "Applied Physics", "credits": "2+1"},
+      {"code": "ENGL-104", "title": "Expository Writing", "credits": "3+0"},
+      {"code": "CS-236", "title": "Advanced Database Management Systems", "credits": "2+1"},
+      {"code": "CS-234", "title": "Computer Organization and Assembly Language", "credits": "2+1"},
+      {"code": "XX-XXX", "title": "CS Elective-I", "credits": "2+1"}
+     ]
+    },
+    {
+     "semester": 5,
+     "courses": [
+      {"code": "MGT-164", "title": "Introduction to Management", "credits": "2+0"},
+      {"code": "CS-339", "title": "Computer Architecture", "credits": "2+1"},
+      {"code": "CS-333", "title": "Operating Systems", "credits": "2+1"},
+      {"code": "CS-337", "title": "HCI & Computer Graphics", "credits": "2+1"},
+      {"code": "XX-XXX", "title": "CS Elective-II", "credits": "2+1"},
+      {"code": "XX-XXX", "title": "CS Elective-III", "credits": "2+1"}
+     ]
+    },
+    {
+     "semester": 6,
+     "courses": [
+      {"code": "CS-325", "title": "Compiler Construction", "credits": "2+1"},
+      {"code": "SE-200", "title": "Software Engineering", "credits": "3+0"},
+      {"code": "CS-347", "title": "Parallel and Distributed Computing", "credits": "2+1"},
+      {"code": "XX-XXX", "title": "CS Elective-IV", "credits": "2+1"},
+      {"code": "XX-XXX", "title": "CS Elective-V", "credits": "2+1"}
+     ]
+    },
+    {
+     "semester": 7,
+     "courses": [
+      {"code": "CS-251", "title": "Design & Analysis of Algorithms", "credits": "3+0"},
+      {"code": "MGT-271", "title": "Entrepreneurship", "credits": "2+0"},
+      {"code": "HU-202", "title": "Technical & Business Writing", "credits": "3+0"},
+      {"code": "HU-107", "title": "Pakistan Studies", "credits": "2+0"},
+      {"code": "CS-498", "title": "Final Year Project-I", "credits": "0+2"},
+      {"code": "XX-XXX", "title": "CS Elective-VI", "credits": "2+1"}
+     ]
+    },
+    {
+     "semester": 8,
+     "courses": [
+      {"code": "CCE-401", "title": "Civic and Community Engagement", "credits": "1+1"},
+      {"code": "HU-102", "title": "Psychology", "credits": "3+0"},
+      {"code": "HU-127", "title": "Ideology and Constitution of Pakistan", "credits": "2+0"},
+      {"code": "HU-222", "title": "Professional Ethics", "credits": "2+0"},
+      {"code": "CS-499", "title": "Final Year Project-II", "credits": "0+4"},
+      {"code": "CS-4XX", "title": "CS Elective-VII", "credits": "2+1"}
+     ]
+    }
+   ]
+  }
+ ]
+}
