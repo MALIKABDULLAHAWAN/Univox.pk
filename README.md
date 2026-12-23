@@ -90,6 +90,7 @@ flowchart LR
 ## Before launch
 
 - **Universities** come from `prisma/universities.json`: every institution on HEC's recognized list, with the page each fact was read on. Edit that file and deploy to add or correct one. A university is never removed by a deploy.
+- **Courses by semester** come from `prisma/programs/<university>.json`, one file per university, copied from its own plan of study with the link and the batch it is for. Leave a program out rather than fill a gap.
 - **Fees** without a date have not been checked against official schedules. The site says so on each one.
 - **Email verification** prints its link to the server log in development and needs an email provider in production.
 - **Not built yet:** Urdu interface and right-to-left layout, magic-link sign-in, AI comment screening, instructor pages, theme toggle, Lighthouse CI, end-to-end tests.

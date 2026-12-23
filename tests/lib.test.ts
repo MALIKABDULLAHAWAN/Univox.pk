@@ -19,6 +19,7 @@ import { passwordProblems } from '../src/lib/password.ts';
 import { safeCallbackPath } from '../src/lib/safe-redirect.ts';
 import { filterOptions, filterUniversities, parseFilters, type FilterableUniversity } from '../src/lib/filters.ts';
 import { loadDirectory } from '../prisma/directory.ts';
+import { loadPrograms } from '../prisma/programs.ts';
 import { compactPkr, monogram, shortName } from '../src/lib/labels.ts';
 
 const uni = (id: string, fee: number, stars: number[], program = 'BS Computer Science'): ScoringUniversity => ({
@@ -342,6 +343,27 @@ test('the university list is complete and every value is usable', () => {
   // One mailbox domain must never prove enrolment at two universities.
   const domains = all.flatMap((u) => u.emailDomains ?? []);
   assert.equal(new Set(domains).size, domains.length);
+});
+
+test('every plan of study is complete and says where it came from', () => {
+  const listed = new Set(loadDirectory().map((u) => u.slug));
+  const all = loadPrograms();
+  assert.equal(new Set(all.map((u) => u.university)).size, all.length);
+  for (const { university, programs } of all) {
+    assert.ok(listed.has(university), university);
+    assert.equal(new Set(programs.map((p) => p.slug)).size, programs.length, university);
+    for (const p of programs) {
+      const name = `${university} ${p.slug}`;
+      assert.match(p.slug, /^[a-z0-9]+(-[a-z0-9]+)*$/, name);
+      assert.match(p.source, /^https?:\/\//, name);
+      assert.ok(!Number.isNaN(Date.parse(p.checked)), name);
+      assert.deepEqual(p.semesters.map((s) => s.semester), p.semesters.map((_, i) => i + 1), name);
+      assert.ok(p.semesters.length >= 4, name);
+      for (const s of p.semesters) {
+        assert.ok(s.courses.length >= 2 && s.courses.every((c) => c.title.length > 2), `${name} semester ${s.semester}`);
+      }
+    }
+  }
 });
 
 test('unscored universities sort after scored ones', () => {

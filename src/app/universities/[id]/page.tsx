@@ -19,7 +19,7 @@ const TABS = [
   ['overview', 'About'],
   ['reviews', 'Reviews'],
   ['fees', 'Fees'],
-  ['departments', 'Departments'],
+  ['departments', 'Courses'],
 ] as const;
 
 const card = 'card p-5';
@@ -35,6 +35,7 @@ export default async function UniversityPage(props: { params: Promise<{ id: stri
     include: {
       fees: { orderBy: { programName: 'asc' } },
       scholarships: true,
+      programs: { orderBy: { name: 'asc' }, select: { id: true, slug: true, name: true, offeredBy: true, catalogueYear: true } },
       departments: { orderBy: { name: 'asc' }, include: { _count: { select: { reviews: { where: { status: 'PUBLISHED' } } } } } },
     },
   });
@@ -46,7 +47,10 @@ export default async function UniversityPage(props: { params: Promise<{ id: stri
   const tab = TABS.find(([id]) => id === searchParams.tab)?.[0] ?? 'overview';
   const base = `/universities/${summary.slug}`;
   const deptQuery = searchParams.dept?.toLowerCase() ?? '';
-  const unchecked = university.fees.some((f) => !f.lastVerified) || university.scholarships.some((s) => !s.sourceUrl);
+  const unchecked = [
+    university.fees.some((f) => !f.lastVerified) && 'Fees',
+    university.scholarships.some((s) => !s.sourceUrl) && 'Scholarships',
+  ].filter(Boolean).join(' and ').replace('and S', 'and s');
   const facts: [string, string | null][] = [
     ['Type', university.sector],
     ['Main campus', `${university.city}, ${university.province}`],
@@ -91,7 +95,7 @@ export default async function UniversityPage(props: { params: Promise<{ id: stri
 
       {unchecked && (
         <UncheckedNote>
-          <strong>Fees and scholarships here aren&apos;t checked yet.</strong> Confirm them with the university before you decide.
+          <strong>{unchecked} here aren&apos;t checked yet.</strong> Confirm them with the university before you decide.
         </UncheckedNote>
       )}
 
@@ -215,12 +219,24 @@ export default async function UniversityPage(props: { params: Promise<{ id: stri
 
       {tab === 'departments' && (
         <div className="space-y-3">
-          {!university.departments.length && <p className={`${card} text-sm text-text-muted`}>No departments listed yet.</p>}
-          <form action={base} method="get" className={university.departments.length ? 'flex gap-2' : 'hidden'}>
+          {(university.programs.length > 0 || university.departments.length > 0) && (
+          <form action={base} method="get" className="flex gap-2">
             <input type="hidden" name="tab" value="departments" />
-            <input name="dept" defaultValue={searchParams.dept} aria-label="Search departments" placeholder="e.g. Computer Science" className="field min-w-0 flex-1" />
+            <input name="dept" defaultValue={searchParams.dept} aria-label="Search programs and departments" placeholder="e.g. Computer Science" className="field min-w-0 flex-1" />
             <Button type="submit" variant="secondary">Search</Button>
           </form>
+          )}
+          <h2 className="font-display text-lg font-extrabold">Courses by semester</h2>
+          {!university.programs.length && <p className={`${card} text-sm text-text-muted`}>Not added yet. We add a program only from the university&apos;s own plan of study.</p>}
+          {university.programs
+            .filter((p) => p.name.toLowerCase().includes(deptQuery))
+            .map((p) => (
+              <Link key={p.id} href={`${base}/programs/${p.slug}`} className={`${card} block hover:border-primary`}>
+                <h3 className="font-semibold">{p.name}</h3>
+                <p className="text-xs text-text-muted">{[p.offeredBy, p.catalogueYear].filter(Boolean).join(' · ') || 'See every semester'}</p>
+              </Link>
+            ))}
+          {university.departments.length > 0 && <h2 className="pt-2 font-display text-lg font-extrabold">Departments</h2>}
           {university.departments
             .filter((d) => d.name.toLowerCase().includes(deptQuery))
             .map((d) => (

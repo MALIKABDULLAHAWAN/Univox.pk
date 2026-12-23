@@ -1,0 +1,118 @@
+{
+ "university": "university-of-management-and-technology",
+ "programs": [
+  {
+   "slug": "bs-computer-science",
+   "name": "BS Computer Science",
+   "level": "Bachelor",
+   "offeredBy": null,
+   "catalogueYear": null,
+   "totalCredits": 137,
+   "note": "The page does not state a batch. UMT also publishes a separate roadmap for Fall 2025 onwards, so newer batches should check that one. Pre-medical students also take Algebra and Trigonometry (MA050) in semester 1 and Pre-Calculus (MA060) in semester 2, 3 credits each, not counted here. An optional 6-credit COOP (final year project done in industry) in semester 8 takes the total to 143.",
+   "source": "https://sst.umt.edu.pk/Programs/Undergraduate-Programs/BS-Computer-Science/Road-map.aspx",
+   "checked": "2026-12-24",
+   "semesters": [
+    {
+     "semester": 1,
+     "courses": [
+      {"code": "CC120", "title": "Application of Information & Communication Technologies", "credits": "2"},
+      {"code": "CC120L", "title": "Application of Information & Communication Technologies Lab", "credits": "1"},
+      {"code": "CC141", "title": "Discrete Structures", "credits": "3"},
+      {"code": "NS125", "title": "Applied Physics", "credits": "2"},
+      {"code": "NS125L", "title": "Applied Physics Lab", "credits": "1"},
+      {"code": "EN110", "title": "English-I", "credits": "3"},
+      {"code": null, "title": "Social Science Elective", "credits": "3"}
+     ]
+    },
+    {
+     "semester": 2,
+     "courses": [
+      {"code": "ISL104", "title": "Islamic Thought and Perspectives", "credits": "2"},
+      {"code": "EN123", "title": "English-II", "credits": "3"},
+      {"code": null, "title": "Arts and Humanities Elective", "credits": "2"},
+      {"code": "CC111", "title": "Programming Fundamentals", "credits": "3"},
+      {"code": "CC111L", "title": "Programming Fundamentals Lab", "credits": "1"},
+      {"code": "CC121", "title": "Digital Logic Design", "credits": "2"},
+      {"code": "CC121L", "title": "Digital Logic Design Lab", "credits": "1"},
+      {"code": "ITC111", "title": "Fehm-e-Quran-I", "credits": "1"}
+     ]
+    },
+    {
+     "semester": 3,
+     "courses": [
+      {"code": "CC112", "title": "Object Oriented Programming", "credits": "3"},
+      {"code": "CC112L", "title": "Object Oriented Programming Lab", "credits": "1"},
+      {"code": "EN225", "title": "Technical & Business Writing", "credits": "3"},
+      {"code": "MA150", "title": "Probability and Statistics", "credits": "3"},
+      {"code": "CC222", "title": "Computer Organization and Assembly Language", "credits": "2"},
+      {"code": "CC222L", "title": "Computer Organization and Assembly Language Lab", "credits": "1"},
+      {"code": "POL121", "title": "Pakistan: Ideology, Constitution and Society", "credits": "2"},
+      {"code": "MA107", "title": "Calculus and Analytic Geometry", "credits": "3"},
+      {"code": "ITC122", "title": "Fehm-e-Quran-II", "credits": "1"}
+     ]
+    },
+    {
+     "semester": 4,
+     "courses": [
+      {"code": "CC251", "title": "Computer Networks", "credits": "2"},
+      {"code": "CC251L", "title": "Computer Networks Lab", "credits": "1"},
+      {"code": "CC230", "title": "Database Systems", "credits": "3"},
+      {"code": "CC230L", "title": "Database Systems Lab", "credits": "1"},
+      {"code": "MA108", "title": "Multivariable Calculus", "credits": "3"},
+      {"code": "CC213", "title": "Data Structures", "credits": "3"},
+      {"code": "CC213L", "title": "Data Structures Lab", "credits": "1"},
+      {"code": null, "title": "Think AI", "credits": "2"},
+      {"code": "CC281", "title": "Software Engineering", "credits": "3"}
+     ]
+    },
+    {
+     "semester": 5,
+     "courses": [
+      {"code": "CC323", "title": "Operating Systems", "credits": "3"},
+      {"code": "CC323L", "title": "Operating Systems Lab", "credits": "1"},
+      {"code": "CS341", "title": "Theory of Automata", "credits": "3"},
+      {"code": "CS245", "title": "Computer Architecture", "credits": "3"},
+      {"code": null, "title": "Technical Elective 1", "credits": "3"},
+      {"code": "MA210", "title": "Linear Algebra", "credits": "3"},
+      {"code": "SD100", "title": "English Immersion", "credits": "0"},
+      {"code": null, "title": "Technical Elective 2", "credits": "3"}
+     ]
+    },
+    {
+     "semester": 6,
+     "courses": [
+      {"code": "HU201", "title": "Professional Practices", "credits": "2"},
+      {"code": "CC371", "title": "Artificial Intelligence", "credits": "3"},
+      {"code": "CC342", "title": "Analysis of Algorithms", "credits": "3"},
+      {"code": null, "title": "Technical Elective 3", "credits": "3"},
+      {"code": null, "title": "Technical Elective 4", "credits": "3"},
+      {"code": null, "title": "Technical Elective 5", "credits": "3"},
+      {"code": "SD210", "title": "Civics and Community Engagement", "credits": "2"}
+     ]
+    },
+    {
+     "semester": 7,
+     "courses": [
+      {"code": "CS431", "title": "Advance Database Management Systems", "credits": "2"},
+      {"code": "CS431L", "title": "Advance Database Management Systems Lab", "credits": "1"},
+      {"code": "CC425", "title": "Parallel and Distributed Computing", "credits": "3"},
+      {"code": "MG224", "title": "Innovation and Entrepreneurship", "credits": "2"},
+      {"code": "CC361", "title": "Information Security", "credits": "3"},
+      {"code": "CS324", "title": "Human Computer Interaction", "credits": "3"},
+      {"code": "CC491", "title": "Final Year Project I", "credits": "2"},
+      {"code": null, "title": "Technical Elective 6", "credits": "3"}
+     ]
+    },
+    {
+     "semester": 8,
+     "courses": [
+      {"code": "CS342", "title": "Compiler Construction", "credits": "3"},
+      {"code": null, "title": "Technical Elective 7", "credits": "3"},
+      {"code": "CC492", "title": "Final Year Project II", "credits": "4"},
+      {"code": null, "title": "Pakistan Studies", "credits": "2"}
+     ]
+    }
+   ]
+  }
+ ]
+}

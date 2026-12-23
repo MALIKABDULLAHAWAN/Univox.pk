@@ -1,0 +1,203 @@
+{
+ "university": "university-of-karachi",
+ "programs": [
+  {
+   "slug": "bs-computer-science",
+   "name": "BS Computer Science",
+   "level": "Bachelor",
+   "offeredBy": "Department of Computer Science (UBIT)",
+   "catalogueYear": null,
+   "totalCredits": 138,
+   "note": "The curriculum document does not say which batch it applies to. Domain electives are chosen from a list. The document prints different lab/theory splits for Digital Logic Design; its semester total counts it as 4 credits.",
+   "source": "https://www.uok.edu.pk/faculties/computerscience/docs/curbscs.pdf",
+   "checked": "2026-12-24",
+   "semesters": [
+    {
+     "semester": 1,
+     "courses": [
+      {"code": "CS-351", "title": "Programming Fundamentals", "credits": "4 (3+1)"},
+      {"code": "CS-353", "title": "Introduction to Information & Communication Technologies", "credits": "3 (3+0)"},
+      {"code": "CS-355", "title": "Calculus and Analytical Geometry", "credits": "3 (3+0)"},
+      {"code": "CS-357", "title": "Applied Physics", "credits": "3 (2+1)"},
+      {"code": "CS-359", "title": "Functional English", "credits": "3 (3+0)"},
+      {"code": "CS-361", "title": "Islamic Studies or Ethics", "credits": "2 (2+0)"},
+      {"code": "CS-363", "title": "Pakistan Studies", "credits": "2 (2+0)"}
+     ]
+    },
+    {
+     "semester": 2,
+     "courses": [
+      {"code": "CS-352", "title": "Object Oriented Concepts & Programming", "credits": "4 (3+1)"},
+      {"code": "CS-354", "title": "Digital Logic Design", "credits": "4 (2+1)"},
+      {"code": "CS-356", "title": "Linear Algebra", "credits": "3 (3+0)"},
+      {"code": "CS-358", "title": "Discrete Structures", "credits": "3 (3+0)"},
+      {"code": "CS-362", "title": "Ideology and Constitution of Pakistan", "credits": "2 (2+0)"},
+      {"code": "CS-364", "title": "Fehm e Quran", "credits": "2 (2+0)"}
+     ]
+    },
+    {
+     "semester": 3,
+     "courses": [
+      {"code": "CS-451", "title": "Data Structures and Applications", "credits": "4 (3+1)"},
+      {"code": "CS-453", "title": "Software Engineering Fundamentals", "credits": "3 (3+0)"},
+      {"code": "CS-455", "title": "Computer Organization & Assembly Language", "credits": "3 (2+1)"},
+      {"code": "CS-457", "title": "Multivariable Calculus", "credits": "3 (3+0)"},
+      {"code": "CS-459", "title": "Probability & Statistics", "credits": "3 (3+0)"},
+      {"code": "CS-461", "title": "Urdu", "credits": "2 (2+0)"}
+     ]
+    },
+    {
+     "semester": 4,
+     "courses": [
+      {"code": "CS-452", "title": "Database Management Systems", "credits": "4 (3+1)"},
+      {"code": "CS-454", "title": "Expository Writing", "credits": "3 (3+0)"},
+      {"code": "CS-456", "title": "Theory of Automata", "credits": "3 (3+0)"},
+      {"code": "CS-458", "title": "Software Project Management", "credits": "3 (3+0)"},
+      {"code": "CS-460", "title": "Data Communication and Networking", "credits": "3 (2+1)"},
+      {"code": "CS-462", "title": "Professional Practices", "credits": "3 (3+0)"}
+     ]
+    },
+    {
+     "semester": 5,
+     "courses": [
+      {"code": "CS-551", "title": "Artificial Intelligence", "credits": "3 (2+1)"},
+      {"code": "CS-553", "title": "Operating Systems", "credits": "4 (3+1)"},
+      {"code": "CS-555", "title": "HCI and Computer Graphics", "credits": "3 (2+1)"},
+      {"code": "CS-557", "title": "Information Security", "credits": "3 (2+1)"},
+      {"code": "CS-559", "title": "Civics and Community Engagement", "credits": "2 (2+0)"},
+      {"code": "CS-561", "title": "Cloud Computing", "credits": "3 (2+1)"}
+     ]
+    },
+    {
+     "semester": 6,
+     "courses": [
+      {"code": "CS-552", "title": "Advance Database Management Systems", "credits": "3 (2+1)"},
+      {"code": "CS-554", "title": "Compiler Construction", "credits": "3 (2+1)"},
+      {"code": "CS-556", "title": "Design and Analysis of Algorithms", "credits": "3 (3+0)"},
+      {"code": "CS-558", "title": "Financial Accounting", "credits": "3 (3+0)"},
+      {"code": "CS-xxx", "title": "Domain Elective-1", "credits": "3"},
+      {"code": "CS-xxx", "title": "Domain Elective-2", "credits": "3"}
+     ]
+    },
+    {
+     "semester": 7,
+     "courses": [
+      {"code": "CS-xxx", "title": "Domain Elective-3 (Topic of Current Interest)", "credits": "3 (2+1)"},
+      {"code": "CS-651", "title": "Parallel & Distributed Computing", "credits": "3 (2+1)"},
+      {"code": "CS-653", "title": "Entrepreneurship", "credits": "3 (3+0)"},
+      {"code": "CS-655", "title": "Final Year Project – I", "credits": "3 (0+3)"},
+      {"code": "CS-657", "title": "Internship", "credits": "3 (3+0)"}
+     ]
+    },
+    {
+     "semester": 8,
+     "courses": [
+      {"code": "CS-xxx", "title": "Domain Elective-4", "credits": "3 (2+1)"},
+      {"code": "CS-xxx", "title": "Domain Elective-5", "credits": "3 (2+1)"},
+      {"code": "CS-654", "title": "Professional Certification", "credits": "3 (0+3)"},
+      {"code": "CS-656", "title": "Final Year Project – II", "credits": "3 (0+3)"}
+     ]
+    }
+   ]
+  },
+  {
+   "slug": "bs-software-engineering",
+   "name": "BS Software Engineering",
+   "level": "Bachelor",
+   "offeredBy": "Department of Computer Science (UBIT)",
+   "catalogueYear": null,
+   "totalCredits": 138,
+   "note": "The curriculum document does not say which batch it applies to. Domain electives are chosen from a list.",
+   "source": "https://www.uok.edu.pk/faculties/computerscience/docs/curbsse.pdf",
+   "checked": "2026-12-24",
+   "semesters": [
+    {
+     "semester": 1,
+     "courses": [
+      {"code": "SE-351", "title": "Programming Fundamentals", "credits": "4 (3+1)"},
+      {"code": "SE-353", "title": "Introduction to Information & Communication Technologies", "credits": "3 (2+1)"},
+      {"code": "SE-355", "title": "Calculus and Analytical Geometry", "credits": "3 (3+0)"},
+      {"code": "SE-357", "title": "Discrete Structures", "credits": "3 (3+0)"},
+      {"code": "SE-359", "title": "Functional English", "credits": "3 (3+0)"},
+      {"code": "SE-361", "title": "Ideology and Constitution of Pakistan", "credits": "2 (2+0)"},
+      {"code": "SE-363", "title": "Islamic Studies or Ethics", "credits": "2 (2+0)"}
+     ]
+    },
+    {
+     "semester": 2,
+     "courses": [
+      {"code": "SE-352", "title": "Object Oriented Concepts & Programming", "credits": "4 (3+1)"},
+      {"code": "SE-354", "title": "Software Engineering Fundamentals", "credits": "3 (3+0)"},
+      {"code": "SE-356", "title": "Multivariable Calculus", "credits": "3 (3+0)"},
+      {"code": "SE-358", "title": "Applied Physics", "credits": "3 (2+1)"},
+      {"code": "SE-360", "title": "Probability & Statistics", "credits": "3 (3+0)"},
+      {"code": "SE-362", "title": "Urdu", "credits": "2 (2+0)"},
+      {"code": "SE-366", "title": "Fehm e Quran", "credits": "2 (2+0)"}
+     ]
+    },
+    {
+     "semester": 3,
+     "courses": [
+      {"code": "SE-451", "title": "Data Structures and Applications", "credits": "4 (3+1)"},
+      {"code": "SE-453", "title": "Software Requirement Engineering", "credits": "3 (3+0)"},
+      {"code": "SE-455", "title": "Digital Logic Design", "credits": "4 (3+1)"},
+      {"code": "SE-457", "title": "Linear Algebra", "credits": "3 (3+0)"},
+      {"code": "SE-459", "title": "Expository Writing", "credits": "3 (3+0)"},
+      {"code": "SE-450", "title": "Pakistan Studies", "credits": "2 (2+0)"}
+     ]
+    },
+    {
+     "semester": 4,
+     "courses": [
+      {"code": "SE-452", "title": "Database Management Systems", "credits": "4 (3+1)"},
+      {"code": "SE-454", "title": "Software Design and Architecture", "credits": "3 (3+0)"},
+      {"code": "SE-456", "title": "Computer Organization & Assembly Language", "credits": "3 (2+1)"},
+      {"code": "SE-458", "title": "Operating Systems", "credits": "4 (3+1)"},
+      {"code": "SE-460", "title": "Artificial Intelligence", "credits": "3 (2+1)"},
+      {"code": "SE-462", "title": "Civics and Community Engagement", "credits": "2 (2+0)"}
+     ]
+    },
+    {
+     "semester": 5,
+     "courses": [
+      {"code": "SE-551", "title": "Software Construction and Development", "credits": "3 (2+1)"},
+      {"code": "SE-553", "title": "Software Project Management", "credits": "3 (3+0)"},
+      {"code": "SE-555", "title": "Data Communication and Networking", "credits": "3 (2+1)"},
+      {"code": "SE-557", "title": "Theory of Automata", "credits": "3 (2+1)"},
+      {"code": "SE-xxx", "title": "Domain Elective-1", "credits": "3 (3+0)"},
+      {"code": "SE-559", "title": "Professional Practices", "credits": "3 (3+0)"}
+     ]
+    },
+    {
+     "semester": 6,
+     "courses": [
+      {"code": "SE-552", "title": "Design and Analysis of Algorithms", "credits": "3 (3+0)"},
+      {"code": "SE-554", "title": "Software Quality Engineering, Testing and Assurance", "credits": "3 (3+0)"},
+      {"code": "SE-556", "title": "Information Security", "credits": "3 (2+1)"},
+      {"code": "SE-558", "title": "Cloud Computing", "credits": "3 (2+1)"},
+      {"code": "SE-xxx", "title": "Domain Elective-2", "credits": "3 (2+1)"}
+     ]
+    },
+    {
+     "semester": 7,
+     "courses": [
+      {"code": "SE-xxx", "title": "Domain Elective-3 (Topic of Current Interest)", "credits": "3 (2+1)"},
+      {"code": "SE-xxx", "title": "Domain Elective-4", "credits": "3 (2+1)"},
+      {"code": "SE-651", "title": "Financial Accounting", "credits": "3 (3+0)"},
+      {"code": "SE-653", "title": "Internship", "credits": "3 (3+0)"},
+      {"code": "SE-655", "title": "Final Year Project – I", "credits": "3 (0+3)"}
+     ]
+    },
+    {
+     "semester": 8,
+     "courses": [
+      {"code": "SE-666", "title": "Professional Certification", "credits": "3 (3+0)"},
+      {"code": "SE-652", "title": "Parallel & Distributed Computing", "credits": "3 (2+1)"},
+      {"code": "SE-654", "title": "Entrepreneurship", "credits": "3 (3+0)"},
+      {"code": "SE-656", "title": "Final Year Project – II", "credits": "3 (0+3)"}
+     ]
+    }
+   ]
+  }
+ ]
+}

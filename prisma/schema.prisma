@@ -90,6 +90,48 @@ model University {
   savedBy      SavedUniversity[]
   reviews      Review[]
   affiliations Affiliation[]
+  programs     Program[]
+}
+
+/// A degree program and its published plan of study. Kept apart from Course,
+/// which holds the courses students have reviewed.
+model Program {
+  id            String   @id @default(cuid())
+  universityId  String
+  slug          String
+  name          String
+  /// "Bachelor", "Master" or "Doctorate".
+  level         String   @default("Bachelor")
+  /// Campus, department or school, when the plan names one.
+  offeredBy     String?
+  /// The catalogue or intake the plan is for, as the university states it.
+  catalogueYear String?
+  totalCredits  Int?
+  note          String?
+  sourceUrl     String
+  checkedOn     DateTime
+  /// Fingerprint of the data file entry, so a deploy rewrites only what changed.
+  contentHash   String
+
+  university University      @relation(fields: [universityId], references: [id], onDelete: Cascade)
+  courses    ProgramCourse[]
+
+  @@unique([universityId, slug])
+}
+
+model ProgramCourse {
+  id        String  @id @default(cuid())
+  programId String
+  semester  Int
+  position  Int
+  code      String?
+  title     String
+  /// As published, for example "3", "3+1" or "4 (3-3)".
+  credits   String?
+
+  program Program @relation(fields: [programId], references: [id], onDelete: Cascade)
+
+  @@unique([programId, semester, position])
 }
 
 model Department {

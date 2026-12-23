@@ -88,7 +88,17 @@
    "sources": {
     "city": "https://webdata.au.edu.pk/Pages/About/Contact1.aspx",
     "emailDomains": "https://webdata.au.edu.pk/Pages/About/Contact1.aspx"
-   }
+   },
+   "fees": [
+    {
+     "program": "BS Cyber Security",
+     "amount": 322600,
+     "year": "Spring 2027",
+     "note": "Rs 9,150 per credit hour x 34 first-year credits (18 + 16 in the published plan), plus miscellaneous charges of Rs 6,000 in the first semester and Rs 5,500 in the second. The fee page itself prices the first semester at 17 credits, so the bill can differ. One-time charges not included: application Rs 2,500, admission Rs 20,000, endowment fund Rs 5,000, refundable security deposit Rs 10,000.",
+     "source": "https://webdata.au.edu.pk/Pages/Admission/fees_financial.aspx",
+     "checked": "2026-12-24"
+    }
+   ]
   },
   {
    "slug": "al-ghazali-university",
@@ -282,7 +292,49 @@
    "sources": {
     "city": "https://www.bahria.edu.pk/",
     "emailDomains": "https://www.bahria.edu.pk/page/PageTemplate4?pageContentId=3171&websiteId=1"
-   }
+   },
+   "fees": [
+    {
+     "program": "BS Computer Science",
+     "amount": 400331,
+     "year": "Fall 2026 & Spring 2027",
+     "note": "Islamabad, Lahore and Karachi: Rs 10,063 per credit hour x 37 first-year credits (18 + 19 in the published plan), plus Rs 14,000 miscellaneous charges per semester x 2. The fee page itself prices the first semester at 17 credits, so the bill can differ. One-time admission fee (Rs 33,000) and refundable caution money (Rs 25,000) not included.",
+     "source": "https://www.bahria.edu.pk/page/PageTemplate4?pageContentId=4666&WebsiteID=1",
+     "checked": "2026-12-24"
+    },
+    {
+     "program": "BS Software Engineering",
+     "amount": 381322,
+     "year": "Fall 2026 & Spring 2027",
+     "note": "Islamabad and Karachi: Rs 10,333 per credit hour x 34 first-year credits (16 + 18 in the published plan), plus Rs 15,000 miscellaneous charges per semester x 2. One-time admission fee (Rs 33,000) and refundable caution money (Rs 25,000) not included.",
+     "source": "https://www.bahria.edu.pk/page/PageTemplate4?pageContentId=4666&WebsiteID=1",
+     "checked": "2026-12-24"
+    },
+    {
+     "program": "BS Artificial Intelligence",
+     "amount": 361695,
+     "year": "Fall 2026 & Spring 2027",
+     "note": "Islamabad, Lahore and Karachi: Rs 9,477 per credit hour x 35 first-year credits (17 + 18 in the published plan), plus Rs 15,000 miscellaneous charges per semester x 2. One-time admission fee (Rs 33,000) and refundable caution money (Rs 25,000) not included.",
+     "source": "https://www.bahria.edu.pk/page/PageTemplate4?pageContentId=4666&WebsiteID=1",
+     "checked": "2026-12-24"
+    },
+    {
+     "program": "BSc Electrical Engineering",
+     "amount": 350620,
+     "year": "Fall 2026 & Spring 2027",
+     "note": "Islamabad and Karachi: Rs 9,430 per credit hour x 34 first-year credits (16 + 18 in the published plan), plus Rs 15,000 miscellaneous charges per semester x 2. The fee page itself prices the first semester at 17 credits, so the bill can differ. One-time admission fee (Rs 33,000) and refundable caution money (Rs 25,000) not included.",
+     "source": "https://www.bahria.edu.pk/page/PageTemplate4?pageContentId=4666&WebsiteID=1",
+     "checked": "2026-12-24"
+    },
+    {
+     "program": "BBA",
+     "amount": 368500,
+     "year": "Fall 2026 & Spring 2027",
+     "note": "Islamabad (Lahore and Karachi charge Rs 8,888 per credit hour): Rs 9,900 per credit hour x 35 first-year credits (17 + 18 in the published plan), plus Rs 11,000 miscellaneous charges per semester x 2. The fee page itself prices the first semester at 18 credits, so the bill can differ. One-time admission fee (Rs 33,000) and refundable caution money (Rs 25,000) not included.",
+     "source": "https://www.bahria.edu.pk/page/PageTemplate4?pageContentId=4666&WebsiteID=1",
+     "checked": "2026-12-24"
+    }
+   ]
   },
   {
    "slug": "balochistan-university-of-engineering-and-technology-khuzdar",
@@ -675,7 +727,57 @@
    "emailDomains": null,
    "sources": {
     "city": "https://nu.edu.pk/home/ContactUs"
-   }
+   },
+   "fees": [
+    {
+     "program": "BS Computer Science",
+     "amount": 389000,
+     "year": "2026-27",
+     "note": "Rs 12,000 per credit hour x 32 first-year credits (15 + 17 in the study plan), plus Student Activities Fund Rs 2,500 x 2 semesters. One-time admission fee (Rs 30,000) and refundable security deposit (Rs 20,000) not included.",
+     "source": "https://nu.edu.pk/Admissions/FeeStructure",
+     "checked": "2026-12-24"
+    },
+    {
+     "program": "BS Software Engineering",
+     "amount": 437000,
+     "year": "2026-27",
+     "note": "Rs 12,000 per credit hour x 36 first-year credits (18 + 18 in the study plan), plus Student Activities Fund Rs 2,500 x 2 semesters. One-time admission fee (Rs 30,000) and refundable security deposit (Rs 20,000) not included.",
+     "source": "https://nu.edu.pk/Admissions/FeeStructure",
+     "checked": "2026-12-24"
+    },
+    {
+     "program": "BS Artificial Intelligence",
+     "amount": 401000,
+     "year": "2026-27",
+     "note": "Rs 12,000 per credit hour x 33 first-year credits (15 + 18 in the study plan), plus Student Activities Fund Rs 2,500 x 2 semesters. One-time admission fee (Rs 30,000) and refundable security deposit (Rs 20,000) not included.",
+     "source": "https://nu.edu.pk/Admissions/FeeStructure",
+     "checked": "2026-12-24"
+    },
+    {
+     "program": "BS Data Science",
+     "amount": 401000,
+     "year": "2026-27",
+     "note": "Rs 12,000 per credit hour x 33 first-year credits (15 + 18 in the study plan), plus Student Activities Fund Rs 2,500 x 2 semesters. One-time admission fee (Rs 30,000) and refundable security deposit (Rs 20,000) not included.",
+     "source": "https://nu.edu.pk/Admissions/FeeStructure",
+     "checked": "2026-12-24"
+    },
+    {
+     "program": "BS Electrical Engineering",
+     "amount": 425000,
+     "year": "2026-27",
+     "note": "Rs 12,000 per credit hour x 35 first-year credits (17 + 18 in the study plan), plus Student Activities Fund Rs 2,500 x 2 semesters. One-time admission fee (Rs 30,000) and refundable security deposit (Rs 20,000) not included.",
+     "source": "https://nu.edu.pk/Admissions/FeeStructure",
+     "checked": "2026-12-24"
+    },
+    {
+     "program": "BBA",
+     "amount": 413000,
+     "year": "2026-27",
+     "note": "Rs 12,000 per credit hour x 34 first-year credits (17 + 17 in the study plan), plus Student Activities Fund Rs 2,500 x 2 semesters. One-time admission fee (Rs 30,000) and refundable security deposit (Rs 20,000) not included.",
+     "source": "https://nu.edu.pk/Admissions/FeeStructure",
+     "checked": "2026-12-24"
+    }
+   ]
   },
   {
    "slug": "fata-university",
@@ -846,7 +948,33 @@
    "emailDomains": null,
    "sources": {
     "city": "HEC"
-   }
+   },
+   "fees": [
+    {
+     "program": "BS Data Science",
+     "amount": 940000,
+     "year": "2025-26",
+     "note": "Published annual figure (Rs 470,000 x 2 semesters), engineering and computing rate for Pakistani students. It covers tuition AND accommodation. Paying per semester adds a 5% charge. Admission fee (Rs 75,000), refundable security deposit (Rs 40,000) and mess advance (Rs 15,000) not included.",
+     "source": "https://giki.edu.pk/admissions/admissions-undergraduates/ugrad-fees-and-expenses/",
+     "checked": "2026-12-24"
+    },
+    {
+     "program": "BS Computer Engineering",
+     "amount": 940000,
+     "year": "2025-26",
+     "note": "Published annual figure (Rs 470,000 x 2 semesters), engineering and computing rate for Pakistani students. It covers tuition AND accommodation. Paying per semester adds a 5% charge. Admission fee (Rs 75,000), refundable security deposit (Rs 40,000) and mess advance (Rs 15,000) not included.",
+     "source": "https://giki.edu.pk/admissions/admissions-undergraduates/ugrad-fees-and-expenses/",
+     "checked": "2026-12-24"
+    },
+    {
+     "program": "BS Mechanical Engineering",
+     "amount": 940000,
+     "year": "2025-26",
+     "note": "Published annual figure (Rs 470,000 x 2 semesters), engineering and computing rate for Pakistani students. It covers tuition AND accommodation. Paying per semester adds a 5% charge. Admission fee (Rs 75,000), refundable security deposit (Rs 40,000) and mess advance (Rs 15,000) not included.",
+     "source": "https://giki.edu.pk/admissions/admissions-undergraduates/ugrad-fees-and-expenses/",
+     "checked": "2026-12-24"
+    }
+   ]
   },
   {
    "slug": "gomal-university",
@@ -875,7 +1003,65 @@
    "emailDomains": [],
    "sources": {
     "city": "https://gcuf.edu.pk/"
-   }
+   },
+   "fees": [
+    {
+     "program": "BS Computer Science",
+     "amount": 101300,
+     "year": "2025 fee list",
+     "note": "Morning programme: semester 1 Rs 53,900 + semester 2 Rs 47,400. Includes one-time admission (2,000), registration (2,000) and library security (2,500). Not included: Rs 1,500 degree/certificate verification charged in semester 2. Evening tuition is Rs 12,000 more per semester. From the university's 2025 fee file.",
+     "source": "https://admissions.gcuf.edu.pk/downloads/2025/Fee-Structure-2025.pdf",
+     "checked": "2026-12-24"
+    },
+    {
+     "program": "BS Software Engineering",
+     "amount": 101300,
+     "year": "2025 fee list",
+     "note": "Morning programme: semester 1 Rs 53,900 + semester 2 Rs 47,400. Includes one-time admission (2,000), registration (2,000) and library security (2,500). Not included: Rs 1,500 degree/certificate verification charged in semester 2. Evening tuition is Rs 12,000 more per semester. From the university's 2025 fee file.",
+     "source": "https://admissions.gcuf.edu.pk/downloads/2025/Fee-Structure-2025.pdf",
+     "checked": "2026-12-24"
+    },
+    {
+     "program": "BS Data Science",
+     "amount": 101300,
+     "year": "2025 fee list",
+     "note": "Morning programme: semester 1 Rs 53,900 + semester 2 Rs 47,400. Includes one-time admission (2,000), registration (2,000) and library security (2,500). Not included: Rs 1,500 degree/certificate verification charged in semester 2. Evening tuition is Rs 12,000 more per semester. From the university's 2025 fee file.",
+     "source": "https://admissions.gcuf.edu.pk/downloads/2025/Fee-Structure-2025.pdf",
+     "checked": "2026-12-24"
+    },
+    {
+     "program": "BS Information Technology",
+     "amount": 101300,
+     "year": "2025 fee list",
+     "note": "Morning programme: semester 1 Rs 53,900 + semester 2 Rs 47,400. Includes one-time admission (2,000), registration (2,000) and library security (2,500). Not included: Rs 1,500 degree/certificate verification charged in semester 2. Evening tuition is Rs 12,000 more per semester. From the university's 2025 fee file.",
+     "source": "https://admissions.gcuf.edu.pk/downloads/2025/Fee-Structure-2025.pdf",
+     "checked": "2026-12-24"
+    },
+    {
+     "program": "BS Electrical Engineering",
+     "amount": 133300,
+     "year": "2025 fee list",
+     "note": "Morning programme: semester 1 Rs 69,900 + semester 2 Rs 63,400. Includes one-time admission (2,000), registration (2,000) and library security (2,500). Not included: Rs 1,500 degree/certificate verification charged in semester 2. Evening tuition is Rs 12,000 more per semester. From the university's 2025 fee file.",
+     "source": "https://admissions.gcuf.edu.pk/downloads/2025/Fee-Structure-2025.pdf",
+     "checked": "2026-12-24"
+    },
+    {
+     "program": "BSc Engineering Technology (Electrical, Civil, Mechanical, Chemical)",
+     "amount": 116300,
+     "year": "2025 fee list",
+     "note": "Morning programme: semester 1 Rs 61,400 + semester 2 Rs 54,900. Includes one-time admission (2,000), registration (2,000) and library security (2,500). Not included: Rs 1,500 degree/certificate verification charged in semester 2. Evening tuition is Rs 12,000 more per semester. From the university's 2025 fee file.",
+     "source": "https://admissions.gcuf.edu.pk/downloads/2025/Fee-Structure-2025.pdf",
+     "checked": "2026-12-24"
+    },
+    {
+     "program": "BS (H) Business Administration",
+     "amount": 85100,
+     "year": "2025 fee list",
+     "note": "Morning programme: semester 1 Rs 45,800 + semester 2 Rs 39,300. Includes one-time admission (2,000), registration (2,000) and library security (2,500). Not included: Rs 1,500 degree/certificate verification charged in semester 2. Evening tuition is Rs 12,000 more per semester. From the university's 2025 fee file.",
+     "source": "https://admissions.gcuf.edu.pk/downloads/2025/Fee-Structure-2025.pdf",
+     "checked": "2026-12-24"
+    }
+   ]
   },
   {
    "slug": "government-college-university-hyderabad",
@@ -1132,7 +1318,32 @@
    "emailDomains": null,
    "sources": {
     "city": "https://www.iba.edu.pk/iba-phone-directory.php"
-   }
+   },
+   "fees": [
+    {
+     "program": "BS Computer Science",
+     "amount": 1102500,
+     "year": "Fall 2026",
+     "note": "Tuition only: Rs 31,500 per credit hour x 35 first-year credits in the department's course outline. Not included: one-time admission charges of Rs 125,000, student activity charges of Rs 7,000, 3% Sindh sales tax where it applies, transport and hostel.",
+     "source": "https://iba.edu.pk/fee-structure.php",
+     "checked": "2026-12-24"
+    },
+    {
+     "program": "BBA",
+     "amount": 1165500,
+     "year": "Fall 2026",
+     "note": "Tuition only: Rs 31,500 per credit hour x 37 first-year credits (19 + 18) in the Program Announcement 2026-27. Not included: one-time admission charges of Rs 125,000, student activity charges of Rs 7,000, 3% Sindh sales tax where it applies, transport and hostel.",
+     "source": "https://iba.edu.pk/fee-structure.php",
+     "checked": "2026-12-24"
+    }
+   ],
+   "scholarships": [
+    {
+     "title": "IBA need-based financial assistance",
+     "coverage": "Need-based assistance ranging from 25% to 90% of tuition.",
+     "source": "https://www.iba.edu.pk/News/pa-2026-27.pdf"
+    }
+   ]
   },
   {
    "slug": "ibadat-international-university",
@@ -1238,7 +1449,49 @@
    "sources": {
     "city": "https://itu.edu.pk/",
     "emailDomains": "https://itu.edu.pk/"
-   }
+   },
+   "fees": [
+    {
+     "program": "BS Computer Science",
+     "amount": 415300,
+     "year": "Fall 2026 and Spring 2027",
+     "note": "Fall 2026 Rs 211,300 (tuition 164,000 + university dues 47,300) plus Spring 2027 Rs 204,000 (tuition 164,000 + university dues 40,000). Summer semester and repeat courses are charged separately.",
+     "source": "https://itu.edu.pk/admissions/bs-computer-science/",
+     "checked": "2026-12-24"
+    },
+    {
+     "program": "BS Software Engineering",
+     "amount": 415300,
+     "year": "Fall 2026 and Spring 2027",
+     "note": "Fall 2026 Rs 211,300 (tuition 164,000 + university dues 47,300) plus Spring 2027 Rs 204,000 (tuition 164,000 + university dues 40,000). Summer semester and repeat courses are charged separately.",
+     "source": "https://itu.edu.pk/admissions/bs-software-engineering/",
+     "checked": "2026-12-24"
+    },
+    {
+     "program": "BS Artificial Intelligence",
+     "amount": 415300,
+     "year": "Fall 2026 and Spring 2027",
+     "note": "Fall 2026 Rs 211,300 (tuition 164,000 + university dues 47,300) plus Spring 2027 Rs 204,000 (tuition 164,000 + university dues 40,000). Summer semester and repeat courses are charged separately.",
+     "source": "https://itu.edu.pk/admissions/bs-artificial-intelligence/",
+     "checked": "2026-12-24"
+    },
+    {
+     "program": "BS Electrical Engineering",
+     "amount": 415300,
+     "year": "Fall 2026 and Spring 2027",
+     "note": "Fall 2026 Rs 211,300 (tuition 164,000 + university dues 47,300) plus Spring 2027 Rs 204,000 (tuition 164,000 + university dues 40,000). Summer semester and repeat courses are charged separately.",
+     "source": "https://itu.edu.pk/admissions/bs-electrical-engineering/",
+     "checked": "2026-12-24"
+    },
+    {
+     "program": "BS Computer Engineering",
+     "amount": 415300,
+     "year": "Fall 2026 and Spring 2027",
+     "note": "Fall 2026 Rs 211,300 (tuition 164,000 + university dues 47,300) plus Spring 2027 Rs 204,000 (tuition 164,000 + university dues 40,000). Summer semester and repeat courses are charged separately.",
+     "source": "https://itu.edu.pk/admissions/bs-computer-engineering/",
+     "checked": "2026-12-24"
+    }
+   ]
   },
   {
    "slug": "institute-for-art-and-culture",
@@ -1433,7 +1686,65 @@
    "sources": {
     "city": "https://www.iub.edu.pk/contact",
     "emailDomains": "https://www.iub.edu.pk/contact"
-   }
+   },
+   "fees": [
+    {
+     "program": "BS Cyber Security & Digital Forensic",
+     "amount": 116490,
+     "year": "Fall 2025",
+     "note": "First semester Rs 65,000 (tuition 35,880 + other dues 29,120) + second semester Rs 51,490, from the Fall 2025 new-intake fee list. Rs 2,000 per semester extra where the classroom is air-conditioned.",
+     "source": "https://www.iub.edu.pk/uploads/2340/admission-fall-2025/fee-fall-2025/1752586420-revised-fee-structure-fall-2025-for-new-intake-only.pdf",
+     "checked": "2026-12-24"
+    },
+    {
+     "program": "BSc Electrical Power Engineering",
+     "amount": 116490,
+     "year": "Fall 2025",
+     "note": "First semester Rs 65,000 (tuition 35,880 + other dues 29,120) + second semester Rs 51,490, from the Fall 2025 new-intake fee list. Rs 2,000 per semester extra where the classroom is air-conditioned.",
+     "source": "https://www.iub.edu.pk/uploads/2340/admission-fall-2025/fee-fall-2025/1752586420-revised-fee-structure-fall-2025-for-new-intake-only.pdf",
+     "checked": "2026-12-24"
+    },
+    {
+     "program": "BSc Computer Systems Engineering",
+     "amount": 116490,
+     "year": "Fall 2025",
+     "note": "First semester Rs 65,000 (tuition 35,880 + other dues 29,120) + second semester Rs 51,490, from the Fall 2025 new-intake fee list. Rs 2,000 per semester extra where the classroom is air-conditioned.",
+     "source": "https://www.iub.edu.pk/uploads/2340/admission-fall-2025/fee-fall-2025/1752586420-revised-fee-structure-fall-2025-for-new-intake-only.pdf",
+     "checked": "2026-12-24"
+    },
+    {
+     "program": "BSc Civil Engineering",
+     "amount": 116490,
+     "year": "Fall 2025",
+     "note": "First semester Rs 65,000 (tuition 35,880 + other dues 29,120) + second semester Rs 51,490, from the Fall 2025 new-intake fee list. Rs 2,000 per semester extra where the classroom is air-conditioned.",
+     "source": "https://www.iub.edu.pk/uploads/2340/admission-fall-2025/fee-fall-2025/1752586420-revised-fee-structure-fall-2025-for-new-intake-only.pdf",
+     "checked": "2026-12-24"
+    },
+    {
+     "program": "BSc Electronics Engineering",
+     "amount": 116490,
+     "year": "Fall 2025",
+     "note": "First semester Rs 65,000 (tuition 35,880 + other dues 29,120) + second semester Rs 51,490, from the Fall 2025 new-intake fee list. Rs 2,000 per semester extra where the classroom is air-conditioned.",
+     "source": "https://www.iub.edu.pk/uploads/2340/admission-fall-2025/fee-fall-2025/1752586420-revised-fee-structure-fall-2025-for-new-intake-only.pdf",
+     "checked": "2026-12-24"
+    },
+    {
+     "program": "BSc Telecommunication Engineering",
+     "amount": 116490,
+     "year": "Fall 2025",
+     "note": "First semester Rs 65,000 (tuition 35,880 + other dues 29,120) + second semester Rs 51,490, from the Fall 2025 new-intake fee list. Rs 2,000 per semester extra where the classroom is air-conditioned.",
+     "source": "https://www.iub.edu.pk/uploads/2340/admission-fall-2025/fee-fall-2025/1752586420-revised-fee-structure-fall-2025-for-new-intake-only.pdf",
+     "checked": "2026-12-24"
+    },
+    {
+     "program": "BS Intelligent Systems & Robotics",
+     "amount": 116490,
+     "year": "Fall 2025",
+     "note": "First semester Rs 65,000 (tuition 35,880 + other dues 29,120) + second semester Rs 51,490, from the Fall 2025 new-intake fee list. Rs 2,000 per semester extra where the classroom is air-conditioned.",
+     "source": "https://www.iub.edu.pk/uploads/2340/admission-fall-2025/fee-fall-2025/1752586420-revised-fee-structure-fall-2025-for-new-intake-only.pdf",
+     "checked": "2026-12-24"
+    }
+   ]
   },
   {
    "slug": "isra-university",
@@ -1807,7 +2118,17 @@
    "emailDomains": null,
    "sources": {
     "city": "https://lums.edu.pk/"
-   }
+   },
+   "fees": [
+    {
+     "program": "BS Computer Science",
+     "amount": 1557200,
+     "year": "2026-27",
+     "note": "Year 1 tuition only: Rs 824,400 (Fall 2026) + Rs 732,800 (Spring 2027), at Rs 45,800 per credit hour. Any admission, registration, security deposit or hostel charges are not included.",
+     "source": "https://lums.edu.pk/programmes/bs-computer-science",
+     "checked": "2026-12-24"
+    }
+   ]
   },
   {
    "slug": "malir-university-of-science-and-technology",
@@ -2384,7 +2705,73 @@
    "emailDomains": null,
    "sources": {
     "city": "https://nust.edu.pk/"
-   }
+   },
+   "fees": [
+    {
+     "program": "BS Computer Science",
+     "amount": 443500,
+     "year": "2026-27",
+     "note": "Tuition Rs 216,750 x 2 semesters, plus miscellaneous charges Rs 5,000 x 2. National students, computing/engineering rate. One-time admission processing fee (Rs 35,000), refundable security deposit (Rs 10,000) and hostel not included.",
+     "source": "https://nust.edu.pk/admissions/fee-structure/undergraduate-financial-matters/",
+     "checked": "2026-12-24"
+    },
+    {
+     "program": "Bachelor of Software Engineering",
+     "amount": 443500,
+     "year": "2026-27",
+     "note": "Tuition Rs 216,750 x 2 semesters, plus miscellaneous charges Rs 5,000 x 2. National students, computing/engineering rate. One-time admission processing fee (Rs 35,000), refundable security deposit (Rs 10,000) and hostel not included.",
+     "source": "https://nust.edu.pk/admissions/fee-structure/undergraduate-financial-matters/",
+     "checked": "2026-12-24"
+    },
+    {
+     "program": "BS Artificial Intelligence",
+     "amount": 443500,
+     "year": "2026-27",
+     "note": "Tuition Rs 216,750 x 2 semesters, plus miscellaneous charges Rs 5,000 x 2. National students, computing/engineering rate. One-time admission processing fee (Rs 35,000), refundable security deposit (Rs 10,000) and hostel not included.",
+     "source": "https://nust.edu.pk/admissions/fee-structure/undergraduate-financial-matters/",
+     "checked": "2026-12-24"
+    },
+    {
+     "program": "BS Data Science",
+     "amount": 443500,
+     "year": "2026-27",
+     "note": "Tuition Rs 216,750 x 2 semesters, plus miscellaneous charges Rs 5,000 x 2. National students, computing/engineering rate. One-time admission processing fee (Rs 35,000), refundable security deposit (Rs 10,000) and hostel not included.",
+     "source": "https://nust.edu.pk/admissions/fee-structure/undergraduate-financial-matters/",
+     "checked": "2026-12-24"
+    },
+    {
+     "program": "Bachelor of Electrical Engineering",
+     "amount": 443500,
+     "year": "2026-27",
+     "note": "Tuition Rs 216,750 x 2 semesters, plus miscellaneous charges Rs 5,000 x 2. National students, computing/engineering rate. One-time admission processing fee (Rs 35,000), refundable security deposit (Rs 10,000) and hostel not included.",
+     "source": "https://nust.edu.pk/admissions/fee-structure/undergraduate-financial-matters/",
+     "checked": "2026-12-24"
+    },
+    {
+     "program": "Bachelor of Mechanical Engineering",
+     "amount": 443500,
+     "year": "2026-27",
+     "note": "Tuition Rs 216,750 x 2 semesters, plus miscellaneous charges Rs 5,000 x 2. National students, computing/engineering rate. One-time admission processing fee (Rs 35,000), refundable security deposit (Rs 10,000) and hostel not included.",
+     "source": "https://nust.edu.pk/admissions/fee-structure/undergraduate-financial-matters/",
+     "checked": "2026-12-24"
+    },
+    {
+     "program": "BE Civil Engineering",
+     "amount": 443500,
+     "year": "2026-27",
+     "note": "Tuition Rs 216,750 x 2 semesters, plus miscellaneous charges Rs 5,000 x 2. National students, computing/engineering rate. One-time admission processing fee (Rs 35,000), refundable security deposit (Rs 10,000) and hostel not included.",
+     "source": "https://nust.edu.pk/admissions/fee-structure/undergraduate-financial-matters/",
+     "checked": "2026-12-24"
+    },
+    {
+     "program": "BBA",
+     "amount": 630900,
+     "year": "2026-27",
+     "note": "Tuition Rs 302,950 x 2 semesters, plus miscellaneous charges Rs 5,000 x 2 and Harvard Business School licensing fee Rs 15,000 per year. National students. One-time admission processing fee (Rs 35,000), refundable security deposit (Rs 10,000) and hostel not included.",
+     "source": "https://nust.edu.pk/admissions/fee-structure/undergraduate-financial-matters/",
+     "checked": "2026-12-24"
+    }
+   ]
   },
   {
    "slug": "paf-air-war-college-institute",
@@ -2629,7 +3016,33 @@
    "emailDomains": [],
    "sources": {
     "city": "https://qau.edu.pk/"
-   }
+   },
+   "fees": [
+    {
+     "program": "BS Computer Science",
+     "amount": 136980,
+     "year": "Fall 2026",
+     "note": "Regular (not self-finance/evening) fee: Rs 68,490 per semester x 2. One-time admission fee of Rs 38,040, advance tax and any other charges not included.",
+     "source": "https://qau.edu.pk/bachelor-fee-structure/",
+     "checked": "2026-12-24"
+    },
+    {
+     "program": "BS Information Technology",
+     "amount": 136980,
+     "year": "Fall 2026",
+     "note": "Regular (not self-finance/evening) fee: Rs 68,490 per semester x 2. One-time admission fee of Rs 38,040, advance tax and any other charges not included.",
+     "source": "https://qau.edu.pk/bachelor-fee-structure/",
+     "checked": "2026-12-24"
+    },
+    {
+     "program": "BS Business Administration",
+     "amount": 136980,
+     "year": "Fall 2026",
+     "note": "Regular (not self-finance/evening) fee: Rs 68,490 per semester x 2. Listed by the university under QASMS, Business Administration. One-time admission fee of Rs 35,040, advance tax and any other charges not included.",
+     "source": "https://qau.edu.pk/bachelor-fee-structure/",
+     "checked": "2026-12-24"
+    }
+   ]
   },
   {
    "slug": "qurtuba-university-of-science-and-information-technology",
@@ -3388,7 +3801,33 @@
    "sources": {
     "city": "https://ucp.edu.pk/",
     "emailDomains": "https://ucp.edu.pk/"
-   }
+   },
+   "fees": [
+    {
+     "program": "BS Computer Science",
+     "amount": 565420,
+     "year": "2026-27",
+     "note": "Rs 16,630 per credit hour x 34 first-year credits (semesters 1 and 2 of the plan on UCP's program page). One-time admission fee of Rs 28,000 not included. Fees are revised every year.",
+     "source": "https://ucp.edu.pk/admissions/fee-structure/",
+     "checked": "2026-12-24"
+    },
+    {
+     "program": "BS Software Engineering",
+     "amount": 475800,
+     "year": "2026-27",
+     "note": "Rs 15,860 per credit hour x 30 first-year credits (semesters 1 and 2 of the plan on UCP's program page). One-time admission fee of Rs 28,000 not included. Fees are revised every year.",
+     "source": "https://ucp.edu.pk/admissions/fee-structure/",
+     "checked": "2026-12-24"
+    },
+    {
+     "program": "BS Data Science",
+     "amount": 475800,
+     "year": "2026-27",
+     "note": "Rs 15,860 per credit hour x 30 first-year credits (semesters 1 and 2 of the plan on UCP's program page). One-time admission fee of Rs 28,000 not included. Fees are revised every year.",
+     "source": "https://ucp.edu.pk/admissions/fee-structure/",
+     "checked": "2026-12-24"
+    }
+   ]
   },
   {
    "slug": "university-of-chakwal",
@@ -3816,7 +4255,57 @@
    "emailDomains": [],
    "sources": {
     "city": "https://www.umt.edu.pk/contact-us.aspx"
-   }
+   },
+   "fees": [
+    {
+     "program": "BS Computer Science",
+     "amount": 572500,
+     "year": "2026",
+     "note": "4 quarterly (half-semester) installments of Rs 143,125. UMT calls the program fee tentative. The sheet lists a Rs 30,000 admission fee, a Rs 5,000 registration fee per semester and government tax separately; they are not added here.",
+     "source": "https://admin.umt.edu.pk/Media/Site/oia1/FileManager/2026/updatedBSPDF.pdf",
+     "checked": "2026-12-24"
+    },
+    {
+     "program": "BS Software Engineering",
+     "amount": 547500,
+     "year": "2026",
+     "note": "4 quarterly (half-semester) installments of Rs 136,875. UMT calls the program fee tentative. The sheet lists a Rs 30,000 admission fee, a Rs 5,000 registration fee per semester and government tax separately; they are not added here.",
+     "source": "https://admin.umt.edu.pk/Media/Site/oia1/FileManager/2026/updatedBSPDF.pdf",
+     "checked": "2026-12-24"
+    },
+    {
+     "program": "BS Artificial Intelligence",
+     "amount": 572500,
+     "year": "2026",
+     "note": "4 quarterly (half-semester) installments of Rs 143,125. UMT calls the program fee tentative. The sheet lists a Rs 30,000 admission fee, a Rs 5,000 registration fee per semester and government tax separately; they are not added here.",
+     "source": "https://admin.umt.edu.pk/Media/Site/oia1/FileManager/2026/updatedBSPDF.pdf",
+     "checked": "2026-12-24"
+    },
+    {
+     "program": "BS Data Science",
+     "amount": 472500,
+     "year": "2026",
+     "note": "4 quarterly (half-semester) installments of Rs 118,125. UMT calls the program fee tentative. The sheet lists a Rs 30,000 admission fee, a Rs 5,000 registration fee per semester and government tax separately; they are not added here.",
+     "source": "https://admin.umt.edu.pk/Media/Site/oia1/FileManager/2026/updatedBSPDF.pdf",
+     "checked": "2026-12-24"
+    },
+    {
+     "program": "BS Cyber Security",
+     "amount": 472500,
+     "year": "2026",
+     "note": "4 quarterly (half-semester) installments of Rs 118,125. UMT calls the program fee tentative. The sheet lists a Rs 30,000 admission fee, a Rs 5,000 registration fee per semester and government tax separately; they are not added here.",
+     "source": "https://admin.umt.edu.pk/Media/Site/oia1/FileManager/2026/updatedBSPDF.pdf",
+     "checked": "2026-12-24"
+    },
+    {
+     "program": "BS Information Technology",
+     "amount": 447500,
+     "year": "2026",
+     "note": "4 quarterly (half-semester) installments of Rs 111,875. UMT calls the program fee tentative. The sheet lists a Rs 30,000 admission fee, a Rs 5,000 registration fee per semester and government tax separately; they are not added here.",
+     "source": "https://admin.umt.edu.pk/Media/Site/oia1/FileManager/2026/updatedBSPDF.pdf",
+     "checked": "2026-12-24"
+    }
+   ]
   },
   {
    "slug": "university-of-mianwali",
@@ -4140,7 +4629,24 @@
    "sources": {
     "city": "https://pu.edu.pk/page/show/contact-us.html",
     "emailDomains": "https://pu.edu.pk/page/show/contact-us.html"
-   }
+   },
+   "scholarships": [
+    {
+     "title": "Professional Educational Foundation (PEF) scholarship",
+     "coverage": "Merit-cum-need; covers the full morning-programme tuition fee, about Rs 70,000 a year, about 100 available each year (as listed by FCIT).",
+     "source": "https://pucit.edu.pk/fee-structure/"
+    },
+    {
+     "title": "HEC Need-Based Scholarship Program",
+     "coverage": "About Rs 68,000 a year (as listed by FCIT).",
+     "source": "https://pucit.edu.pk/fee-structure/"
+    },
+    {
+     "title": "Punjab Educational Endowment Fund (PEEF)",
+     "coverage": "About Rs 35,000 a year (as listed by FCIT).",
+     "source": "https://pucit.edu.pk/fee-structure/"
+    }
+   ]
   },
   {
    "slug": "university-of-turbat",

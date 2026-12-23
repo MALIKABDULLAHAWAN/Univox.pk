@@ -1,0 +1,206 @@
+{
+ "university": "mehran-university-of-engineering-and-technology",
+ "programs": [
+  {
+   "slug": "bs-artificial-intelligence",
+   "name": "BS in Artificial Intelligence",
+   "level": "Bachelor",
+   "offeredBy": null,
+   "catalogueYear": "23 Batch & onwards",
+   "totalCredits": 130,
+   "note": "Pre-Medical students also take two non-credit courses: Foundation-I (semester 1) and Foundation-II (semester 2).",
+   "source": "https://sw.muet.edu.pk/downloads/bs_curriculum.pdf",
+   "checked": "2026-12-24",
+   "semesters": [
+    {
+     "semester": 1,
+     "courses": [
+      {"code": "BSSE101", "title": "Professional Practices", "credits": "2+0"},
+      {"code": "BSSE102", "title": "Programming Fundamentals", "credits": "3+1"},
+      {"code": "ENG101", "title": "Functional English", "credits": "3+0"},
+      {"code": "BSSE103", "title": "Introduction to Info. & Comm. Technologies", "credits": "2+1"},
+      {"code": "EL119", "title": "Applied Physics", "credits": "3+0"}
+     ]
+    },
+    {
+     "semester": 2,
+     "courses": [
+      {"code": "BSSE121", "title": "Object Oriented Programming", "credits": "3+1"},
+      {"code": "BSSE122", "title": "Economics & Management", "credits": "2+0"},
+      {"code": "BSSE123", "title": "Database Systems", "credits": "3+1"},
+      {"code": "MATH108", "title": "Applied Calculus", "credits": "3+0"},
+      {"code": "IS111 / SS104", "title": "Islamic Studies / Ethics", "credits": "2+0"},
+      {"code": "PS106", "title": "Pakistan Studies", "credits": "2+0"}
+     ]
+    },
+    {
+     "semester": 3,
+     "courses": [
+      {"code": "BSSE201", "title": "Data Structures & Algorithms", "credits": "3+1"},
+      {"code": "BSSE202", "title": "Computer Organization & Assembly Language", "credits": "2+1"},
+      {"code": "BSSE203", "title": "Digital Logic Design", "credits": "2+1"},
+      {"code": "BSSE204", "title": "Software Engineering", "credits": "3+0"},
+      {"code": "MATH212", "title": "Linear Algebra & Analytical Geometry", "credits": "3+0"}
+     ]
+    },
+    {
+     "semester": 4,
+     "courses": [
+      {"code": "BSSE221", "title": "Operating Systems", "credits": "3+1"},
+      {"code": "BSSE222", "title": "Analysis of Algorithms", "credits": "3+0"},
+      {"code": "BSSE223", "title": "Computer Networks", "credits": "3+1"},
+      {"code": "MATH214", "title": "Statistics & Probability", "credits": "3+0"},
+      {"code": "ENG201", "title": "Communication Skills", "credits": "2+0"}
+     ]
+    },
+    {
+     "semester": 5,
+     "courses": [
+      {"code": "AI301", "title": "Programming for AI", "credits": "2+1"},
+      {"code": "AI302", "title": "Machine Learning", "credits": "2+1"},
+      {"code": "BSSE303", "title": "AI Elective - I (HCI)", "credits": "3+0"},
+      {"code": "BSSE305", "title": "Information Security", "credits": "3+0"},
+      {"code": "BSSE306", "title": "Discrete Structures", "credits": "3+0"},
+      {"code": "ENT321", "title": "Introduction to Entrepreneurship and Creativity", "credits": "3+0"}
+     ]
+    },
+    {
+     "semester": 6,
+     "courses": [
+      {"code": "AI321", "title": "AI Elective - II (AOT)", "credits": "3+0"},
+      {"code": "AI323", "title": "AI Elective - III (SI)", "credits": "3+0"},
+      {"code": "AI325", "title": "Artificial Intelligence", "credits": "3+1"},
+      {"code": "BSSE326", "title": "Parallel and Distributed Computing", "credits": "2+1"},
+      {"code": "AI327", "title": "Knowledge Representation & Reasoning", "credits": "3+0"},
+      {"code": "ENG301", "title": "Technical & Scientific Writing", "credits": "2+0"}
+     ]
+    },
+    {
+     "semester": 7,
+     "courses": [
+      {"code": "AI401", "title": "Artificial Neural Networks", "credits": "2+1"},
+      {"code": "AI402", "title": "AI Elective - IV (DM)", "credits": "2+1"},
+      {"code": "AI404", "title": "AI Elective - V (RL)", "credits": "3+0"},
+      {"code": "AI406", "title": "AI Elective - VI (NLP)", "credits": "3+0"},
+      {"code": "BSSE408", "title": "Digital Marketing", "credits": "2+0"},
+      {"code": "AI498", "title": "Thesis/FYDP - I", "credits": "0+3"}
+     ]
+    },
+    {
+     "semester": 8,
+     "courses": [
+      {"code": "AI421", "title": "Computer Vision", "credits": "2+1"},
+      {"code": "AI422", "title": "AI Elective - VII (DL)", "credits": "3+0"},
+      {"code": "BSSE424", "title": "Computational Sustainability", "credits": "2+0"},
+      {"code": "BSSE425", "title": "Internet of Things", "credits": "2+0"},
+      {"code": "AI499", "title": "Thesis/FYDP - II", "credits": "0+3"}
+     ]
+    }
+   ]
+  },
+  {
+   "slug": "be-civil-engineering",
+   "name": "B.E. (Civil Engineering)",
+   "level": "Bachelor",
+   "offeredBy": null,
+   "catalogueYear": "24CE Batch & onwards",
+   "totalCredits": 138,
+   "note": "The document's heading also says '24-Batch only'. A Survey Camp (semester 3) and a 6-8 week internship (semester 6) are required without credit.",
+   "source": "https://site.muet.edu.pk/sites/default/files/images/users/57/24CE%20Batch%20Curriculum%20(28.09.26).pdf",
+   "checked": "2026-12-24",
+   "semesters": [
+    {
+     "semester": 1,
+     "courses": [
+      {"code": "CE103", "title": "Geometrical Drawing", "credits": "1+1"},
+      {"code": "CE107", "title": "Civil Engineering Materials", "credits": "2+1"},
+      {"code": "CE119", "title": "Applied Physics", "credits": "3+1"},
+      {"code": "FE101", "title": "Functional English", "credits": "3+0"},
+      {"code": "CE131", "title": "Application of Information and Communication Technologies (ICT)", "credits": "2+1"},
+      {"code": "MTH101", "title": "Quantitative Reasoning-I", "credits": "3+0"}
+     ]
+    },
+    {
+     "semester": 2,
+     "courses": [
+      {"code": "CE113", "title": "Engineering Surveying", "credits": "3+1"},
+      {"code": "CE141", "title": "Computer Programming", "credits": "2+1"},
+      {"code": "PS112", "title": "Pakistan Studies", "credits": "2+0"},
+      {"code": "SS111/SS104", "title": "Islamic Studies / Ethics", "credits": "2+0"},
+      {"code": "CE123", "title": "Civil Engineering Drawing & Graphics", "credits": "1+2"},
+      {"code": "CE127", "title": "Geology for Engineers", "credits": "2+0"},
+      {"code": null, "title": "Communication Skills or any other from Elective-I list", "credits": "2+0"}
+     ]
+    },
+    {
+     "semester": 3,
+     "courses": [
+      {"code": "CE212", "title": "Mechanics of Solids-I", "credits": "2+1"},
+      {"code": "MTH202", "title": "Quantitative Reasoning-II", "credits": "3+0"},
+      {"code": "CE227", "title": "Fluid Mechanics and Hydraulics", "credits": "3+1"},
+      {"code": "PS207", "title": "Ideology and Constitution of Pakistan", "credits": "2+0"},
+      {"code": "CE223", "title": "Structural Analysis-I", "credits": "2+0"},
+      {"code": "CE266", "title": "Concrete Technology", "credits": "2+1"}
+     ]
+    },
+    {
+     "semester": 4,
+     "courses": [
+      {"code": "CE242", "title": "Applied Hydraulics", "credits": "2+1"},
+      {"code": "CE232", "title": "Construction Engineering", "credits": "2+0"},
+      {"code": "CE251", "title": "Mechanics of Solids-II", "credits": "3+0"},
+      {"code": "MTH209", "title": "Applied Calculus", "credits": "3+0"},
+      {"code": "CE272", "title": "Structural Analysis-II", "credits": "3+0"},
+      {"code": "CE203", "title": "Geo Informatics", "credits": "2+1"},
+      {"code": "CE281", "title": "Civics and Community Services", "credits": "1+1"}
+     ]
+    },
+    {
+     "semester": 5,
+     "courses": [
+      {"code": "MTH321", "title": "Applied Numerical Methods", "credits": "2+1"},
+      {"code": "CE307", "title": "Railways and Waterways Engineering", "credits": "2+0"},
+      {"code": "CE338", "title": "Reinforced Concrete Design-I", "credits": "3+0"},
+      {"code": "CE363", "title": "Hydrology", "credits": "2+0"},
+      {"code": "CE355", "title": "Project Management", "credits": "2+0"},
+      {"code": "CE351", "title": "Environmental Engineering-I", "credits": "2+1"},
+      {"code": "ENG307", "title": "Expository Writing", "credits": "3+0"}
+     ]
+    },
+    {
+     "semester": 6,
+     "courses": [
+      {"code": "CE366", "title": "Geometric Design of Highways and Airports", "credits": "2+0"},
+      {"code": "CE326", "title": "Soil Mechanics", "credits": "3+1"},
+      {"code": "CE381", "title": "Reinforced Concrete Design-II", "credits": "3+1"},
+      {"code": "CE342", "title": "Quantity Surveying and Estimation", "credits": "3+0"},
+      {"code": "CE376", "title": "Modelling and Simulation", "credits": "0+1"},
+      {"code": "CE386", "title": "Environmental Engineering-II", "credits": "3+0"}
+     ]
+    },
+    {
+     "semester": 7,
+     "courses": [
+      {"code": "CE411", "title": "Geotechnical Engineering", "credits": "3+1"},
+      {"code": "CE451", "title": "Traffic Engineering and Pavement Design", "credits": "2+1"},
+      {"code": "CE456", "title": "Steel Structures", "credits": "2+0"},
+      {"code": null, "title": "CE Elective-II (Engineering Economics or any other subject from elective list)", "credits": "2+0"},
+      {"code": "CE476", "title": "Architecture and Town Planning", "credits": "2+0"},
+      {"code": "CE498", "title": "Final Year Project (FYP)-I", "credits": "0+3"}
+     ]
+    },
+    {
+     "semester": 8,
+     "courses": [
+      {"code": "CE426", "title": "Foundation Engineering", "credits": "3+0"},
+      {"code": "CE443", "title": "Irrigation and Drainage Engineering", "credits": "3+1"},
+      {"code": "CE439", "title": "Construction Planning & Management", "credits": "3+0"},
+      {"code": "CE481", "title": "Entrepreneurship", "credits": "1+0"},
+      {"code": "CE486", "title": "Occupational Health & Safety", "credits": "1+0"},
+      {"code": "CE499", "title": "Final Year Project (FYP)-II", "credits": "0+3"}
+     ]
+    }
+   ]
+  }
+ ]
+}

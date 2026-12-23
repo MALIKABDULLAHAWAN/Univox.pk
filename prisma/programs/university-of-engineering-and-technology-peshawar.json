@@ -1,0 +1,102 @@
+{
+ "university": "university-of-engineering-and-technology-peshawar",
+ "programs": [
+  {
+   "slug": "bs-computer-science",
+   "name": "BS Computer Science",
+   "level": "Bachelor",
+   "offeredBy": "Department of Computer Science",
+   "catalogueYear": null,
+   "totalCredits": 130,
+   "note": "This is the pre-engineering track. Pre-medical students take non-credit Maths-I and Maths-II in the first two semesters, and their calculus courses move one semester later. Domain electives are chosen later. The document does not state a batch.",
+   "source": "https://www.uetpeshawar.edu.pk/wp-content/uploads/2025/03/Scheme-of-Studies-BS-CS-and-BS-DS-CS-IT.pdf",
+   "checked": "2026-12-24",
+   "semesters": [
+    {
+     "semester": 1,
+     "courses": [
+      {"code": "CS-101", "title": "Applications of ICT", "credits": "3"},
+      {"code": "CS-102", "title": "Programming Fundamentals", "credits": "4"},
+      {"code": "CS-103", "title": "Discrete Structures", "credits": "3"},
+      {"code": "BSI-122", "title": "Calculus and Analytic Geometry", "credits": "3"},
+      {"code": "BSI-131", "title": "Functional English", "credits": "3"}
+     ]
+    },
+    {
+     "semester": 2,
+     "courses": [
+      {"code": "CS-104", "title": "Object Oriented Programming", "credits": "4"},
+      {"code": "CS-105", "title": "Digital Logic Design", "credits": "3"},
+      {"code": "CS-106", "title": "Database Systems", "credits": "4"},
+      {"code": "BSI-112", "title": "Multivariable Calculus", "credits": "3"},
+      {"code": "BSI-101", "title": "Islamic Studies", "credits": "2"}
+     ]
+    },
+    {
+     "semester": 3,
+     "courses": [
+      {"code": "CS-201", "title": "Computer Org. & Assembly Language", "credits": "3"},
+      {"code": "CS-202", "title": "Automata Theory", "credits": "3"},
+      {"code": "CS-203", "title": "Data Structures", "credits": "4"},
+      {"code": "CS-204", "title": "Software Engineering", "credits": "3"},
+      {"code": "BSI-351", "title": "Statistics & Probability", "credits": "3"},
+      {"code": null, "title": "General Education I", "credits": "2"}
+     ]
+    },
+    {
+     "semester": 4,
+     "courses": [
+      {"code": "CS-205", "title": "Artificial Intelligence", "credits": "3"},
+      {"code": "CS-206", "title": "Operating Systems", "credits": "3"},
+      {"code": "CS-207", "title": "Introduction to Data Science", "credits": "3"},
+      {"code": "BSI-111", "title": "Linear Algebra", "credits": "3"},
+      {"code": null, "title": "Domain Elective I", "credits": "3"},
+      {"code": null, "title": "General Education II", "credits": "3"}
+     ]
+    },
+    {
+     "semester": 5,
+     "courses": [
+      {"code": "CS-301", "title": "HCI & Computer Graphics", "credits": "3"},
+      {"code": "CS-302", "title": "Computer Networks", "credits": "3"},
+      {"code": "CS-303", "title": "Analysis of Algorithms", "credits": "3"},
+      {"code": "CS-304", "title": "Information Security", "credits": "3"},
+      {"code": null, "title": "Elective Supporting (Social Science)", "credits": "3"},
+      {"code": null, "title": "Domain Elective 2", "credits": "3"}
+     ]
+    },
+    {
+     "semester": 6,
+     "courses": [
+      {"code": "CS-305", "title": "Compiler Construction", "credits": "3"},
+      {"code": "CS-306", "title": "Parallel & Distributed Computing", "credits": "3"},
+      {"code": "CS-307", "title": "Advanced Database Management Systems", "credits": "3"},
+      {"code": "BSI-141", "title": "Communication and Presentation Skills", "credits": "3"},
+      {"code": null, "title": "Domain Elective 3", "credits": "3"},
+      {"code": null, "title": "Domain Elective 4", "credits": "3"}
+     ]
+    },
+    {
+     "semester": 7,
+     "courses": [
+      {"code": "CS-400", "title": "Final Year Project I", "credits": "3"},
+      {"code": "CS-401", "title": "Expository Writing", "credits": "3"},
+      {"code": "CS-402", "title": "Entrepreneurship", "credits": "2"},
+      {"code": null, "title": "Domain Elective 5", "credits": "3"},
+      {"code": null, "title": "Domain Elective 6", "credits": "3"}
+     ]
+    },
+    {
+     "semester": 8,
+     "courses": [
+      {"code": "CS-400", "title": "Final Year Project II", "credits": "3"},
+      {"code": "BSI-110", "title": "Ideology and Constitution of Pakistan", "credits": "2"},
+      {"code": "CS-403", "title": "Ethical & Legal Issues in Computing", "credits": "2"},
+      {"code": null, "title": "Civics and Community Engagement", "credits": "2"},
+      {"code": null, "title": "Domain Elective 7", "credits": "3"}
+     ]
+    }
+   ]
+  }
+ ]
+}

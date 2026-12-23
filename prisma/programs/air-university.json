@@ -1,0 +1,240 @@
+{
+ "university": "air-university",
+ "programs": [
+  {
+   "slug": "bs-computer-science",
+   "name": "BS Computer Science",
+   "level": "Bachelor",
+   "offeredBy": "Department of Computer Science, Kamra campus",
+   "catalogueYear": null,
+   "totalCredits": 135,
+   "note": "This is the plan on the Kamra campus site; other campuses may differ. No batch year is printed.",
+   "source": "https://aack.au.edu.pk/pages/departments/Computer_Science/Scheme%20of%20Studies.pdf",
+   "checked": "2026-12-24",
+   "semesters": [
+    {
+     "semester": 1,
+     "courses": [
+      {"code": "HU119", "title": "English Comprehension and Composition", "credits": "3"},
+      {"code": "PH 102", "title": "Applied Physics", "credits": "3+1"},
+      {"code": "HU 115", "title": "Pakistan Studies", "credits": "2"},
+      {"code": "CS180", "title": "Introduction to Information and Communication Technologies", "credits": "2"},
+      {"code": "CS180L", "title": "Introduction to Information and Communication Technologies Lab", "credits": "0+1"},
+      {"code": "CS111", "title": "Programming Fundamentals", "credits": "3"},
+      {"code": "CS111L", "title": "Programming Fundamentals Lab", "credits": "0+1"}
+     ]
+    },
+    {
+     "semester": 2,
+     "courses": [
+      {"code": "HU120", "title": "Communication and Presentation Skills", "credits": "3"},
+      {"code": "MA110", "title": "Calculus & Analytical Geometry", "credits": "3"},
+      {"code": "CS112", "title": "Object Oriented Programming", "credits": "3"},
+      {"code": "CS112L", "title": "Object Oriented Programming Lab", "credits": "0+1"},
+      {"code": "HU118", "title": "Islamic Studies", "credits": "2"},
+      {"code": "EE223", "title": "Digital Logic Design", "credits": "3"},
+      {"code": "EE223L", "title": "Digital Logic Design Lab", "credits": "0+1"}
+     ]
+    },
+    {
+     "semester": 3,
+     "courses": [
+      {"code": "CS270", "title": "Professional Practices", "credits": "3"},
+      {"code": "CS214", "title": "Data Structures and Algorithms", "credits": "3"},
+      {"code": "CS214L", "title": "Data Structures and Algorithms Lab", "credits": "0+1"},
+      {"code": "CS223", "title": "Computer Organization and Assembly Language", "credits": "3"},
+      {"code": "CS223L", "title": "Computer Organization & Assembly Language Lab", "credits": "0+1"},
+      {"code": "MA105", "title": "Multivariable Calculus", "credits": "3"},
+      {"code": "MA216", "title": "Discrete Structures", "credits": "3"}
+     ]
+    },
+    {
+     "semester": 4,
+     "courses": [
+      {"code": "MA301", "title": "Probability and Statistics", "credits": "3"},
+      {"code": "CS225", "title": "Operating Systems", "credits": "3"},
+      {"code": "CS225L", "title": "Operating Systems Lab", "credits": "0+1"},
+      {"code": "CS281", "title": "Mobile Computing (CS-Elective-I)", "credits": "2"},
+      {"code": "CS281L", "title": "Mobile Computing Lab (CS-Elective-I Lab)", "credits": "0+1"},
+      {"code": "CS230", "title": "Database Systems", "credits": "3"},
+      {"code": "CS230L", "title": "Database Systems Lab", "credits": "0+1"},
+      {"code": "MA201", "title": "Linear Algebra", "credits": "3"}
+     ]
+    },
+    {
+     "semester": 5,
+     "courses": [
+      {"code": "CS360", "title": "Computer Networks", "credits": "3"},
+      {"code": "CS360L", "title": "Computer Networks Lab", "credits": "0+1"},
+      {"code": "MA202", "title": "Numerical Analysis and Computation", "credits": "3"},
+      {"code": "CS332", "title": "Design and Analysis of Algorithms", "credits": "3"},
+      {"code": "HU317", "title": "Interpersonal Skills / Public Relations", "credits": "3"},
+      {"code": "CS382", "title": "Visual Programming (CS Elective-II)", "credits": "3"},
+      {"code": "CS382L", "title": "Visual Programming Lab (CS Elective-II Lab)", "credits": "0+1"}
+     ]
+    },
+    {
+     "semester": 6,
+     "courses": [
+      {"code": "CS333", "title": "Theory of Automata", "credits": "3"},
+      {"code": "CS340", "title": "Artificial Intelligence", "credits": "3"},
+      {"code": "CS340L", "title": "Artificial Intelligence Lab", "credits": "0+1"},
+      {"code": "CS371", "title": "Software Engineering", "credits": "2"},
+      {"code": "CS371L", "title": "Software Engineering Lab", "credits": "0+1"},
+      {"code": "CS3XX", "title": "CS Elective-III", "credits": "3"},
+      {"code": "CS3XXL", "title": "CS Elective-III Lab", "credits": "0+1"},
+      {"code": "CS3XX", "title": "CS Elective-IV", "credits": "3"},
+      {"code": "CS494", "title": "Final Project-I", "credits": "0+1"}
+     ]
+    },
+    {
+     "semester": 7,
+     "courses": [
+      {"code": "HU401", "title": "Technical and Business Writing", "credits": "3"},
+      {"code": "CS426", "title": "Parallel and Distributed Computing", "credits": "2"},
+      {"code": "CS426", "title": "Parallel and Distributed Computing Lab", "credits": "0+1"},
+      {"code": "CS415", "title": "Information Security", "credits": "3"},
+      {"code": "CS495", "title": "Final Project – II", "credits": "0+2"},
+      {"code": "BA356", "title": "Uni. Elective-I", "credits": "3"},
+      {"code": "MA478", "title": "Graph Theory", "credits": "3"}
+     ]
+    },
+    {
+     "semester": 8,
+     "courses": [
+      {"code": "CS434", "title": "Compiler Construction", "credits": "2"},
+      {"code": "CS434L", "title": "Compiler Construction Lab", "credits": "0+1"},
+      {"code": "HU414", "title": "University Elective-V", "credits": "1"},
+      {"code": "CS 406", "title": "CS Elective-V", "credits": "3"},
+      {"code": "CS406L", "title": "CS Elective-V Lab", "credits": "0+1"},
+      {"code": "BA354", "title": "Uni. Elective-II (Management)", "credits": "3"},
+      {"code": "EN212", "title": "Chinese (Foreign Language)", "credits": "3"},
+      {"code": "CS496", "title": "Final Project-III", "credits": "0+3"}
+     ]
+    }
+   ]
+  },
+  {
+   "slug": "bs-cyber-security",
+   "name": "BS Cyber Security",
+   "level": "Bachelor",
+   "offeredBy": "Department of Cyber Security",
+   "catalogueYear": "Fall 2023",
+   "totalCredits": 134,
+   "note": "The 134 credits include a 3-credit summer internship (CY 490, 6-8 weeks) placed after Semester 4, not shown in the semesters here. Pre-medical students also take two non-credit maths courses: Foundational Mathematics (Semester 1) and Pre-Calculus (Semester 2).",
+   "source": "https://au.edu.pk/Pages/Faculties/FCAI/Departments/CYS/CYS_Programdesc.aspx",
+   "checked": "2026-12-24",
+   "semesters": [
+    {
+     "semester": 1,
+     "courses": [
+      {"code": "EL170", "title": "Functional English", "credits": "3"},
+      {"code": "CY102", "title": "Introduction to Cyber Security", "credits": "2"},
+      {"code": "CY102L", "title": "Introduction to Cyber Security Lab", "credits": "0+1"},
+      {"code": "CS181", "title": "Application of Information and Communication Technologies", "credits": "2"},
+      {"code": "CS181L", "title": "Application of Information and Communication Technologies Lab", "credits": "0+1"},
+      {"code": "CS111", "title": "Programming Fundamentals", "credits": "3"},
+      {"code": "CS111L", "title": "Programming Fundamentals Lab", "credits": "0+1"},
+      {"code": "HU124", "title": "Islamic Studies and Ethics", "credits": "2"},
+      {"code": "MA216", "title": "Discrete Structures", "credits": "3"}
+     ]
+    },
+    {
+     "semester": 2,
+     "courses": [
+      {"code": "SE101", "title": "Introduction to Software Engineering", "credits": "3"},
+      {"code": "CS112", "title": "Object Oriented Programming", "credits": "3"},
+      {"code": "CS112L", "title": "Object Oriented Programming Lab", "credits": "0+1"},
+      {"code": "EE123", "title": "Digital Logic Design", "credits": "2"},
+      {"code": "EE123L", "title": "Digital Logic Design Lab", "credits": "0+1"},
+      {"code": "PH111", "title": "Applied Physics", "credits": "2"},
+      {"code": "PH111L", "title": "Applied Physics Lab", "credits": "0+1"},
+      {"code": "MA201", "title": "Linear Algebra", "credits": "3"}
+     ]
+    },
+    {
+     "semester": 3,
+     "courses": [
+      {"code": "CY371", "title": "Information Assurance", "credits": "3"},
+      {"code": "CS260", "title": "Computer Networks", "credits": "2"},
+      {"code": "CS260L", "title": "Computer Networks Lab", "credits": "0+1"},
+      {"code": "CS216", "title": "Data Structures", "credits": "3"},
+      {"code": "CS216L", "title": "Data Structures Lab", "credits": "0+1"},
+      {"code": "MA110", "title": "Calculus and Analytical Geometry", "credits": "3"},
+      {"code": "CS226", "title": "Computer Organization and Assembly Language", "credits": "2"},
+      {"code": "CS226L", "title": "Computer Organization and Assembly Language Lab", "credits": "0+1"},
+      {"code": "SSXXX", "title": "Social Science Elective", "credits": "2"}
+     ]
+    },
+    {
+     "semester": 4,
+     "courses": [
+      {"code": "CS325", "title": "Operating Systems", "credits": "2"},
+      {"code": "CS325L", "title": "Operating Systems Lab", "credits": "0+1"},
+      {"code": "CY256", "title": "Secure Software Design and Development", "credits": "2"},
+      {"code": "CY256L", "title": "Secure Software Design and Development Lab", "credits": "0+1"},
+      {"code": "CY223", "title": "Network Security", "credits": "3"},
+      {"code": "CY223L", "title": "Network Security Lab", "credits": "0+1"},
+      {"code": "CYXXX", "title": "Cyber Security Elective I", "credits": "2"},
+      {"code": "CYXXXL", "title": "Cyber Security Elective I Lab", "credits": "0+1"},
+      {"code": "MA105", "title": "Multivariable Calculus", "credits": "3"}
+     ]
+    },
+    {
+     "semester": 5,
+     "courses": [
+      {"code": "CY 334", "title": "Digital Forensics", "credits": "2"},
+      {"code": "CY 334L", "title": "Digital Forensics Lab", "credits": "0+1"},
+      {"code": "CS426", "title": "Parallel and Distributed Computing", "credits": "2"},
+      {"code": "CS426L", "title": "Parallel and Distributed Computing Lab", "credits": "0+1"},
+      {"code": "EL271", "title": "Expository Writing", "credits": "3"},
+      {"code": "CS344", "title": "Artificial Intelligence", "credits": "2"},
+      {"code": "CS344L", "title": "Artificial Intelligence Lab", "credits": "0+1"},
+      {"code": "CYXXX", "title": "Cyber Security Elective II", "credits": "2"},
+      {"code": "CYXXX", "title": "Cyber Security Elective II Lab", "credits": "0+1"},
+      {"code": "HU411", "title": "Civics and Community Engagements", "credits": "2"}
+     ]
+    },
+    {
+     "semester": 6,
+     "courses": [
+      {"code": "CS130", "title": "Database Systems", "credits": "3"},
+      {"code": "CS130L", "title": "Database Systems Lab", "credits": "0+1"},
+      {"code": "CYXXX", "title": "Cyber Security Elective III", "credits": "2"},
+      {"code": "CYXXXL", "title": "Cyber Security Elective III Lab", "credits": "0+1"},
+      {"code": "CYXXX", "title": "Cyber Security Elective IV", "credits": "2"},
+      {"code": "CYXXXL", "title": "Cyber Security Elective IV Lab", "credits": "0+1"},
+      {"code": "EL400", "title": "Technical and Business Writing", "credits": "3"},
+      {"code": "BA353", "title": "Entrepreneurship", "credits": "2"},
+      {"code": "CY491", "title": "Final Year Project-I", "credits": "0+1"}
+     ]
+    },
+    {
+     "semester": 7,
+     "courses": [
+      {"code": "MA301", "title": "Probability and Statistics", "credits": "3"},
+      {"code": null, "title": "Supporting Elective", "credits": "3"},
+      {"code": "CS332", "title": "Design and Analysis of Algorithms", "credits": "3"},
+      {"code": "CYXXX", "title": "Cyber Security Elective V", "credits": "2"},
+      {"code": "CYXXXL", "title": "Cyber Security Elective V Lab", "credits": "0+1"},
+      {"code": "CYXXX", "title": "Cyber Security Elective VI", "credits": "2"},
+      {"code": "CYXXXL", "title": "Cyber Security Elective VI Lab", "credits": "0+1"},
+      {"code": "CY492", "title": "Final Year Project – II", "credits": "0+2"}
+     ]
+    },
+    {
+     "semester": 8,
+     "courses": [
+      {"code": "CS470", "title": "Professional Practices", "credits": "2"},
+      {"code": "CYXXX", "title": "Cyber Security Elective VII", "credits": "2"},
+      {"code": "CYXXXL", "title": "Cyber Security Elective VII Lab", "credits": "0+1"},
+      {"code": "HU405", "title": "Ideology and Constitution of Pakistan", "credits": "2"},
+      {"code": "CS215", "title": "Information Security", "credits": "2"},
+      {"code": "CS215L", "title": "Information Security Lab", "credits": "0+1"},
+      {"code": "CY493", "title": "Final Year Project – III", "credits": "0+3"}
+     ]
+    }
+   ]
+  }
+ ]
+}

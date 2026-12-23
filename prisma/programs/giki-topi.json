@@ -1,0 +1,114 @@
+{
+ "university": "giki-topi",
+ "programs": [
+  {
+   "slug": "bs-data-science",
+   "name": "BS in Data Science",
+   "level": "Bachelor",
+   "offeredBy": "FCSE",
+   "catalogueYear": null,
+   "totalCredits": 131,
+   "note": "From a file the institute named as its 2023 FCSE prospectus; newer batches may follow a changed plan. Credits show the credit hours, then (lecture hours-lab hours). Electives are chosen from a list.",
+   "source": "https://giki.edu.pk/wp-content/uploads/2024/01/Prospectus-FCSE-2023-v1.6-DS-Semester-wise-Breakdown.pdf",
+   "checked": "2026-12-24",
+   "semesters": [
+    {
+     "semester": 1,
+     "courses": [
+      {"code": "CH101", "title": "Applied Chemistry & Environment", "credits": "2 (2-0)"},
+      {"code": "CH161", "title": "Occupational Health and Safety", "credits": "1 (1-0)"},
+      {"code": "CS101", "title": "Computing and AI", "credits": "2 (2-0)"},
+      {"code": "HM101", "title": "Communication Skills", "credits": "3 (1-6)"},
+      {"code": "MT101", "title": "Calculus I", "credits": "3 (3-0)"},
+      {"code": "PH101", "title": "Applied Physics", "credits": "3 (3-0)"},
+      {"code": "CS101L", "title": "Computing and AI Lab", "credits": "1 (0-3)"},
+      {"code": "IF101L", "title": "Innovation and Makers Lab I", "credits": "1 (0-3)"},
+      {"code": "PH101L", "title": "Applied Physics Lab", "credits": "1 (0-3)"}
+     ]
+    },
+    {
+     "semester": 2,
+     "courses": [
+      {"code": "CS112", "title": "Object Oriented Programming and Design", "credits": "3 (3-0)"},
+      {"code": "ES111", "title": "Probability and Statistics", "credits": "3 (3-0)"},
+      {"code": "HM102", "title": "Critical Thinking and Expository Writing", "credits": "3 (2-3)"},
+      {"code": "MM101", "title": "Materials and Nanotechnology", "credits": "2 (2-0)"},
+      {"code": "MT102", "title": "Differential Equations and Linear Algebra I", "credits": "3 (3-0)"},
+      {"code": "CS112L", "title": "Object Oriented Programming and Design Lab", "credits": "1 (0-3)"},
+      {"code": "IF102L", "title": "Innovation and Makers Lab II", "credits": "1 (0-3)"},
+      {"code": "MM101L", "title": "Materials and Nanotechnology Lab", "credits": "1 (0-3)"}
+     ]
+    },
+    {
+     "semester": 3,
+     "courses": [
+      {"code": "CE221", "title": "Digital Logic Design", "credits": "3 (3-0)"},
+      {"code": "CS202", "title": "Information and Communication Technologies", "credits": "2 (2-0)"},
+      {"code": "CS231", "title": "Discrete Mathematics", "credits": "3 (3-0)"},
+      {"code": "CS221", "title": "Data Structures and Algorithms", "credits": "3 (3-0)"},
+      {"code": "DS221", "title": "Inferential Statistics and Applied Probability", "credits": "3 (3-0)"},
+      {"code": "CE221L", "title": "Digital Logic Design Lab", "credits": "1 (0-3)"},
+      {"code": "CS221L", "title": "Data Structures and Algorithms Lab", "credits": "1 (0-3)"}
+     ]
+    },
+    {
+     "semester": 4,
+     "courses": [
+      {"code": "CE222", "title": "Computer Organization & Assembly Language", "credits": "3 (3-0)"},
+      {"code": "CS241", "title": "Database Management Systems", "credits": "3 (3-0)"},
+      {"code": "DS211", "title": "Theory of Data Science", "credits": "3 (3-0)"},
+      {"code": "ES205", "title": "Advanced Linear Algebra", "credits": "3 (3-0)"},
+      {"code": "HM211", "title": "Pakistan and Islamic Studies", "credits": "3 (3-0)"},
+      {"code": "CE222L", "title": "Computer Organization & Assembly Lang. Lab", "credits": "1 (0-3)"},
+      {"code": "CS241L", "title": "Database Management Systems", "credits": "1 (0-3)"}
+     ]
+    },
+    {
+     "semester": 5,
+     "courses": [
+      {"code": "CS311", "title": "Operating Systems", "credits": "3 (3-0)"},
+      {"code": "CS331", "title": "Software Engineering", "credits": "3 (3-0)"},
+      {"code": "CS351", "title": "Artificial Intelligence", "credits": "3 (3-0)"},
+      {"code": "CS391", "title": "Entrepreneurship and Technology Commercialization", "credits": "3 (3-0)"},
+      {"code": "DS341", "title": "Data Mining", "credits": "3 (3-0)"},
+      {"code": "CS311L", "title": "Operating Systems Lab", "credits": "1 (0-3)"},
+      {"code": "CS351L", "title": "Artificial Intelligence Lab", "credits": "1 (0-3)"}
+     ]
+    },
+    {
+     "semester": 6,
+     "courses": [
+      {"code": "CE313", "title": "Computer Communications and Networks", "credits": "3 (3-0)"},
+      {"code": "CS322", "title": "Design & Analysis of Algorithms", "credits": "3 (3-0)"},
+      {"code": "CS392", "title": "Professional Issues in IT", "credits": "3 (3-0)"},
+      {"code": "DS351", "title": "Data Visualization", "credits": "2 (2-0)"},
+      {"code": "XX3xx", "title": "DS Elective (Breadth) I", "credits": "3 (3-0)"},
+      {"code": "DS351L", "title": "Data Visualization Lab", "credits": "1 (0-3)"}
+     ]
+    },
+    {
+     "semester": 7,
+     "courses": [
+      {"code": "CS462", "title": "Parallel Processing & Distributed Computing", "credits": "3 (3-0)"},
+      {"code": "CS481", "title": "Senior Design Project (Part-I)", "credits": "3 (3-0)"},
+      {"code": "DS431", "title": "Data Warehousing & Business Intelligence", "credits": "3 (3-0)"},
+      {"code": "DS461", "title": "Big Data Analytics", "credits": "3 (3-0)"},
+      {"code": "XX4xx", "title": "DS Specialization Elective (Breadth) II", "credits": "3 (3-0)"},
+      {"code": "DS431L", "title": "Data Warehousing & Business Intelligence Lab", "credits": "1 (0-3)"},
+      {"code": "DS461L", "title": "Big Data Analytics Lab", "credits": "1 (0-3)"}
+     ]
+    },
+    {
+     "semester": 8,
+     "courses": [
+      {"code": "CS471", "title": "Data & Network Security", "credits": "3 (3-0)"},
+      {"code": "CS482", "title": "Senior Design Project (Part-II)", "credits": "3 (3-0)"},
+      {"code": "CS494", "title": "Software Project Management", "credits": "3 (3-0)"},
+      {"code": "DS4xx", "title": "DS Specialization Elective (Depth)", "credits": "3 (3-0)"},
+      {"code": "XX4xx", "title": "DS Specialization Elective (Breadth) III", "credits": "3 (3-0)"}
+     ]
+    }
+   ]
+  }
+ ]
+}
