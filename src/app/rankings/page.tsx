@@ -10,7 +10,8 @@ import { MIN_REVIEWS_THRESHOLD } from '@/lib/ranking';
 export const dynamic = 'force-dynamic';
 export const metadata: Metadata = { title: 'Rankings · UniVox PK' };
 
-export default async function RankingsPage({ searchParams }: { searchParams: Record<string, string | string[] | undefined> }) {
+export default async function RankingsPage(props: { searchParams: Promise<Record<string, string | string[] | undefined>> }) {
+  const searchParams = await props.searchParams;
   const all = await getUniversitySummaries();
   const filters = parseFilters(searchParams);
   const results = filterUniversities(all, filters);

@@ -10,7 +10,8 @@ export const metadata: Metadata = { title: 'Universities · UniVox PK' };
 
 const PAGE_SIZE = 12;
 
-export default async function BrowseUniversitiesPage({ searchParams }: { searchParams: Record<string, string | string[] | undefined> }) {
+export default async function BrowseUniversitiesPage(props: { searchParams: Promise<Record<string, string | string[] | undefined>> }) {
+  const searchParams = await props.searchParams;
   const all = await getUniversitySummaries();
   const filters = parseFilters(searchParams);
   const results = filterUniversities(all, filters);

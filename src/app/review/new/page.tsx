@@ -7,7 +7,8 @@ import { emailMatchesDomains } from '@/lib/verification';
 
 export const dynamic = 'force-dynamic';
 
-export default async function WriteReviewPage({ searchParams }: { searchParams: { university?: string; department?: string; course?: string } }) {
+export default async function WriteReviewPage(props: { searchParams: Promise<{ university?: string; department?: string; course?: string }> }) {
+  const searchParams = await props.searchParams;
   const query = new URLSearchParams(searchParams as Record<string, string>).toString();
   const user = await requirePageUser(query ? `/review/new?${query}` : '/review/new');
 

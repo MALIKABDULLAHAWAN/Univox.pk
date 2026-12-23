@@ -8,7 +8,7 @@ import path from 'node:path';
 import { ApiError } from '@/lib/api';
 import { MAX_EVIDENCE_BYTES, sanitizeEvidence } from '@/lib/evidence-files';
 
-const root = () => path.resolve(process.env.EVIDENCE_DIR ?? '.data/evidence');
+const root = () => path.resolve(/*turbopackIgnore: true*/ process.env.EVIDENCE_DIR ?? '.data/evidence');
 const resolve = (name: string) => path.join(root(), path.basename(name));
 
 export async function saveImage(file: File) {

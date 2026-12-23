@@ -8,7 +8,8 @@ import { prisma } from '@/lib/prisma';
 
 export const dynamic = 'force-dynamic';
 
-export default async function CoursePage({ params }: { params: { id: string; deptId: string; courseId: string } }) {
+export default async function CoursePage(props: { params: Promise<{ id: string; deptId: string; courseId: string }> }) {
+  const params = await props.params;
   const course = await prisma.course.findFirst({
     where: { slug: params.courseId, department: { slug: params.deptId, university: { slug: params.id } } },
     include: { department: { include: { university: true } } },

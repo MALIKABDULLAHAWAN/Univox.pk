@@ -8,10 +8,11 @@ const schema = z.object({
 });
 
 /** The review stays visible until a moderator decides. */
-export const POST = route<{ params: { id: string } }>(async (request, { params }) => {
+export const POST = route<{ params: Promise<{ id: string }> }>(async (request, { params }) => {
+  const { id } = await params;
   const user = await requireUser();
   const input = await readJson(request, schema);
-  const review = await prisma.review.findUnique({ where: { id: params.id } });
+  const review = await prisma.review.findUnique({ where: { id } });
   if (!review || review.status !== 'PUBLISHED') throw new ApiError(404, 'Review not found');
   if (review.userId === user.id) throw new ApiError(400, 'You cannot flag your own review');
   await requireVerified(user.id, review.universityId);

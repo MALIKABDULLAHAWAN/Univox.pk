@@ -4,7 +4,8 @@ import { safeCallbackPath } from '@/lib/safe-redirect';
 
 export const dynamic = 'force-dynamic';
 
-export default function SignUpPage({ searchParams }: { searchParams: { callbackUrl?: string; error?: string } }) {
+export default async function SignUpPage(props: { searchParams: Promise<{ callbackUrl?: string; error?: string }> }) {
+  const searchParams = await props.searchParams;
   return (
     <AuthForm
       mode="signup"

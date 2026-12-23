@@ -10,7 +10,9 @@ export const dynamic = 'force-dynamic';
 
 const card = 'bg-surface border border-border rounded-[24px] p-6';
 
-export default async function DepartmentPage({ params, searchParams }: { params: { id: string; deptId: string }; searchParams: { view?: string } }) {
+export default async function DepartmentPage(props: { params: Promise<{ id: string; deptId: string }>; searchParams: Promise<{ view?: string }> }) {
+  const params = await props.params;
+  const searchParams = await props.searchParams;
   const department = await prisma.department.findFirst({
     where: { slug: params.deptId, university: { slug: params.id } },
     include: {

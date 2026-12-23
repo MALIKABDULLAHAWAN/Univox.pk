@@ -7,10 +7,11 @@ import { screenComment } from '@/lib/screening';
 const schema = z.object({ comment: z.string().trim().min(MIN_COMMENT_LENGTH).max(MAX_COMMENT_LENGTH) });
 
 /** An edit adds a revision and sends the review back to moderation. */
-export const PATCH = route<{ params: { id: string } }>(async (request, { params }) => {
+export const PATCH = route<{ params: Promise<{ id: string }> }>(async (request, { params }) => {
+  const { id } = await params;
   const user = await requireUser();
   const { comment } = await readJson(request, schema);
-  const review = await prisma.review.findUnique({ where: { id: params.id } });
+  const review = await prisma.review.findUnique({ where: { id } });
   if (!review || review.userId !== user.id) throw new ApiError(404, 'Review not found');
   if (review.status === 'REJECTED') throw new ApiError(409, 'A removed review cannot be edited');
   await requireVerified(user.id, review.universityId);

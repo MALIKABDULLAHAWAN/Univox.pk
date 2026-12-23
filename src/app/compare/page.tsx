@@ -8,7 +8,8 @@ import { getUniversitySummaries, type UniversitySummary } from '@/lib/data';
 export const dynamic = 'force-dynamic';
 export const metadata: Metadata = { title: 'Compare · UniVox PK' };
 
-export default async function ComparePage({ searchParams }: { searchParams: { u?: string | string[] } }) {
+export default async function ComparePage(props: { searchParams: Promise<{ u?: string | string[] }> }) {
+  const searchParams = await props.searchParams;
   const all = await getUniversitySummaries();
   const slugs = [searchParams.u ?? []].flat();
   const chosen = slugs.flatMap((slug) => all.find((u) => u.slug === slug) ?? []).slice(0, 3);

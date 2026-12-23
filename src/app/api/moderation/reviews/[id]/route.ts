@@ -11,10 +11,11 @@ const schema = z
   })
   .refine((v) => v.action === 'approve' || Boolean(v.reason), { message: 'Give a reason', path: ['reason'] });
 
-export const POST = route<{ params: { id: string } }>(async (request, { params }) => {
+export const POST = route<{ params: Promise<{ id: string }> }>(async (request, { params }) => {
+  const { id } = await params;
   const moderator = await requireModerator();
   const { action, reason, hash } = await readJson(request, schema);
-  const review = await prisma.review.findUnique({ where: { id: params.id } });
+  const review = await prisma.review.findUnique({ where: { id } });
   if (!review) throw new ApiError(404, 'Review not found');
   if (review.hash !== hash) throw new ApiError(409, 'The author changed this review. Reload and read it again.');
   if (review.userId === moderator.id) throw new ApiError(403, 'You cannot moderate your own review');

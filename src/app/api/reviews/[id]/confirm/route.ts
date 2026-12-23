@@ -1,9 +1,10 @@
 import { ApiError, isDuplicate, requireUser, requireVerified, route } from '@/lib/api';
 import { prisma } from '@/lib/prisma';
 
-export const POST = route<{ params: { id: string } }>(async (_request, { params }) => {
+export const POST = route<{ params: Promise<{ id: string }> }>(async (_request, { params }) => {
+  const { id } = await params;
   const user = await requireUser();
-  const review = await prisma.review.findUnique({ where: { id: params.id } });
+  const review = await prisma.review.findUnique({ where: { id } });
   if (!review || review.status !== 'PUBLISHED') throw new ApiError(404, 'Review not found');
   if (review.userId === user.id) throw new ApiError(400, 'You cannot confirm your own review');
   await requireVerified(user.id, review.universityId);

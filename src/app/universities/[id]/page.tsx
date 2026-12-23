@@ -22,7 +22,9 @@ const TABS = [
 
 const card = 'bg-surface border border-border rounded-[24px] p-6';
 
-export default async function UniversityPage({ params, searchParams }: { params: { id: string }; searchParams: { tab?: string; dept?: string } }) {
+export default async function UniversityPage(props: { params: Promise<{ id: string }>; searchParams: Promise<{ tab?: string; dept?: string }> }) {
+  const params = await props.params;
+  const searchParams = await props.searchParams;
   const summary = (await getUniversitySummaries()).find((u) => u.slug === params.id);
   if (!summary) notFound();
   const university = await prisma.university.findUniqueOrThrow({

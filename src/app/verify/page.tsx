@@ -3,7 +3,8 @@ import { requirePageUser } from '@/lib/session';
 
 export const dynamic = 'force-dynamic';
 
-export default async function VerifyPage({ searchParams }: { searchParams: { token?: string } }) {
+export default async function VerifyPage(props: { searchParams: Promise<{ token?: string }> }) {
+  const searchParams = await props.searchParams;
   const token = searchParams.token ?? '';
   await requirePageUser(`/verify?token=${encodeURIComponent(token)}`);
   return (
