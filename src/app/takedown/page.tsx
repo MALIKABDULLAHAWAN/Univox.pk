@@ -3,10 +3,12 @@
 import { useState } from 'react';
 import Button from '@/components/ui/Button';
 import TextInput from '@/components/ui/TextInput';
+import { apiRequest } from '@/components/api-client';
 import { ShieldAlert, CheckCircle2 } from 'lucide-react';
 
 export default function TakedownPage() {
   const [submitted, setSubmitted] = useState(false);
+  const [error, setError] = useState('');
   const [formData, setFormData] = useState({
     name: '',
     institution: '',
@@ -16,9 +18,15 @@ export default function TakedownPage() {
     details: '',
   });
 
-  const handleSubmit = (e: React.FormEvent) => {
+  const handleSubmit = async (e: React.FormEvent) => {
     e.preventDefault();
-    setSubmitted(true);
+    setError('');
+    try {
+      await apiRequest('/api/takedown', 'POST', formData);
+      setSubmitted(true);
+    } catch (err) {
+      setError((err as Error).message);
+    }
   };
 
   if (submitted) {
@@ -29,7 +37,7 @@ export default function TakedownPage() {
         </div>
         <h1 className="text-3xl font-serif font-bold">Request Received</h1>
         <p className="text-sm text-text-muted max-w-md mx-auto">
-          Your notice has been routed to the UniVox PK Legal & Moderation Board. We review official institutional submissions within 3 business days.
+          Your notice is in the moderation queue.
         </p>
         <Button href="/" variant="secondary">
           Return to Home
@@ -112,6 +120,8 @@ export default function TakedownPage() {
             required
           />
         </div>
+
+        {error && <p role="alert" className="text-sm text-red-600">{error}</p>}
 
         <Button type="submit" variant="primary" className="w-full">
           Submit Formal Notice

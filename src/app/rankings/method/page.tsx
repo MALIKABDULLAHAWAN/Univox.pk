@@ -45,13 +45,13 @@ export default function RankingMethodologyPage() {
             <div className="p-4 rounded-xl bg-background border border-border">
               <span className="font-bold text-violet-700 dark:text-violet-400">15% — Scholarship Availability (H)</span>
               <p className="text-xs text-text-muted mt-1">
-                Evaluates the percentage of students receiving need-based and merit aid (e.g. LUMS NOP, HEC Ehsaas, Ihsan Trust).
+                Counts the scholarships listed for the university: 34 points each, up to 100. A starting assumption.
               </p>
             </div>
             <div className="p-4 rounded-xl bg-background border border-border">
               <span className="font-bold text-blue-700 dark:text-blue-400">20% — Infrastructure & Facilities (I)</span>
               <p className="text-xs text-text-muted mt-1">
-                Verified ratings covering academic labs, computing resources, libraries, hostels, and campus reliability.
+                The average labs and facilities rating from verified reviews, dampened the same way as R.
               </p>
             </div>
           </div>
@@ -81,20 +81,20 @@ export default function RankingMethodologyPage() {
         <section className="space-y-4">
           <h2 className="text-2xl font-serif font-bold">Budget Tier Thresholds</h2>
           <p className="text-sm text-text leading-relaxed">
-            Tuition tiers in Pakistan are categorized into three percentile bands updated each academic year:
+            Each fee is compared with other universities’ fees for the same program. The bands are the bottom, middle and top third of that comparison, so they move as fees are added:
           </p>
           <div className="grid grid-cols-1 sm:grid-cols-3 gap-4">
             <div className="p-4 rounded-2xl bg-emerald-50 dark:bg-emerald-950/40 border border-emerald-200 dark:border-emerald-800">
               <div className="font-bold text-sm text-emerald-800 dark:text-emerald-300">Budget-friendly</div>
-              <p className="text-xs text-text-muted mt-1">Below PKR 250,000 / year (primarily public sector universities).</p>
+              <p className="text-xs text-text-muted mt-1">Fees in the cheapest third.</p>
             </div>
             <div className="p-4 rounded-2xl bg-amber-50 dark:bg-amber-950/40 border border-amber-200 dark:border-amber-800">
               <div className="font-bold text-sm text-amber-800 dark:text-amber-300">Mid-range</div>
-              <p className="text-xs text-text-muted mt-1">PKR 250,000 – 600,000 / year (semi-government and mid-tier private).</p>
+              <p className="text-xs text-text-muted mt-1">Fees in the middle third.</p>
             </div>
             <div className="p-4 rounded-2xl bg-violet-50 dark:bg-violet-950/40 border border-violet-200 dark:border-violet-800">
               <div className="font-bold text-sm text-violet-800 dark:text-violet-300">Premium</div>
-              <p className="text-xs text-text-muted mt-1">Above PKR 600,000 / year (private institutions with substantial endowments).</p>
+              <p className="text-xs text-text-muted mt-1">Fees in the dearest third.</p>
             </div>
           </div>
         </section>
@@ -105,7 +105,7 @@ export default function RankingMethodologyPage() {
           <div className="space-y-1">
             <div className="font-bold text-sm">Transparency Guarantee</div>
             <p className="text-xs leading-relaxed opacity-90">
-              Fee schedules on UniVox PK are backed by direct links to public university admission portals and timestamped verification records. No institution can pay to alter its score or remove verified reviews.
+              Each fee links to its source where one is known, and says whether it has been checked. All weights are starting assumptions to be tuned. No institution can pay to alter its score or remove verified reviews.
             </p>
           </div>
         </section>

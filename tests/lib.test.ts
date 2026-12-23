@@ -1,0 +1,273 @@
+import { test } from 'node:test';
+import assert from 'node:assert/strict';
+import {
+  calculateBayesianScore,
+  calculateCombinedScore,
+  normalizeFeeToScore,
+  scoreUniversities,
+  type ScoringUniversity,
+} from '../src/lib/ranking.ts';
+import { academicYearFor, hashReview, pseudonymFor, type HashedReview } from '../src/lib/review-rules.ts';
+import { emailMatchesDomains, hashToken, newToken } from '../src/lib/verification.ts';
+import { screenComment } from '../src/lib/screening.ts';
+import { rateWindow } from '../src/lib/rate-limit.ts';
+import { supabaseStorage } from '../src/lib/supabase-storage.ts';
+import { detectType, sanitizeEvidence, MAX_EVIDENCE_BYTES } from '../src/lib/evidence-files.ts';
+import { passwordProblems } from '../src/lib/password.ts';
+import { safeCallbackPath } from '../src/lib/safe-redirect.ts';
+import { filterUniversities, parseFilters, type FilterableUniversity } from '../src/lib/filters.ts';
+
+const uni = (id: string, fee: number, stars: number[], program = 'BS Computer Science'): ScoringUniversity => ({
+  id,
+  fees: [{ programName: program, amount: fee }],
+  scholarshipCount: 2,
+  ratings: stars.map((overall, i) => ({ reviewerId: `${id}-${i}`, overall, facilities: overall })),
+});
+
+test('Bayesian average pulls small samples toward the site mean', () => {
+  assert.equal(calculateBayesianScore(0, 5, 3), 0);
+  assert.equal(calculateBayesianScore(5, 5, 3), 4);
+  assert.ok(calculateBayesianScore(100, 5, 3) >= 4.9);
+});
+
+test('combined score uses the 30/35/15/20 weights', () => {
+  assert.equal(
+    calculateCombinedScore({ costScore: 100, reviewScore: 0, scholarshipScore: 0, infraScore: 0 }),
+    30
+  );
+  assert.equal(
+    calculateCombinedScore({ costScore: 100, reviewScore: 100, scholarshipScore: 100, infraScore: 100 }),
+    100
+  );
+});
+
+test('cheaper fees score higher', () => {
+  assert.equal(normalizeFeeToScore(100, 100, 500), 100);
+  assert.equal(normalizeFeeToScore(500, 100, 500), 0);
+  assert.equal(normalizeFeeToScore(300, 300, 300), 100);
+});
+
+test('no score below five published reviews', () => {
+  const result = scoreUniversities([uni('a', 100, [5, 5, 5, 5])]).get('a')!;
+  assert.equal(result.score, null);
+  assert.equal(result.breakdown, null);
+  assert.equal(result.reviewCount, 4);
+});
+
+test('several reviews by one student count as one voice', () => {
+  const oneStudent = uni('a', 100, [5, 5, 5, 5, 5, 5]);
+  oneStudent.ratings = oneStudent.ratings.map((r) => ({ ...r, reviewerId: 'same' }));
+  const result = scoreUniversities([oneStudent]).get('a')!;
+  assert.equal(result.score, null);
+  assert.equal(result.reviewCount, 6);
+});
+
+test('no score without a fee, because cost cannot be judged', () => {
+  const noFee = { ...uni('a', 100, [4, 4, 4, 4, 4]), fees: [] };
+  const result = scoreUniversities([noFee]).get('a')!;
+  assert.equal(result.score, null);
+  assert.equal(result.tier, null);
+});
+
+test('with equal reviews the cheaper university ranks higher and tiers differ', () => {
+  const stars = [4, 4, 4, 4, 4];
+  const results = scoreUniversities([uni('cheap', 100, stars), uni('mid', 300, stars), uni('dear', 900, stars)]);
+  assert.ok(results.get('cheap')!.score! > results.get('dear')!.score!);
+  assert.equal(results.get('cheap')!.tier, 'Budget-friendly');
+  assert.equal(results.get('mid')!.tier, 'Mid-range');
+  assert.equal(results.get('dear')!.tier, 'Premium');
+});
+
+test('fees are compared within a program', () => {
+  const stars = [4, 4, 4, 4, 4];
+  const results = scoreUniversities([
+    uni('cs1', 500, stars),
+    uni('cs2', 900, stars),
+    uni('bba1', 50, stars, 'BBA'),
+    uni('bba2', 100, stars, 'BBA'),
+  ]);
+  assert.equal(results.get('cs1')!.breakdown!.cost, 100);
+  assert.equal(results.get('bba2')!.breakdown!.cost, 0);
+});
+
+test('academic year turns over in August', () => {
+  assert.equal(academicYearFor(new Date('2026-07-31T00:00:00Z')), '2025-26');
+  assert.equal(academicYearFor(new Date('2026-08-01T00:00:00Z')), '2026-27');
+});
+
+test('review hash is repeatable and changes with any edit', () => {
+  const review: HashedReview = {
+    userId: 'u1',
+    universityId: 'x',
+    departmentId: null,
+    courseId: null,
+    program: 'BS CS',
+    enrollmentYear: 2023,
+    ratings: { overall: 4 },
+    comment: 'Good labs',
+    isAnonymous: true,
+  };
+  const at = new Date('2026-12-01T00:00:00Z');
+  assert.equal(hashReview(review, at), hashReview({ ...review }, at));
+  assert.notEqual(hashReview(review, at), hashReview({ ...review, comment: 'Good labs.' }, at));
+  assert.notEqual(hashReview(review, at), hashReview({ ...review, ratings: { overall: 5 } }, at));
+});
+
+test('pseudonym is stable per university and differs between them', () => {
+  assert.equal(pseudonymFor('u1', 'a', 's'), pseudonymFor('u1', 'a', 's'));
+  assert.notEqual(pseudonymFor('u1', 'a', 's'), pseudonymFor('u1', 'b', 's'));
+});
+
+test('only the university domain and its subdomains verify', () => {
+  const domains = ['nust.edu.pk', 'seecs.edu.pk'];
+  assert.ok(emailMatchesDomains('a@nust.edu.pk', domains));
+  assert.ok(emailMatchesDomains('A@Student.NUST.edu.pk', domains));
+  assert.ok(!emailMatchesDomains('a@evilnust.edu.pk', domains));
+  assert.ok(!emailMatchesDomains('a@nust.edu.pk.evil.com', domains));
+  assert.ok(!emailMatchesDomains('a@b@nust.edu.pk', domains));
+  assert.ok(!emailMatchesDomains('a@gmail.com', []));
+});
+
+test('verification tokens are stored only as hashes', () => {
+  const { token, tokenHash, expiresAt } = newToken();
+  assert.equal(tokenHash, hashToken(token));
+  assert.notEqual(tokenHash, token);
+  assert.ok(expiresAt.getTime() > Date.now());
+});
+
+test('screening holds personal details and allegations, and asks to rephrase rudeness', () => {
+  assert.equal(screenComment('Labs are well equipped and teachers answer questions.').outcome, 'clean');
+  assert.equal(screenComment('Call me on 0300-1234567 for notes').outcome, 'hold');
+  assert.equal(screenComment('CNIC 37405-1234567-1').outcome, 'hold');
+  assert.equal(screenComment('The office takes rishwat for transcripts').outcome, 'hold');
+  assert.equal(screenComment('The teacher is stupid').outcome, 'rephrase');
+});
+
+test('rate limit windows are per caller and hide who the caller is', () => {
+  const first = rateWindow('sign-in', 'a@nust.edu.pk', 1000, 5200);
+  assert.equal(first.key, rateWindow('sign-in', 'a@nust.edu.pk', 1000, 5900).key);
+  assert.notEqual(first.key, rateWindow('sign-in', 'a@nust.edu.pk', 1000, 6000).key);
+  assert.notEqual(first.key, rateWindow('sign-in', 'b@nust.edu.pk', 1000, 5200).key);
+  assert.notEqual(first.key, rateWindow('write', 'a@nust.edu.pk', 1000, 5200).key);
+  assert.ok(!first.key.includes('nust'));
+  assert.equal(first.expiresAt.getTime(), 6000);
+});
+
+test('storage calls go to the private bucket with the key only in a header', async () => {
+  const calls: { url: string; init: RequestInit }[] = [];
+  const fake = (async (url: string, init: RequestInit) => {
+    calls.push({ url, init });
+    return new Response('bytes', { status: init.method === 'DELETE' ? 403 : 200 });
+  }) as typeof fetch;
+  const store = supabaseStorage({ url: 'https://x.supabase.co/', key: 'sb_secret_test', bucket: 'evidence' }, fake);
+
+  await store.put('a.jpg', Buffer.from('abc'), 'image/jpeg');
+  assert.equal((await store.get('a.jpg')).toString(), 'bytes');
+  await assert.rejects(store.remove('a.jpg'), /403/);
+
+  assert.deepEqual(calls.map((c) => [c.init.method, c.url]), [
+    ['POST', 'https://x.supabase.co/storage/v1/object/evidence/a.jpg'],
+    ['GET', 'https://x.supabase.co/storage/v1/object/evidence/a.jpg'],
+    ['DELETE', 'https://x.supabase.co/storage/v1/object/evidence'],
+  ]);
+  for (const call of calls) {
+    const headers = call.init.headers as Record<string, string>;
+    assert.equal(headers.apikey, 'sb_secret_test');
+    assert.equal(headers.Authorization, undefined);
+    assert.ok(!call.url.includes('sb_secret'));
+  }
+});
+
+const segment = (marker: number, body: string) => {
+  const data = Buffer.from(body, 'latin1');
+  const head = Buffer.alloc(4);
+  head[0] = 0xff;
+  head[1] = marker;
+  head.writeUInt16BE(data.length + 2, 2);
+  return Buffer.concat([head, data]);
+};
+
+test('JPEG location metadata is removed', () => {
+  const jpeg = Buffer.concat([
+    Buffer.from([0xff, 0xd8]),
+    segment(0xe0, 'JFIF'),
+    segment(0xe1, 'Exif GPS-33.6844'),
+    segment(0xfe, 'comment'),
+    segment(0xda, 'scan'),
+    Buffer.from([0x12, 0x34, 0xff, 0xd9]),
+    Buffer.from('trailing secret'),
+  ]);
+  const result = sanitizeEvidence(jpeg)!;
+  assert.equal(result.mimeType, 'image/jpeg');
+  const text = result.data.toString('latin1');
+  assert.ok(text.includes('JFIF') && text.includes('scan'));
+  assert.ok(!text.includes('GPS') && !text.includes('comment') && !text.includes('secret'));
+});
+
+test('PNG text chunks are removed', () => {
+  const chunk = (type: string, body: string) => {
+    const head = Buffer.alloc(8);
+    head.writeUInt32BE(body.length, 0);
+    head.write(type, 4, 'latin1');
+    return Buffer.concat([head, Buffer.from(body, 'latin1'), Buffer.alloc(4)]);
+  };
+  const png = Buffer.concat([
+    Buffer.from([0x89, 0x50, 0x4e, 0x47, 0x0d, 0x0a, 0x1a, 0x0a]),
+    chunk('IHDR', 'header'),
+    chunk('tEXt', 'Author Ali'),
+    chunk('IDAT', 'pixels'),
+    chunk('IEND', ''),
+  ]);
+  const text = sanitizeEvidence(png)!.data.toString('latin1');
+  assert.ok(text.includes('pixels') && !text.includes('Author'));
+});
+
+test('other file types, oversized and broken files are refused', () => {
+  assert.equal(detectType(Buffer.from('%PDF-1.7 ....')), null);
+  assert.equal(sanitizeEvidence(Buffer.from('<svg onload=alert(1)>')), null);
+  assert.equal(sanitizeEvidence(Buffer.alloc(MAX_EVIDENCE_BYTES + 1, 0xff)), null);
+  assert.equal(sanitizeEvidence(Buffer.from([0xff, 0xd8, 0xff, 0xe1, 0xff, 0xff])), null);
+});
+
+test('password rules', () => {
+  assert.deepEqual(passwordProblems('abcdefg1'), []);
+  assert.equal(passwordProblems('short').length, 2);
+  assert.ok(passwordProblems('1'.repeat(80)).length > 0);
+});
+
+test('sign-in only redirects within this site', () => {
+  assert.equal(safeCallbackPath('/review/new?university=x'), '/review/new?university=x');
+  for (const bad of [undefined, 'https://evil.com', '//evil.com', '/\\evil.com', '/\t/evil.com']) {
+    assert.equal(safeCallbackPath(bad), '/dashboard');
+  }
+});
+
+const listed = (name: string, extra: Partial<FilterableUniversity>): FilterableUniversity => ({
+  name,
+  city: 'Lahore',
+  province: 'Punjab',
+  tier: 'Mid-range',
+  score: null,
+  reviewCount: 0,
+  minFee: null,
+  programs: ['BS Computer Science'],
+  departments: ['Department of Computer Science'],
+  ...extra,
+});
+
+test('a budget hides dearer universities and ones with no fee on record', () => {
+  const list = [listed('A', { minFee: 100 }), listed('B', { minFee: 900 }), listed('C', {})];
+  assert.deepEqual(filterUniversities(list, parseFilters({ budget: '500' })).map((u) => u.name), ['A']);
+});
+
+test('search matches every word, and bad query values are ignored', () => {
+  const list = [listed('NUST', { city: 'Islamabad' }), listed('LUMS', {})];
+  assert.deepEqual(filterUniversities(list, parseFilters({ q: 'computer islamabad' })).map((u) => u.name), ['NUST']);
+  const filters = parseFilters({ tier: 'cheap', sort: 'x', budget: '-1' });
+  assert.deepEqual([filters.tier, filters.sort, filters.budget], ['', 'score', null]);
+});
+
+test('unscored universities sort after scored ones', () => {
+  const list = [listed('A', {}), listed('B', { score: 40 }), listed('C', { score: 90 })];
+  assert.deepEqual(filterUniversities(list, parseFilters({})).map((u) => u.name), ['C', 'B', 'A']);
+});

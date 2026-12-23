@@ -1,127 +1,22 @@
 import Search from '@/components/Search';
 import UniversityCard from '@/components/UniversityCard';
-import ReviewCard from '@/components/ReviewCard';
-import BudgetSlider from '@/components/ui/BudgetSlider';
+import ReviewList from '@/components/ReviewList';
 import Button from '@/components/ui/Button';
-import Badge from '@/components/ui/Badge';
 import Link from 'next/link';
-import {
-  ShieldCheck,
-  Award,
-  Sparkles,
-  ArrowRight,
-  TrendingUp,
-  DollarSign,
-  GraduationCap,
-  Users,
-  CheckCircle2,
-  Lock,
-} from 'lucide-react';
+import { Sparkles, ArrowRight, TrendingUp } from 'lucide-react';
+import { getPublishedReviews, getUniversitySummaries } from '@/lib/data';
+import { filterUniversities, parseFilters } from '@/lib/filters';
 
-export default function Home() {
-  const featuredUniversities = [
-    {
-      name: 'NUST - National University of Sciences & Technology',
-      city: 'Islamabad',
-      tier: 'Mid-range' as const,
-      score: 92,
-      feeRange: 'PKR 420,000 / year',
-      reviewCount: 128,
-      scholarshipTag: 'HEC & Merit scholarships',
-    },
-    {
-      name: 'LUMS - Lahore University of Management Sciences',
-      city: 'Lahore',
-      tier: 'Premium' as const,
-      score: 94,
-      feeRange: 'PKR 1,200,000 / year',
-      reviewCount: 150,
-      scholarshipTag: 'NOP 100% Scholarship',
-    },
-    {
-      name: 'FAST-NUCES',
-      city: 'Lahore / Islamabad',
-      tier: 'Mid-range' as const,
-      score: 85,
-      feeRange: 'PKR 380,000 / year',
-      reviewCount: 95,
-      scholarshipTag: 'Merit-based scholarships',
-    },
-    {
-      name: 'COMSATS University',
-      city: 'Islamabad',
-      tier: 'Budget-friendly' as const,
-      score: 79,
-      feeRange: 'PKR 180,000 / year',
-      reviewCount: 67,
-      scholarshipTag: 'Work-study available',
-    },
-    {
-      name: 'GIKI - Ghulam Ishaq Khan Institute',
-      city: 'Topi, Swabi',
-      tier: 'Premium' as const,
-      score: 88,
-      feeRange: 'PKR 850,000 / year',
-      reviewCount: 42,
-      scholarshipTag: 'Need-based available',
-    },
-    {
-      name: 'UET Lahore',
-      city: 'Lahore',
-      tier: 'Budget-friendly' as const,
-      score: 76,
-      feeRange: 'PKR 95,000 / year',
-      reviewCount: 54,
-    },
-  ];
+export const dynamic = 'force-dynamic';
 
-  const recentReviews = [
-    {
-      id: '1',
-      pseudonym: 'CyberKnight',
-      initials: 'CK',
-      isVerified: true,
-      hasEvidence: true,
-      isConfirmed: true,
-      rating: 4.8,
-      text: 'SEECS labs at NUST are world-class. The high-performance compute cluster helped tremendously during my final year deep learning thesis. Career office support is genuinely proactive.',
-      upvotes: 34,
-      downvotes: 1,
-    },
-    {
-      id: '2',
-      pseudonym: 'LahoreScholar',
-      initials: 'LS',
-      isVerified: true,
-      hasEvidence: true,
-      isConfirmed: true,
-      rating: 4.7,
-      text: 'LUMS SDSB faculty have genuine industry backgrounds. The case-study methodology is intense and prepares you well, but be prepared for continuous 60-hour study weeks.',
-      upvotes: 28,
-      downvotes: 2,
-    },
-    {
-      id: '3',
-      pseudonym: 'KernelCoder',
-      initials: 'KC',
-      isVerified: true,
-      hasEvidence: false,
-      isConfirmed: true,
-      rating: 4.5,
-      text: 'FAST CS programming assignments will test your limits. The strict deadline culture forces real discipline. Top tech employers in Pakistan hire heavily from our batch.',
-      upvotes: 41,
-      downvotes: 3,
-    },
-  ];
+export default async function Home() {
+  const all = await getUniversitySummaries();
+  const featuredUniversities = filterUniversities(all, parseFilters({})).slice(0, 6);
+  const recentReviews = await getPublishedReviews({}, { take: 3 });
 
-  const trendingDepartments = [
-    { name: 'Computer Science', count: '450+ reviews', href: '/rankings' },
-    { name: 'Software Engineering', count: '320+ reviews', href: '/rankings' },
-    { name: 'Business Administration (BBA)', count: '290+ reviews', href: '/rankings' },
-    { name: 'Electrical Engineering', count: '210+ reviews', href: '/rankings' },
-    { name: 'Data Science & AI', count: '180+ reviews', href: '/rankings' },
-    { name: 'Mechanical Engineering', count: '140+ reviews', href: '/rankings' },
-  ];
+  const programCounts = new Map<string, number>();
+  for (const u of all) for (const p of u.programs) programCounts.set(p, (programCounts.get(p) ?? 0) + 1);
+  const programs = [...programCounts].sort((a, b) => b[1] - a[1]).slice(0, 6);
 
   return (
     <div className="flex flex-col min-h-screen">
@@ -138,7 +33,7 @@ export default function Home() {
           </h1>
 
           <p className="text-text-muted text-base sm:text-lg max-w-2xl mx-auto leading-relaxed">
-            Helping Pakistani applicants choose a university by combining verified fee schedules and transparent scholarships with authentic feedback from enrolled students.
+            Helping Pakistani applicants choose a university by combining fees and scholarships with feedback from verified, enrolled students.
           </p>
 
           {/* Search Box */}
@@ -149,59 +44,58 @@ export default function Home() {
           {/* Budget Tier Quick Shortcuts */}
           <div className="pt-6">
             <div className="text-xs font-medium text-text-muted mb-3 uppercase tracking-wider">
-              Explore by Yearly Budget Tier
+              Explore by budget tier
             </div>
             <div className="flex flex-wrap items-center justify-center gap-3">
               <Link
-                href="/universities"
+                href="/universities?tier=Budget-friendly"
                 className="inline-flex items-center gap-2 px-5 py-2.5 rounded-full bg-emerald-50 text-emerald-800 border border-emerald-200 hover:bg-emerald-100 transition-colors text-sm font-medium dark:bg-emerald-950 dark:text-emerald-300 dark:border-emerald-800"
               >
                 <span className="w-2 h-2 rounded-full bg-emerald-500" />
-                Budget-friendly (Under PKR 250k)
+                Budget-friendly
               </Link>
               <Link
-                href="/universities"
+                href="/universities?tier=Mid-range"
                 className="inline-flex items-center gap-2 px-5 py-2.5 rounded-full bg-amber-50 text-amber-800 border border-amber-200 hover:bg-amber-100 transition-colors text-sm font-medium dark:bg-amber-950 dark:text-amber-300 dark:border-amber-800"
               >
                 <span className="w-2 h-2 rounded-full bg-amber-500" />
-                Mid-range (PKR 250k – 600k)
+                Mid-range
               </Link>
               <Link
-                href="/universities"
+                href="/universities?tier=Premium"
                 className="inline-flex items-center gap-2 px-5 py-2.5 rounded-full bg-violet-50 text-violet-800 border border-violet-200 hover:bg-violet-100 transition-colors text-sm font-medium dark:bg-violet-950 dark:text-violet-300 dark:border-violet-800"
               >
                 <span className="w-2 h-2 rounded-full bg-violet-500" />
-                Premium (PKR 600k+)
+                Premium
               </Link>
             </div>
           </div>
         </div>
       </section>
 
-      {/* Trending Departments */}
+      {/* Programs */}
       <section className="py-12 px-4 lg:px-8 border-b border-border bg-surface">
         <div className="max-w-[1280px] mx-auto">
           <div className="flex items-center justify-between mb-6">
             <div className="flex items-center gap-2">
               <TrendingUp className="w-5 h-5 text-primary" />
-              <h2 className="font-serif text-2xl font-bold">Trending Departments</h2>
+              <h2 className="font-serif text-2xl font-bold">Popular programs</h2>
             </div>
             <Link href="/rankings" className="text-sm font-medium text-primary hover:underline flex items-center gap-1">
               View all rankings <ArrowRight className="w-4 h-4" />
             </Link>
           </div>
-
           <div className="grid grid-cols-2 sm:grid-cols-3 lg:grid-cols-6 gap-3">
-            {trendingDepartments.map((dept) => (
+            {programs.map(([name, count]) => (
               <Link
-                key={dept.name}
-                href={dept.href}
-                className="p-4 rounded-2xl bg-surface-muted hover:bg-primary-soft/50 border border-border hover:border-primary/30 transition-all text-left flex flex-col justify-between group"
+                key={name}
+                href={`/universities?program=${encodeURIComponent(name)}`}
+                className="p-4 rounded-2xl bg-surface-muted border border-border hover:border-primary/30"
               >
-                <span className="text-sm font-medium text-text group-hover:text-primary transition-colors line-clamp-2">
-                  {dept.name}
+                <span className="text-sm font-medium text-text line-clamp-2">{name}</span>
+                <span className="text-xs text-text-muted mt-2 block">
+                  {count} {count === 1 ? 'university' : 'universities'}
                 </span>
-                <span className="text-xs text-text-muted mt-2 block">{dept.count}</span>
               </Link>
             ))}
           </div>
@@ -215,7 +109,7 @@ export default function Home() {
             <div>
               <h2 className="font-serif text-3xl font-bold">Featured Universities</h2>
               <p className="text-text-muted text-sm mt-1">
-                Top rated institutions with verified student consensus and verified tuition fee schedules.
+                Scores appear once a university has enough verified reviews.
               </p>
             </div>
             <Button variant="secondary" href="/universities">
@@ -224,10 +118,8 @@ export default function Home() {
           </div>
 
           <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-6">
-            {featuredUniversities.map((uni, idx) => (
-              <Link key={idx} href={`/universities/${idx + 1}`} className="block group">
-                <UniversityCard {...uni} className="group-hover:border-primary/40 transition-all h-full" />
-              </Link>
+            {featuredUniversities.map((uni) => (
+              <UniversityCard key={uni.id} university={uni} />
             ))}
           </div>
         </div>
@@ -239,7 +131,7 @@ export default function Home() {
           <div className="text-center max-w-2xl mx-auto mb-12 space-y-3">
             <h2 className="font-serif text-3xl font-bold">Why UniVox Reviews Are Trusted</h2>
             <p className="text-text-muted text-sm leading-relaxed">
-              We eliminate paid marketing and fake reviews with a cryptographic 4-layer verification system designed specifically for Pakistan.
+              Reviewers must be verified, moderators read every review before it appears, and each revision is hashed.
             </p>
           </div>
 
@@ -250,7 +142,7 @@ export default function Home() {
               </div>
               <h3 className="font-serif text-xl font-bold">Verified Student Affiliation</h3>
               <p className="text-sm text-text-muted leading-relaxed">
-                Every review requires enrollment proof via university @edu.pk email or verified fee voucher. Reviewers write under pseudonyms to protect privacy while ensuring legitimacy.
+                Every review requires enrollment proof: a university email address, or a student card or fee voucher checked by a moderator. Reviewers write under pseudonyms to protect privacy while ensuring legitimacy.
               </p>
             </div>
 
@@ -298,11 +190,7 @@ export default function Home() {
             </Button>
           </div>
 
-          <div className="grid grid-cols-1 md:grid-cols-3 gap-6">
-            {recentReviews.map((rev) => (
-              <ReviewCard key={rev.id} {...rev} />
-            ))}
-          </div>
+          <ReviewList reviews={recentReviews} showUniversity />
         </div>
       </section>
 
@@ -351,8 +239,6 @@ export default function Home() {
           <p>© 2026 UniVox PK. Built for Pakistani students.</p>
           <div className="flex items-center gap-4">
             <span>English</span>
-            <span>•</span>
-            <span>اردو (Urdu)</span>
           </div>
         </div>
       </footer>

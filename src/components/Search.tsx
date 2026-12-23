@@ -10,7 +10,7 @@ export default function Search() {
   const handleSearch = (e: React.FormEvent) => {
     e.preventDefault();
     if (query.trim()) {
-      router.push(`/search?q=${encodeURIComponent(query)}`);
+      router.push(`/universities?q=${encodeURIComponent(query)}`);
     }
   };
 
@@ -19,6 +19,7 @@ export default function Search() {
       <div className="relative">
         <input
           type="text"
+          aria-label="Search"
           value={query}
           onChange={(e) => setQuery(e.target.value)}
           placeholder="Search universities, departments, or courses..."
@@ -26,7 +27,7 @@ export default function Search() {
         />
         <button 
           type="submit"
-          className="absolute right-2 top-1 bottom-1 px-6 bg-primary text-white rounded-full font-medium hover:bg-primary-dark transition-colors"
+          className="absolute right-2 top-1 bottom-1 px-6 bg-primary text-white rounded-full font-medium hover:bg-primary/90 transition-colors"
         >
           Search
         </button>

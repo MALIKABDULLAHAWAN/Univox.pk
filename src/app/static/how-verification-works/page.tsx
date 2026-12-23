@@ -16,7 +16,7 @@ export default function HowVerificationWorks() {
             <li>
               <strong>Evidence</strong>
               <p className="text-sm text-text-muted mt-1">
-                Photos or documents are optional and earn an "Evidence attached" badge. Uploads are stored privately and stripped of metadata.
+                Photos (JPEG or PNG) are optional and earn an "Evidence attached" badge. Uploads are stored privately and stripped of metadata.
               </p>
             </li>
             <li>
@@ -46,7 +46,7 @@ export default function HowVerificationWorks() {
           <ul className="list-disc list-inside text-sm text-text-muted space-y-2">
             <li>One review per student per university per academic year</li>
             <li>No average score is shown until a university has at least 5 verified reviews</li>
-            <li>Staff or affiliated accounts cannot review their own institution</li>
+            <li>Staff may not review their own institution; moderators remove such reviews</li>
           </ul>
         </div>
       </div>
