@@ -1,70 +1,28 @@
-import { PrismaClient, BudgetTier, Role, ReviewStatus } from '@prisma/client';
-import { createHash } from 'crypto';
+import { PrismaClient } from '@prisma/client';
 
 const prisma = new PrismaClient();
 
-function generateReviewHash(comment: string, userId: string) {
-  return createHash('sha256').update(comment + userId + Date.now().toString()).digest('hex');
-}
-
+/**
+ * Starting data for the listed universities.
+ *
+ * The fee amounts and scholarship notes below have NOT been checked against the
+ * official schedules, so fees are stored with no "last verified" date and the site
+ * says so. No reviews, scores or accounts are seeded: scores are computed from
+ * real reviews.
+ *
+ * Set SEED_ADMIN_EMAIL to make an already registered account an admin.
+ */
 async function main() {
-  console.log('Seeding UniVox PK verified data...');
-
-  // 1. Users
-  const admin = await prisma.user.upsert({
-    where: { email: 'admin@univox.pk' },
-    update: {},
-    create: {
-      email: 'admin@univox.pk',
-      name: 'UniVox Admin',
-      role: Role.ADMIN,
-      credibility: 100,
-    },
-  });
-
-  const student1 = await prisma.user.upsert({
-    where: { email: 'student1@seecs.edu.pk' },
-    update: {},
-    create: {
-      email: 'student1@seecs.edu.pk',
-      name: 'CyberKnight',
-      role: Role.STUDENT,
-      credibility: 85,
-    },
-  });
-
-  const student2 = await prisma.user.upsert({
-    where: { email: 'student2@lums.edu.pk' },
-    update: {},
-    create: {
-      email: 'student2@lums.edu.pk',
-      name: 'LahoreScholar',
-      role: Role.STUDENT,
-      credibility: 90,
-    },
-  });
-
-  const student3 = await prisma.user.upsert({
-    where: { email: 'student3@nu.edu.pk' },
-    update: {},
-    create: {
-      email: 'student3@nu.edu.pk',
-      name: 'KernelCoder',
-      role: Role.STUDENT,
-      credibility: 75,
-    },
-  });
+  console.log('Seeding UniVox PK starting data...');
 
   // 2. Real Pakistani Universities
   const universities = [
     {
       name: 'LUMS - Lahore University of Management Sciences',
       slug: 'lums-lahore',
+      emailDomains: ['lums.edu.pk'],
       city: 'Lahore',
       province: 'Punjab',
-      budgetTier: BudgetTier.PREMIUM,
-      feeRange: 'PKR 1,200,000 / year',
-      score: 94.0,
       description: 'Pakistan’s leading private research university renowned for business, humanities, and computer science.',
       websiteUrl: 'https://lums.edu.pk',
       fees: [
@@ -83,11 +41,9 @@ async function main() {
     {
       name: 'National University of Sciences & Technology (NUST)',
       slug: 'nust-islamabad',
+      emailDomains: ['nust.edu.pk',  'seecs.edu.pk'],
       city: 'Islamabad',
       province: 'Federal',
-      budgetTier: BudgetTier.MID_RANGE,
-      feeRange: 'PKR 420,000 / year',
-      score: 92.0,
       description: 'Premier national science and engineering research institution ranked among Asia’s top universities.',
       websiteUrl: 'https://nust.edu.pk',
       fees: [
@@ -106,11 +62,9 @@ async function main() {
     {
       name: 'GIKI - Ghulam Ishaq Khan Institute',
       slug: 'giki-topi',
+      emailDomains: ['giki.edu.pk'],
       city: 'Topi, Swabi',
       province: 'Khyber Pakhtunkhwa',
-      budgetTier: BudgetTier.PREMIUM,
-      feeRange: 'PKR 850,000 / year',
-      score: 88.0,
       description: 'Dedicated residential engineering and computing institute known for high-caliber alumni and intensive campus culture.',
       websiteUrl: 'https://giki.edu.pk',
       fees: [
@@ -129,11 +83,9 @@ async function main() {
     {
       name: 'FAST-NUCES',
       slug: 'fast-nuces',
+      emailDomains: ['nu.edu.pk'],
       city: 'Lahore / Islamabad',
       province: 'Punjab',
-      budgetTier: BudgetTier.MID_RANGE,
-      feeRange: 'PKR 380,000 / year',
-      score: 85.0,
       description: 'Pioneering computer science and software engineering university famous for producing top industry engineers.',
       websiteUrl: 'https://nu.edu.pk',
       fees: [
@@ -152,11 +104,9 @@ async function main() {
     {
       name: 'COMSATS University Islamabad',
       slug: 'comsats-islamabad',
+      emailDomains: ['comsats.edu.pk'],
       city: 'Islamabad',
       province: 'Federal',
-      budgetTier: BudgetTier.BUDGET_FRIENDLY,
-      feeRange: 'PKR 180,000 / year',
-      score: 79.0,
       description: 'Public research university with multiple regional campuses offering affordable high-volume computing and sciences.',
       websiteUrl: 'https://comsats.edu.pk',
       fees: [
@@ -174,11 +124,9 @@ async function main() {
     {
       name: 'IBA - Institute of Business Administration',
       slug: 'iba-karachi',
+      emailDomains: ['iba.edu.pk'],
       city: 'Karachi',
       province: 'Sindh',
-      budgetTier: BudgetTier.PREMIUM,
-      feeRange: 'PKR 750,000 / year',
-      score: 91.0,
       description: 'One of the oldest and most respected business and social science colleges in South Asia.',
       websiteUrl: 'https://iba.edu.pk',
       fees: [
@@ -194,11 +142,9 @@ async function main() {
     {
       name: 'UET Lahore - University of Engineering & Technology',
       slug: 'uet-lahore',
+      emailDomains: ['uet.edu.pk'],
       city: 'Lahore',
       province: 'Punjab',
-      budgetTier: BudgetTier.BUDGET_FRIENDLY,
-      feeRange: 'PKR 95,000 / year',
-      score: 76.0,
       description: 'Historic public engineering university established in 1921 with extensive provincial alumni presence.',
       websiteUrl: 'https://uet.edu.pk',
       fees: [
@@ -216,19 +162,14 @@ async function main() {
   for (const u of universities) {
     const uni = await prisma.university.upsert({
       where: { slug: u.slug },
-      update: {
-        score: u.score,
-        feeRange: u.feeRange,
-      },
+      update: { emailDomains: u.emailDomains },
       create: {
         name: u.name,
         slug: u.slug,
         city: u.city,
         province: u.province,
-        budgetTier: u.budgetTier,
-        feeRange: u.feeRange,
         description: u.description,
-        score: u.score,
+        emailDomains: u.emailDomains,
         websiteUrl: u.websiteUrl,
       },
     });
@@ -242,13 +183,12 @@ async function main() {
           name: d.name,
           slug: d.slug,
           universityId: uni.id,
-          score: u.score,
         },
       });
 
       // Add a course if CS or SE
       if (d.slug === 'seecs' || d.slug === 'cs') {
-        const course = await prisma.course.upsert({
+        await prisma.course.upsert({
           where: { departmentId_slug: { departmentId: dept.id, slug: 'cs-201' } },
           update: {},
           create: {
@@ -297,30 +237,13 @@ async function main() {
     }
   }
 
-  // Create Sample Verified Reviews
-  const nustUni = await prisma.university.findUnique({ where: { slug: 'nust-islamabad' } });
-  if (nustUni) {
-    const revComment = 'SEECS labs at NUST are world-class. The high-performance compute cluster helped tremendously during my final year deep learning thesis. Career office support is genuinely proactive.';
-    await prisma.review.create({
-      data: {
-        userId: student1.id,
-        universityId: nustUni.id,
-        program: 'BS Computer Science',
-        enrollmentYear: 2022,
-        overallRating: 5,
-        curriculum: 5,
-        facilities: 5,
-        teaching: 4,
-        affordability: 4,
-        comment: revComment,
-        status: ReviewStatus.PUBLISHED,
-        hash: generateReviewHash(revComment, student1.id),
-        isAnonymous: true,
-      },
-    });
+  const adminEmail = process.env.SEED_ADMIN_EMAIL?.trim().toLowerCase();
+  if (adminEmail) {
+    const { count } = await prisma.user.updateMany({ where: { email: adminEmail }, data: { role: 'ADMIN' } });
+    console.log(count ? 'Admin role granted.' : 'No account with SEED_ADMIN_EMAIL yet: sign up first, then seed again.');
   }
 
-  console.log('Seed data successfully seeded with verified Pakistani universities!');
+  console.log('Done.');
 }
 
 main()

@@ -1,81 +1,30 @@
-import { NextRequest, NextResponse } from 'next/server';
-import { prisma } from '@/lib/prisma';
-import { getServerSession } from 'next-auth';
-import { authOptions } from '@/lib/auth';
 import { z } from 'zod';
+import { ApiError, isDuplicate, readJson, requireUser, route } from '@/lib/api';
+import { getUniversitySummaries } from '@/lib/data';
+import { filterUniversities, parseFilters } from '@/lib/filters';
+import { prisma } from '@/lib/prisma';
 
-const uniFilterSchema = z.object({
-  city: z.string().optional(),
-  tier: z.enum(['Budget-friendly', 'Mid-range', 'Premium']).optional(),
-  minScore: z.number().min(0).max(100).optional(),
-  minReviews: z.number().min(0).optional(),
-  budget: z.number().min(0).optional(),
+export const GET = route(async (request) => {
+  const filters = parseFilters(Object.fromEntries(request.nextUrl.searchParams));
+  return { universities: filterUniversities(await getUniversitySummaries(), filters) };
 });
 
-export async function GET(request: NextRequest) {
+const schema = z.object({
+  name: z.string().trim().min(3).max(200),
+  city: z.string().trim().min(2).max(80),
+  province: z.string().trim().min(2).max(80),
+  websiteUrl: z.string().url().optional(),
+});
+
+export const POST = route(async (request) => {
+  const user = await requireUser();
+  if (user.role !== 'ADMIN') throw new ApiError(403, 'Admins only');
+  const data = await readJson(request, schema);
+  const slug = data.name.toLowerCase().replace(/[^a-z0-9]+/g, '-').replace(/^-|-$/g, '');
   try {
-    const { searchParams } = new URL(request.url);
-    const filters = uniFilterSchema.parse({
-      city: searchParams.get('city'),
-      tier: searchParams.get('tier'),
-      minScore: searchParams.get('minScore') ? parseFloat(searchParams.get('minScore')!) : undefined,
-      minReviews: searchParams.get('minReviews') ? parseInt(searchParams.get('minReviews')!) : undefined,
-      budget: searchParams.get('budget') ? parseInt(searchParams.get('budget')!) : undefined,
-    });
-
-    const where: any = {};
-
-    if (filters.city) where.city = filters.city;
-    if (filters.tier) where.budgetTier = filters.tier;
-    if (filters.minScore !== undefined) where.score = { gte: filters.minScore };
-    if (filters.minReviews !== undefined) where.reviewCount = { gte: filters.minReviews };
-    if (filters.budget !== undefined) {
-      where.fees = {
-        some: {
-          amount: { lte: filters.budget },
-        },
-      };
-    }
-
-    const universities = await prisma.university.findMany({
-      where,
-      include: {
-        fees: { take: 1, orderBy: { lastVerified: 'desc' } },
-        _count: { select: { reviews: true, savedBy: true } },
-      },
-      orderBy: { score: 'desc' },
-    });
-
-    return NextResponse.json({ universities });
+    return { university: await prisma.university.create({ data: { ...data, slug } }) };
   } catch (error) {
-    console.error('Universities API error:', error);
-    return NextResponse.json({ error: 'Internal server error' }, { status: 500 });
+    if (isDuplicate(error)) throw new ApiError(409, 'That university already exists');
+    throw error;
   }
-}
-
-export async function POST(request: NextRequest) {
-  try {
-    const session = await getServerSession(authOptions);
-    if (!session) {
-      return NextResponse.json({ error: 'Unauthorized' }, { status: 401 });
-    }
-
-    const json = await request.json();
-    const { name, city, province, feeRange } = json;
-
-    const uni = await prisma.university.create({
-      data: {
-        name,
-        slug: name.toLowerCase().replace(/[^a-z0-9]/g, '-'),
-        city,
-        province,
-        feeRange,
-      },
-    });
-
-    return NextResponse.json({ success: true, university: uni });
-  } catch (error) {
-    console.error('University creation error:', error);
-    return NextResponse.json({ error: 'Internal server error' }, { status: 500 });
-  }
-}
+});

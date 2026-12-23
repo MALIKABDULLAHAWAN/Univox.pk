@@ -11,7 +11,7 @@ export default function PrivacyPage() {
             UniVox PK was built with a fundamental privacy principle: <strong>students should never face academic or administrative backlash for sharing honest educational feedback.</strong>
           </p>
           <p>
-            When you verify your enrollment via @edu.pk email or student identification documents, your real identity is verified once and permanently severed from your public reviews. Your reviews are displayed solely under your chosen pseudonym.
+            When you verify your enrollment via @edu.pk email or student identification documents, your real identity is never shown with your public reviews. They are displayed under a pseudonym unless you choose to show your display name. We keep the link between your account and your reviews privately, to prevent abuse.
           </p>
         </section>
 

@@ -1,232 +1,82 @@
-'use client';
-
-import { useState } from 'react';
-import { cn } from '@/lib/utils';
-import Button from '@/components/ui/Button';
-import TextInput from '@/components/ui/TextInput';
-import ScoreRing from '@/components/ui/ScoreRing';
-import Badge from '@/components/ui/Badge';
-import { Search, ArrowLeft, Award, DollarSign, Users } from 'lucide-react';
+import type { Metadata } from 'next';
 import Link from 'next/link';
+import Button from '@/components/ui/Button';
+import ScoreRing from '@/components/ui/ScoreRing';
+import TierBadge from '@/components/TierBadge';
+import { getUniversitySummaries, type UniversitySummary } from '@/lib/data';
 
-export default function ComparePage() {
-  const [selectedUniversities, setSelectedUniversities] = useState<string[]>([]);
-  const [searchQuery, setSearchQuery] = useState('');
+export const dynamic = 'force-dynamic';
+export const metadata: Metadata = { title: 'Compare · UniVox PK' };
 
-  const mockUniversities = [
-    {
-      id: '1',
-      name: 'LUMS',
-      city: 'Lahore',
-      tier: 'Premium',
-      score: 94,
-      feeRange: 'PKR 1,200,000 / year',
-      reviewCount: 150,
-      scholarship: 'NOP 100%',
-    },
-    {
-      id: '2',
-      name: 'NUST',
-      city: 'Islamabad',
-      tier: 'Mid-range',
-      score: 92,
-      feeRange: 'PKR 420,000 / year',
-      reviewCount: 128,
-      scholarship: 'HEC + Merit',
-    },
-    {
-      id: '3',
-      name: 'GIKI',
-      city: 'Topi, Swabi',
-      tier: 'Premium',
-      score: 88,
-      feeRange: 'PKR 850,000 / year',
-      reviewCount: 42,
-      scholarship: 'Need-based',
-    },
-    {
-      id: '4',
-      name: 'FAST',
-      city: 'Lahore / Islamabad',
-      tier: 'Mid-range',
-      score: 85,
-      feeRange: 'PKR 380,000 / year',
-      reviewCount: 95,
-      scholarship: 'Merit-based',
-    },
-    {
-      id: '5',
-      name: 'COMSATS',
-      city: 'Islamabad',
-      tier: 'Budget-friendly',
-      score: 79,
-      feeRange: 'PKR 180,000 / year',
-      reviewCount: 67,
-      scholarship: 'Work-study',
-    },
+export default async function ComparePage({ searchParams }: { searchParams: { u?: string | string[] } }) {
+  const all = await getUniversitySummaries();
+  const slugs = [searchParams.u ?? []].flat();
+  const chosen = slugs.flatMap((slug) => all.find((u) => u.slug === slug) ?? []).slice(0, 3);
+  const bestScore = Math.max(...chosen.map((u) => u.score ?? -1));
+  const lowestFee = Math.min(...chosen.map((u) => u.minFee ?? Infinity));
+
+  const rows: [string, (u: UniversitySummary) => React.ReactNode][] = [
+    ['Score', (u) => (
+      <div className="flex flex-col items-center gap-1">
+        <ScoreRing score={u.score ?? undefined} reviewCount={u.reviewCount} size="sm" />
+        {chosen.length > 1 && u.score === bestScore && <span className="text-xs font-bold text-primary">Highest</span>}
+      </div>
+    )],
+    ['Yearly fee', (u) => (
+      <>
+        {u.feeRange}
+        {chosen.length > 1 && u.minFee === lowestFee && <span className="block text-xs font-bold text-primary">Lowest</span>}
+      </>
+    )],
+    ['Budget tier', (u) => <TierBadge tier={u.tier} />],
+    ['Verified reviews', (u) => u.reviewCount],
+    ['Scholarships', (u) => u.scholarshipTag ?? 'None listed'],
+    ['City', (u) => u.city],
   ];
-
-  const filteredUniversities = mockUniversities.filter(u =>
-    u.name.toLowerCase().includes(searchQuery.toLowerCase()) ||
-    u.city.toLowerCase().includes(searchQuery.toLowerCase())
-  );
-
-  const findUniversity = (id: string) => mockUniversities.find(u => u.id === id);
-
-  const addToCompare = (id: string) => {
-    if (selectedUniversities.includes(id)) {
-      setSelectedUniversities(selectedUniversities.filter(v => v !== id));
-    } else if (selectedUniversities.length < 3) {
-      setSelectedUniversities([...selectedUniversities, id]);
-    }
-  };
-
-  const comparisonData = selectedUniversities
-    .map(id => findUniversity(id))
-    .filter((u): u is NonNullable<typeof u> => Boolean(u));
 
   return (
     <div className="max-w-[1280px] mx-auto px-4 lg:px-8 py-8">
-      <div className="mb-8">
-        <div className="flex flex-col md:flex-row md:items-center justify-between gap-4">
-          <div className="space-y-2">
-            <h1 className="text-3xl font-serif font-bold">Compare Universities</h1>
-            <p className="text-sm text-text-muted">Put up to 3 universities side by side</p>
-          </div>
-          <TextInput
-            label="Search Universities"
-            placeholder="Search by name or city..."
-            value={searchQuery}
-            onChange={(e) => setSearchQuery(e.target.value)}
-            className="w-full max-w-xs"
-          />
-        </div>
-      </div>
+      <h1 className="text-3xl font-serif font-bold">Compare Universities</h1>
+      <p className="text-sm text-text-muted mb-6">Pick up to 3.</p>
 
-      <div className="grid grid-cols-1 lg:grid-cols-3 gap-8">
-        {/* Available Universities */}
-        <div className="space-y-4">
-          <h2 className="text-xl font-serif font-medium mb-4">Available Universities</h2>
-          {filteredUniversities.length > 0 ? (
-            <div className="space-y-4">
-              {filteredUniversities.map((uni) => (
-                <div
-                  key={uni.id}
-                  className={cn(
-                    'bg-surface border border-border rounded-[24px] p-6 shadow-sm hover:shadow-md transition-all cursor-pointer',
-                    selectedUniversities.includes(uni.id) ? 'border-primary bg-primary-soft/10' : ''
-                  )}
-                  onClick={() => addToCompare(uni.id)}
-                >
-                  <div className="flex items-center justify-between">
-                    <div className="flex items-center gap-3">
-                      <div className="w-8 h-8 rounded-full bg-primary-soft text-primary flex items-center justify-center font-bold text-sm">
-                        {uni.tier === 'Premium' ? 'P' : uni.tier === 'Mid-range' ? 'M' : 'B'}
-                      </div>
-                      <div>
-                        <h3 className="font-semibold text-text">{uni.name}</h3>
-                        <p className="text-sm text-text-muted">{uni.city} • {uni.feeRange}</p>
-                      </div>
-                    </div>
-                    <ScoreRing score={uni.score} reviewCount={uni.reviewCount} size="sm" />
-                  </div>
-                </div>
+      <form action="/compare" method="get" className="mb-8 p-5 bg-surface border border-border rounded-[24px]">
+        <div className="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-2 mb-4">
+          {all.map((u) => (
+            <label key={u.id} className="flex items-center gap-2 min-h-11 text-sm">
+              <input type="checkbox" name="u" value={u.slug} defaultChecked={chosen.includes(u)} className="w-5 h-5 accent-primary" />
+              {u.name}
+            </label>
+          ))}
+        </div>
+        <Button type="submit">Compare selected</Button>
+      </form>
+
+      {slugs.length > 3 && <p role="status" className="text-sm mb-4">Only the first 3 are shown.</p>}
+
+      {chosen.length > 0 && (
+        <div className="overflow-x-auto bg-surface border border-border rounded-[24px] p-4">
+          <table className="w-full text-sm text-center">
+            <thead>
+              <tr>
+                <th scope="col" className="text-left">Aspect</th>
+                {chosen.map((u) => (
+                  <th key={u.id} scope="col" className="p-2 align-bottom">
+                    <Link href={`/universities/${u.slug}`} className="hover:text-primary">{u.name}</Link>
+                  </th>
+                ))}
+              </tr>
+            </thead>
+            <tbody>
+              {rows.map(([label, value]) => (
+                <tr key={label} className="border-t border-border">
+                  <th scope="row" className="text-left py-3 font-medium text-text-muted">{label}</th>
+                  {chosen.map((u) => <td key={u.id} className="p-2">{value(u)}</td>)}
+                </tr>
               ))}
-            </div>
-          ) : (
-            <div className="text-center py-12 text-text-muted">
-              <p>No universities found</p>
-            </div>
-          )}
+            </tbody>
+          </table>
         </div>
-
-        {/* Comparison Table */}
-        {comparisonData.length > 0 && (
-          <div className="sticky top-16">
-            <div className="bg-surface border border-border rounded-[24px] p-6 lg:p-8 shadow-sm max-h-[80vh] overflow-y-auto">
-              <h2 className="text-xl font-serif font-medium mb-6">Comparison</h2>
-
-              <div className="space-y-8">
-                {/* Header Row */}
-                <div className="flex gap-4 text-xs font-medium text-text-muted uppercase tracking-wider mb-6">
-                  <div className="w-48 flex-initial">Aspect</div>
-                  {comparisonData.map((uni) => (
-                    <div key={uni.id} className="text-center w-20">
-                      <div className="flex items-center gap-2">
-                        <div className="w-8 h-8 rounded-full bg-primary-soft text-primary flex items-center justify-center font-bold text-xs uppercase">
-                          {uni.tier === 'Premium' ? 'P' : uni.tier === 'Mid-range' ? 'M' : 'B'}
-                        </div>
-                        <div className="text-sm font-medium">{uni.name}</div>
-                      </div>
-                    </div>
-                  ))}
-                </div>
-
-                {/* Score Row */}
-                <div className="flex gap-4 py-4 border-t border-b border-border">
-                  <div className="w-48 flex-initial">Overall Score</div>
-                  {comparisonData.map((uni) => (
-                    <div key={uni.id} className="text-center w-20">
-                      <div className="flex flex-col items-center">
-                        <ScoreRing score={uni.score} reviewCount={uni.reviewCount} size="sm" />
-                        <span className="mt-1 text-sm font-bold">{uni.score}</span>
-                      </div>
-                    </div>
-                  ))}
-                </div>
-
-                {/* Fee Row */}
-                <div className="flex gap-4 py-4 border-b border-border">
-                  <div className="w-48 flex-initial">Yearly Fee</div>
-                  {comparisonData.map((uni) => (
-                    <div key={uni.id} className="text-center w-20">
-                      <Badge className={uni.tier === 'Budget-friendly' ? 'bg-emerald-100 text-emerald-800' : uni.tier === 'Mid-range' ? 'bg-amber-100 text-amber-800' : 'bg-violet-100 text-violet-800'}>{uni.tier}</Badge>
-                      <p className="mt-1 text-xs font-bold text-text">{uni.feeRange}</p>
-                    </div>
-                  ))}
-                </div>
-
-                {/* Reviews Row */}
-                <div className="flex gap-4 py-4 border-b border-border">
-                  <div className="w-48 flex-initial">Verified Reviews</div>
-                  {comparisonData.map((uni) => (
-                    <div key={uni.id} className="text-center w-20">
-                      <span className="text-sm font-bold text-text">{uni.reviewCount}+</span>
-                    </div>
-                  ))}
-                </div>
-
-                {/* Scholarships Row */}
-                <div className="flex gap-4 py-4 border-b border-border">
-                  <div className="w-48 flex-initial">Scholarships</div>
-                  {comparisonData.map((uni) => (
-                    <div key={uni.id} className="text-center w-20">
-                      <span className="text-sm font-bold text-text">{uni.scholarship}</span>
-                    </div>
-                  ))}
-                </div>
-
-                {/* Program / City */}
-                <div className="flex gap-4 py-4">
-                  <div className="w-48 flex-initial">City</div>
-                  {comparisonData.map((uni) => (
-                    <div key={uni.id} className="text-center w-20">
-                      <span className="text-sm font-bold text-text">{uni.city}</span>
-                    </div>
-                  ))}
-                </div>
-              </div>
-
-              <div className="mt-8 flex justify-end">
-                <Button variant="secondary" size="compact">Save Comparison</Button>
-                <Button variant="secondary" size="compact" className="ml-4">
-                  Share Comparison
-                </Button>
-              </div>
-            </div>
-          </div>
-        )}
-      </div>
+      )}
     </div>
   );
 }

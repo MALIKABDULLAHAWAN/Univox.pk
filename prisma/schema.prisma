@@ -18,13 +18,16 @@ model User {
   image         String?
   role          Role      @default(STUDENT)
   credibility   Int       @default(0)
-  
+  deletedAt     DateTime?
+
   accounts      Account[]
   sessions      Session[]
   reviews       Review[]
   confirmations Confirmation[]
   flags         Flag[]
   saved         SavedUniversity[]
+  affiliations  Affiliation[]
+  actions       ModerationAction[]
 }
 
 model Account {
@@ -63,77 +66,76 @@ enum Role {
 // --- Academics ---
 
 model University {
-  id            String    @id @default(cuid())
-  name          String    @unique
-  slug          String    @unique
-  city          String
-  province      String
-  description   String?   @db.Text
-  logoUrl       String?
-  websiteUrl    String?
-  
-  score         Float?    @default(0)
-  budgetTier    BudgetTier @default(MID_RANGE)
-  feeRange      String?
-  lastUpdated   DateTime  @default(now())
+  id           String   @id @default(cuid())
+  name         String   @unique
+  slug         String   @unique
+  city         String
+  province     String
+  description  String?  @db.Text
+  logoUrl      String?
+  websiteUrl   String?
+  /// Domains whose mailboxes prove enrolment, for example nust.edu.pk.
+  emailDomains String[] @default([])
+  lastUpdated  DateTime @default(now())
 
-  departments   Department[]
-  fees          Fee[]
-  scholarships  Scholarship[]
-  savedBy       SavedUniversity[]
-  reviews       Review[]
+  departments  Department[]
+  fees         Fee[]
+  scholarships Scholarship[]
+  savedBy      SavedUniversity[]
+  reviews      Review[]
+  affiliations Affiliation[]
 }
 
 model Department {
-  id           String      @id @default(cuid())
+  id           String @id @default(cuid())
   universityId String
   name         String
   slug         String
-  score        Float?      @default(0)
-  
-  university   University  @relation(fields: [universityId], references: [id], onDelete: Cascade)
-  courses      Course[]
-  instructors  Instructor[]
-  reviews      Review[]
+
+  university  University   @relation(fields: [universityId], references: [id], onDelete: Cascade)
+  courses     Course[]
+  instructors Instructor[]
+  reviews     Review[]
 
   @@unique([universityId, slug])
 }
 
 model Course {
-  id            String     @id @default(cuid())
-  departmentId  String
-  code          String
-  title         String
-  slug          String
-  
-  department    Department @relation(fields: [departmentId], references: [id], onDelete: Cascade)
-  offerings     Offering[]
+  id           String @id @default(cuid())
+  departmentId String
+  code         String
+  title        String
+  slug         String
+
+  department Department @relation(fields: [departmentId], references: [id], onDelete: Cascade)
+  offerings  Offering[]
+  reviews    Review[]
 
   @@unique([departmentId, slug])
 }
 
 model Instructor {
-  id            String      @id @default(cuid())
-  departmentId  String
-  name          String
-  slug          String
-  designation   String?
-  
-  department    Department  @relation(fields: [departmentId], references: [id], onDelete: Cascade)
-  offerings     Offering[]
+  id           String  @id @default(cuid())
+  departmentId String
+  name         String
+  slug         String
+  designation  String?
+
+  department Department @relation(fields: [departmentId], references: [id], onDelete: Cascade)
+  offerings  Offering[]
 
   @@unique([departmentId, slug])
 }
 
 model Offering {
-  id            String     @id @default(cuid())
-  courseId      String
-  instructorId  String
-  term          String
-  
-  course        Course     @relation(fields: [courseId], references: [id], onDelete: Cascade)
-  instructor    Instructor @relation(fields: [instructorId], references: [id], onDelete: Cascade)
-  reviews       Review[]
+  id           String @id @default(cuid())
+  courseId     String
+  instructorId String
+  term         String
+
+  course     Course     @relation(fields: [courseId], references: [id], onDelete: Cascade)
+  instructor Instructor @relation(fields: [instructorId], references: [id], onDelete: Cascade)
+  reviews    Review[]
 
   @@unique([courseId, instructorId, term])
 }
@@ -141,37 +143,48 @@ model Offering {
 // --- Reviews & Moderation ---
 
 model Review {
-  id            String      @id @default(cuid())
-  userId        String
-  universityId  String
-  departmentId  String?
-  offeringId    String?
-  program       String?
+  id             String  @id @default(cuid())
+  userId         String
+  universityId   String
+  departmentId   String?
+  courseId       String?
+  offeringId     String?
+  academicYear   String
+  /// One review per person per scope: a university and year, or a course and year.
+  scopeKey       String
+  program        String?
   enrollmentYear Int?
-  
+
   overallRating Int
   curriculum    Int?
   facilities    Int?
   teaching      Int?
   affordability Int?
-  
-  comment       String      @db.Text
-  isAnonymous   Boolean     @default(true)
-  status        ReviewStatus @default(PENDING)
-  hash          String
-  
-  createdAt     DateTime    @default(now())
-  updatedAt     DateTime    @updatedAt
 
-  user          User        @relation(fields: [userId], references: [id])
-  university    University  @relation(fields: [universityId], references: [id])
-  department    Department? @relation(fields: [departmentId], references: [id])
-  offering      Offering?   @relation(fields: [offeringId], references: [id])
-  
+  comment        String       @db.Text
+  isAnonymous    Boolean      @default(true)
+  status         ReviewStatus @default(PENDING)
+  hash           String
+  /// Why the rule-based pre-screen wants a moderator to look closely.
+  screeningNotes String[]     @default([])
+
+  createdAt DateTime @default(now())
+  updatedAt DateTime @updatedAt
+
+  user       User        @relation(fields: [userId], references: [id])
+  university University  @relation(fields: [universityId], references: [id])
+  department Department? @relation(fields: [departmentId], references: [id])
+  offering   Offering?   @relation(fields: [offeringId], references: [id])
+  course     Course?     @relation(fields: [courseId], references: [id])
+
   revisions     ReviewRevision[]
   confirmations Confirmation[]
   flags         Flag[]
   evidence      Evidence[]
+  actions       ModerationAction[]
+
+  @@unique([userId, scopeKey])
+  @@index([universityId, status])
 }
 
 model ReviewRevision {
@@ -180,8 +193,54 @@ model ReviewRevision {
   comment   String   @db.Text
   hash      String
   createdAt DateTime @default(now())
-  
-  review    Review   @relation(fields: [reviewId], references: [id], onDelete: Cascade)
+
+  review Review @relation(fields: [reviewId], references: [id], onDelete: Cascade)
+}
+
+model Affiliation {
+  id             String             @id @default(cuid())
+  userId         String
+  universityId   String
+  method         VerificationMethod
+  status         AffiliationStatus  @default(PENDING)
+  /// Department and the proof the student described, for a moderator to check.
+  note           String?            @db.Text
+  tokenHash      String?            @unique
+  tokenExpiresAt DateTime?
+  /// Student card or fee voucher image. Deleted once a moderator decides.
+  proofFile      String?
+  proofMimeType  String?
+  createdAt      DateTime           @default(now())
+  decidedAt      DateTime?
+
+  user       User       @relation(fields: [userId], references: [id], onDelete: Cascade)
+  university University @relation(fields: [universityId], references: [id], onDelete: Cascade)
+
+  @@unique([userId, universityId])
+}
+
+model ModerationAction {
+  id          String   @id @default(cuid())
+  moderatorId String
+  reviewId    String
+  action      String
+  reason      String?  @db.Text
+  createdAt   DateTime @default(now())
+
+  moderator User   @relation(fields: [moderatorId], references: [id])
+  review    Review @relation(fields: [reviewId], references: [id], onDelete: Cascade)
+}
+
+model TakedownRequest {
+  id            String    @id @default(cuid())
+  name          String
+  institution   String
+  officialEmail String
+  reviewUrl     String
+  reason        String
+  details       String    @db.Text
+  resolvedAt    DateTime?
+  createdAt     DateTime  @default(now())
 }
 
 model Confirmation {
@@ -189,9 +248,9 @@ model Confirmation {
   reviewId  String
   userId    String
   createdAt DateTime @default(now())
-  
-  review    Review   @relation(fields: [reviewId], references: [id], onDelete: Cascade)
-  user      User     @relation(fields: [userId], references: [id], onDelete: Cascade)
+
+  review Review @relation(fields: [reviewId], references: [id], onDelete: Cascade)
+  user   User   @relation(fields: [userId], references: [id], onDelete: Cascade)
 
   @@unique([reviewId, userId])
 }
@@ -204,65 +263,73 @@ model Flag {
   comment   String?    @db.Text
   status    FlagStatus @default(OPEN)
   createdAt DateTime   @default(now())
-  
-  review    Review     @relation(fields: [reviewId], references: [id], onDelete: Cascade)
-  user      User       @relation(fields: [userId], references: [id], onDelete: Cascade)
+
+  review Review @relation(fields: [reviewId], references: [id], onDelete: Cascade)
+  user   User   @relation(fields: [userId], references: [id], onDelete: Cascade)
+
+  @@unique([reviewId, userId])
 }
 
 model Evidence {
-  id        String   @id @default(cuid())
-  reviewId  String
-  fileUrl   String
-  mimeType  String
-  isVerified Boolean @default(false)
-  createdAt DateTime @default(now())
-  
-  review    Review   @relation(fields: [reviewId], references: [id], onDelete: Cascade)
+  id         String   @id @default(cuid())
+  reviewId   String
+  fileUrl    String
+  mimeType   String
+  isVerified Boolean  @default(false)
+  createdAt  DateTime @default(now())
+
+  review Review @relation(fields: [reviewId], references: [id], onDelete: Cascade)
 }
 
 // --- Financials ---
 
 model Fee {
-  id            String     @id @default(cuid())
-  universityId  String
-  programName   String
-  amount        Int
-  currency      String     @default("PKR")
-  period        String     @default("YEAR")
-  sourceUrl     String?
-  lastVerified  DateTime   @default(now())
-  
-  university    University @relation(fields: [universityId], references: [id], onDelete: Cascade)
+  id           String    @id @default(cuid())
+  universityId String
+  programName  String
+  amount       Int
+  currency     String    @default("PKR")
+  period       String    @default("YEAR")
+  sourceUrl    String?
+  /// Empty until someone checks the amount against the official schedule.
+  lastVerified DateTime?
+
+  university University @relation(fields: [universityId], references: [id], onDelete: Cascade)
 }
 
 model Scholarship {
-  id            String     @id @default(cuid())
-  universityId  String
-  title         String
-  description   String?    @db.Text
-  coverage      String?
-  
-  university    University @relation(fields: [universityId], references: [id], onDelete: Cascade)
+  id           String  @id @default(cuid())
+  universityId String
+  title        String
+  description  String? @db.Text
+  coverage     String?
+
+  university University @relation(fields: [universityId], references: [id], onDelete: Cascade)
 }
 
 // --- Utilities ---
 
 model SavedUniversity {
-  id            String     @id @default(cuid())
-  userId        String
-  universityId  String
-  createdAt     DateTime   @default(now())
-  
-  user          User       @relation(fields: [userId], references: [id], onDelete: Cascade)
-  university    University @relation(fields: [universityId], references: [id], onDelete: Cascade)
+  id           String   @id @default(cuid())
+  userId       String
+  universityId String
+  createdAt    DateTime @default(now())
+
+  user       User       @relation(fields: [userId], references: [id], onDelete: Cascade)
+  university University @relation(fields: [universityId], references: [id], onDelete: Cascade)
 
   @@unique([userId, universityId])
 }
 
-enum BudgetTier {
-  BUDGET_FRIENDLY
-  MID_RANGE
-  PREMIUM
+enum VerificationMethod {
+  EMAIL
+  MODERATOR
+}
+
+enum AffiliationStatus {
+  PENDING
+  VERIFIED
+  REJECTED
 }
 
 enum ReviewStatus {

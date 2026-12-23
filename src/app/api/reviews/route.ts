@@ -1,119 +1,105 @@
-import { NextRequest, NextResponse } from 'next/server';
-import { prisma } from '@/lib/prisma';
-import { getServerSession } from 'next-auth';
-import { authOptions } from '@/lib/auth';
 import { z } from 'zod';
-import { createHash } from 'crypto';
+import { ApiError, isDuplicate, readJson, requireUser, requireVerified, route } from '@/lib/api';
+import { getPublishedReviews } from '@/lib/data';
+import { prisma } from '@/lib/prisma';
+import { academicYearFor, hashReview, MAX_COMMENT_LENGTH, MIN_COMMENT_LENGTH } from '@/lib/review-rules';
+import { screenComment } from '@/lib/screening';
+
+const star = z.number().int().min(1).max(5);
 
 const reviewSchema = z.object({
-  universityId: z.string(),
-  program: z.string(),
-  enrollmentYear: z.string().length(4),
+  universityId: z.string().min(1),
+  departmentId: z.string().min(1).optional(),
+  courseId: z.string().min(1).optional(),
+  program: z.string().trim().min(2).max(120),
+  enrollmentYear: z.number().int().min(1990).max(new Date().getFullYear()),
   ratings: z.object({
-    overall: z.number().min(1).max(5),
-    curriculum: z.number().min(1).max(5).optional(),
-    facilities: z.number().min(1).max(5).optional(),
-    teaching: z.number().min(1).max(5).optional(),
-    affordability: z.number().min(1).max(5).optional(),
+    overall: star,
+    curriculum: star.optional(),
+    facilities: star.optional(),
+    teaching: star.optional(),
+    affordability: star.optional(),
   }),
-  comment: z.string().min(50),
+  comment: z.string().trim().min(MIN_COMMENT_LENGTH).max(MAX_COMMENT_LENGTH),
   isAnonymous: z.boolean().default(true),
 });
 
-export async function POST(request: NextRequest) {
+export const POST = route(async (request) => {
+  const user = await requireUser();
+  const input = await readJson(request, reviewSchema);
+  await requireVerified(user.id, input.universityId);
+
+  let departmentId = input.departmentId ?? null;
+  const courseId = input.courseId ?? null;
+  if (courseId) {
+    const course = await prisma.course.findUnique({ where: { id: courseId }, include: { department: true } });
+    if (!course || course.department.universityId !== input.universityId) {
+      throw new ApiError(400, 'That course is not at this university');
+    }
+    if (departmentId && departmentId !== course.departmentId) {
+      throw new ApiError(400, 'That course is not in this department');
+    }
+    departmentId = course.departmentId;
+  } else if (departmentId) {
+    const department = await prisma.department.findUnique({ where: { id: departmentId } });
+    if (department?.universityId !== input.universityId) {
+      throw new ApiError(400, 'That department is not at this university');
+    }
+  }
+
+  const screening = screenComment(input.comment);
+  if (screening.outcome === 'rephrase') {
+    throw new ApiError(422, 'Please rephrase: your comment contains insulting language');
+  }
+
+  const createdAt = new Date();
+  const academicYear = academicYearFor(createdAt);
+  const hash = hashReview({ ...input, userId: user.id, departmentId, courseId }, createdAt);
+  const scopeKey = courseId ? `course:${courseId}:${academicYear}` : `university:${input.universityId}:${academicYear}`;
+
   try {
-    const session = await getServerSession(authOptions);
-    if (!session?.user?.id) {
-      return NextResponse.json({ error: 'Unauthorized' }, { status: 401 });
-    }
-
-    const json = await request.json();
-    const parsed = reviewSchema.safeParse(json);
-    
-    if (!parsed.success) {
-      return NextResponse.json({ error: 'Validation failed', details: parsed.error.format() }, { status: 400 });
-    }
-
-    const { universityId, program, enrollmentYear, ratings, comment, isAnonymous } = parsed.data;
-
-    // Verify university exists
-    const university = await prisma.university.findUnique({
-      where: { id: universityId },
-    });
-
-    if (!university) {
-      return NextResponse.json({ error: 'University not found' }, { status: 404 });
-    }
-
-    // Generate SHA-256 hash for tamper evidence
-    const reviewData = JSON.stringify({ 
-      userId: session.user.id,
-      universityId,
-      program,
-      enrollmentYear,
-      ratings,
-      comment,
-      isAnonymous,
-    });
-    const hash = createHash('sha256').update(reviewData).digest('hex');
-
     const review = await prisma.review.create({
       data: {
-        userId: session.user.id,
-        universityId,
-        program,
-        enrollmentYear: parseInt(enrollmentYear),
-        overallRating: ratings.overall,
-        curriculum: ratings.curriculum,
-        facilities: ratings.facilities,
-        teaching: ratings.teaching,
-        affordability: ratings.affordability,
-        comment,
-        isAnonymous,
+        userId: user.id,
+        universityId: input.universityId,
+        departmentId,
+        courseId,
+        academicYear,
+        scopeKey,
+        program: input.program,
+        enrollmentYear: input.enrollmentYear,
+        overallRating: input.ratings.overall,
+        curriculum: input.ratings.curriculum,
+        facilities: input.ratings.facilities,
+        teaching: input.ratings.teaching,
+        affordability: input.ratings.affordability,
+        comment: input.comment,
+        isAnonymous: input.isAnonymous,
+        screeningNotes: screening.reasons,
         hash,
-      },
-      include: {
-        user: { select: { id: true, name: true, image: true } },
-        university: { select: { id: true, name: true } },
+        createdAt,
+        revisions: { create: { comment: input.comment, hash, createdAt } },
       },
     });
-
-    return NextResponse.json({ success: true, reviewId: review.id });
+    return { success: true, reviewId: review.id };
   } catch (error) {
-    console.error('Review creation error:', error);
-    return NextResponse.json({ error: 'Internal server error' }, { status: 500 });
+    if (isDuplicate(error)) throw new ApiError(409, 'You have already reviewed this for the current academic year');
+    throw error;
   }
-}
+});
 
-export async function GET(request: NextRequest) {
-  try {
-    const { searchParams } = new URL(request.url);
-    const universityId = searchParams.get('universityId');
-    const departmentId = searchParams.get('departmentId');
-    const page = parseInt(searchParams.get('page') ?? '1');
-    const limit = parseInt(searchParams.get('limit') ?? '10');
-    const status = searchParams.get('status') as 'PENDING' | 'PUBLISHED' | 'FLAGGED' | undefined;
+const querySchema = z.object({
+  universityId: z.string().optional(),
+  departmentId: z.string().optional(),
+  courseId: z.string().optional(),
+  page: z.coerce.number().int().min(1).default(1),
+  limit: z.coerce.number().int().min(1).max(50).default(10),
+});
 
-    const reviews = await prisma.review.findMany({
-      where: {
-        ...(universityId && { universityId }),
-        ...(departmentId && { departmentId }),
-        ...(status && { status }),
-      },
-      include: {
-        user: { select: { id: true, name: true, image: true } },
-        university: { select: { id: true, name: true } },
-        department: { select: { id: true, name: true } },
-        _count: { select: { confirmations: true, flags: true } },
-      },
-      orderBy: { createdAt: 'desc' },
-      skip: (page - 1) * limit,
-      take: limit,
-    });
-
-    return NextResponse.json({ reviews });
-  } catch (error) {
-    console.error('Review fetch error:', error);
-    return NextResponse.json({ error: 'Internal server error' }, { status: 500 });
-  }
-}
+/** Published reviews only, with no account details. */
+export const GET = route(async (request) => {
+  const parsed = querySchema.safeParse(Object.fromEntries(request.nextUrl.searchParams));
+  if (!parsed.success) throw new ApiError(400, 'Invalid query');
+  const { page, limit, ...where } = parsed.data;
+  return { reviews: await getPublishedReviews(where, { take: limit, skip: (page - 1) * limit }) };
+});
