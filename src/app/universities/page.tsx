@@ -1,10 +1,11 @@
 import type { Metadata } from 'next';
+import { Search as SearchIcon } from 'lucide-react';
 import UniversityCard from '@/components/UniversityCard';
 import FilterForm from '@/components/FilterForm';
 import UncheckedNote from '@/components/UncheckedNote';
 import Button from '@/components/ui/Button';
 import { getUniversitySummaries } from '@/lib/data';
-import { filterUniversities, parseFilters } from '@/lib/filters';
+import { filterOptions, filterUniversities, parseFilters } from '@/lib/filters';
 import { getSaved } from '@/lib/saved';
 
 export const dynamic = 'force-dynamic';
@@ -30,11 +31,14 @@ export default async function BrowseUniversitiesPage(props: { searchParams: Prom
       <p className="text-text-muted text-sm mt-1 mb-4" role="status">
         Showing {Math.min(shown, results.length)} of {results.length}
       </p>
+      <form action="/universities" method="get" role="search" className="relative mb-3">
+        <SearchIcon className="pointer-events-none absolute left-4 top-1/2 h-5 w-5 -translate-y-1/2 text-text-muted" aria-hidden />
+        <input name="q" type="search" defaultValue={filters.q} aria-label="Search universities" placeholder="Search by name, short name or city" className="field rounded-full pl-12" />
+      </form>
       <FilterForm
         action="/universities"
         filters={filters}
-        cities={[...new Set(all.map((u) => u.city))].sort()}
-        programs={[...new Set(all.flatMap((u) => u.programs))].sort()}
+        {...filterOptions(all)}
       />
       <UncheckedNote className="mb-4" />
       {results.length ? (

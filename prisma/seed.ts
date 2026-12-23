@@ -1,9 +1,11 @@
 import { PrismaClient } from '@prisma/client';
+import { loadDirectory, syncDirectory } from './directory.ts';
 
 const prisma = new PrismaClient();
 
 /**
- * Starting data for the listed universities.
+ * Starting data. universities.json holds every university HEC recognizes, with
+ * the page each fact was read on. The seven below add departments and older fees.
  *
  * The fee amounts and scholarship notes below have NOT been checked against the
  * official schedules, so fees are stored with no "last verified" date and the site
@@ -236,6 +238,8 @@ async function main() {
       }
     }
   }
+
+  await syncDirectory(prisma, loadDirectory());
 
   const adminEmail = process.env.SEED_ADMIN_EMAIL?.trim().toLowerCase();
   if (adminEmail) {

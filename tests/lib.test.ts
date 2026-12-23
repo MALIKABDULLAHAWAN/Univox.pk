@@ -17,7 +17,8 @@ import { applyDatabaseEnv, authSecret, pseudonymSecret, supabaseKey } from '../s
 import { detectType, sanitizeEvidence, MAX_EVIDENCE_BYTES } from '../src/lib/evidence-files.ts';
 import { passwordProblems } from '../src/lib/password.ts';
 import { safeCallbackPath } from '../src/lib/safe-redirect.ts';
-import { filterUniversities, parseFilters, type FilterableUniversity } from '../src/lib/filters.ts';
+import { filterOptions, filterUniversities, parseFilters, type FilterableUniversity } from '../src/lib/filters.ts';
+import { loadDirectory } from '../prisma/directory.ts';
 import { compactPkr, monogram, shortName } from '../src/lib/labels.ts';
 
 const uni = (id: string, fee: number, stars: number[], program = 'BS Computer Science'): ScoringUniversity => ({
@@ -92,6 +93,10 @@ test('price labels follow the fee, so a dearer university never looks cheaper', 
 test('short names and tile letters come from the university name', () => {
   assert.equal(shortName('National University of Sciences & Technology (NUST)'), 'NUST');
   assert.equal(shortName('FAST-NUCES'), 'FAST');
+  assert.equal(shortName('University of Engineering and Technology, Lahore (UET Lahore)'), 'UET Lahore');
+  assert.equal(shortName('University of the Punjab'), 'Uni of Punjab');
+  assert.equal(shortName('Air University'), 'Air University');
+  assert.equal(monogram('National University of Computer and Emerging Sciences (FAST-NUCES)'), 'FAST');
   assert.equal(shortName('COMSATS University Islamabad'), 'COMSATS');
   assert.equal(monogram('COMSATS University Islamabad'), 'CUI');
   assert.equal(monogram('GIKI - Ghulam Ishaq Khan Institute'), 'GIKI');
@@ -286,6 +291,57 @@ test('search matches every word, and bad query values are ignored', () => {
   assert.deepEqual(filterUniversities(list, parseFilters({ q: 'computer islamabad' })).map((u) => u.name), ['NUST']);
   const filters = parseFilters({ tier: 'cheap', sort: 'x', budget: '-1' });
   assert.deepEqual([filters.tier, filters.sort, filters.budget], ['', 'score', null]);
+});
+
+test('search puts the university people mean first', () => {
+  const list = [
+    listed('Punjab Tianjin University of Technology (PTUT)', {}),
+    listed('University of the Punjab', {}),
+    listed('Sukkur IBA University', { city: 'Sukkur', province: 'Sindh' }),
+    listed('Institute of Business Administration, Karachi (IBA)', { city: 'Karachi', province: 'Sindh' }),
+  ];
+  const first = (q: string) => filterUniversities(list, parseFilters({ q }))[0].name;
+  assert.equal(first('punjab university'), 'University of the Punjab');
+  assert.equal(first('iba'), 'Institute of Business Administration, Karachi (IBA)');
+});
+
+test('city, province and type filters, with campus cities', () => {
+  const list = [
+    listed('A', { city: 'Islamabad', province: 'Islamabad', sector: 'Private', campusCities: ['Lahore'] }),
+    listed('B', { sector: 'Public' }),
+    listed('C', { city: 'Swat', province: 'Khyber Pakhtunkhwa', sector: 'Public' }),
+  ];
+  const names = (params: Record<string, string>) => filterUniversities(list, parseFilters(params)).map((u) => u.name);
+  assert.deepEqual(names({ city: 'Lahore' }), ['A', 'B']);
+  assert.deepEqual(names({ province: 'Khyber Pakhtunkhwa' }), ['C']);
+  assert.deepEqual(names({ q: 'kpk' }), ['C']);
+  assert.deepEqual(names({ sector: 'Public' }), ['B', 'C']);
+  assert.deepEqual(names({ sector: 'other' }), ['A', 'B', 'C']);
+  assert.deepEqual(filterOptions(list).cities, ['Islamabad', 'Lahore', 'Swat']);
+});
+
+test('the university list is complete and every value is usable', () => {
+  const all = loadDirectory();
+  assert.ok(all.length >= 276);
+  const provinces = ['Punjab', 'Sindh', 'Khyber Pakhtunkhwa', 'Balochistan', 'Islamabad', 'Azad Jammu & Kashmir', 'Gilgit-Baltistan'];
+  assert.equal(new Set(all.map((u) => u.slug)).size, all.length);
+  assert.equal(new Set(all.map((u) => u.name)).size, all.length);
+  for (const u of all) {
+    assert.match(u.slug, /^[a-z0-9]+(-[a-z0-9]+)*$/);
+    assert.ok(u.city && provinces.includes(u.province) && ['Public', 'Private'].includes(u.sector), u.slug);
+    if (u.websiteUrl) assert.match(u.websiteUrl, /^https?:\/\/[a-z0-9.-]+\//, u.slug);
+    for (const domain of u.emailDomains ?? []) {
+      assert.match(domain, /^([a-z0-9-]+\.)+(edu\.pk|edu|org\.pk)$/, u.slug);
+    }
+    for (const fee of u.fees ?? []) {
+      assert.ok(Number.isInteger(fee.amount) && fee.amount > 0 && fee.year && fee.program, u.slug);
+      assert.match(fee.source, /^https?:\/\//, u.slug);
+      assert.ok(!Number.isNaN(Date.parse(fee.checked)), u.slug);
+    }
+  }
+  // One mailbox domain must never prove enrolment at two universities.
+  const domains = all.flatMap((u) => u.emailDomains ?? []);
+  assert.equal(new Set(domains).size, domains.length);
 });
 
 test('unscored universities sort after scored ones', () => {
