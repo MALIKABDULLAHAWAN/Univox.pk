@@ -48,7 +48,18 @@ export const isElectiveSlot = (title: string) => /\belectives?\b/i.test(title);
 export function planDepartment<D extends { name: string; school: string | null }>(departments: D[], program: { name: string; offeredBy: string | null; level: string }): D | undefined {
   // Reviews live on a department's course, and the eight semesters are a Bachelor's degree.
   if (program.level !== 'Bachelor') return undefined;
-  return departments.filter((d) => offersProgram(d, program)).sort((a, b) => b.name.length - a.name.length)[0];
+  // The most exact name first; between campuses of one name, the one the plan names first.
+  const offeredBy = program.offeredBy ? words(program.offeredBy) : '';
+  return departments
+    .filter((d) => offersProgram(d, program, departments))
+    .sort((a, b) => untagged(b.name).length - untagged(a.name).length || firstNamed(offeredBy, a) - firstNamed(offeredBy, b) || b.name.length - a.name.length)[0];
+}
+
+/** How early a plan mentions a department's campus or school. */
+function firstNamed(offeredBy: string, department: { name: string; school: string | null }): number {
+  const marks = [campusTag(department.name)?.[2].split(',').pop(), /\(([A-Z]{3,})\)/.exec(department.school ?? '')?.[1]];
+  const found = marks.flatMap((mark) => (mark && offeredBy.includes(words(mark)) ? [offeredBy.indexOf(words(mark))] : []));
+  return found.length ? Math.min(...found) : offeredBy.length;
 }
 
 /** "Department of Computer Science (E-8 Campus)" and "…Science, E-8 Campus" are one name. */
@@ -60,16 +71,43 @@ const subject = (name: string) =>
     .replace(/^(bs|bsc|be|b e|b sc|bachelor of science in|bachelor of science|bachelor of|bachelor in) /, '')
     .replace(/^(department of|institute of) /, '');
 
+/** "Department of Energy Engineering (KSK)" is that department, at the campus KSK. */
+const campusTag = (name: string) => /^(.*?)\s*\(([^()]*)\)$/.exec(name);
+
+/** "Computer Science (Peshawar)" and "Computer Science (Nowshera)" share this. */
+const untagged = (name: string) => titleKey(campusTag(name)?.[1] ?? name);
+
+/** A school as a plan may write it: in full, without its short form, or by the short form alone. */
+function namesSchool(offeredBy: string, school: string): boolean {
+  const short = /\(([A-Z]{3,})\)/.exec(school)?.[1];
+  return offeredBy.includes(words(school)) || (short !== undefined && (offeredBy.includes(words(school.replace(`(${short})`, ''))) || offeredBy.includes(words(short))));
+}
+
 /**
  * A program belongs to a department when the plan names it. A plan that names
  * only a school, or nothing, belongs to the department with the very same
- * subject. Anything less certain is left out rather than guessed.
+ * subject. A campus written after a department's name must be in the plan too,
+ * unless `all`, the university's departments, has no other of that name.
+ * Anything less certain is left out rather than guessed.
  */
-export function offersProgram(department: { name: string; school: string | null }, program: { name: string; offeredBy: string | null }): boolean {
+export function offersProgram(
+  department: { name: string; school: string | null },
+  program: { name: string; offeredBy: string | null },
+  all: { name: string }[] = []
+): boolean {
   const offeredBy = program.offeredBy ? words(program.offeredBy) : '';
   if (offeredBy.includes(words(department.name))) return true;
+  const tag = campusTag(department.name);
+  if (tag && offeredBy.includes(words(tag[1]))) {
+    // "Health Sciences Campus, Islamabad" is in Islamabad; "Islamabad E-8 Campus" is one place.
+    const place = words(tag[2].split(',').pop()!);
+    // A school stands in for the place only when it is a campus, not a faculty with several.
+    const campus = department.school !== null && /campus/i.test(department.school) ? department.school : null;
+    if (offeredBy.includes(place) || (campus !== null && namesSchool(offeredBy, campus))) return true;
+    if (offeredBy === words(tag[1]) && all.filter((d) => untagged(d.name) === untagged(department.name)).length === 1) return true;
+  }
   if (subject(program.name) !== subject(department.name)) return false;
-  return !offeredBy || (department.school !== null && offeredBy.includes(words(department.school)));
+  return !offeredBy || (department.school !== null && namesSchool(offeredBy, department.school));
 }
 
 /** A plan's own course number, or nothing for "CS-4XX" and other blanks. */
@@ -85,6 +123,18 @@ const shortened = (a: string, b: string) => {
   return x.length === y.length && x.every((w, i) => w === y[i] || (Math.min(w.length, y[i].length) >= 5 && (w.startsWith(y[i]) || y[i].startsWith(w))));
 };
 
+/** A title without the notes plans add to it, and with one spelling of the Quran courses. */
+const plainKey = (title: string) =>
+  title
+    .toLowerCase()
+    .replace(/information (and|&) communication technolog(y|ies)/g, 'ict')
+    .replace(/\([^()]*\b(ict|muslims?|religious education|quantitative reasoning|social science|theory)\b[^()]*\)/g, ' ')
+    .replace(/^(\s*islamic studies)\s*\/.*$/, '$1')
+    .split('/')
+    .map((part) => courseKey(part).replace(/\bf(ehm|ahm|eham)(ul| e| ul)? quran\b/, 'fehm quran'))
+    .sort()
+    .join(' / ');
+
 /** One entry per course, however many of the department's programs teach it. */
 export function mergeCourses(programs: PlanProgram[], rows: ListedRow[]): CourseEntry[] {
   const planned = new Map<string, CourseEntry>();
@@ -95,7 +145,7 @@ export function mergeCourses(programs: PlanProgram[], rows: ListedRow[]): Course
       if (!slug) continue;
       const key = courseKey(course.title);
       const number = courseNumber(course.code);
-      let entry = planned.get(key) ?? numbered.get(number)?.find((e) => shortened(e.title, course.title));
+      let entry = planned.get(key) ?? numbered.get(number)?.find((e) => shortened(e.title, course.title) || plainKey(e.title) === plainKey(course.title));
       if (!entry) {
         const slot = isElectiveSlot(course.title);
         entry = { ref: PLAN_REF + slug, id: null, slug, planSlug: slug, aliases: [], code: course.code ?? '', title: course.title, credits: course.credits, sourceUrl: null, semesters: [], programs: [], slot };

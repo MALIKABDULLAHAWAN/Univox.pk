@@ -72,7 +72,7 @@ Preview and production builds share one database. Schema changes that would
 lose data stop the build.
 
 Students verify with a code sent to their university email. A card or voucher
-photo that a moderator checks is offered only where a code cannot be used. The email option stays hidden until both
+photo that a moderator checks is for students who cannot use a code. The email option stays hidden until both
 of these are set, and a redeploy picks them up:
 
 | Variable | Value |
