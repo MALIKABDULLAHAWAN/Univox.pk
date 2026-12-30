@@ -126,7 +126,7 @@ export default function VerifyEnrolment({
           </form>
         ))}
       {!offerCard && (
-        <button type="button" className="min-h-11 text-left text-sm font-bold text-primary" onClick={() => setWantsCard(true)}>
+        <button type="button" className="min-h-11 text-left text-sm font-semibold text-primary" onClick={() => setWantsCard(true)}>
           No university email? Send your student card instead
         </button>
       )}
