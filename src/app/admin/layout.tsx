@@ -3,7 +3,7 @@ import Link from 'next/link';
 import { requireAdminPage } from '@/lib/session';
 
 export const dynamic = 'force-dynamic';
-export const metadata: Metadata = { title: 'Admin', robots: { index: false, follow: false } };
+export const metadata: Metadata = { robots: { index: false, follow: false } };
 
 const PAGES = [
   ['/admin', 'Overview'],
