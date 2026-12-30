@@ -37,13 +37,14 @@ export default async function NotificationsPage() {
         </div>
       )}
 
-      {membership?.verified && (
+      {membership?.verified && !waiting.length && !mine.length && <p className="card p-5 text-sm text-text-muted">Nothing new.</p>}
+
+      {membership && waiting.length > 0 && (
         <section className="space-y-3">
           <h2 className="font-display text-lg font-extrabold">Is this part of your studies?</h2>
           <p className="text-sm text-text-muted">
             Added in <Link href={departmentHref!} className="font-bold text-primary">{membership.department.name}</Link>. Agree only if you know it is right.
           </p>
-          {!waiting.length && <p className="card p-5 text-sm text-text-muted">Nothing is waiting for your vote.</p>}
           {waiting.map((item) => (
             <ContributionCard key={item.id} item={item}>
               <VoteButtons id={item.id} />

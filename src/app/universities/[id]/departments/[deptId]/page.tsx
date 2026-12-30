@@ -167,7 +167,7 @@ export default async function DepartmentPage(props: { params: Promise<{ id: stri
               <li key={p.id}>
                 <Link href={`${base}/programs/${p.slug}`} prefetch={false} className="flex min-h-12 flex-col justify-center py-2.5 hover:text-primary">
                   <span className="font-semibold leading-snug">{p.name}</span>
-                  <span className="text-xs text-text-muted">{p._count.courses ? 'Courses by semester' : 'Courses not added yet'}</span>
+                  {!p._count.courses && <span className="text-xs text-text-muted">Courses not added yet</span>}
                 </Link>
               </li>
             ))}
@@ -194,10 +194,13 @@ export default async function DepartmentPage(props: { params: Promise<{ id: stri
           ))}
         </section>
       )}
-      <section>
-        <h2 className="font-display text-xl font-extrabold mb-3">Department reviews</h2>
-        <ReviewList reviews={reviews} writeHref={elsewhere ? null : `/review/new?university=${params.id}&department=${department.id}`} />
-      </section>
+      {/* With none yet, the button at the top already asks for the first. */}
+      {reviews.length > 0 && (
+        <section>
+          <h2 className="font-display text-xl font-extrabold mb-3">Department reviews</h2>
+          <ReviewList reviews={reviews} writeHref={elsewhere ? null : `/review/new?university=${params.id}&department=${department.id}`} />
+        </section>
+      )}
     </div>
   );
 }
