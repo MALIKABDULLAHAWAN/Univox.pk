@@ -1,5 +1,6 @@
 import { test } from 'node:test';
 import assert from 'node:assert/strict';
+import { connect as netConnect, createServer, type AddressInfo } from 'node:net';
 import {
   calculateBayesianScore,
   calculateCombinedScore,
@@ -305,27 +306,71 @@ test('a code that could not be sent is not kept', async () => {
   assert.equal(v.codes.size, 0);
 });
 
-test('the Brevo sender posts the code with the key only in a header', async () => {
-  const calls: { url: string; init: RequestInit }[] = [];
-  const before = { ...process.env };
-  process.env.BREVO_API_KEY = 'test-key';
-  process.env.MAIL_FROM = 'sender@example.com';
-  try {
-    const sent = await sendCode('a@nust.edu.pk', '123456', 'NUST', async (url, init) => {
-      calls.push({ url, init });
-      return { ok: true, status: 201 };
+/** A stand-in mail server: it answers each command and keeps what it was told. */
+async function fakeSmtp(refuse?: string) {
+  const heard: string[] = [];
+  const server = createServer((socket) => {
+    let buffered = '';
+    let inData = false;
+    socket.setEncoding('utf8');
+    socket.write('220 ready\r\n');
+    socket.on('error', () => {});
+    socket.on('data', (chunk: string) => {
+      buffered += chunk;
+      const mark = () => (inData ? '\r\n.\r\n' : '\r\n');
+      while (buffered.includes(mark())) {
+        const said = buffered.slice(0, buffered.indexOf(mark()));
+        buffered = buffered.slice(said.length + mark().length);
+        heard.push(said);
+        if (inData) {
+          inData = false;
+          socket.write('250 queued\r\n');
+        } else if (refuse && said.startsWith(refuse)) socket.write('535 no\r\n');
+        else if (said.startsWith('EHLO')) socket.write('250-hello\r\n250 AUTH PLAIN\r\n');
+        else if (said.startsWith('AUTH')) socket.write('235 ok\r\n');
+        else if (said === 'DATA') {
+          inData = true;
+          socket.write('354 go on\r\n');
+        } else socket.write('250 ok\r\n');
+      }
     });
-    assert.ok(sent);
+  });
+  await new Promise<void>((done) => server.listen(0, '127.0.0.1', done));
+  const { port } = server.address() as AddressInfo;
+  return { heard, connect: () => netConnect(port, '127.0.0.1'), close: () => server.close() };
+}
+
+async function withMailbox(run: () => Promise<void>) {
+  const before = { ...process.env };
+  process.env.GMAIL_USER = 'codes@example.com';
+  process.env.GMAIL_APP_PASSWORD = 'abcd efgh ijkl mnop';
+  try {
+    await run();
   } finally {
     process.env = before;
   }
-  assert.equal(calls[0].url, 'https://api.brevo.com/v3/smtp/email');
-  assert.equal((calls[0].init.headers as Record<string, string>)['api-key'], 'test-key');
-  const body = JSON.parse(String(calls[0].init.body));
-  assert.deepEqual(body.sender, { email: 'sender@example.com', name: 'UniVox PK' });
-  assert.deepEqual(body.to, [{ email: 'a@nust.edu.pk' }]);
-  assert.match(body.textContent, /123456/);
-  assert.ok(!String(calls[0].init.body).includes('test-key'));
+}
+
+test('the code is signed in for and sent to the student only', async () => {
+  const smtp = await fakeSmtp();
+  await withMailbox(async () => assert.ok(await sendCode('a@nust.edu.pk', '123456', 'NUST', smtp.connect)));
+  smtp.close();
+  const [, auth, from, to, data, message] = smtp.heard;
+  assert.equal(Buffer.from(auth.split(' ')[2], 'base64').toString(), '\0codes@example.com\0abcdefghijklmnop');
+  assert.deepEqual([from, to, data], ['MAIL FROM:<codes@example.com>', 'RCPT TO:<a@nust.edu.pk>', 'DATA']);
+  assert.match(message, /^Subject: 123456 is your UniVox PK code\r$/m);
+  const body = Buffer.from(message.split('\r\n\r\n')[1], 'base64').toString();
+  assert.match(body, /Your code is 123456[\s\S]*study at NUST/);
+});
+
+test('a refused sign-in or address reports that nothing was sent', async () => {
+  const smtp = await fakeSmtp('AUTH');
+  await withMailbox(async () => {
+    assert.equal(await sendCode('a@nust.edu.pk', '123456', 'NUST', smtp.connect), false);
+    assert.equal(await sendCode('a@nust.edu.pk>\r\nRCPT TO:<b@evil.com', '123456', 'NUST', smtp.connect), false);
+  });
+  smtp.close();
+  assert.ok(!smtp.heard.some((line) => line.includes('RCPT')));
 });
 
 test('screening holds personal details and allegations, and asks to rephrase rudeness', () => {

@@ -14,8 +14,8 @@ export const CODE_TRIES = 5;
 const MINUTE = 60 * 1000;
 const HOUR = 60 * MINUTE;
 const DAY = 24 * HOUR;
-/** Stays under the 300 a day that Brevo's free plan sends. */
-const SENDS_PER_DAY_FOR_EVERYONE = 250;
+/** Stays under the 500 a day that a free Gmail account can send. */
+const SENDS_PER_DAY_FOR_EVERYONE = 400;
 
 export interface PendingCode {
   emailHash: string;

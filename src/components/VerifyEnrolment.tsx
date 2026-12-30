@@ -109,7 +109,7 @@ export default function VerifyEnrolment({
             <label htmlFor="university-email" className="block text-sm font-medium">Get a code at your university email</label>
             <input id="university-email" type="email" required value={email} onChange={(e) => setEmail(e.target.value)} placeholder={`you@${emailDomains[0]}`} autoComplete="email" className="field" />
             <p className="text-xs text-text-muted">
-              Accepted: {emailDomains.map((d) => `@${d}`).join(', ')}. We do not store the address itself.
+              Accepted: {emailDomains.map((d) => `@${d}`).join(', ')}. Our database does not keep the address itself.
             </p>
             <Button type="submit" disabled={busy}>Email me a code</Button>
           </form>
