@@ -18,6 +18,8 @@ function useSend() {
     try {
       await apiRequest(url, method, body);
       setNote(done);
+      // A vote or a withdrawal changes what the bell should count.
+      window.dispatchEvent(new Event('univox:notifications'));
       router.refresh();
       return true;
     } catch (e) {
@@ -187,7 +189,7 @@ export function ContributionDecision({ id, live }: { id: string; live?: boolean 
 
   return (
     <div className="space-y-2">
-      <input value={note} onChange={(e) => setNote(e.target.value)} aria-label="Reason" placeholder="Reason the student will see (needed to turn down or remove)" className="field w-full" />
+      <input value={note} onChange={(e) => setNote(e.target.value)} aria-label="Reason" placeholder="Reason, needed to turn down" className="field w-full" />
       <div className="flex flex-wrap gap-2">
         {live ? (
           <Button type="button" variant="secondary" disabled={busy} onClick={() => act('remove')} className="text-danger">Remove</Button>

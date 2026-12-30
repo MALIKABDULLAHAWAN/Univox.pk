@@ -34,7 +34,7 @@ export function ReviewDecision({ reviewId, hash, status, canApprove }: { reviewI
 
   return (
     <div className="space-y-2">
-      <input value={reason} onChange={(e) => setReason(e.target.value)} aria-label="Reason" placeholder="Reason the author will see (needed to hide or remove)" className="w-full h-11 px-3 rounded-[12px] border border-border bg-surface text-sm" />
+      <input value={reason} onChange={(e) => setReason(e.target.value)} aria-label="Reason" placeholder="Reason, needed to hide" className="w-full h-11 px-3 rounded-[12px] border border-border bg-surface text-sm" />
       <div className="flex flex-wrap gap-2">
         <Button type="button" disabled={busy || !canApprove} onClick={() => act('approve')}>{APPROVE[status]}</Button>
         {status !== 'REJECTED' && (

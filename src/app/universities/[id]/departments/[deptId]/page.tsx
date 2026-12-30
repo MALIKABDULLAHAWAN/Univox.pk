@@ -68,7 +68,7 @@ export default async function DepartmentPage(props: { params: Promise<{ id: stri
         <div>
           <h1 className="text-2xl font-display font-bold">{department.name}</h1>
           {department.school && <p className="text-sm font-semibold">{department.school}</p>}
-          <p className="text-sm text-text-muted">{reviews.length} verified reviews</p>
+          <p className="text-sm text-text-muted">{reviews.length} verified {reviews.length === 1 ? 'review' : 'reviews'}</p>
         </div>
         {elsewhere ? (
           <p className="text-sm text-text-muted">You can read this department. Only its students can add or review here.</p>
@@ -108,7 +108,7 @@ export default async function DepartmentPage(props: { params: Promise<{ id: stri
             <Link key={c.ref} href={`${base}/departments/${department.slug}/courses/${c.slug}`} prefetch={false} className="card block p-4 hover:border-primary">
               <h3 className="font-semibold leading-snug">{c.title}</h3>
               <p className="text-xs text-text-muted">
-                {[c.code, c.credits && `${c.credits} cr`, `${reviewed.get(c.id ?? '') ?? 0} reviews`].filter(Boolean).join(' · ')}
+                {[c.code, c.credits && `${c.credits} cr`, `${reviewed.get(c.id ?? '') ?? 0} ${reviewed.get(c.id ?? '') === 1 ? 'review' : 'reviews'}`].filter(Boolean).join(' · ')}
               </p>
               {c.programs.length > 0 && <p className="text-xs text-text-muted">{c.programs.join(', ')}</p>}
               {c.id && disputed.has(c.id) && <p className="text-xs font-bold text-danger">Disputed: a correction is being voted on</p>}
