@@ -1,52 +1,29 @@
 export default function AboutPage() {
   return (
-    <div className="max-w-2xl mx-auto px-4 py-12">
-      <h1 className="text-3xl font-display font-extrabold mb-8">About UniVox PK</h1>
-      <p className="text-lg text-text mb-8 leading-relaxed">
-        UniVox PK helps Pakistani applicants choose a university by combining what it really costs with what current students say.
-      </p>
-      <div className="space-y-8">
-        <div className="space-y-4">
-          <h2 className="text-xl font-display font-extrabold mb-4">The Problem</h2>
-          <p className="text-text leading-relaxed">
-            Applicants today choose from rankings that ignore cost, polished marketing pages, and advice in social media groups.
-            No single place combines fees, scholarships, and recent student experience.
-          </p>
-        </div>
-        <div className="space-y-4">
-          <h2 className="text-xl font-display font-extrabold mb-4">Our Solution</h2>
-          <div className="grid grid-cols-1 md:grid-cols-2 gap-6">
-            <div className="card p-6 shadow-sm">
-              <h3 className="font-display text-xl font-medium mb-4">Verified Student Reviews</h3>
-              <p className="text-text leading-relaxed">
-                Every review counts only if its author is a verified student of that university.
-              </p>
-            </div>
-            <div className="card p-6 shadow-sm">
-              <h3 className="font-display text-xl font-medium mb-4">Budget-Adjusted Ranking</h3>
-              <p className="text-text leading-relaxed">
-                A transparent score that accounts for real affordability, not just reputation.
-              </p>
-            </div>
-          </div>
-        </div>
-        <div className="space-y-4">
-          <h2 className="text-xl font-display font-extrabold mb-4">How It Works</h2>
-          <ol className="list-decimal list-inside space-y-2 text-text leading-relaxed">
-            <li>Enter a university and program</li>
-            <li>Verify enrollment via email or document</li>
-            <li>Rate on 5 criteria with stars</li>
-            <li>Write an honest review</li>
-            <li>It shows at once if you are verified and it passes our filter. Verified students can then confirm or report it</li>
-          </ol>
-        </div>
-        <div className="space-y-4">
-          <h2 className="text-xl font-display font-extrabold mb-4">Transparency</h2>
-          <p className="text-text leading-relaxed">
-            Each review revision stores a SHA-256 hash of its content and timestamp. Edits create new revisions rather than overwriting the old one.
-          </p>
-        </div>
-      </div>
+    <div className="mx-auto max-w-2xl space-y-6 px-4 py-8 leading-relaxed">
+      <h1 className="text-2xl font-semibold">About UniVox PK</h1>
+      <p>UniVox PK shows what a university costs next to what its current students say, to help Pakistani applicants choose.</p>
+      <section className="space-y-2">
+        <h2 className="text-lg font-semibold">Why it exists</h2>
+        <p>Most rankings leave out cost, university websites are marketing, and advice in social media groups is scattered. Fees, scholarships and recent student experience are rarely in one place.</p>
+      </section>
+      <section className="space-y-2">
+        <h2 className="text-lg font-semibold">What you can rely on</h2>
+        <p>A review counts only if its author is a verified student of that university. The score takes cost into account, not just reputation.</p>
+      </section>
+      <section className="space-y-2">
+        <h2 className="text-lg font-semibold">Writing a review</h2>
+        <ol className="list-decimal space-y-1 pl-5">
+          <li>Choose your university and program.</li>
+          <li>Show that you study there, with a university email or a document.</li>
+          <li>Give up to five star ratings and write your review.</li>
+          <li>It appears at once if you are verified and it passes the filter. Other verified students can confirm or report it.</li>
+        </ol>
+      </section>
+      <section className="space-y-2">
+        <h2 className="text-lg font-semibold">Edit history</h2>
+        <p>Each version of a review is stored with a SHA-256 fingerprint of its text and time. An edit adds a new version and keeps the old one.</p>
+      </section>
     </div>
   );
 }

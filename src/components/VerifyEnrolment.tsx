@@ -74,7 +74,7 @@ export default function VerifyEnrolment({
 
   const answer = (form: 'email' | 'card') =>
     message && from === form ? (
-      <p role="status" className="rounded-2xl bg-primary-soft px-4 py-3 text-sm font-bold">{message}</p>
+      <p role="status" className="rounded-md bg-primary-soft px-4 py-3 text-sm font-semibold">{message}</p>
     ) : null;
 
   return (
@@ -96,7 +96,7 @@ export default function VerifyEnrolment({
               <Button type="submit" disabled={busy}>Verify</Button>
               <button
                 type="button"
-                className="min-h-11 px-2 text-sm font-bold text-primary"
+                className="min-h-11 px-2 text-sm font-semibold text-primary"
                 onClick={() => {
                   setEntering(false);
                   setMessage('');
@@ -126,7 +126,7 @@ export default function VerifyEnrolment({
           </form>
         ))}
       {!offerCard && (
-        <button type="button" className="min-h-11 text-left text-sm font-bold text-primary" onClick={() => setWantsCard(true)}>
+        <button type="button" className="min-h-11 text-left text-sm font-semibold text-primary" onClick={() => setWantsCard(true)}>
           No university email? Send your student card instead
         </button>
       )}
@@ -142,7 +142,7 @@ export default function VerifyEnrolment({
             {emailDomains.length > 0 ? 'Or have' : 'Have'} us check your student card or fee voucher
           </p>
           <input name="note" required minLength={5} aria-label="Department and program" placeholder="Department and program" className="field" />
-          <input name="file" type="file" required accept="image/jpeg,image/png" aria-label="Photo of card or voucher" className="block w-full text-sm file:mr-3 file:min-h-11 file:rounded-full file:border-0 file:bg-primary-soft file:px-4 file:font-bold file:text-primary" />
+          <input name="file" type="file" required accept="image/jpeg,image/png" aria-label="Photo of card or voucher" className="block w-full text-sm file:mr-3 file:min-h-11 file:rounded-md file:border-0 file:bg-primary-soft file:px-4 file:font-semibold file:text-primary" />
           <p className="text-xs text-text-muted">JPEG or PNG up to 4 MB. Deleted once it has been checked.</p>
           <Button type="submit" variant="secondary" disabled={busy}>Send for checking</Button>
           {answer('card')}

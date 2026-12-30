@@ -1,4 +1,3 @@
-import { MessageCircle } from 'lucide-react';
 import { siteUrl } from '@/lib/site';
 import { cn } from '@/lib/utils';
 
@@ -9,9 +8,9 @@ export default function WhatsAppLink({ text, path, children, className }: { text
       href={`https://wa.me/?text=${encodeURIComponent(`${text} ${siteUrl()}${path}`)}`}
       target="_blank"
       rel="noreferrer"
-      className={cn('inline-flex min-h-11 items-center justify-center gap-2 rounded-full border border-border bg-surface px-5 text-sm font-bold text-text hover:bg-surface-muted', className)}
+      className={cn('inline-flex min-h-11 items-center justify-center gap-2 rounded-md border border-border bg-surface px-5 text-sm font-semibold text-text hover:bg-surface-muted', className)}
     >
-      <MessageCircle className="h-4 w-4 shrink-0" aria-hidden /> {children}
+      {children}
     </a>
   );
 }

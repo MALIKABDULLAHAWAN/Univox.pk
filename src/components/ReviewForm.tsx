@@ -1,7 +1,7 @@
 'use client';
 
 import { useEffect, useRef, useState } from 'react';
-import { Check, ChevronDown, Star } from 'lucide-react';
+import { ChevronDown, Star } from 'lucide-react';
 import Button from '@/components/ui/Button';
 import TextInput from '@/components/ui/TextInput';
 import { apiRequest } from '@/components/api-client';
@@ -46,7 +46,7 @@ function Stars({ label, value, onChange, large }: { label: string; value: number
           aria-label={`${label}: ${star} of 5, ${WORDS[star]}`}
           aria-pressed={value === star}
           onClick={() => onChange(star)}
-          className={cn('grid place-items-center rounded-full hover:bg-surface-muted', large ? 'h-14 w-14' : 'h-11 w-11')}
+          className={cn('grid place-items-center rounded-md hover:bg-surface-muted', large ? 'h-14 w-14' : 'h-11 w-11')}
         >
           <Star className={cn(large ? 'h-10 w-10' : 'h-7 w-7', star <= value ? 'fill-star text-star' : 'text-text-muted')} aria-hidden />
         </button>
@@ -164,11 +164,10 @@ export default function ReviewForm({ universityId, inviteHref, departments, prog
   if (done) {
     return (
       <div className="flex flex-col items-center gap-4 py-4 text-center" role="status">
-        <span className="grid h-16 w-16 place-items-center rounded-full bg-accent text-on-accent"><Check className="h-8 w-8" strokeWidth={3} aria-hidden /></span>
-        <h2 className="font-display text-2xl font-extrabold">{done.live ? 'Thanks, it\u2019s live' : 'Thanks, it\u2019s sent'}</h2>
+        <h2 className="font-display text-2xl font-semibold">{done.live ? 'Your review is published' : 'Your review was sent'}</h2>
         <p className="text-text-muted">{done.note}</p>
         <div className="flex w-full flex-col gap-2">
-          <a href={inviteHref} target="_blank" rel="noreferrer" className="inline-flex min-h-12 items-center justify-center rounded-full bg-primary px-6 font-bold text-on-primary">Invite classmates on WhatsApp</a>
+          <a href={inviteHref} target="_blank" rel="noreferrer" className="inline-flex min-h-12 items-center justify-center rounded-md bg-primary px-6 font-semibold text-on-primary">Invite classmates on WhatsApp</a>
           <Button href="/dashboard" variant="secondary" className="h-12">See my reviews</Button>
         </div>
       </div>
@@ -180,19 +179,19 @@ export default function ReviewForm({ universityId, inviteHref, departments, prog
   return (
     <form onSubmit={submit} className="space-y-6">
       {waiting && (
-        <p role="status" className="rounded-2xl bg-primary-soft px-4 py-3 text-sm">
+        <p role="status" className="rounded-md bg-primary-soft px-4 py-3 text-sm">
           <strong>We have your card.</strong> You can write now. Your review shows once we&apos;ve checked the card.
         </p>
       )}
       {chosen && (
-        <p className="rounded-2xl bg-primary-soft px-4 py-3 text-sm">
+        <p className="rounded-md bg-primary-soft px-4 py-3 text-sm">
           Reviewing the course <strong>{chosen.label}</strong>. You can change it under “Add more detail”.
         </p>
       )}
       <div ref={stars}>
         <div className="flex items-baseline justify-between gap-3">
-          <h2 className="font-display text-xl font-extrabold">How is it overall?</h2>
-          <span className="font-bold text-primary" aria-hidden>{WORDS[data.ratings.overall ?? 0]}</span>
+          <h2 className="font-display text-xl font-semibold">How is it overall?</h2>
+          <span className="font-semibold text-primary" aria-hidden>{WORDS[data.ratings.overall ?? 0]}</span>
         </div>
         <div className="-ml-2 mt-1">
           <Stars label="Overall" large value={data.ratings.overall ?? 0} onChange={rate('overall')} />
@@ -202,14 +201,14 @@ export default function ReviewForm({ universityId, inviteHref, departments, prog
       </div>
 
       <div className="space-y-2">
-        <label htmlFor="comment" className="block font-display text-xl font-extrabold">What should a new student know?</label>
+        <label htmlFor="comment" className="block font-display text-xl font-semibold">What should a new student know?</label>
         <div className="flex flex-wrap gap-2" role="group" aria-label="Topics to write about">
           {PROMPTS.map((word) => (
-            <button key={word} type="button" onClick={() => prompt(word)} className="min-h-11 rounded-full bg-surface-muted px-3.5 text-sm font-semibold hover:bg-primary-soft">{word}</button>
+            <button key={word} type="button" onClick={() => prompt(word)} className="min-h-11 rounded-md bg-surface-muted px-3.5 text-sm font-semibold hover:bg-primary-soft">{word}</button>
           ))}
         </div>
         <textarea id="comment" ref={comment} maxLength={5000} value={data.comment} onChange={(e) => setData({ ...data, comment: e.target.value })} placeholder="The good and the bad, in English, Urdu or Roman Urdu. No names, please." aria-describedby="comment-length" className="field h-40 py-3" />
-        <p id="comment-length" className={cn('text-xs', missing > 0 ? 'text-text-muted' : 'font-bold text-primary')}>
+        <p id="comment-length" className={cn('text-xs', missing > 0 ? 'text-text-muted' : 'font-semibold text-primary')}>
           {missing > 0 ? `${missing} more characters to go` : 'Long enough. Add more if you like.'}
         </p>
       </div>
@@ -228,15 +227,15 @@ export default function ReviewForm({ universityId, inviteHref, departments, prog
         </label>
       </div>
 
-      <details className="group rounded-2xl border border-border" open={Boolean(initialDepartment || initialCourse) || undefined}>
-        <summary className="flex min-h-14 cursor-pointer list-none items-center justify-between gap-2 px-4 font-bold">
+      <details className="group rounded-md border border-border" open={Boolean(initialDepartment || initialCourse) || undefined}>
+        <summary className="flex min-h-14 cursor-pointer list-none items-center justify-between gap-2 px-4 font-semibold">
           <span>Add more detail <span className="font-normal text-text-muted">(optional)</span></span>
           <ChevronDown className="h-5 w-5 transition-transform group-open:rotate-180" aria-hidden />
         </summary>
         <div className="space-y-5 border-t border-border p-4">
           {CRITERIA.map(([key, label]) => (
             <div key={key} className="flex flex-col sm:flex-row sm:items-center sm:justify-between">
-              <span className="text-sm font-bold" aria-hidden>{label}</span>
+              <span className="text-sm font-semibold" aria-hidden>{label}</span>
               <span className="-ml-2"><Stars label={label} value={data.ratings[key] ?? 0} onChange={rate(key)} /></span>
             </div>
           ))}
@@ -261,7 +260,7 @@ export default function ReviewForm({ universityId, inviteHref, departments, prog
           )}
           <label className="block text-sm font-medium">
             A photo that backs it up (JPEG or PNG). Only the univox admin sees it.
-            <input type="file" accept="image/jpeg,image/png" onChange={(e) => setEvidence(e.target.files?.[0] ?? null)} className="mt-1 block w-full text-sm file:mr-3 file:min-h-11 file:rounded-full file:border-0 file:bg-primary-soft file:px-4 file:font-bold file:text-primary" />
+            <input type="file" accept="image/jpeg,image/png" onChange={(e) => setEvidence(e.target.files?.[0] ?? null)} className="mt-1 block w-full text-sm file:mr-3 file:min-h-11 file:rounded-md file:border-0 file:bg-primary-soft file:px-4 file:font-semibold file:text-primary" />
           </label>
         </div>
       </details>

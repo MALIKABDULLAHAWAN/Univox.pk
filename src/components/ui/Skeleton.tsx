@@ -27,7 +27,7 @@ export default function Skeleton({
   return (
     <div
       className={cn(
-        'animate-pulse rounded-full bg-surface-muted',
+        'animate-pulse rounded-md bg-surface-muted',
         className
       )}
       style={{ width: w, height: h }}

@@ -26,7 +26,7 @@ export default async function NotificationsPage() {
 
   return (
     <div className="mx-auto max-w-2xl space-y-4 px-4 py-5">
-      <h1 className="font-display text-3xl font-extrabold">Notifications</h1>
+      <h1 className="font-display text-3xl font-semibold">Notifications</h1>
 
       {!membership?.verified && (
         <div className="card space-y-3 p-5">
@@ -39,9 +39,9 @@ export default async function NotificationsPage() {
 
       {membership?.verified && (
         <section className="space-y-3">
-          <h2 className="font-display text-lg font-extrabold">Is this part of your studies?</h2>
+          <h2 className="font-display text-lg font-semibold">Is this part of your studies?</h2>
           <p className="text-sm text-text-muted">
-            Added in <Link href={departmentHref!} className="font-bold text-primary">{membership.department.name}</Link>. Agree only if you know it is right.
+            Added in <Link href={departmentHref!} className="font-semibold text-primary">{membership.department.name}</Link>. Agree only if you know it is right.
           </p>
           {!waiting.length && <p className="card p-5 text-sm text-text-muted">Nothing is waiting for your vote.</p>}
           {waiting.map((item) => (
@@ -54,7 +54,7 @@ export default async function NotificationsPage() {
 
       {mine.length > 0 && (
         <section className="space-y-3">
-          <h2 className="font-display text-lg font-extrabold">What you added</h2>
+          <h2 className="font-display text-lg font-semibold">What you added</h2>
           {mine.map((item) => (
             <ContributionCard key={item.id} item={item} note={STATUS[item.status]}>
               {item.adminNote && <p className="text-sm">Note: {item.adminNote}</p>}
