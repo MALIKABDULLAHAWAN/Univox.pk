@@ -24,7 +24,7 @@ export default async function DepartmentPage(props: { params: Promise<{ id: stri
   const department = await prisma.department.findFirst({
     where: { slug: params.deptId, university: { slug: params.id } },
     include: {
-      university: true,
+      university: { include: { departments: { select: { name: true } } } },
       courses: { select: { id: true, _count: { select: { reviews: { where: { status: 'PUBLISHED' } } } } } },
       instructors: { orderBy: { name: 'asc' } },
     },
@@ -38,7 +38,7 @@ export default async function DepartmentPage(props: { params: Promise<{ id: stri
       orderBy: { name: 'asc' },
       select: { id: true, slug: true, name: true, offeredBy: true, _count: { select: { courses: true } } },
     })
-  ).filter((p) => offersProgram(department, p));
+  ).filter((p) => offersProgram(department, p, department.university.departments));
   const entries = await departmentCourses(department.id);
   const reviewed = new Map(department.courses.map((c) => [c.id, c._count.reviews]));
   const semesters = [...new Set([1, 2, 3, 4, 5, 6, 7, 8, ...entries.flatMap((c) => c.semesters)])].sort((a, b) => a - b);
