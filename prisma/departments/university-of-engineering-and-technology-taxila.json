@@ -1,0 +1,19 @@
+{"university": "university-of-engineering-and-technology-taxila", "checked": "2026-12-30", "departments": [
+ {"slug": "civil-engineering", "name": "Department of Civil Engineering", "school": "Faculty of Civil and Environmental Engineering", "source": "https://www.uettaxila.edu.pk/Departments.aspx"},
+ {"slug": "environmental-engineering", "name": "Department of Environmental Engineering", "school": "Faculty of Civil and Environmental Engineering", "source": "https://www.uettaxila.edu.pk/Departments.aspx"},
+ {"slug": "electrical-engineering", "name": "Department of Electrical Engineering", "school": "Faculty of Electronics and Electrical Engineering", "source": "https://www.uettaxila.edu.pk/Departments.aspx"},
+ {"slug": "electronics-engineering", "name": "Department of Electronics Engineering", "school": "Faculty of Electronics and Electrical Engineering", "source": "https://www.uettaxila.edu.pk/Departments.aspx"},
+ {"slug": "biomedical-engineering-technology", "name": "Department of Biomedical Engineering Technology", "school": "Faculty of Electronics and Electrical Engineering", "source": "https://www.uettaxila.edu.pk/Departments.aspx"},
+ {"slug": "mechanical-engineering", "name": "Department of Mechanical Engineering", "school": "Faculty of Mechanical and Aeronautical Engineering", "source": "https://www.uettaxila.edu.pk/Departments.aspx"},
+ {"slug": "metallurgy-and-material-engineering", "name": "Department of Metallurgy & Material Engineering", "school": "Faculty of Mechanical and Aeronautical Engineering", "source": "https://www.uettaxila.edu.pk/Departments.aspx"},
+ {"slug": "energy-engineering", "name": "Department of Energy Engineering", "school": "Faculty of Mechanical and Aeronautical Engineering", "source": "https://www.uettaxila.edu.pk/Departments.aspx"},
+ {"slug": "mechatronics-engineering", "name": "Department of Mechatronics Engineering", "school": "Faculty of Mechanical and Aeronautical Engineering", "source": "https://www.uettaxila.edu.pk/Departments.aspx"},
+ {"slug": "computer-science", "name": "Department of Computer Science", "school": "Faculty of Telecommunication and Information Engineering", "source": "https://www.uettaxila.edu.pk/Departments.aspx"},
+ {"slug": "computer-engineering", "name": "Department of Computer Engineering", "school": "Faculty of Telecommunication and Information Engineering", "source": "https://www.uettaxila.edu.pk/Departments.aspx"},
+ {"slug": "software-engineering", "name": "Department of Software Engineering", "school": "Faculty of Telecommunication and Information Engineering", "source": "https://www.uettaxila.edu.pk/Departments.aspx"},
+ {"slug": "telecommunication-engineering", "name": "Department of Telecommunication Engineering", "school": "Faculty of Telecommunication and Information Engineering", "source": "https://www.uettaxila.edu.pk/Departments.aspx"},
+ {"slug": "industrial-engineering", "name": "Department of Industrial Engineering", "school": "Faculty of Industrial Engineering", "source": "https://www.uettaxila.edu.pk/Departments.aspx"},
+ {"slug": "humanities-and-social-sciences", "name": "Department of Humanities & Social Sciences", "school": "Faculty of Basic Sciences and Humanities", "source": "https://www.uettaxila.edu.pk/Departments.aspx"},
+ {"slug": "mathematical-sciences", "name": "Department of Mathematical Sciences", "school": "Faculty of Basic Sciences and Humanities", "source": "https://www.uettaxila.edu.pk/Departments.aspx"},
+ {"slug": "physical-sciences", "name": "Department of Physical Sciences", "school": "Faculty of Basic Sciences and Humanities", "source": "https://www.uettaxila.edu.pk/Departments.aspx"}
+]}

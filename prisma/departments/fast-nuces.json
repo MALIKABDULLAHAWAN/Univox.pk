@@ -1,0 +1,16 @@
+{"university": "fast-nuces", "checked": "2026-12-30", "departments": [
+ {"slug": "fast-school-of-computing", "name": "FAST School of Computing", "school": null, "source": "https://isb.nu.edu.pk/NEW/FSC.php"},
+ {"slug": "fast-school-of-engineering", "name": "FAST School of Engineering", "school": null, "source": "https://isb.nu.edu.pk/NEW/FSC.php"},
+ {"slug": "fast-school-of-management", "name": "FAST School of Management", "school": null, "source": "https://isb.nu.edu.pk/NEW/FSC.php"},
+ {"slug": "cs", "name": "Department of Computer Science", "school": "FAST School of Computing", "source": "https://isb.nu.edu.pk/NEW/FSC.php"},
+ {"slug": "se", "name": "Department of Software Engineering", "school": "FAST School of Computing", "source": "https://isb.nu.edu.pk/NEW/FSC.php"},
+ {"slug": "ai-and-data-science", "name": "Department of AI and Data Science", "school": "FAST School of Computing", "source": "https://isb.nu.edu.pk/NEW/FSC.php"},
+ {"slug": "cyber-security", "name": "Department of Cyber Security", "school": "FAST School of Computing", "source": "https://isb.nu.edu.pk/NEW/FSC.php"},
+ {"slug": "artificial-intelligence", "name": "Department of Artificial Intelligence", "school": null, "source": "https://khi.nu.edu.pk/"},
+ {"slug": "electrical-engineering", "name": "Department of Electrical Engineering", "school": "FAST School of Engineering", "source": "https://isb.nu.edu.pk/NEW/FSC.php"},
+ {"slug": "computer-engineering", "name": "Department of Computer Engineering", "school": "FAST School of Engineering", "source": "https://isb.nu.edu.pk/NEW/FSC.php"},
+ {"slug": "civil-engineering", "name": "Department of Civil Engineering", "school": null, "source": "https://lhr.nu.edu.pk/"},
+ {"slug": "management-sciences", "name": "Department of Management Sciences", "school": "FAST School of Management", "source": "https://isb.nu.edu.pk/NEW/FSC.php"},
+ {"slug": "accounting-and-finance", "name": "Department of Accounting and Finance", "school": "FAST School of Management", "source": "https://isb.nu.edu.pk/NEW/FSC.php"},
+ {"slug": "sciences-and-humanities", "name": "Department of Sciences and Humanities", "school": null, "source": "https://isb.nu.edu.pk/NEW/FSC.php"}
+]}

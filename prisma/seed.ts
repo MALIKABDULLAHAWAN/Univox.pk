@@ -1,5 +1,6 @@
 import { PrismaClient } from '@prisma/client';
 import { loadDirectory, syncDirectory } from './directory.ts';
+import { loadDepartments, syncDepartments } from './departments.ts';
 import { loadPrograms, syncPrograms } from './programs.ts';
 
 const prisma = new PrismaClient();
@@ -227,6 +228,7 @@ async function main() {
   }
 
   await syncDirectory(prisma, loadDirectory());
+  await syncDepartments(prisma, loadDepartments());
   await syncPrograms(prisma, loadPrograms());
 
   const adminEmail = process.env.SEED_ADMIN_EMAIL?.trim().toLowerCase();

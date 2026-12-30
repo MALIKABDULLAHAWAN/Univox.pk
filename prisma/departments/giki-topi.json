@@ -1,0 +1,10 @@
+{"university": "giki-topi", "checked": "2026-12-30", "departments": [
+ {"slug": "fcse", "name": "Faculty of Computer Science and Engineering", "school": null, "source": "https://giki.edu.pk/wp-content/uploads/2026/12/UG_Prospectus_2026_For_Web.pdf"},
+ {"slug": "faculty-of-electrical-engineering", "name": "Faculty of Electrical Engineering", "school": null, "source": "https://giki.edu.pk/wp-content/uploads/2026/12/UG_Prospectus_2026_For_Web.pdf"},
+ {"slug": "faculty-of-basic-sciences", "name": "Faculty of Basic Sciences", "school": null, "source": "https://giki.edu.pk/wp-content/uploads/2026/12/UG_Prospectus_2026_For_Web.pdf"},
+ {"slug": "fme", "name": "Faculty of Mechanical Engineering", "school": null, "source": "https://giki.edu.pk/wp-content/uploads/2026/12/UG_Prospectus_2026_For_Web.pdf"},
+ {"slug": "materials-science-and-engineering", "name": "Department of Materials Science and Engineering", "school": "Faculty of Materials and Chemical Engineering", "source": "https://giki.edu.pk/wp-content/uploads/2026/12/UG_Prospectus_2026_For_Web.pdf"},
+ {"slug": "chemical-engineering", "name": "Department of Chemical Engineering", "school": "Faculty of Materials and Chemical Engineering", "source": "https://giki.edu.pk/fmce/dche/dche-undergraduate/"},
+ {"slug": "civil-engineering", "name": "Department of Civil Engineering", "school": null, "source": "https://giki.edu.pk/wp-content/uploads/2026/12/UG_Prospectus_2026_For_Web.pdf"},
+ {"slug": "school-of-management-sciences", "name": "School of Management Sciences", "school": null, "source": "https://giki.edu.pk/wp-content/uploads/2026/12/UG_Prospectus_2026_For_Web.pdf"}
+]}

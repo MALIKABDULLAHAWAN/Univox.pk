@@ -98,6 +98,23 @@
      "source": "https://webdata.au.edu.pk/Pages/Admission/fees_financial.aspx",
      "checked": "2026-12-24"
     }
+   ],
+   "scholarships": [
+    {
+     "title": "Merit Scholarship",
+     "coverage": "Rs 25,000, Rs 20,000 or Rs 15,000 a semester for the top three students in each undergraduate batch, with at least a 3.50 semester GPA.",
+     "source": "https://webdata.au.edu.pk/Pages/Admission/Scholarship.aspx"
+    },
+    {
+     "title": "PAF Ward Rebate",
+     "coverage": "25% off tuition for the normal length of the degree, for children of PAF personnel.",
+     "source": "https://webdata.au.edu.pk/Pages/Admission/Scholarship.aspx"
+    },
+    {
+     "title": "HEC Employee Ward Discount",
+     "coverage": "50% off tuition for the full degree, for children of regular HEC employees.",
+     "source": "https://webdata.au.edu.pk/Pages/Admission/Scholarship.aspx"
+    }
    ]
   },
   {
@@ -776,6 +793,71 @@
      "note": "Rs 12,000 per credit hour x 34 first-year credits (17 + 17 in the study plan), plus Student Activities Fund Rs 2,500 x 2 semesters. One-time admission fee (Rs 30,000) and refundable security deposit (Rs 20,000) not included.",
      "source": "https://nu.edu.pk/Admissions/FeeStructure",
      "checked": "2026-12-24"
+    },
+    {
+     "program": "BS Cyber Security",
+     "amount": 437000,
+     "year": "2026-27",
+     "note": "Rs 12,000 per credit hour x 36 first-year credits (18 + 18 in the study plan), plus Student Activities Fund Rs 2,500 x 2 semesters. One-time admission fee (Rs 30,000) and refundable security deposit (Rs 20,000) not included.",
+     "source": "https://nu.edu.pk/Admissions/FeeStructure",
+     "checked": "2026-12-30"
+    },
+    {
+     "program": "BS Accounting and Finance",
+     "amount": 413000,
+     "year": "2026-27",
+     "note": "Rs 12,000 per credit hour x 34 first-year credits (17 + 17 in the study plan), plus Student Activities Fund Rs 2,500 x 2 semesters. One-time admission fee (Rs 30,000) and refundable security deposit (Rs 20,000) not included.",
+     "source": "https://nu.edu.pk/Admissions/FeeStructure",
+     "checked": "2026-12-30"
+    },
+    {
+     "program": "BS Business Analytics",
+     "amount": 413000,
+     "year": "2026-27",
+     "note": "Rs 12,000 per credit hour x 34 first-year credits (18 + 16 in the study plan), plus Student Activities Fund Rs 2,500 x 2 semesters. One-time admission fee (Rs 30,000) and refundable security deposit (Rs 20,000) not included.",
+     "source": "https://nu.edu.pk/Admissions/FeeStructure",
+     "checked": "2026-12-30"
+    },
+    {
+     "program": "BS Civil Engineering",
+     "amount": 437000,
+     "year": "2026-27",
+     "note": "Rs 12,000 per credit hour x 36 first-year credits (17 + 19 in the study plan), plus Student Activities Fund Rs 2,500 x 2 semesters. One-time admission fee (Rs 30,000) and refundable security deposit (Rs 20,000) not included.",
+     "source": "https://nu.edu.pk/Admissions/FeeStructure",
+     "checked": "2026-12-30"
+    },
+    {
+     "program": "BS Computer Engineering",
+     "amount": 413000,
+     "year": "2026-27",
+     "note": "Rs 12,000 per credit hour x 34 first-year credits (16 + 18 in the study plan), plus Student Activities Fund Rs 2,500 x 2 semesters. One-time admission fee (Rs 30,000) and refundable security deposit (Rs 20,000) not included.",
+     "source": "https://nu.edu.pk/Admissions/FeeStructure",
+     "checked": "2026-12-30"
+    },
+    {
+     "program": "BS Financial Technology",
+     "amount": 437000,
+     "year": "2026-27",
+     "note": "Rs 12,000 per credit hour x 36 first-year credits (18 + 18 in the study plan), plus Student Activities Fund Rs 2,500 x 2 semesters. One-time admission fee (Rs 30,000) and refundable security deposit (Rs 20,000) not included.",
+     "source": "https://nu.edu.pk/Admissions/FeeStructure",
+     "checked": "2026-12-30"
+    }
+   ],
+   "scholarships": [
+    {
+     "title": "Merit Scholarships (Bachelor's)",
+     "coverage": "Full tuition for four uninterrupted years for the top three in each examination board, the campus admission merit list, or the department; needs a semester GPA of 3.0 or higher.",
+     "source": "https://www.nu.edu.pk/Admissions/Scholarship"
+    },
+    {
+     "title": "Study Loan",
+     "coverage": "Need-based interest-free loan for tuition; repayment starts three months after graduation or on employment, whichever comes first.",
+     "source": "https://www.nu.edu.pk/Admissions/Scholarship"
+    },
+    {
+     "title": "Sindh Government Endowment Board Scholarships",
+     "coverage": "Full tuition for the whole program, renewed yearly, on a need-cum-merit basis (60% rural, 40% urban).",
+     "source": "https://www.nu.edu.pk/Admissions/Scholarship"
     }
    ]
   },
@@ -952,27 +1034,124 @@
    "fees": [
     {
      "program": "BS Data Science",
-     "amount": 940000,
-     "year": "2025-26",
-     "note": "Published annual figure (Rs 470,000 x 2 semesters), engineering and computing rate for Pakistani students. It covers tuition AND accommodation. Paying per semester adds a 5% charge. Admission fee (Rs 75,000), refundable security deposit (Rs 40,000) and mess advance (Rs 15,000) not included.",
-     "source": "https://giki.edu.pk/admissions/admissions-undergraduates/ugrad-fees-and-expenses/",
-     "checked": "2026-12-24"
+     "amount": 990000,
+     "year": "2026-27",
+     "note": "Rs 495,000 per semester x 2, engineering and computing rate for Pakistani students in the 2026 prospectus. It covers tuition AND accommodation. One-time charges not included: admission fee Rs 80,000, refundable security deposit Rs 45,000, mess security advance Rs 30,000.",
+     "source": "https://giki.edu.pk/wp-content/uploads/2026/12/UG_Prospectus_2026_For_Web.pdf",
+     "checked": "2026-12-30"
     },
     {
      "program": "BS Computer Engineering",
-     "amount": 940000,
-     "year": "2025-26",
-     "note": "Published annual figure (Rs 470,000 x 2 semesters), engineering and computing rate for Pakistani students. It covers tuition AND accommodation. Paying per semester adds a 5% charge. Admission fee (Rs 75,000), refundable security deposit (Rs 40,000) and mess advance (Rs 15,000) not included.",
-     "source": "https://giki.edu.pk/admissions/admissions-undergraduates/ugrad-fees-and-expenses/",
-     "checked": "2026-12-24"
+     "amount": 990000,
+     "year": "2026-27",
+     "note": "Rs 495,000 per semester x 2, engineering and computing rate for Pakistani students in the 2026 prospectus. It covers tuition AND accommodation. One-time charges not included: admission fee Rs 80,000, refundable security deposit Rs 45,000, mess security advance Rs 30,000.",
+     "source": "https://giki.edu.pk/wp-content/uploads/2026/12/UG_Prospectus_2026_For_Web.pdf",
+     "checked": "2026-12-30"
     },
     {
      "program": "BS Mechanical Engineering",
-     "amount": 940000,
-     "year": "2025-26",
-     "note": "Published annual figure (Rs 470,000 x 2 semesters), engineering and computing rate for Pakistani students. It covers tuition AND accommodation. Paying per semester adds a 5% charge. Admission fee (Rs 75,000), refundable security deposit (Rs 40,000) and mess advance (Rs 15,000) not included.",
-     "source": "https://giki.edu.pk/admissions/admissions-undergraduates/ugrad-fees-and-expenses/",
-     "checked": "2026-12-24"
+     "amount": 990000,
+     "year": "2026-27",
+     "note": "Rs 495,000 per semester x 2, engineering and computing rate for Pakistani students in the 2026 prospectus. It covers tuition AND accommodation. One-time charges not included: admission fee Rs 80,000, refundable security deposit Rs 45,000, mess security advance Rs 30,000.",
+     "source": "https://giki.edu.pk/wp-content/uploads/2026/12/UG_Prospectus_2026_For_Web.pdf",
+     "checked": "2026-12-30"
+    },
+    {
+     "program": "BS Artificial Intelligence",
+     "amount": 990000,
+     "year": "2026-27",
+     "note": "Rs 495,000 per semester x 2, engineering and computing rate for Pakistani students in the 2026 prospectus. It covers tuition AND accommodation. One-time charges not included: admission fee Rs 80,000, refundable security deposit Rs 45,000, mess security advance Rs 30,000.",
+     "source": "https://giki.edu.pk/wp-content/uploads/2026/12/UG_Prospectus_2026_For_Web.pdf",
+     "checked": "2026-12-30"
+    },
+    {
+     "program": "BS Computer Science",
+     "amount": 990000,
+     "year": "2026-27",
+     "note": "Rs 495,000 per semester x 2, engineering and computing rate for Pakistani students in the 2026 prospectus. It covers tuition AND accommodation. One-time charges not included: admission fee Rs 80,000, refundable security deposit Rs 45,000, mess security advance Rs 30,000.",
+     "source": "https://giki.edu.pk/wp-content/uploads/2026/12/UG_Prospectus_2026_For_Web.pdf",
+     "checked": "2026-12-30"
+    },
+    {
+     "program": "BS Cyber Security",
+     "amount": 990000,
+     "year": "2026-27",
+     "note": "Rs 495,000 per semester x 2, engineering and computing rate for Pakistani students in the 2026 prospectus. It covers tuition AND accommodation. One-time charges not included: admission fee Rs 80,000, refundable security deposit Rs 45,000, mess security advance Rs 30,000.",
+     "source": "https://giki.edu.pk/wp-content/uploads/2026/12/UG_Prospectus_2026_For_Web.pdf",
+     "checked": "2026-12-30"
+    },
+    {
+     "program": "BS Software Engineering",
+     "amount": 990000,
+     "year": "2026-27",
+     "note": "Rs 495,000 per semester x 2, engineering and computing rate for Pakistani students in the 2026 prospectus. It covers tuition AND accommodation. One-time charges not included: admission fee Rs 80,000, refundable security deposit Rs 45,000, mess security advance Rs 30,000.",
+     "source": "https://giki.edu.pk/wp-content/uploads/2026/12/UG_Prospectus_2026_For_Web.pdf",
+     "checked": "2026-12-30"
+    },
+    {
+     "program": "BS Electrical Engineering",
+     "amount": 990000,
+     "year": "2026-27",
+     "note": "Rs 495,000 per semester x 2, engineering and computing rate for Pakistani students in the 2026 prospectus. It covers tuition AND accommodation. One-time charges not included: admission fee Rs 80,000, refundable security deposit Rs 45,000, mess security advance Rs 30,000.",
+     "source": "https://giki.edu.pk/wp-content/uploads/2026/12/UG_Prospectus_2026_For_Web.pdf",
+     "checked": "2026-12-30"
+    },
+    {
+     "program": "BS Civil Engineering",
+     "amount": 990000,
+     "year": "2026-27",
+     "note": "Rs 495,000 per semester x 2, engineering and computing rate for Pakistani students in the 2026 prospectus. It covers tuition AND accommodation. One-time charges not included: admission fee Rs 80,000, refundable security deposit Rs 45,000, mess security advance Rs 30,000.",
+     "source": "https://giki.edu.pk/wp-content/uploads/2026/12/UG_Prospectus_2026_For_Web.pdf",
+     "checked": "2026-12-30"
+    },
+    {
+     "program": "BS Chemical Engineering",
+     "amount": 990000,
+     "year": "2026-27",
+     "note": "Rs 495,000 per semester x 2, engineering and computing rate for Pakistani students in the 2026 prospectus. It covers tuition AND accommodation. One-time charges not included: admission fee Rs 80,000, refundable security deposit Rs 45,000, mess security advance Rs 30,000.",
+     "source": "https://giki.edu.pk/wp-content/uploads/2026/12/UG_Prospectus_2026_For_Web.pdf",
+     "checked": "2026-12-30"
+    },
+    {
+     "program": "BS Materials Engineering",
+     "amount": 990000,
+     "year": "2026-27",
+     "note": "Rs 495,000 per semester x 2, engineering and computing rate for Pakistani students in the 2026 prospectus. It covers tuition AND accommodation. One-time charges not included: admission fee Rs 80,000, refundable security deposit Rs 45,000, mess security advance Rs 30,000.",
+     "source": "https://giki.edu.pk/wp-content/uploads/2026/12/UG_Prospectus_2026_For_Web.pdf",
+     "checked": "2026-12-30"
+    },
+    {
+     "program": "BS Engineering Sciences",
+     "amount": 990000,
+     "year": "2026-27",
+     "note": "Rs 495,000 per semester x 2, engineering and computing rate for Pakistani students in the 2026 prospectus. It covers tuition AND accommodation. One-time charges not included: admission fee Rs 80,000, refundable security deposit Rs 45,000, mess security advance Rs 30,000.",
+     "source": "https://giki.edu.pk/wp-content/uploads/2026/12/UG_Prospectus_2026_For_Web.pdf",
+     "checked": "2026-12-30"
+    },
+    {
+     "program": "BS Management Sciences",
+     "amount": 900000,
+     "year": "2026-27",
+     "note": "Rs 450,000 per semester x 2, management sciences rate for Pakistani students in the 2026 prospectus. It covers tuition AND accommodation. One-time charges not included: admission fee Rs 80,000, refundable security deposit Rs 45,000, mess security advance Rs 30,000.",
+     "source": "https://giki.edu.pk/wp-content/uploads/2026/12/UG_Prospectus_2026_For_Web.pdf",
+     "checked": "2026-12-30"
+    }
+   ],
+   "scholarships": [
+    {
+     "title": "GIK Merit Scholarship",
+     "coverage": "Fully funded, for the top 18 engineering and top 2 management sciences candidates in the admission test.",
+     "source": "https://giki.edu.pk/admissions/admissions-undergraduates/scholarships-fa/"
+    },
+    {
+     "title": "GIK Financial Assistance for Top Female",
+     "coverage": "Fully funded, 10 seats for the top female candidates in engineering and management.",
+     "source": "https://giki.edu.pk/admissions/admissions-undergraduates/scholarships-fa/"
+    },
+    {
+     "title": "GIK Financial Assistance",
+     "coverage": "Interest-free loan covering full or partial tuition, on need and merit, repaid after graduation.",
+     "source": "https://giki.edu.pk/admissions/admissions-undergraduates/scholarships-fa/"
     }
    ]
   },
@@ -2127,6 +2306,127 @@
      "note": "Year 1 tuition only: Rs 824,400 (Fall 2026) + Rs 732,800 (Spring 2027), at Rs 45,800 per credit hour. Any admission, registration, security deposit or hostel charges are not included.",
      "source": "https://lums.edu.pk/programmes/bs-computer-science",
      "checked": "2026-12-24"
+    },
+    {
+     "program": "BS Electrical Engineering",
+     "amount": 1557200,
+     "year": "2026-27",
+     "note": "Year 1 tuition only: Rs 824,400 (Fall 2026, 18 credit hours) + Rs 732,800 (Spring 2027, 16 credit hours), at Rs 45,800 per credit hour. Any admission, registration, security deposit or hostel charges are not included.",
+     "source": "https://lums.edu.pk/programmes/bs-electrical-engineering",
+     "checked": "2026-12-30"
+    },
+    {
+     "program": "BS Mathematics",
+     "amount": 1557200,
+     "year": "2026-27",
+     "note": "Year 1 tuition only: Rs 824,400 (Fall 2026, 18 credit hours) + Rs 732,800 (Spring 2027, 16 credit hours), at Rs 45,800 per credit hour. Any admission, registration, security deposit or hostel charges are not included.",
+     "source": "https://lums.edu.pk/programmes/bs-mathematics",
+     "checked": "2026-12-30"
+    },
+    {
+     "program": "BS Biology",
+     "amount": 1557200,
+     "year": "2026-27",
+     "note": "Year 1 tuition only: Rs 824,400 (Fall 2026, 18 credit hours) + Rs 732,800 (Spring 2027, 16 credit hours), at Rs 45,800 per credit hour. Any admission, registration, security deposit or hostel charges are not included.",
+     "source": "https://lums.edu.pk/programmes/bs-biology",
+     "checked": "2026-12-30"
+    },
+    {
+     "program": "BS Chemistry",
+     "amount": 1557200,
+     "year": "2026-27",
+     "note": "Year 1 tuition only: Rs 824,400 (Fall 2026, 18 credit hours) + Rs 732,800 (Spring 2027, 16 credit hours), at Rs 45,800 per credit hour. Any admission, registration, security deposit or hostel charges are not included.",
+     "source": "https://lums.edu.pk/programmes/bs-chemistry",
+     "checked": "2026-12-30"
+    },
+    {
+     "program": "BS Economics and Mathematics (Joint Major)",
+     "amount": 1557200,
+     "year": "2026-27",
+     "note": "Year 1 tuition only: Rs 824,400 (Fall 2026, 18 credit hours) + Rs 732,800 (Spring 2027, 16 credit hours), at Rs 45,800 per credit hour. Any admission, registration, security deposit or hostel charges are not included.",
+     "source": "https://lums.edu.pk/programmes/bs-economics-and-mathematics-joint-major",
+     "checked": "2026-12-30"
+    },
+    {
+     "program": "BSc (Honours) Accounting and Finance",
+     "amount": 1511400,
+     "year": "2026-27",
+     "note": "Year 1 tuition only: Rs 778,600 (Fall 2026, 17 credit hours) + Rs 732,800 (Spring 2027, 16 credit hours), at Rs 45,800 per credit hour. Any admission, registration, security deposit or hostel charges are not included.",
+     "source": "https://lums.edu.pk/programmes/bsc-honours-accounting-and-finance",
+     "checked": "2026-12-30"
+    },
+    {
+     "program": "BSc (Honours) Management Science",
+     "amount": 1511400,
+     "year": "2026-27",
+     "note": "Year 1 tuition only: Rs 778,600 (Fall 2026, 17 credit hours) + Rs 732,800 (Spring 2027, 16 credit hours), at Rs 45,800 per credit hour. Any admission, registration, security deposit or hostel charges are not included.",
+     "source": "https://lums.edu.pk/programmes/bsc-honours-management-science",
+     "checked": "2026-12-30"
+    },
+    {
+     "program": "BSc (Honours) Economics",
+     "amount": 1465600,
+     "year": "2026-27",
+     "note": "Year 1 tuition only: Rs 732,800 (Fall 2026, 16 credit hours) + Rs 732,800 (Spring 2027, 16 credit hours), at Rs 45,800 per credit hour. Any admission, registration, security deposit or hostel charges are not included.",
+     "source": "https://lums.edu.pk/programmes/bsc-honours-economics",
+     "checked": "2026-12-30"
+    },
+    {
+     "program": "BSc (Honours) Economics, Data and Computer Science (Joint Major)",
+     "amount": 1465600,
+     "year": "2026-27",
+     "note": "Year 1 tuition only: Rs 732,800 (Fall 2026, 16 credit hours) + Rs 732,800 (Spring 2027, 16 credit hours), at Rs 45,800 per credit hour. Any admission, registration, security deposit or hostel charges are not included.",
+     "source": "https://lums.edu.pk/programmes/bsc-honours-economics-data-and-computer-science-joint-major",
+     "checked": "2026-12-30"
+    },
+    {
+     "program": "BSc (Honours) Psychology",
+     "amount": 1465600,
+     "year": "2026-27",
+     "note": "Year 1 tuition only: Rs 732,800 (Fall 2026, 16 credit hours) + Rs 732,800 (Spring 2027, 16 credit hours), at Rs 45,800 per credit hour. Any admission, registration, security deposit or hostel charges are not included.",
+     "source": "https://lums.edu.pk/programmes/bsc-honours-psychology",
+     "checked": "2026-12-30"
+    },
+    {
+     "program": "BA-LL.B (Honours)",
+     "amount": 1465600,
+     "year": "2026-27",
+     "note": "Year 1 tuition only: Rs 732,800 (Fall 2026, 16 credit hours) + Rs 732,800 (Spring 2027, 16 credit hours), at Rs 45,800 per credit hour. Any admission, registration, security deposit or hostel charges are not included.",
+     "source": "https://lums.edu.pk/programmes/ba-llb-honours",
+     "checked": "2026-12-30"
+    },
+    {
+     "program": "BS Physics",
+     "amount": 1557200,
+     "year": "2026-27",
+     "note": "Year 1 tuition only: Rs 824,400 (Fall 2026, 18 credit hours) + Rs 732,800 (Spring 2027, 16 credit hours), at Rs 45,800 per credit hour. Any admission, registration, security deposit or hostel charges are not included.",
+     "source": "https://lums.edu.pk/programmes/bs-physics",
+     "checked": "2026-12-30"
+    },
+    {
+     "program": "BS Chemical Engineering",
+     "amount": 1557200,
+     "year": "2026-27",
+     "note": "Year 1 tuition only: Rs 824,400 (Fall 2026, 18 credit hours) + Rs 732,800 (Spring 2027, 16 credit hours), at Rs 45,800 per credit hour. Any admission, registration, security deposit or hostel charges are not included.",
+     "source": "https://lums.edu.pk/programmes/bs-chemical-engineering",
+     "checked": "2026-12-30"
+    }
+   ],
+   "scholarships": [
+    {
+     "title": "National Outreach Programme (NOP) Scholarship",
+     "coverage": "Full support for talented students with limited means: admission, tuition, registration, lab charges, accommodation, meals and a stipend.",
+     "source": "https://financial-aid.lums.edu.pk/financial-aid-options-fa"
+    },
+    {
+     "title": "LUMS Need-Based Tuition Fee Waiver and Loan",
+     "coverage": "20% to 100% of tuition through a mix of waiver and loan, based on financial need and reassessed each year.",
+     "source": "https://financial-aid.lums.edu.pk/financial-aid-options-fa"
+    },
+    {
+     "title": "Sekha Scholarship",
+     "coverage": "100% tuition waiver for four years for top-10 position holders in the national FSc examinations admitted to the School of Science and Engineering.",
+     "source": "https://financial-aid.lums.edu.pk/financial-aid-options-fa"
     }
    ]
   },
@@ -2770,6 +3070,23 @@
      "note": "Tuition Rs 302,950 x 2 semesters, plus miscellaneous charges Rs 5,000 x 2 and Harvard Business School licensing fee Rs 15,000 per year. National students. One-time admission processing fee (Rs 35,000), refundable security deposit (Rs 10,000) and hostel not included.",
      "source": "https://nust.edu.pk/admissions/fee-structure/undergraduate-financial-matters/",
      "checked": "2026-12-24"
+    }
+   ],
+   "scholarships": [
+    {
+     "title": "Need-Based Financial Aid",
+     "coverage": "For undergraduates admitted on merit whose families have low or middle incomes. The page we read does not give an amount.",
+     "source": "https://fao.nust.edu.pk/opportunities/"
+    },
+    {
+     "title": "Financial Assistance for Undergraduate Students",
+     "coverage": "Monthly amount for a limited number of top students, by semester GPA: Rs 2,000 (3.50-3.75), Rs 2,500 (3.76-3.89), Rs 3,000 (3.90-4.00), or as revised.",
+     "source": "https://fao.nust.edu.pk/opportunities/"
+    },
+    {
+     "title": "PEEF Scholarships (Punjab Educational Endowment Fund)",
+     "coverage": "For Punjab domicile students with at least 60% marks in their last degree's final exams, mainly from government institutions. The page we read does not give an amount.",
+     "source": "https://fao.nust.edu.pk/opportunities/"
     }
    ]
   },
@@ -3626,7 +3943,32 @@
    "emailDomains": null,
    "sources": {
     "city": "https://uet.edu.pk/"
-   }
+   },
+   "fees": [
+    {
+     "program": "All bachelor's programmes: subsidized seat (open merit category A1)",
+     "amount": 182600,
+     "year": "Fall 2026",
+     "note": "First year: one-time admission fee 54,050 + first semester tuition 56,290 + second semester 72,260. Later years cost more: 158,040, then 173,160, then 200,120 (last semester includes a 10,000 degree fee). Not included: hostel, summer-semester subjects. The fee depends on the seat category, not on the programme, and not every programme has both kinds of seat. A1 and A2 seats are for Punjab-domiciled students.",
+     "source": "https://admission.uet.edu.pk/uploads/downloads/4808e934-e5dc-4a3d-b53e-88e72d948ac0.pdf",
+     "checked": "2026-12-30"
+    },
+    {
+     "program": "All bachelor's programmes: partially subsidized seat (open merit category A2)",
+     "amount": 272330,
+     "year": "Fall 2026",
+     "note": "First year: one-time admission fee 74,040 + first semester tuition 85,250 + second semester 113,040. Later years cost more: 244,160, then 266,800, then 302,140 (last semester includes a 10,000 degree fee). Not included: hostel, summer-semester subjects. The fee depends on the seat category, not on the programme, and not every programme has both kinds of seat. A1 and A2 seats are for Punjab-domiciled students.",
+     "source": "https://admission.uet.edu.pk/uploads/downloads/4808e934-e5dc-4a3d-b53e-88e72d948ac0.pdf",
+     "checked": "2026-12-30"
+    }
+   ],
+   "scholarships": [
+    {
+     "title": "HEC Merit and Need Based Scholarship",
+     "coverage": "For needy, deserving BSc students (last notice read: Session 2024); amount not stated; needs up to 3 hours of community service a week",
+     "source": "https://facs.uet.edu.pk/hec-merit-need-based-scholarship-for-session-2024/"
+    }
+   ]
   },
   {
    "slug": "uit-university",
@@ -3979,7 +4321,153 @@
    "sources": {
     "city": "https://www.uettaxila.edu.pk/ContactUs.aspx",
     "emailDomains": "https://www.uettaxila.edu.pk/ContactUs.aspx"
-   }
+   },
+   "fees": [
+    {
+     "program": "BSc Civil Engineering",
+     "amount": 174000,
+     "year": "First year (the page names no session)",
+     "note": "Rs 94,000 for the first semester + Rs 80,000 for the second, the totals the university prints for all categories except X and S (partial-subsidized) seats. They include bus fare for a student living off campus. The Rs 10,000 survey camp charge for Civil Engineering is not included. Hostel charges are not included.",
+     "source": "http://admissions.uettaxila.edu.pk/Fees.php",
+     "checked": "2026-12-30"
+    },
+    {
+     "program": "BSc Environmental Engineering",
+     "amount": 174000,
+     "year": "First year (the page names no session)",
+     "note": "Rs 94,000 for the first semester + Rs 80,000 for the second, the totals the university prints for all categories except X and S (partial-subsidized) seats. They include bus fare for a student living off campus. Hostel charges are not included.",
+     "source": "http://admissions.uettaxila.edu.pk/Fees.php",
+     "checked": "2026-12-30"
+    },
+    {
+     "program": "BSc Electrical Engineering",
+     "amount": 174000,
+     "year": "First year (the page names no session)",
+     "note": "Rs 94,000 for the first semester + Rs 80,000 for the second, the totals the university prints for all categories except X and S (partial-subsidized) seats. They include bus fare for a student living off campus. Hostel charges are not included.",
+     "source": "http://admissions.uettaxila.edu.pk/Fees.php",
+     "checked": "2026-12-30"
+    },
+    {
+     "program": "BSc Electronics Engineering",
+     "amount": 174000,
+     "year": "First year (the page names no session)",
+     "note": "Rs 94,000 for the first semester + Rs 80,000 for the second, the totals the university prints for all categories except X and S (partial-subsidized) seats. They include bus fare for a student living off campus. Hostel charges are not included.",
+     "source": "http://admissions.uettaxila.edu.pk/Fees.php",
+     "checked": "2026-12-30"
+    },
+    {
+     "program": "BSc Mechanical Engineering",
+     "amount": 174000,
+     "year": "First year (the page names no session)",
+     "note": "Rs 94,000 for the first semester + Rs 80,000 for the second, the totals the university prints for all categories except X and S (partial-subsidized) seats. They include bus fare for a student living off campus. Hostel charges are not included.",
+     "source": "http://admissions.uettaxila.edu.pk/Fees.php",
+     "checked": "2026-12-30"
+    },
+    {
+     "program": "BSc Industrial Engineering",
+     "amount": 174000,
+     "year": "First year (the page names no session)",
+     "note": "Rs 94,000 for the first semester + Rs 80,000 for the second, the totals the university prints for all categories except X and S (partial-subsidized) seats. They include bus fare for a student living off campus. Hostel charges are not included.",
+     "source": "http://admissions.uettaxila.edu.pk/Fees.php",
+     "checked": "2026-12-30"
+    },
+    {
+     "program": "B.Sc. Software Engineering",
+     "amount": 174000,
+     "year": "First year (the page names no session)",
+     "note": "Rs 94,000 for the first semester + Rs 80,000 for the second, the totals the university prints for all categories except X and S (partial-subsidized) seats. They include bus fare for a student living off campus. Hostel charges are not included.",
+     "source": "http://admissions.uettaxila.edu.pk/Fees.php",
+     "checked": "2026-12-30"
+    },
+    {
+     "program": "BSc Computer Engineering",
+     "amount": 174000,
+     "year": "First year (the page names no session)",
+     "note": "Rs 94,000 for the first semester + Rs 80,000 for the second, the totals the university prints for all categories except X and S (partial-subsidized) seats. They include bus fare for a student living off campus. Hostel charges are not included.",
+     "source": "http://admissions.uettaxila.edu.pk/Fees.php",
+     "checked": "2026-12-30"
+    },
+    {
+     "program": "BSc Telecommunication Engineering",
+     "amount": 174000,
+     "year": "First year (the page names no session)",
+     "note": "Rs 94,000 for the first semester + Rs 80,000 for the second, the totals the university prints for all categories except X and S (partial-subsidized) seats. They include bus fare for a student living off campus. Hostel charges are not included.",
+     "source": "http://admissions.uettaxila.edu.pk/Fees.php",
+     "checked": "2026-12-30"
+    },
+    {
+     "program": "BSc Mechatronics Engineering",
+     "amount": 174000,
+     "year": "First year (the page names no session)",
+     "note": "Rs 94,000 for the first semester + Rs 80,000 for the second, the totals the university prints for all categories except X and S (partial-subsidized) seats. They include bus fare for a student living off campus. Hostel charges are not included.",
+     "source": "http://admissions.uettaxila.edu.pk/Fees.php",
+     "checked": "2026-12-30"
+    },
+    {
+     "program": "BS Computer Science",
+     "amount": 174000,
+     "year": "First year (the page names no session)",
+     "note": "Rs 94,000 for the first semester + Rs 80,000 for the second, the totals the university prints for all categories except X and S (partial-subsidized) seats. They include bus fare for a student living off campus. Hostel charges are not included.",
+     "source": "http://admissions.uettaxila.edu.pk/Fees.php",
+     "checked": "2026-12-30"
+    },
+    {
+     "program": "BS Mathematics",
+     "amount": 174000,
+     "year": "First year (the page names no session)",
+     "note": "Rs 94,000 for the first semester + Rs 80,000 for the second, the totals the university prints for all categories except X and S (partial-subsidized) seats. They include bus fare for a student living off campus. Hostel charges are not included.",
+     "source": "http://admissions.uettaxila.edu.pk/Fees.php",
+     "checked": "2026-12-30"
+    },
+    {
+     "program": "BS Physics",
+     "amount": 174000,
+     "year": "First year (the page names no session)",
+     "note": "Rs 94,000 for the first semester + Rs 80,000 for the second, the totals the university prints for all categories except X and S (partial-subsidized) seats. They include bus fare for a student living off campus. Hostel charges are not included.",
+     "source": "http://admissions.uettaxila.edu.pk/Fees.php",
+     "checked": "2026-12-30"
+    },
+    {
+     "program": "BET Cyber Security Engineering Technology",
+     "amount": 174000,
+     "year": "First year (the page names no session)",
+     "note": "Rs 94,000 for the first semester + Rs 80,000 for the second, the totals the university prints for all categories except X and S (partial-subsidized) seats. They include bus fare for a student living off campus. Hostel charges are not included.",
+     "source": "http://admissions.uettaxila.edu.pk/Fees.php",
+     "checked": "2026-12-30"
+    },
+    {
+     "program": "BET Software Engineering Technology",
+     "amount": 174000,
+     "year": "First year (the page names no session)",
+     "note": "Rs 94,000 for the first semester + Rs 80,000 for the second, the totals the university prints for all categories except X and S (partial-subsidized) seats. They include bus fare for a student living off campus. Hostel charges are not included.",
+     "source": "http://admissions.uettaxila.edu.pk/Fees.php",
+     "checked": "2026-12-30"
+    },
+    {
+     "program": "BSc Artificial Intelligence Engineering Technology",
+     "amount": 174000,
+     "year": "First year (the page names no session)",
+     "note": "Rs 94,000 for the first semester + Rs 80,000 for the second, the totals the university prints for all categories except X and S (partial-subsidized) seats. They include bus fare for a student living off campus. Hostel charges are not included.",
+     "source": "http://admissions.uettaxila.edu.pk/Fees.php",
+     "checked": "2026-12-30"
+    },
+    {
+     "program": "BS Robotics and Artificial Intelligence",
+     "amount": 174000,
+     "year": "First year (the page names no session)",
+     "note": "Rs 94,000 for the first semester + Rs 80,000 for the second, the totals the university prints for all categories except X and S (partial-subsidized) seats. They include bus fare for a student living off campus. Hostel charges are not included.",
+     "source": "http://admissions.uettaxila.edu.pk/Fees.php",
+     "checked": "2026-12-30"
+    },
+    {
+     "program": "BET Biomedical Engineering Technology",
+     "amount": 174000,
+     "year": "First year (the page names no session)",
+     "note": "Rs 94,000 for the first semester + Rs 80,000 for the second, the totals the university prints for all categories except X and S (partial-subsidized) seats. They include bus fare for a student living off campus. Hostel charges are not included.",
+     "source": "http://admissions.uettaxila.edu.pk/Fees.php",
+     "checked": "2026-12-30"
+    }
+   ]
   },
   {
    "slug": "university-of-faisalabad",

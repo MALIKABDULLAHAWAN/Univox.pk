@@ -92,7 +92,7 @@ export default async function WriteReviewPage(props: { searchParams: Promise<{ u
             ) : affiliation?.status === 'VERIFIED' || waiting ? (
               <ReviewForm
                 universityId={university.id}
-                departments={university.departments}
+                departments={university.departments.map((d) => ({ ...d, name: d.school ? `${d.name}, ${d.school}` : d.name }))}
                 programs={[...new Set([...university.programs, ...university.fees.map((f) => ({ name: f.programName }))].map((p) => p.name))].sort()}
                 waiting={waiting}
                 inviteHref={`https://wa.me/?text=${encodeURIComponent(`I just reviewed ${shortName(university.name)} on univox. Add yours so new students know what it's really like: ${siteUrl()}/review/new?university=${university.slug}`)}`}

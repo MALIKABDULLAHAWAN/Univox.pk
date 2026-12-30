@@ -94,7 +94,8 @@ model University {
 }
 
 /// A degree program and its published plan of study. Kept apart from Course,
-/// which holds the courses students have reviewed.
+/// which holds the courses students have reviewed. A program with no courses is
+/// one the university offers whose plan has not been added yet.
 model Program {
   id            String   @id @default(cuid())
   universityId  String
@@ -139,6 +140,10 @@ model Department {
   universityId String
   name         String
   slug         String
+  /// The school, faculty or campus it belongs to, when the university says.
+  school       String?
+  /// The university's own page that names it.
+  sourceUrl    String?
 
   university  University   @relation(fields: [universityId], references: [id], onDelete: Cascade)
   courses     Course[]

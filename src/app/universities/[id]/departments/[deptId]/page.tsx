@@ -24,6 +24,11 @@ export default async function DepartmentPage(props: { params: Promise<{ id: stri
   if (!department) notFound();
   const reviews = await getPublishedReviews({ departmentId: department.id }, { take: 100 });
   const base = `/universities/${params.id}`;
+  const programs = await prisma.program.findMany({
+    where: { universityId: department.universityId, offeredBy: { contains: department.name, mode: 'insensitive' } },
+    orderBy: { name: 'asc' },
+    select: { id: true, slug: true, name: true, _count: { select: { courses: true } } },
+  });
   // Instructor pages wait until there is enough data, so this lists names and no scores.
   const view = searchParams.view === 'instructors' && department.instructors.length ? 'instructors' : 'courses';
 
@@ -37,10 +42,26 @@ export default async function DepartmentPage(props: { params: Promise<{ id: stri
       <header className={`${card} flex flex-wrap items-center justify-between gap-4`}>
         <div>
           <h1 className="text-2xl font-display font-bold">{department.name}</h1>
+          {department.school && <p className="text-sm font-semibold">{department.school}</p>}
           <p className="text-sm text-text-muted">{reviews.length} verified reviews</p>
         </div>
         <Button href={`/review/new?university=${params.id}&department=${department.id}`}>Write a Review</Button>
       </header>
+      {programs.length > 0 && (
+        <section className={card}>
+          <h2 className="font-display text-xl font-medium mb-2">Programs</h2>
+          <ul className="divide-y divide-border">
+            {programs.map((p) => (
+              <li key={p.id}>
+                <Link href={`${base}/programs/${p.slug}`} prefetch={false} className="flex min-h-12 flex-col justify-center py-2.5 hover:text-primary">
+                  <span className="font-semibold leading-snug">{p.name}</span>
+                  <span className="text-xs text-text-muted">{p._count.courses ? 'Courses by semester' : 'Courses not added yet'}</span>
+                </Link>
+              </li>
+            ))}
+          </ul>
+        </section>
+      )}
       <section className={card}>
         <h2 className="font-display text-xl font-medium mb-4">Ratings out of 5</h2>
         <Criteria reviews={reviews} />

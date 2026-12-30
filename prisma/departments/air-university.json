@@ -1,0 +1,18 @@
+{"university": "air-university", "checked": "2026-12-30", "departments": [
+ {"slug": "faculty-of-aerospace-and-strategic-studies", "name": "Faculty of Aerospace & Strategic Studies", "school": null, "source": "https://www.au.edu.pk/"},
+ {"slug": "institute-of-avionics-and-aeronautics", "name": "Institute of Avionics and Aeronautics", "school": null, "source": "https://www.au.edu.pk/"},
+ {"slug": "faculty-of-basic-and-applied-sciences", "name": "Faculty of Basic & Applied Sciences", "school": null, "source": "https://www.au.edu.pk/"},
+ {"slug": "faculty-of-computing-and-artificial-intelligence", "name": "Faculty of Computing & Artificial Intelligence", "school": null, "source": "https://www.au.edu.pk/"},
+ {"slug": "national-cyber-security-academy-ncsa", "name": "National Cyber Security Academy (NCSA)", "school": null, "source": "https://www.au.edu.pk/"},
+ {"slug": "faculty-of-engineering", "name": "Faculty of Engineering", "school": null, "source": "https://www.au.edu.pk/"},
+ {"slug": "faculty-of-social-sciences", "name": "Faculty of Social Sciences", "school": null, "source": "https://www.au.edu.pk/"},
+ {"slug": "faculty-of-health-sciences", "name": "Faculty of Health Sciences", "school": null, "source": "https://www.au.edu.pk/"},
+ {"slug": "air-university-school-of-management-ausom", "name": "Air University School of Management (AUSOM)", "school": null, "source": "https://www.au.edu.pk/"},
+ {"slug": "fazaia-medical-college-islamabad", "name": "Fazaia Medical College, Islamabad", "school": "Faculty of Health Sciences", "source": "https://www.au.edu.pk/"},
+ {"slug": "fazaia-ruth-pfau-medical-college-karachi", "name": "Fazaia Ruth Pfau Medical College, Karachi", "school": "Faculty of Health Sciences", "source": "https://www.au.edu.pk/"},
+ {"slug": "computer-science", "name": "Department of Computer Science", "school": "Aerospace and Aviation Campus, Kamra", "source": "https://aack.au.edu.pk/pages/departments/Computer_Science/prog_offered.aspx"},
+ {"slug": "electrical-and-avionics-engineering", "name": "Department of Electrical & Avionics Engineering", "school": "Aerospace and Aviation Campus, Kamra", "source": "https://aack.au.edu.pk/pages/departments/Computer_Science/prog_offered.aspx"},
+ {"slug": "mechanical-and-aerospace-engineering", "name": "Department of Mechanical & Aerospace Engineering", "school": "Aerospace and Aviation Campus, Kamra", "source": "https://aack.au.edu.pk/pages/departments/Computer_Science/prog_offered.aspx"},
+ {"slug": "business-administration", "name": "Department of Business Administration", "school": "Aerospace and Aviation Campus, Kamra", "source": "https://aack.au.edu.pk/pages/departments/Computer_Science/prog_offered.aspx"},
+ {"slug": "computer-and-software-engineering", "name": "Department of Computer and Software Engineering", "school": "Aerospace and Aviation Campus, Kamra", "source": "https://aack.au.edu.pk/pages/departments/Computer_Science/prog_offered.aspx"}
+]}

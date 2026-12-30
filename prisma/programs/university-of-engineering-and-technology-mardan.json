@@ -1,0 +1,650 @@
+{"university": "university-of-engineering-and-technology-mardan", "programs": [
+ {"slug": "bs-computer-science", "name": "BS Computer Science", "level": "Bachelor", "offeredBy": "Department of Computer Science", "catalogueYear": null, "totalCredits": 131, "note": "The page states 131 credits, but the semester totals it prints add up to 128.", "source": "https://www.uetmardan.edu.pk/uetm/Department/computerscience", "checked": "2026-12-30", "semesters": [
+  {"semester": 1, "courses": [
+   {"code": "CS-101", "title": "Applications of Information & Communication Technologies", "credits": "2"},
+   {"code": "CS-101L", "title": "Applications of Information & Communication Technologies Lab", "credits": "1"},
+   {"code": "CS-102", "title": "Programming Fundamentals", "credits": "3"},
+   {"code": "CS-102L", "title": "Programming Fundamentals Lab", "credits": "1"},
+   {"code": "BSH-112", "title": "Functional English", "credits": "3"},
+   {"code": "BSH-***", "title": "Quantitative Reasoning-1", "credits": "3"},
+   {"code": "BSH-101", "title": "Islamic Studies", "credits": "2"}
+  ]},
+  {"semester": 2, "courses": [
+   {"code": "CS-103", "title": "Digital Logic Design", "credits": "2"},
+   {"code": "CS-103L", "title": "Digital Logic Design Lab", "credits": "1"},
+   {"code": "CS-104", "title": "Object Oriented Programming", "credits": "3"},
+   {"code": "CS-104L", "title": "Object Oriented Programming Lab", "credits": "1"},
+   {"code": "BSH-***", "title": "Quantitative Reasoning-1", "credits": "3"},
+   {"code": "BSH-***", "title": "Linear Algebra", "credits": "3"},
+   {"code": "BSH-***", "title": "Expository Writing", "credits": "3"},
+   {"code": "BSH-***", "title": "Ideology and Constitution of Pakistan", "credits": "2"}
+  ]},
+  {"semester": 3, "courses": [
+   {"code": "CS-201", "title": "Data Structure", "credits": "3"},
+   {"code": "CS-201L", "title": "Data Structure Lab", "credits": "1"},
+   {"code": "CS-202", "title": "Computer Organization & Assembly Language", "credits": "2"},
+   {"code": "CS-202L", "title": "Computer Organization & Assembly Language Lab", "credits": "1"},
+   {"code": "CS-203", "title": "Database Systems", "credits": "3"},
+   {"code": "CS-203L", "title": "Database Systems Lab", "credits": "1"},
+   {"code": "BSH-***", "title": "Multivariable Calculus", "credits": "3"},
+   {"code": "BSH-***", "title": "Arts and Humanities", "credits": "2"}
+  ]},
+  {"semester": 4, "courses": [
+   {"code": "CS-302", "title": "Software Engineering", "credits": "3"},
+   {"code": "CS-205", "title": "Artificial Intelligence", "credits": "2"},
+   {"code": "CS-205L", "title": "Artificial Intelligence Lab", "credits": "1"},
+   {"code": "CS-206", "title": "Computer Networks", "credits": "3"},
+   {"code": "CS-206L", "title": "Computer Networks Lab", "credits": "1"},
+   {"code": "BSH-233", "title": "Probability & Statistics", "credits": "3"},
+   {"code": "BSH-***", "title": "Civics and Community Engagement", "credits": "2"}
+  ]},
+  {"semester": 5, "courses": [
+   {"code": "CS-303", "title": "Information Security", "credits": "2"},
+   {"code": "CS-303L", "title": "Information Security Lab", "credits": "1"},
+   {"code": "CS-304", "title": "Theory of Automata", "credits": "3"},
+   {"code": "CS-***", "title": "Advance Database Management Systems", "credits": "2"},
+   {"code": "CS-***", "title": "Advance Database Management Systems Lab", "credits": "1"},
+   {"code": "CS-***", "title": "Computer Architecture", "credits": "2"},
+   {"code": "CS-***", "title": "Computer Architecture Lab", "credits": "1"},
+   {"code": "CS-204", "title": "Analysis of Algorithms", "credits": "3"},
+   {"code": "CS-***", "title": "Domain Elective-1", "credits": "2"},
+   {"code": "CS-***L", "title": "Domain Elective-1 Lab", "credits": "1"}
+  ]},
+  {"semester": 6, "courses": [
+   {"code": "CS-305", "title": "Parallel & Distributed Computing", "credits": "2"},
+   {"code": "CS-305L", "title": "Parallel & Distributed Computing Lab", "credits": "1"},
+   {"code": "CS-306", "title": "Compiler Construction", "credits": "2"},
+   {"code": "CS-306L", "title": "Compiler Construction Lab", "credits": "1"},
+   {"code": "CS-307", "title": "Graph Theory", "credits": "3"},
+   {"code": "CS-416", "title": "Human Computer Interaction", "credits": "2"},
+   {"code": "CS-416L", "title": "Human Computer Interaction Lab", "credits": "1"},
+   {"code": "CS-***", "title": "Domain Elective-2", "credits": "2"},
+   {"code": "CS-***L", "title": "Domain Elective-2 Lab", "credits": "1"},
+   {"code": "BSH-***", "title": "Social Science-1", "credits": "2"}
+  ]},
+  {"semester": 7, "courses": [
+   {"code": "CS-401", "title": "Final Year Project-I", "credits": "3"},
+   {"code": "CS-***", "title": "Domain Elective-3", "credits": "2"},
+   {"code": "CS-***L", "title": "Domain Elective-3 Lab", "credits": "1"},
+   {"code": "CS-***", "title": "Domain Elective-4", "credits": "2"},
+   {"code": "CS-***L", "title": "Domain Elective-4 Lab", "credits": "1"},
+   {"code": "CS-***", "title": "Domain Elective-5", "credits": "2"},
+   {"code": "CS-***L", "title": "Domain Elective-5 Lab", "credits": "1"},
+   {"code": "BSH-312", "title": "Technical & Business Writing", "credits": "3"}
+  ]},
+  {"semester": 8, "courses": [
+   {"code": "CS-401", "title": "Final Year Project-II", "credits": "3"},
+   {"code": "CS-***", "title": "Domain Elective-6", "credits": "2"},
+   {"code": "CS-***L", "title": "Domain Elective-6 Lab", "credits": "1"},
+   {"code": "CS-***", "title": "Domain Elective-7", "credits": "2"},
+   {"code": "CS-***L", "title": "Domain Elective-7 Lab", "credits": "1"},
+   {"code": "BSH-440", "title": "Entrepreneurship", "credits": "2"},
+   {"code": "BSH-***", "title": "Social Sciences-2", "credits": "3"}
+  ]}
+ ]},
+ {"slug": "bs-computer-science-artificial-intelligence", "name": "BS Computer Science (Specialization in Artificial Intelligence)", "level": "Bachelor", "offeredBy": "Department of Computer Science", "catalogueYear": null, "totalCredits": 131, "note": "The first four semesters are shared with BS Computer Science. The page states 131 credits, but the semester totals it prints add up to 129.", "source": "https://www.uetmardan.edu.pk/uetm/Department/computerscience", "checked": "2026-12-30", "semesters": [
+  {"semester": 1, "courses": [
+   {"code": "CS-101", "title": "Applications of Information & Communication Technologies", "credits": "2"},
+   {"code": "CS-101L", "title": "Applications of Information & Communication Technologies Lab", "credits": "1"},
+   {"code": "CS-102", "title": "Programming Fundamentals", "credits": "3"},
+   {"code": "CS-102L", "title": "Programming Fundamentals Lab", "credits": "1"},
+   {"code": "BSH-112", "title": "Functional English", "credits": "3"},
+   {"code": "BSH-***", "title": "Quantitative Reasoning-1", "credits": "3"},
+   {"code": "BSH-101", "title": "Islamic Studies", "credits": "2"}
+  ]},
+  {"semester": 2, "courses": [
+   {"code": "CS-103", "title": "Digital Logic Design", "credits": "2"},
+   {"code": "CS-103L", "title": "Digital Logic Design Lab", "credits": "1"},
+   {"code": "CS-104", "title": "Object Oriented Programming", "credits": "3"},
+   {"code": "CS-104L", "title": "Object Oriented Programming Lab", "credits": "1"},
+   {"code": "BSH-***", "title": "Quantitative Reasoning-1", "credits": "3"},
+   {"code": "BSH-***", "title": "Linear Algebra", "credits": "3"},
+   {"code": "BSH-***", "title": "Expository Writing", "credits": "3"},
+   {"code": "BSH-***", "title": "Ideology and Constitution of Pakistan", "credits": "2"}
+  ]},
+  {"semester": 3, "courses": [
+   {"code": "CS-201", "title": "Data Structure", "credits": "3"},
+   {"code": "CS-201L", "title": "Data Structure Lab", "credits": "1"},
+   {"code": "CS-202", "title": "Computer Organization & Assembly Language", "credits": "2"},
+   {"code": "CS-202L", "title": "Computer Organization & Assembly Language Lab", "credits": "1"},
+   {"code": "CS-203", "title": "Database Systems", "credits": "3"},
+   {"code": "CS-203L", "title": "Database Systems Lab", "credits": "1"},
+   {"code": "BSH-***", "title": "Multivariable Calculus", "credits": "3"},
+   {"code": "BSH-***", "title": "Arts and Humanities", "credits": "2"}
+  ]},
+  {"semester": 4, "courses": [
+   {"code": "CS-302", "title": "Software Engineering", "credits": "3"},
+   {"code": "CS-205", "title": "Artificial Intelligence", "credits": "2"},
+   {"code": "CS-205L", "title": "Artificial Intelligence Lab", "credits": "1"},
+   {"code": "CS-206", "title": "Computer Networks", "credits": "3"},
+   {"code": "CS-206L", "title": "Computer Networks Lab", "credits": "1"},
+   {"code": "BSH-233", "title": "Probability & Statistics", "credits": "3"},
+   {"code": "BSH-***", "title": "Civics and Community Engagement", "credits": "2"}
+  ]},
+  {"semester": 5, "courses": [
+   {"code": "CS-303", "title": "Information Security", "credits": "2"},
+   {"code": "CS-303L", "title": "Information Security Lab", "credits": "1"},
+   {"code": "CS-204", "title": "Analysis of Algorithms", "credits": "3"},
+   {"code": "AI-304", "title": "Knowledge Representation & Reasoning", "credits": "3"},
+   {"code": "AI-305", "title": "Programming for Artificial Intelligence", "credits": "2"},
+   {"code": "AI-305L", "title": "Programming for Artificial Intelligence Lab", "credits": "1"},
+   {"code": "AI-307", "title": "Machine Learning", "credits": "2"},
+   {"code": "AI-305L", "title": "Machine Learning Lab", "credits": "1"},
+   {"code": "AI-***", "title": "Domain Elective-1", "credits": "2"},
+   {"code": "AI-***L", "title": "Domain Elective-1 Lab", "credits": "1"}
+  ]},
+  {"semester": 6, "courses": [
+   {"code": "CS-305", "title": "Parallel & Distributed Computing", "credits": "2"},
+   {"code": "CS-305L", "title": "Parallel & Distributed Computing Lab", "credits": "1"},
+   {"code": "AI-306", "title": "Artificial Neural Networks & Deep Learning", "credits": "2"},
+   {"code": "AI-306L", "title": "Artificial Neural Networks & Deep Learning Lab", "credits": "1"},
+   {"code": "AI-401", "title": "Computer Vision", "credits": "2"},
+   {"code": "AI-401L", "title": "Computer Vision Lab", "credits": "1"},
+   {"code": "CS-307", "title": "Graph Theory", "credits": "3"},
+   {"code": "AI-***", "title": "Domain Elective-2", "credits": "2"},
+   {"code": "AI-***L", "title": "Domain Elective-2 Lab", "credits": "1"},
+   {"code": "BSH-***", "title": "Social Science-1", "credits": "3"}
+  ]},
+  {"semester": 7, "courses": [
+   {"code": "CS-401", "title": "Final Year Project-I", "credits": "3"},
+   {"code": "AI-***", "title": "Domain Elective-3", "credits": "2"},
+   {"code": "AI-***L", "title": "Domain Elective-3 Lab", "credits": "1"},
+   {"code": "AI-***", "title": "Domain Elective-4", "credits": "2"},
+   {"code": "AI-***L", "title": "Domain Elective-4 Lab", "credits": "1"},
+   {"code": "AI-***", "title": "Domain Elective-5", "credits": "2"},
+   {"code": "AI-***L", "title": "Domain Elective-5 Lab", "credits": "1"},
+   {"code": "BSH-312", "title": "Technical & Business Writing", "credits": "3"}
+  ]},
+  {"semester": 8, "courses": [
+   {"code": "CS-401", "title": "Final Year Project-II", "credits": "3"},
+   {"code": "AI-***", "title": "Domain Elective-6", "credits": "2"},
+   {"code": "AI-***L", "title": "Domain Elective-6 Lab", "credits": "1"},
+   {"code": "AI-***", "title": "Domain Elective-7", "credits": "2"},
+   {"code": "AI-***L", "title": "Domain Elective-7 Lab", "credits": "1"},
+   {"code": "BSH-440", "title": "Entrepreneurship", "credits": "2"},
+   {"code": "BSH-***", "title": "Social Sciences-2", "credits": "3"}
+  ]}
+ ]},
+ {"slug": "bs-computer-science-data-science", "name": "BS Computer Science (Specialization in Data Science)", "level": "Bachelor", "offeredBy": "Department of Computer Science", "catalogueYear": null, "totalCredits": 131, "note": "The first four semesters are shared with BS Computer Science. The page states 131 credits, but the semester totals it prints add up to 129.", "source": "https://www.uetmardan.edu.pk/uetm/Department/computerscience", "checked": "2026-12-30", "semesters": [
+  {"semester": 1, "courses": [
+   {"code": "CS-101", "title": "Applications of Information & Communication Technologies", "credits": "2"},
+   {"code": "CS-101L", "title": "Applications of Information & Communication Technologies Lab", "credits": "1"},
+   {"code": "CS-102", "title": "Programming Fundamentals", "credits": "3"},
+   {"code": "CS-102L", "title": "Programming Fundamentals Lab", "credits": "1"},
+   {"code": "BSH-112", "title": "Functional English", "credits": "3"},
+   {"code": "BSH-***", "title": "Quantitative Reasoning-1", "credits": "3"},
+   {"code": "BSH-101", "title": "Islamic Studies", "credits": "2"}
+  ]},
+  {"semester": 2, "courses": [
+   {"code": "CS-103", "title": "Digital Logic Design", "credits": "2"},
+   {"code": "CS-103L", "title": "Digital Logic Design Lab", "credits": "1"},
+   {"code": "CS-104", "title": "Object Oriented Programming", "credits": "3"},
+   {"code": "CS-104L", "title": "Object Oriented Programming Lab", "credits": "1"},
+   {"code": "BSH-***", "title": "Quantitative Reasoning-1", "credits": "3"},
+   {"code": "BSH-***", "title": "Linear Algebra", "credits": "3"},
+   {"code": "BSH-***", "title": "Expository Writing", "credits": "3"},
+   {"code": "BSH-***", "title": "Ideology and Constitution of Pakistan", "credits": "2"}
+  ]},
+  {"semester": 3, "courses": [
+   {"code": "CS-201", "title": "Data Structure", "credits": "3"},
+   {"code": "CS-201L", "title": "Data Structure Lab", "credits": "1"},
+   {"code": "CS-202", "title": "Computer Organization & Assembly Language", "credits": "2"},
+   {"code": "CS-202L", "title": "Computer Organization & Assembly Language Lab", "credits": "1"},
+   {"code": "CS-203", "title": "Database Systems", "credits": "3"},
+   {"code": "CS-203L", "title": "Database Systems Lab", "credits": "1"},
+   {"code": "BSH-***", "title": "Multivariable Calculus", "credits": "3"},
+   {"code": "BSH-***", "title": "Arts and Humanities", "credits": "2"}
+  ]},
+  {"semester": 4, "courses": [
+   {"code": "CS-302", "title": "Software Engineering", "credits": "3"},
+   {"code": "CS-205", "title": "Artificial Intelligence", "credits": "2"},
+   {"code": "CS-205L", "title": "Artificial Intelligence Lab", "credits": "1"},
+   {"code": "CS-206", "title": "Computer Networks", "credits": "3"},
+   {"code": "CS-206L", "title": "Computer Networks Lab", "credits": "1"},
+   {"code": "BSH-233", "title": "Probability & Statistics", "credits": "3"},
+   {"code": "BSH-***", "title": "Civics and Community Engagement", "credits": "2"}
+  ]},
+  {"semester": 5, "courses": [
+   {"code": "CS-303", "title": "Information Security", "credits": "2"},
+   {"code": "CS-303L", "title": "Information Security Lab", "credits": "1"},
+   {"code": "CS-204", "title": "Analysis of Algorithms", "credits": "3"},
+   {"code": "DS-305", "title": "Advanced Statistics", "credits": "3"},
+   {"code": "DS-304", "title": "Introduction to Data Science", "credits": "2"},
+   {"code": "DS-304L", "title": "Introduction to Data Science Lab", "credits": "1"},
+   {"code": "DS-402", "title": "Data Visualization", "credits": "2"},
+   {"code": "DS-402L", "title": "Data Visualization Lab", "credits": "1"},
+   {"code": "DS-***", "title": "Domain Elective-1", "credits": "2"},
+   {"code": "DS-***L", "title": "Domain Elective-1 Lab", "credits": "1"}
+  ]},
+  {"semester": 6, "courses": [
+   {"code": "CS-305", "title": "Parallel & Distributed Computing", "credits": "2"},
+   {"code": "CS-305L", "title": "Parallel & Distributed Computing Lab", "credits": "1"},
+   {"code": "DS-306", "title": "Data Mining", "credits": "2"},
+   {"code": "DS-306L", "title": "Data Mining Lab", "credits": "1"},
+   {"code": "DS-307", "title": "Data Warehousing & Business Intelligence", "credits": "2"},
+   {"code": "DS-307L", "title": "Data Warehousing & Business Intelligence Lab", "credits": "1"},
+   {"code": "CS-307", "title": "Graph Theory", "credits": "3"},
+   {"code": "DS-***", "title": "Domain Elective-2", "credits": "2"},
+   {"code": "DS-***L", "title": "Domain Elective-2 Lab", "credits": "1"},
+   {"code": "BSH-***", "title": "Social Science-1", "credits": "3"}
+  ]},
+  {"semester": 7, "courses": [
+   {"code": "CS-401", "title": "Final Year Project-I", "credits": "3"},
+   {"code": "DS-***", "title": "Domain Elective-3", "credits": "2"},
+   {"code": "DS-***L", "title": "Domain Elective-3 Lab", "credits": "1"},
+   {"code": "DS-***", "title": "Domain Elective-4", "credits": "2"},
+   {"code": "DS-***L", "title": "Domain Elective-4 Lab", "credits": "1"},
+   {"code": "DS-***", "title": "Domain Elective-5", "credits": "2"},
+   {"code": "DS-***L", "title": "Domain Elective-5 Lab", "credits": "1"},
+   {"code": "BSH-312", "title": "Technical & Business Writing", "credits": "3"}
+  ]},
+  {"semester": 8, "courses": [
+   {"code": "CS-401", "title": "Final Year Project-II", "credits": "3"},
+   {"code": "DS-***", "title": "Domain Elective-6", "credits": "2"},
+   {"code": "DS-***L", "title": "Domain Elective-6 Lab", "credits": "1"},
+   {"code": "DS-***", "title": "Domain Elective-7", "credits": "2"},
+   {"code": "DS-***L", "title": "Domain Elective-7 Lab", "credits": "1"},
+   {"code": "BSH-440", "title": "Entrepreneurship", "credits": "2"},
+   {"code": "BSH-***", "title": "Social Sciences-2", "credits": "3"}
+  ]}
+ ]},
+ {"slug": "bsc-electrical-engineering", "name": "BSc Electrical Engineering", "level": "Bachelor", "offeredBy": "Department of Electrical Engineering", "catalogueYear": null, "totalCredits": null, "note": "Semester 8 is 15 or 16 credits, depending on the electives you choose.", "source": "https://www.uetmardan.edu.pk/uetm/Department/electrical_engineering", "checked": "2026-12-30", "semesters": [
+  {"semester": 1, "courses": [
+   {"code": "BSH-110", "title": "Functional English", "credits": "2"},
+   {"code": "BSH-130", "title": "Calculus and Analytical Geometry", "credits": "3"},
+   {"code": "CS-101", "title": "Information and Communication Technologies", "credits": "2"},
+   {"code": "CS-101L", "title": "Information and Communication Technologies Lab", "credits": "1"},
+   {"code": "EE-101", "title": "Linear Circuit Analysis", "credits": "3"},
+   {"code": "EE-101L", "title": "Linear Circuit Analysis Lab", "credits": "1"},
+   {"code": "BSH-101", "title": "Islamic Studies", "credits": "2"},
+   {"code": "BSH-108", "title": "Ideology and Constitution of Pakistan", "credits": "2"},
+   {"code": "CE-117", "title": "Occupational Health and Safety", "credits": "1"}
+  ]},
+  {"semester": 2, "courses": [
+   {"code": "BSH-230", "title": "Differential Equations", "credits": "3"},
+   {"code": "BSH-132", "title": "Linear Algebra", "credits": "3"},
+   {"code": "EE-111L", "title": "Workshop Practice", "credits": "1"},
+   {"code": "BSH-120", "title": "Applied Physics", "credits": "3"},
+   {"code": "BSH-120L", "title": "Applied Physics Lab", "credits": "1"},
+   {"code": "CS-102", "title": "Computer Programming", "credits": "3"},
+   {"code": "CS-102L", "title": "Computer Programming Lab", "credits": "1"},
+   {"code": "EE-113", "title": "Electronic Devices & Circuits", "credits": "3"},
+   {"code": "EE-113L", "title": "Electronic Devices & Circuits Lab", "credits": "1"}
+  ]},
+  {"semester": 3, "courses": [
+   {"code": "BSH-232", "title": "Complex Variables and Transforms", "credits": "3"},
+   {"code": "BSH-210", "title": "Communication and Presentation Skills", "credits": "2"},
+   {"code": "EE-201", "title": "Digital Logic Design", "credits": "3"},
+   {"code": "EE-201L", "title": "Digital Logic Design Lab", "credits": "1"},
+   {"code": "EE-202L", "title": "Engineering Drawing", "credits": "1"},
+   {"code": "EE-203", "title": "Data Structures and Algorithms", "credits": "3"},
+   {"code": "EE-203L", "title": "Data Structures and Algorithms Lab", "credits": "1"},
+   {"code": "EE-204", "title": "Electrical Network Analysis", "credits": "3"},
+   {"code": "EE-204L", "title": "Electrical Network Analysis Lab", "credits": "1"}
+  ]},
+  {"semester": 4, "courses": [
+   {"code": "BSH-XXX", "title": "Arts and Humanities Elective (Professional Ethics)", "credits": "2"},
+   {"code": "BSH-231", "title": "Numerical Analysis (Natural Sciences Elective-I)", "credits": "3"},
+   {"code": "EE-214", "title": "Microprocessing and Interfacing", "credits": "3"},
+   {"code": "EE-214L", "title": "Microprocessing and Interfacing Lab", "credits": "1"},
+   {"code": "EE-212", "title": "Probability Methods in Engineering", "credits": "3"},
+   {"code": "EE-213", "title": "Signals and Systems", "credits": "3"},
+   {"code": "EE-213L", "title": "Signals and Systems Lab", "credits": "1"},
+   {"code": "BSH-215", "title": "Civic and Community Engagement", "credits": "2"}
+  ]},
+  {"semester": 5, "courses": [
+   {"code": "EE-301", "title": "Electrical Machines", "credits": "3"},
+   {"code": "EE-301L", "title": "Electrical Machines Lab", "credits": "1"},
+   {"code": "EE-302", "title": "Electromagnetic Field Theory", "credits": "3"},
+   {"code": "EE-303", "title": "Communication Systems", "credits": "3"},
+   {"code": "EE-303L", "title": "Communication Systems Lab", "credits": "1"},
+   {"code": "EE-304", "title": "Linear Control Systems", "credits": "3"},
+   {"code": "EE-304L", "title": "Linear Control Systems Lab", "credits": "1"},
+   {"code": "ME-305", "title": "Engineering Mechanics (IDEE-I)", "credits": "3"}
+  ]},
+  {"semester": 6, "courses": [
+   {"code": "BSH-305", "title": "Expository Writing", "credits": "3"},
+   {"code": "BSH-XXX", "title": "Social Sciences Elective-II (Applied Psychology)", "credits": "2"},
+   {"code": "EE-31X", "title": "Breadth Core-I", "credits": "4"},
+   {"code": "EE-31X", "title": "Breadth Core-II", "credits": "4"},
+   {"code": "BSH-XXX", "title": "Management Elective-I", "credits": "3"}
+  ]},
+  {"semester": 7, "courses": [
+   {"code": "EE-4XX", "title": "Depth Elective-I", "credits": "4"},
+   {"code": "EE-4XX", "title": "Depth Elective-II", "credits": "4"},
+   {"code": "EE-4XX", "title": "Depth Elective-III", "credits": "4"},
+   {"code": "EE-499", "title": "Final Year Project-I", "credits": "3"}
+  ]},
+  {"semester": 8, "courses": [
+   {"code": "XX-XXX", "title": "IDEE-II", "credits": "3/4"},
+   {"code": "EE-4XX", "title": "Depth Elective-IV", "credits": "3/4"},
+   {"code": "EE-4XX", "title": "Depth Elective-V", "credits": "4/3"},
+   {"code": "BSH-440", "title": "Management Elective-II (Entrepreneurship)", "credits": "2"},
+   {"code": "EE-499", "title": "Final Year Project-II", "credits": "3"}
+  ]}
+ ]},
+ {"slug": "bsc-computer-software-engineering", "name": "BSc Computer Software Engineering", "level": "Bachelor", "offeredBy": "Department of Software Engineering", "catalogueYear": null, "totalCredits": null, "note": "The page prints no semester or degree totals.", "source": "https://www.uetmardan.edu.pk/uetm/Department/softwareengineering", "checked": "2026-12-30", "semesters": [
+  {"semester": 1, "courses": [
+   {"code": "SE-101", "title": "Introduction to Computing", "credits": "2"},
+   {"code": "SE-101L", "title": "Introduction to Computing Lab", "credits": "1"},
+   {"code": "SE-102", "title": "Introduction to Programming", "credits": "3"},
+   {"code": "SE-102L", "title": "Introduction to Programming Lab", "credits": "1"},
+   {"code": "BSH-101", "title": "Islamic Studies", "credits": "2"},
+   {"code": "BSH-103", "title": "English Composition & Comprehension", "credits": "3"},
+   {"code": "BSH-140", "title": "Calculus and Analytical Geometry", "credits": "3"}
+  ]},
+  {"semester": 2, "courses": [
+   {"code": "SE-103", "title": "Discrete Structures", "credits": "3"},
+   {"code": "SE-104", "title": "Object Oriented Programming", "credits": "3"},
+   {"code": "SE-104L", "title": "Object Oriented Programming Lab", "credits": "1"},
+   {"code": "BSH-130", "title": "Applied Physics", "credits": "3"},
+   {"code": "BSH-201", "title": "Communication & Presentation Skills", "credits": "3"},
+   {"code": "BSH-***", "title": "General Education Elective-I", "credits": "3"}
+  ]},
+  {"semester": 3, "courses": [
+   {"code": "SE-202", "title": "Data Structure & Algorithms", "credits": "3"},
+   {"code": "SE-202L", "title": "Data Structure & Algorithms Lab", "credits": "1"},
+   {"code": "SE-204", "title": "Introduction to Software Engineering", "credits": "3"},
+   {"code": "BSH-102", "title": "Pakistan Studies", "credits": "2"},
+   {"code": "BSH-142", "title": "Linear Algebra", "credits": "3"},
+   {"code": "BSH-110", "title": "Professional Ethics/Practices", "credits": "3"},
+   {"code": "BSH-***", "title": "General Education Elective-II", "credits": "3"}
+  ]},
+  {"semester": 4, "courses": [
+   {"code": "SE-207", "title": "Software Requirements Engineering", "credits": "3"},
+   {"code": "SE-209", "title": "Introduction to Database Systems", "credits": "3"},
+   {"code": "SE-209L", "title": "Introduction to Database Systems Lab", "credits": "1"},
+   {"code": "SE-304", "title": "Operating Systems", "credits": "3"},
+   {"code": "SE-304L", "title": "Operating Systems Lab", "credits": "1"},
+   {"code": "BSH-341", "title": "Probability and Statistics", "credits": "3"},
+   {"code": "BSH-***", "title": "General Education Elective-II", "credits": "3"}
+  ]},
+  {"semester": 5, "courses": [
+   {"code": "SE-302", "title": "Software Design & Architecture", "credits": "2"},
+   {"code": "SE-302L", "title": "Software Design & Architecture Lab", "credits": "1"},
+   {"code": "SE-305", "title": "Computer Communication & Networks", "credits": "3"},
+   {"code": "SE-305L", "title": "Computer Communication & Networks Lab", "credits": "1"},
+   {"code": "BSH-301", "title": "Technical Writing", "credits": "3"},
+   {"code": "BSH-***", "title": "Environment & Sustainability", "credits": "2"},
+   {"code": "SE-***", "title": "SE Supporting Elective-I", "credits": "3"},
+   {"code": "SE-***", "title": "SE Supporting Elective-II", "credits": "3"}
+  ]},
+  {"semester": 6, "courses": [
+   {"code": "SE-206", "title": "Software Construction & Development", "credits": "2"},
+   {"code": "SE-206L", "title": "Software Construction & Development Lab", "credits": "1"},
+   {"code": "SE-307", "title": "Software Quality Engineering", "credits": "3"},
+   {"code": "SE-309", "title": "Entrepreneurship", "credits": "2"},
+   {"code": "SE-301", "title": "Web Engineering", "credits": "3"},
+   {"code": "SE-301L", "title": "Web Engineering Lab", "credits": "1"},
+   {"code": "SE-***", "title": "SE Elective-I", "credits": "3"},
+   {"code": "SE-***", "title": "SE Supporting Elective-III", "credits": "3"}
+  ]},
+  {"semester": 7, "courses": [
+   {"code": "SE-401", "title": "Human Computer Interaction", "credits": "3"},
+   {"code": "SE-402", "title": "Software Project Management", "credits": "3"},
+   {"code": "SE-327", "title": "Information Security", "credits": "3"},
+   {"code": "SE-***", "title": "SE Elective-II", "credits": "3"},
+   {"code": "SE-***", "title": "SE Elective-III", "credits": "3"},
+   {"code": "SE-405a", "title": "Final Year Project", "credits": "3"}
+  ]},
+  {"semester": 8, "courses": [
+   {"code": "SE-410", "title": "Software Re-Engineering", "credits": "3"},
+   {"code": "SE-***", "title": "SE Elective-IV", "credits": "3"},
+   {"code": "SE-***", "title": "SE Elective-V", "credits": "3"},
+   {"code": "SE-405b", "title": "Final Year Project", "credits": "3"},
+   {"code": "BSH-***", "title": "General Education Elective-IV", "credits": "3"}
+  ]}
+ ]},
+ {"slug": "bsc-telecommunication-engineering", "name": "BSc Telecommunication Engineering", "level": "Bachelor", "offeredBy": "Department of Telecommunication Engineering", "catalogueYear": null, "totalCredits": null, "note": "The page prints no semester or degree totals.", "source": "https://www.uetmardan.edu.pk/uetm/Department/telecomengineering", "checked": "2026-12-30", "semesters": [
+  {"semester": 1, "courses": [
+   {"code": "BSH-140", "title": "Calculus and Analytical Geometry", "credits": "3"},
+   {"code": "BSH-103", "title": "English Composition and Comprehension", "credits": "3"},
+   {"code": "BSH-130", "title": "Applied Physics", "credits": "3"},
+   {"code": "BSH-130L", "title": "Applied Physics (Lab)", "credits": "1"},
+   {"code": "TE-101", "title": "Introduction to Computing and Programming", "credits": "3"},
+   {"code": "TE-101L", "title": "Introduction to Computing and Programming (Lab)", "credits": "1"},
+   {"code": "BSH-101", "title": "Islamic Studies", "credits": "2"},
+   {"code": "BSH-102", "title": "Pakistan Studies", "credits": "2"}
+  ]},
+  {"semester": 2, "courses": [
+   {"code": "BSH-142", "title": "Linear Algebra", "credits": "3"},
+   {"code": "TE-102", "title": "Circuit Analysis", "credits": "3"},
+   {"code": "TE-102L", "title": "Circuit Analysis (Lab)", "credits": "1"},
+   {"code": "TE-103", "title": "OOP and Data Structure", "credits": "3"},
+   {"code": "TE-103L", "title": "OOP and Data Structure (Lab)", "credits": "1"},
+   {"code": "BSH-201", "title": "Communication & Presentation Skills", "credits": "3"},
+   {"code": "TE-104L", "title": "Computer Aided Engineering Drawing (Lab)", "credits": "1"},
+   {"code": "TE-105L", "title": "Electric Workshop (Lab)", "credits": "1"},
+   {"code": "BSH-110", "title": "Professional Practices", "credits": "1"}
+  ]},
+  {"semester": 3, "courses": [
+   {"code": "BSH-340", "title": "Complex Variable & Transforms", "credits": "3"},
+   {"code": "BSH-240", "title": "Differential Equations", "credits": "3"},
+   {"code": "TE-201", "title": "Electric Network Analysis", "credits": "3"},
+   {"code": "TE-201L", "title": "Electric Network Analysis (Lab)", "credits": "1"},
+   {"code": "TE-202", "title": "Electronic Devices & Circuits", "credits": "3"},
+   {"code": "TE-202L", "title": "Electronic Devices & Circuits (Lab)", "credits": "1"},
+   {"code": "TE-203", "title": "Engineering Economics", "credits": "3"}
+  ]},
+  {"semester": 4, "courses": [
+   {"code": "TE-204", "title": "Probability Methods in Engineering", "credits": "3"},
+   {"code": "TE-205", "title": "Signals & Systems", "credits": "3"},
+   {"code": "TE-206", "title": "Amplifiers & Oscillators", "credits": "3"},
+   {"code": "TE-206L", "title": "Amplifiers & Oscillators (Lab)", "credits": "1"},
+   {"code": "TE-207", "title": "Digital Logic Design", "credits": "3"},
+   {"code": "TE-207L", "title": "Digital Logic Design (Lab)", "credits": "1"},
+   {"code": "BSH-141", "title": "Multivariable Calculus", "credits": "3"}
+  ]},
+  {"semester": 5, "courses": [
+   {"code": "TE-301", "title": "Electromagnetic Field Theory", "credits": "3"},
+   {"code": "TE-302", "title": "Communication Systems", "credits": "3"},
+   {"code": "TE-302L", "title": "Communication Systems (Lab)", "credits": "1"},
+   {"code": "TE-303", "title": "Digital Signal Processing", "credits": "3"},
+   {"code": "TE-303L", "title": "Digital Signal Processing (Lab)", "credits": "1"},
+   {"code": "BSH-301", "title": "Technical Report Writing", "credits": "3"},
+   {"code": "TE-304", "title": "Engineering Management", "credits": "3"}
+  ]},
+  {"semester": 6, "courses": [
+   {"code": "TE-305", "title": "Digital Communication", "credits": "3"},
+   {"code": "TE-305L", "title": "Digital Communication (Lab)", "credits": "1"},
+   {"code": "TE-306", "title": "Wireless Technology & RF Planning", "credits": "2"},
+   {"code": "TE-307", "title": "Antennas and Wave Propagation", "credits": "3"},
+   {"code": "TE-307L", "title": "Antennas and Wave Propagation (Lab)", "credits": "1"},
+   {"code": "TE-308", "title": "Microprocessors and Microcontrollers", "credits": "3"},
+   {"code": "TE-308L", "title": "Microprocessors and Microcontrollers (Lab)", "credits": "1"},
+   {"code": "TE-309", "title": "Reliability in Telecommunication Systems", "credits": "3"}
+  ]},
+  {"semester": 7, "courses": [
+   {"code": "TE-401", "title": "Final Year Project-I", "credits": "3"},
+   {"code": "TE-402", "title": "Computer Communication & Networks", "credits": "3"},
+   {"code": "TE-402L", "title": "Computer Communication & Networks (Lab)", "credits": "1"},
+   {"code": "TE-403", "title": "Control Systems", "credits": "3"},
+   {"code": "TE-403L", "title": "Control Systems (Lab)", "credits": "1"},
+   {"code": "TE-4XX", "title": "MBC Depth Elective I", "credits": "3"},
+   {"code": "TE-405", "title": "Microwave Engineering", "credits": "3"},
+   {"code": "TE-405L", "title": "Microwave Engineering (Lab)", "credits": "1"}
+  ]},
+  {"semester": 8, "courses": [
+   {"code": "TE-401", "title": "Final Year Project-II", "credits": "3"},
+   {"code": "BSH-241", "title": "Numerical Analysis", "credits": "3"},
+   {"code": "TE-4XX", "title": "MBC Depth Elective II", "credits": "3"},
+   {"code": "BSH-XXX", "title": "Social Sciences Elective I", "credits": "3"},
+   {"code": "TE-408", "title": "Entrepreneurship", "credits": "2"}
+  ]}
+ ]},
+ {"slug": "bsc-civil-engineering", "name": "BSc Civil Engineering", "level": "Bachelor", "offeredBy": "Department of Civil Engineering", "catalogueYear": null, "totalCredits": 136, "note": "The university marks this page as under construction, so the scheme may change.", "source": "https://www.uetmardan.edu.pk/uetm/Department/civilschemeofstudies", "checked": "2026-12-30", "semesters": [
+  {"semester": 1, "courses": [
+   {"code": "CE-112", "title": "Civil Engineering Materials", "credits": "2"},
+   {"code": "CE-112L", "title": "Civil Engineering Materials Lab", "credits": "1"},
+   {"code": "CS-102", "title": "Computer Programming", "credits": "3"},
+   {"code": "CS-102L", "title": "Computer Programming (Lab)", "credits": "1"},
+   {"code": "CE-117", "title": "Occupational Health & Safety", "credits": "1"},
+   {"code": "BSH-101", "title": "Islamic Studies", "credits": "2"},
+   {"code": "BSH-102", "title": "Pakistan Studies", "credits": "2"},
+   {"code": "BSH-110", "title": "Functional English", "credits": "2"},
+   {"code": "BSH-104", "title": "Calculus and Analytical Geometry", "credits": "3"}
+  ]},
+  {"semester": 2, "courses": [
+   {"code": "CE-202", "title": "Engineering Surveying", "credits": "2"},
+   {"code": "CE-202L", "title": "Engineering Surveying Lab", "credits": "1"},
+   {"code": "CE-115", "title": "Basic Electro-Mechanical Engineering", "credits": "2"},
+   {"code": "CE-115L", "title": "Basic Electro-Mechanical Engineering Lab", "credits": "1"},
+   {"code": "CE-226", "title": "Engineering Geology", "credits": "2"},
+   {"code": "CE-111", "title": "Engineering Mechanics", "credits": "3"},
+   {"code": "CE-111L", "title": "Engineering Mechanics Lab", "credits": "1"},
+   {"code": "BSH-230", "title": "Differential Equations", "credits": "3"},
+   {"code": "CE-211", "title": "Engineering Drawing", "credits": "1"},
+   {"code": "CE-211L", "title": "Engineering Drawing Lab", "credits": "1"}
+  ]},
+  {"semester": 3, "courses": [
+   {"code": "CE-314", "title": "Advanced Engineering Surveying", "credits": "2"},
+   {"code": "CE-314L", "title": "Advanced Engineering Surveying Lab", "credits": "1"},
+   {"code": "CE-201", "title": "Fluid Mechanics", "credits": "3"},
+   {"code": "CE-201L", "title": "Fluid Mechanics Lab", "credits": "1"},
+   {"code": "CE-213", "title": "Soil Mechanics", "credits": "3"},
+   {"code": "CE-213L", "title": "Soil Mechanics Lab", "credits": "1"},
+   {"code": "CE-216", "title": "Mechanics of Solids-I", "credits": "2"},
+   {"code": "CE-216L", "title": "Mechanics of Solids-I Lab", "credits": "1"},
+   {"code": "BSH-241", "title": "Numerical Analysis", "credits": "3"}
+  ]},
+  {"semester": 4, "courses": [
+   {"code": "CE-326", "title": "Construction Engineering", "credits": "3"},
+   {"code": "CE-214", "title": "Structural Analysis-I", "credits": "3"},
+   {"code": "CE-312", "title": "Civil Engg. Drawing & Graphics", "credits": "1"},
+   {"code": "CE-312L", "title": "Civil Engg. Drawing & Graphics Lab", "credits": "1"},
+   {"code": "BSH-233", "title": "Probability & Statistics", "credits": "3"},
+   {"code": "CE-307", "title": "Advanced Fluid Mechanics", "credits": "3"},
+   {"code": "CE-307L", "title": "Advanced Fluid Mechanics Lab", "credits": "1"},
+   {"code": "BSH-212", "title": "Professional Ethics", "credits": "2"}
+  ]},
+  {"semester": 5, "courses": [
+   {"code": "BSH-211", "title": "Communication Skills", "credits": "2"},
+   {"code": "CE-405", "title": "Geotechnical & Foundation Engineering", "credits": "3"},
+   {"code": "CE-405L", "title": "Geotechnical & Foundation Engineering Lab", "credits": "1"},
+   {"code": "CE-317", "title": "Mechanics of Solids-II", "credits": "2"},
+   {"code": "CE-317L", "title": "Mechanics of Solids-II Lab", "credits": "1"},
+   {"code": "CE-321", "title": "Engineering Hydrology", "credits": "2"},
+   {"code": "CE-321L", "title": "Engineering Hydrology Lab", "credits": "1"},
+   {"code": "CE-318", "title": "Structural Analysis-II", "credits": "3"},
+   {"code": "CE-309", "title": "Transportation Engineering-I", "credits": "3"}
+  ]},
+  {"semester": 6, "courses": [
+   {"code": "CE-308", "title": "Reinforced Concrete Design-I", "credits": "3"},
+   {"code": "CE-308L", "title": "Reinforced Concrete Design-I Lab", "credits": "1"},
+   {"code": "CE-407", "title": "Transportation Engineering-II", "credits": "3"},
+   {"code": "CE-407L", "title": "Transportation Engineering-II Lab", "credits": "1"},
+   {"code": "CE-305", "title": "Environmental Engineering-I", "credits": "2"},
+   {"code": "CE-305L", "title": "Environmental Engineering-I Lab", "credits": "1"},
+   {"code": "CE-330", "title": "Architecture & Town Planning", "credits": "3"},
+   {"code": "CE-302", "title": "Quantity & Cost Estimation", "credits": "3"}
+  ]},
+  {"semester": 7, "courses": [
+   {"code": "BSH-XXX", "title": "Social Science Elective Course", "credits": "2"},
+   {"code": "BSH-342", "title": "Engineering Economics", "credits": "2"},
+   {"code": "CE-424", "title": "Hydraulics & Irrigation Engineering", "credits": "3"},
+   {"code": "CE-424L", "title": "Hydraulics & Irrigation Engineering Lab", "credits": "1"},
+   {"code": "CE-329", "title": "Reinforced Concrete Design-II", "credits": "3"},
+   {"code": "CE-329L", "title": "Reinforced Concrete Design-II Lab", "credits": "1"},
+   {"code": "BSH-213", "title": "Technical Report Writing and Presentation Skills", "credits": "2"},
+   {"code": "CE-499", "title": "Civil Engineering Project", "credits": "3"}
+  ]},
+  {"semester": 8, "courses": [
+   {"code": "CE-422", "title": "Construction Management", "credits": "3"},
+   {"code": "CE-406", "title": "Environmental Engineering-II", "credits": "2"},
+   {"code": "CE-425", "title": "Steel Structures", "credits": "3"},
+   {"code": "CE-331", "title": "Geo Informatics", "credits": "1"},
+   {"code": "CE-331L", "title": "Geo Informatics Lab", "credits": "1"},
+   {"code": "BSH-XXX", "title": "Management Science Elective Course", "credits": "3"},
+   {"code": "CE-499", "title": "Civil Engineering Project", "credits": "3"}
+  ]}
+ ]},
+ {"slug": "bsc-mechanical-engineering", "name": "BSc Mechanical Engineering", "level": "Bachelor", "offeredBy": "Department of Mechanical Engineering", "catalogueYear": null, "totalCredits": 136, "note": "The scheme prints no course codes. The courses listed for semester 7 add up to 16 credits, though the page prints 17.", "source": "https://www.uetmardan.edu.pk/uetm/Department/mechschemeofstudies", "checked": "2026-12-30", "semesters": [
+  {"semester": 1, "courses": [
+   {"code": null, "title": "Calculus and Analytical Geometry", "credits": "3+0"},
+   {"code": null, "title": "Applied Physics", "credits": "2+1"},
+   {"code": null, "title": "Applied Chemistry", "credits": "2+0"},
+   {"code": null, "title": "English Comprehension and Composition", "credits": "3+0"},
+   {"code": null, "title": "Computer System and Programming", "credits": "2+1"},
+   {"code": null, "title": "Engineering Drawing and Graphics", "credits": "1+1"},
+   {"code": null, "title": "Islamic Studies", "credits": "2+0"}
+  ]},
+  {"semester": 2, "courses": [
+   {"code": null, "title": "Multivariable Calculus", "credits": "3+0"},
+   {"code": null, "title": "Computer Aided Design", "credits": "0+1"},
+   {"code": null, "title": "Basic Electrical Engineering", "credits": "2+1"},
+   {"code": null, "title": "Communication Skill", "credits": "1+1"},
+   {"code": null, "title": "Workshop Practice", "credits": "0+2"},
+   {"code": null, "title": "Engineering Mechanics-I: Statics", "credits": "3+0"},
+   {"code": null, "title": "Engineering Materials", "credits": "3+0"},
+   {"code": null, "title": "Health, Safety and Environment", "credits": "1+0"}
+  ]},
+  {"semester": 3, "courses": [
+   {"code": null, "title": "Ordinary Differential Equation", "credits": "3+0"},
+   {"code": null, "title": "Pakistan Studies", "credits": "2+0"},
+   {"code": null, "title": "Thermodynamics-I", "credits": "3+0"},
+   {"code": null, "title": "Technical Report Writing and Presentation Skills", "credits": "1+1"},
+   {"code": null, "title": "Engineering Mechanics-II: Dynamics", "credits": "3+0"},
+   {"code": null, "title": "Mechanics of Materials-I", "credits": "3+0"},
+   {"code": null, "title": "Engineering Mechanics Lab", "credits": "0+1"}
+  ]},
+  {"semester": 4, "courses": [
+   {"code": null, "title": "Statistics and Probability Theory", "credits": "3+0"},
+   {"code": null, "title": "Electronics Engineering", "credits": "2+1"},
+   {"code": null, "title": "Thermodynamics-II", "credits": "3+0"},
+   {"code": null, "title": "Organizational Behavior", "credits": "2+0"},
+   {"code": null, "title": "Mechanics of Materials-II", "credits": "3+0"},
+   {"code": null, "title": "Fluid Mechanics-I", "credits": "3+0"},
+   {"code": null, "title": "Mechanics of Materials Lab", "credits": "0+1"},
+   {"code": null, "title": "Thermodynamics Lab", "credits": "0+1"}
+  ]},
+  {"semester": 5, "courses": [
+   {"code": null, "title": "Numerical Computation", "credits": "2+1"},
+   {"code": null, "title": "Fluid Mechanics-II", "credits": "3+0"},
+   {"code": null, "title": "Machine Design-I", "credits": "3+0"},
+   {"code": null, "title": "Instrumentation and Measurement", "credits": "2+1"},
+   {"code": null, "title": "Heat and Mass Transfer", "credits": "3+0"},
+   {"code": null, "title": "Mechanics of Machine", "credits": "3+0"},
+   {"code": null, "title": "Fluid Mechanics Lab", "credits": "0+1"}
+  ]},
+  {"semester": 6, "courses": [
+   {"code": null, "title": "Manufacturing Processes", "credits": "3+1"},
+   {"code": null, "title": "Mechanical Engineering Design", "credits": "2+0"},
+   {"code": null, "title": "Machine Design-II", "credits": "2+0"},
+   {"code": null, "title": "Control Engineering", "credits": "3+1"},
+   {"code": null, "title": "Heating, Ventilation and Air Conditioning", "credits": "3+0"},
+   {"code": null, "title": "Heat Transfer and HVAC Lab", "credits": "0+1"},
+   {"code": null, "title": "Engineering Economics", "credits": "2+0"}
+  ]},
+  {"semester": 7, "courses": [
+   {"code": null, "title": "Mechanical Vibration", "credits": "3+0"},
+   {"code": null, "title": "Renewable Energy Technology", "credits": "2+0"},
+   {"code": null, "title": "Internal Combustion Engines", "credits": "3+0"},
+   {"code": null, "title": "Introduction to Finite Element Analysis", "credits": "2+1"},
+   {"code": null, "title": "Mechanisms and Mechanical Vibration Lab", "credits": "0+1"},
+   {"code": null, "title": "Senior Design Project-I", "credits": "0+2"},
+   {"code": null, "title": "Project Management", "credits": "2+0"}
+  ]},
+  {"semester": 8, "courses": [
+   {"code": null, "title": "Power Plants", "credits": "3+0"},
+   {"code": null, "title": "Maintenance Engineering", "credits": "2+0"},
+   {"code": null, "title": "Entrepreneurship", "credits": "1+0"},
+   {"code": null, "title": "IC Engines and Power Plants Lab", "credits": "0+1"},
+   {"code": null, "title": "Senior Design Project-II", "credits": "0+3"}
+  ]}
+ ]},
+ {"slug": "bs-artificial-intelligence", "name": "BS Artificial Intelligence", "level": "Bachelor", "offeredBy": "Center of Artificial Intelligence", "catalogueYear": null, "totalCredits": null, "note": null, "source": "https://www.uetmardan.edu.pk/uetm/Department/centerofAI", "checked": "2026-12-30", "semesters": []},
+ {"slug": "bs-software-engineering", "name": "BS Software Engineering", "level": "Bachelor", "offeredBy": "Center of Artificial Intelligence", "catalogueYear": null, "totalCredits": null, "note": null, "source": "https://www.uetmardan.edu.pk/uetm/Department/centerofAI", "checked": "2026-12-30", "semesters": []},
+ {"slug": "bs-computer-engineering", "name": "BS Computer Engineering", "level": "Bachelor", "offeredBy": "Center of Artificial Intelligence", "catalogueYear": null, "totalCredits": null, "note": null, "source": "https://www.uetmardan.edu.pk/uetm/Department/centerofAI", "checked": "2026-12-30", "semesters": []},
+ {"slug": "bs-english-literature-and-linguistics", "name": "BS English (Literature & Linguistics)", "level": "Bachelor", "offeredBy": "Department of Natural Sciences and Humanities", "catalogueYear": null, "totalCredits": null, "note": null, "source": "https://www.uetmardan.edu.pk/uetm/Department/naturalSciencesDept", "checked": "2026-12-30", "semesters": []},
+ {"slug": "msc-electrical-engineering", "name": "MSc Electrical Engineering", "level": "Master", "offeredBy": "Department of Electrical Engineering", "catalogueYear": null, "totalCredits": null, "note": null, "source": "https://www.uetmardan.edu.pk/uetm/Department/electricaldept", "checked": "2026-12-30", "semesters": []},
+ {"slug": "msc-renewable-energy-engineering", "name": "MSc Renewable Energy Engineering", "level": "Master", "offeredBy": "Department of Electrical Engineering", "catalogueYear": null, "totalCredits": null, "note": null, "source": "https://www.uetmardan.edu.pk/uetm/Department/electricaldept", "checked": "2026-12-30", "semesters": []},
+ {"slug": "msc-computer-software-engineering", "name": "MSc Computer Software Engineering", "level": "Master", "offeredBy": "Department of Software Engineering", "catalogueYear": null, "totalCredits": null, "note": null, "source": "https://www.uetmardan.edu.pk/uetm/Department/softwaredept", "checked": "2026-12-30", "semesters": []},
+ {"slug": "msc-telecommunication-engineering", "name": "MSc Telecommunication Engineering", "level": "Master", "offeredBy": "Department of Telecommunication Engineering", "catalogueYear": null, "totalCredits": null, "note": null, "source": "https://www.uetmardan.edu.pk/uetm/PGAdmissions/programsandeligibilitycriteria", "checked": "2026-12-30", "semesters": []},
+ {"slug": "ms-computer-science", "name": "MS Computer Science", "level": "Master", "offeredBy": "Department of Computer Science", "catalogueYear": null, "totalCredits": null, "note": null, "source": "https://www.uetmardan.edu.pk/uetm/Department/computersciencedept", "checked": "2026-12-30", "semesters": []},
+ {"slug": "ms-artificial-intelligence", "name": "MS Artificial Intelligence", "level": "Master", "offeredBy": "Center of Artificial Intelligence", "catalogueYear": null, "totalCredits": null, "note": null, "source": "https://www.uetmardan.edu.pk/uetm/Department/centerofAI", "checked": "2026-12-30", "semesters": []},
+ {"slug": "ms-mathematics", "name": "MS Mathematics", "level": "Master", "offeredBy": "Department of Natural Sciences and Humanities", "catalogueYear": null, "totalCredits": null, "note": null, "source": "https://www.uetmardan.edu.pk/uetm/Department/naturalSciencesDept", "checked": "2026-12-30", "semesters": []},
+ {"slug": "phd-electrical-engineering", "name": "PhD Electrical Engineering", "level": "Doctorate", "offeredBy": "Department of Electrical Engineering", "catalogueYear": null, "totalCredits": null, "note": null, "source": "https://www.uetmardan.edu.pk/uetm/Department/electricaldept", "checked": "2026-12-30", "semesters": []},
+ {"slug": "phd-computer-software-engineering", "name": "PhD Computer Software Engineering", "level": "Doctorate", "offeredBy": "Department of Software Engineering", "catalogueYear": null, "totalCredits": null, "note": null, "source": "https://www.uetmardan.edu.pk/uetm/Department/softwaredept", "checked": "2026-12-30", "semesters": []},
+ {"slug": "phd-telecommunication-engineering", "name": "PhD Telecommunication Engineering", "level": "Doctorate", "offeredBy": "Department of Telecommunication Engineering", "catalogueYear": null, "totalCredits": null, "note": null, "source": "https://www.uetmardan.edu.pk/uetm/PGAdmissions/programsandeligibilitycriteria", "checked": "2026-12-30", "semesters": []},
+ {"slug": "phd-artificial-intelligence", "name": "PhD Artificial Intelligence", "level": "Doctorate", "offeredBy": "Center of Artificial Intelligence", "catalogueYear": null, "totalCredits": null, "note": null, "source": "https://www.uetmardan.edu.pk/uetm/Department/centerofAI", "checked": "2026-12-30", "semesters": []}
+]}
