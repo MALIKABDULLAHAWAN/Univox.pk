@@ -7,13 +7,13 @@ export default function Breadcrumb({ trail, here }: { trail: { href: string; lab
     <nav aria-label="Breadcrumb" className="flex flex-wrap items-center gap-x-2 text-sm text-text-muted">
       {trail.map((step) => (
         <Fragment key={step.href}>
-          <Link href={step.href} aria-label={step.full} title={step.full} className="inline-flex min-h-11 items-center font-semibold hover:text-text">
+          <Link href={step.href} aria-label={step.full} title={step.full} className="inline-flex min-h-8 items-center font-semibold hover:text-text">
             {step.label}
           </Link>
           <span aria-hidden>/</span>
         </Fragment>
       ))}
-      <span aria-current="page" className="py-1 text-text">{here}</span>
+      <span aria-current="page" className="min-w-0 text-text">{here}</span>
     </nav>
   );
 }
