@@ -107,7 +107,7 @@ export function AddContribution({ departmentId, kind, fixes, current = {}, label
             const sourceUrl = data.sourceUrl.trim();
             const body =
               kind === 'COURSE'
-                ? { kind, departmentId, title, code, semester: Number(semester), credits, sourceUrl, fixesCourseId: fixes }
+                ? { kind, departmentId, title, code, semester: semester ? Number(semester) : undefined, credits, sourceUrl, fixesCourseId: fixes }
                 : { kind, departmentId, title, details, sourceUrl: sourceUrl || undefined, replacesId: fixes };
             if (await send('/api/contributions', 'POST', body, 'Sent. It goes live once five classmates agree and none disagrees.')) {
               setData(start);
@@ -117,10 +117,16 @@ export function AddContribution({ departmentId, kind, fixes, current = {}, label
         >
           {kind === 'COURSE' ? (
             <>
-              <TextInput id={`${uid}-code`} label="Course code" placeholder="e.g. CS101" required minLength={2} maxLength={20} value={data.code} onChange={set('code')} />
+              <TextInput id={`${uid}-code`} label="Course code" placeholder="e.g. CS101" required={!fixes} maxLength={20} value={data.code} onChange={set('code')} />
               <TextInput id={`${uid}-title`} label="Course name" required minLength={3} maxLength={120} value={data.title} onChange={set('title')} />
-              <TextInput id={`${uid}-semester`} label="Semester" type="number" required min={1} max={12} value={data.semester} onChange={set('semester')} />
-              <TextInput id={`${uid}-credits`} label="Credit hours" placeholder="3 or 3+1" required pattern="\d{1,2}(\+\d{1,2})?" value={data.credits} onChange={set('credits')} />
+              <label className="block text-sm font-medium">
+                Semester
+                <select value={data.semester} onChange={set('semester')} className="field mt-1.5">
+                  <option value="">{fixes ? 'As in the study plan' : 'Elective, or no set semester'}</option>
+                  {Array.from({ length: 10 }, (_, i) => String(i + 1)).map((n) => <option key={n} value={n}>Semester {n}</option>)}
+                </select>
+              </label>
+              <TextInput id={`${uid}-credits`} label="Credit hours" placeholder="3 or 3+1" required={!fixes} pattern="\d{1,2}(\+\d{1,2})?" value={data.credits} onChange={set('credits')} />
               <TextInput id={`${uid}-link`} label="Link to the official outline" type="url" placeholder="https://" required maxLength={500} value={data.sourceUrl} onChange={set('sourceUrl')} />
             </>
           ) : (

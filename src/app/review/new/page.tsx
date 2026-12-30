@@ -5,6 +5,8 @@ import SearchBox from '@/components/SearchBox';
 import VerifyEnrolment from '@/components/VerifyEnrolment';
 import Button from '@/components/ui/Button';
 import { getUniversitySummaries } from '@/lib/data';
+import { departmentCourses } from '@/lib/department-courses';
+import { PLAN_REF } from '@/lib/plan-courses';
 import { filterUniversities, parseFilters } from '@/lib/filters';
 import { shortName } from '@/lib/labels';
 import { mailConfigured } from '@/lib/mail';
@@ -33,7 +35,7 @@ export default async function WriteReviewPage(props: { searchParams: Promise<{ u
         include: {
           fees: { select: { programName: true } },
           programs: { select: { name: true } },
-          departments: { orderBy: { name: 'asc' }, include: { courses: { orderBy: { code: 'asc' } } } },
+          departments: { orderBy: { name: 'asc' } },
         },
       })
     : null;
@@ -49,6 +51,18 @@ export default async function WriteReviewPage(props: { searchParams: Promise<{ u
           select: { id: true },
         })
       : null;
+  // The courses of their own department: the only ones they may review.
+  const ownCourses = university?.departments.some((d) => d.id === user.departmentId)
+    ? (await departmentCourses(user.departmentId!))
+        .filter((c) => !c.slot)
+        .sort((a, b) => (a.semesters[0] ?? 99) - (b.semesters[0] ?? 99) || a.title.localeCompare(b.title))
+        .map((c) => ({
+          id: c.ref,
+          // A link or draft made before the first review still names the course this way.
+          plan: c.planSlug ? PLAN_REF + c.planSlug : null,
+          label: [c.semesters.length ? `Sem ${c.semesters.join('/')}` : 'Elective', c.code, c.title].filter(Boolean).join(' · '),
+        }))
+    : [];
   const canEmail = mailConfigured();
   const pendingCode =
     university && canEmail
@@ -98,7 +112,7 @@ export default async function WriteReviewPage(props: { searchParams: Promise<{ u
               <ReviewForm
                 universityId={university.id}
                 // Only their own department, so the form cannot offer what the server would refuse.
-                departments={university.departments.filter((d) => d.id === user.departmentId).map((d) => ({ ...d, name: d.school ? `${d.name}, ${d.school}` : d.name }))}
+                departments={university.departments.filter((d) => d.id === user.departmentId).map((d) => ({ id: d.id, name: d.school ? `${d.name}, ${d.school}` : d.name, courses: ownCourses }))}
                 departmentNote={
                   !university.departments.length
                     ? ''

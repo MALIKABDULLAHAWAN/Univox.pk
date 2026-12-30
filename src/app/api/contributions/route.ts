@@ -1,7 +1,8 @@
 import { z } from 'zod';
 import { ApiError, readJson, requireUser, route } from '@/lib/api';
-import { findDuplicate, PENDING_PER_STUDENT } from '@/lib/contribution-rules';
+import { codeKey, findDuplicate, PENDING_PER_STUDENT } from '@/lib/contribution-rules';
 import { requireMember } from '@/lib/contribution-store';
+import { departmentCourses, ensureCourse } from '@/lib/department-courses';
 import { prisma } from '@/lib/prisma';
 import { rephraseMessage, screenComment } from '@/lib/screening';
 
@@ -14,9 +15,11 @@ const schema = z.discriminatedUnion('kind', [
     kind: z.literal('COURSE'),
     departmentId: id,
     title,
-    code: z.string().trim().min(2).max(20).regex(/[A-Za-z0-9]/),
-    semester: z.number().int().min(1).max(12),
-    credits: z.string().trim().regex(/^\d{1,2}(\+\d{1,2})?$/),
+    // A new course needs a code and credit hours. A correction may leave them to the study plan.
+    code: z.string().trim().max(20).default(''),
+    /** Left out for an elective with no set semester. */
+    semester: z.number().int().min(1).max(12).optional(),
+    credits: z.string().trim().regex(/^(\d{1,2}(\+\d{1,2})?)?$/).default(''),
     sourceUrl: link,
     fixesCourseId: id.optional(),
   }),
@@ -44,15 +47,17 @@ export const POST = route(async (request) => {
     // Only insults and names are refused. Course titles like Islamic Studies are fine.
     if (screening.outcome === 'rephrase') throw new ApiError(422, rephraseMessage(screening));
     const code = input.code.toUpperCase();
-    const listed = await prisma.course.findMany({ where: { departmentId }, select: { id: true, code: true, title: true } });
     const target = input.fixesCourseId;
+    if (!target && (codeKey(code).length < 2 || !input.credits)) throw new ApiError(400, 'Give the course code and its credit hours');
+    const listed = (await departmentCourses(departmentId)).filter((c) => !c.slot).map((c) => ({ id: c.ref, code: c.code, title: c.title }));
     if (target && !listed.some((c) => c.id === target)) throw new ApiError(404, 'That course is not in your department');
     if (findDuplicate(listed, { code, title: input.title }, target)) throw new ApiError(409, 'That course is already listed');
+    const courseId = target ? await ensureCourse(departmentId, target) : undefined;
     const open = await prisma.contribution.findMany({
       where: { departmentId, kind, status: 'PENDING' },
       select: { id: true, code: true, title: true, courseId: true, isFix: true },
     });
-    if (target && open.some((c) => c.isFix && c.courseId === target)) {
+    if (courseId && open.some((c) => c.isFix && c.courseId === courseId)) {
       throw new ApiError(409, 'A correction for this course is already being voted on');
     }
     if (findDuplicate(open.filter((c) => !c.isFix), { code, title: input.title })) {
@@ -66,9 +71,9 @@ export const POST = route(async (request) => {
         title: input.title,
         code,
         semester: input.semester,
-        credits: input.credits,
+        credits: input.credits || null,
         sourceUrl: input.sourceUrl,
-        courseId: target,
+        courseId,
         isFix: Boolean(target),
       },
     });

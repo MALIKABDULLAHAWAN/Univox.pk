@@ -21,6 +21,12 @@ address and run `npm run db:seed` again.
 `npm test` checks the ranking, review, verification, upload and filter rules.
 `npm run typecheck` checks t## Departments and what students add
 
+A department page lists its courses semester by semester, read from the study
+plans of the Bachelor's programs it offers (`src/lib/plan-courses.ts`). A plan
+belongs to a department only when it names it, or has the same subject and names
+no more than its school. A course gets its own row on its first review. Elective
+places in a plan are blank: students add the actual electives.
+
 A student chooses one department in Settings, once; an admin can clear it. They
 can read every department, and add, review, confirm or vote only in their own.
 University-wide reviews are open to all its students.
