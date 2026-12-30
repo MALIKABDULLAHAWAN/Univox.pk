@@ -53,8 +53,8 @@ export default function TopBar() {
   return (
     <header className="sticky top-0 z-40 flex h-16 items-center justify-between gap-2 border-b border-border bg-surface px-4 lg:px-8">
       <div className="flex items-center gap-8">
-        <Link href="/" className="font-display text-2xl font-semibold tracking-tight">
-          univox
+        <Link href="/" className="font-display text-2xl font-extrabold tracking-tight">
+          univox<span className="ml-0.5 inline-block h-2.5 w-2.5 rounded-full bg-primary" aria-hidden />
         </Link>
         <nav aria-label="Main" className="hidden items-center gap-6 text-sm font-semibold text-text-muted md:flex">
           {NAV.map(([href, label]) => {
@@ -69,22 +69,22 @@ export default function TopBar() {
       </div>
 
       <div className="flex items-center gap-1">
-        <Link href="/universities" aria-label="Search universities" className="grid h-11 w-11 place-items-center rounded-md hover:bg-surface-muted">
+        <Link href="/universities" aria-label="Search universities" className="grid h-11 w-11 place-items-center rounded-full hover:bg-surface-muted">
           <Search className="h-5 w-5" />
         </Link>
         <ThemeToggle />
         {signedIn && bell.href && (
-          <Link href={bell.href} aria-label={bell.count ? `Notifications, ${bell.count} waiting` : 'Notifications'} className="relative grid h-11 w-11 place-items-center rounded-md hover:bg-surface-muted">
+          <Link href={bell.href} aria-label={bell.count ? `Notifications, ${bell.count} waiting` : 'Notifications'} className="relative grid h-11 w-11 place-items-center rounded-full hover:bg-surface-muted">
             <Bell className="h-5 w-5" />
             {bell.count > 0 && (
-              <span aria-hidden className="absolute right-0.5 top-0.5 grid h-5 min-w-5 place-items-center rounded-full bg-accent px-1 text-[11px] font-semibold text-on-accent">
+              <span aria-hidden className="absolute right-0.5 top-0.5 grid h-5 min-w-5 place-items-center rounded-full bg-accent px-1 text-[11px] font-bold text-on-accent">
                 {bell.count > 9 ? '9+' : bell.count}
               </span>
             )}
           </Link>
         )}
         {signedIn === false && (
-          <Link href="/auth/signin" className="ml-1 inline-flex h-11 items-center rounded-md bg-primary px-4 text-sm font-semibold text-on-primary">
+          <Link href="/auth/signin" className="ml-1 inline-flex h-11 items-center rounded-full bg-primary px-4 text-sm font-bold text-on-primary">
             Sign in
           </Link>
         )}

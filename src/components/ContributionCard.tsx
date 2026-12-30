@@ -19,7 +19,7 @@ export default function ContributionCard({ item, note, children }: { item: Shown
 
   return (
     <article className="card space-y-2 p-5">
-      <p className="text-xs font-semibold text-text-muted">
+      <p className="text-xs font-bold text-text-muted">
         {item.isFix ? 'Correction of a ' : 'New '}{item.kind === 'COURSE' ? 'course' : 'note'}{note ? ` · ${note}` : ''}
       </p>
       <h3 className="font-semibold break-words">{item.code ? `${item.code}: ` : ''}{item.title}</h3>
@@ -31,7 +31,7 @@ export default function ContributionCard({ item, note, children }: { item: Shown
       )}
       {item.details && <p className="whitespace-pre-line break-words text-sm">{item.details}</p>}
       {item.sourceUrl && (
-        <a href={item.sourceUrl} target="_blank" rel="noreferrer nofollow ugc" className="block break-all text-sm font-semibold text-primary">{item.sourceUrl}</a>
+        <a href={item.sourceUrl} target="_blank" rel="noreferrer nofollow ugc" className="block break-all text-sm font-bold text-primary">{item.sourceUrl}</a>
       )}
       <p className="text-xs text-text-muted">{agreed} of {AGREEMENTS_TO_PUBLISH} agree · {against.length} disagree</p>
       {against.map((v, i) => <p key={i} className="text-sm text-danger">Disagreement: {v.reason}</p>)}

@@ -3,6 +3,7 @@
 import { useState } from 'react';
 import Link from 'next/link';
 import { usePathname, useRouter } from 'next/navigation';
+import { Flag, ThumbsUp } from 'lucide-react';
 import { apiRequest } from '@/components/api-client';
 
 const REASONS = [
@@ -34,17 +35,19 @@ export default function ReviewActions({ reviewId, confirmations }: { reviewId: s
   return (
     <div className="space-y-2 border-t border-border pt-1 text-sm font-semibold text-text-muted">
       <div className="flex items-center justify-between">
-        <button type="button" onClick={() => send('confirm', {}, 'Confirmed. Thank you.')} className="flex min-h-11 items-center gap-1.5 rounded-md hover:text-primary">
+        <button type="button" onClick={() => send('confirm', {}, 'Confirmed. Thank you.')} className="flex min-h-11 items-center gap-1.5 rounded-full hover:text-primary">
+          <ThumbsUp className="h-5 w-5" aria-hidden />
           Confirm ({confirmations})
         </button>
         <button type="button" onClick={() => setFlagging(!flagging)} aria-expanded={flagging} className="flex min-h-11 items-center gap-1.5 hover:text-danger">
+          <Flag className="h-5 w-5" aria-hidden />
           Report
         </button>
       </div>
       {flagging && (
         <div className="flex flex-wrap gap-2" role="group" aria-label="Why are you reporting this review?">
           {REASONS.map(([reason, label]) => (
-            <button key={reason} type="button" onClick={() => send('flag', { reason }, 'Report sent. Thank you.')} className="px-3 min-h-11 rounded-md border border-border hover:border-primary">
+            <button key={reason} type="button" onClick={() => send('flag', { reason }, 'Report sent. Thank you.')} className="px-3 min-h-11 rounded-full border border-border hover:border-primary">
               {label}
             </button>
           ))}

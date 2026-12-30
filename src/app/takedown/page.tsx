@@ -40,10 +40,10 @@ export default function TakedownPage() {
   if (submitted) {
     return (
       <div className="max-w-2xl mx-auto px-4 py-20 text-center space-y-6">
-        <div className="w-16 h-16 rounded-md bg-primary-soft text-primary flex items-center justify-center mx-auto">
+        <div className="w-16 h-16 rounded-full bg-primary-soft text-primary flex items-center justify-center mx-auto">
           <CheckCircle2 className="w-8 h-8" />
         </div>
-        <h1 className="text-3xl font-display font-semibold">Request Received</h1>
+        <h1 className="text-3xl font-display font-extrabold">Request Received</h1>
         <p className="text-sm text-text-muted max-w-md mx-auto">
           We have your notice and will look at it.
         </p>
@@ -58,14 +58,14 @@ export default function TakedownPage() {
     <div className="max-w-3xl mx-auto px-4 py-12">
       <div className="flex items-center gap-3 mb-4 text-star">
         <ShieldAlert className="w-8 h-8" />
-        <h1 className="text-3xl font-display font-semibold text-text">Content & Takedown Request</h1>
+        <h1 className="text-3xl font-display font-extrabold text-text">Content & Takedown Request</h1>
       </div>
 
       <p className="text-sm text-text-muted mb-8 leading-relaxed">
         If a review names you or your institution, states something false, shares private details or copies your work, tell us here. You do not need an account.
       </p>
 
-      <form onSubmit={handleSubmit} className="card p-6 lg:p-8 space-y-6">
+      <form onSubmit={handleSubmit} className="card p-6 lg:p-8 space-y-6 shadow-sm">
         <div className="grid grid-cols-1 sm:grid-cols-2 gap-4">
           <TextInput
             label="Your name"

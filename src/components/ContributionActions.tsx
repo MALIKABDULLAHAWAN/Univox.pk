@@ -2,6 +2,7 @@
 
 import { useId, useState } from 'react';
 import { useRouter } from 'next/navigation';
+import { ThumbsDown, ThumbsUp } from 'lucide-react';
 import Button from '@/components/ui/Button';
 import TextInput from '@/components/ui/TextInput';
 import { apiRequest } from '@/components/api-client';
@@ -42,9 +43,11 @@ export function VoteButtons({ id, mine }: { id: string; mine?: boolean }) {
   return (
     <div className="space-y-2">
       <div className="flex flex-wrap gap-2">
-        <Button type="button" variant={mine === true ? 'primary' : 'secondary'} disabled={busy || mine === true} onClick={() => vote({ agree: true }, 'Thanks. Your vote is in.')} className="gap-2">{mine === true ? 'You agreed' : 'This is right'}
+        <Button type="button" variant={mine === true ? 'primary' : 'secondary'} disabled={busy || mine === true} onClick={() => vote({ agree: true }, 'Thanks. Your vote is in.')} className="gap-2">
+          <ThumbsUp className="h-4 w-4" aria-hidden /> {mine === true ? 'You agreed' : 'This is right'}
         </Button>
-        <Button type="button" variant="secondary" disabled={busy} aria-expanded={objecting} onClick={() => setObjecting(!objecting)} className="gap-2">{mine === false ? 'You disagreed' : 'Something is wrong'}
+        <Button type="button" variant="secondary" disabled={busy} aria-expanded={objecting} onClick={() => setObjecting(!objecting)} className="gap-2">
+          <ThumbsDown className="h-4 w-4" aria-hidden /> {mine === false ? 'You disagreed' : 'Something is wrong'}
         </Button>
       </div>
       {objecting && (

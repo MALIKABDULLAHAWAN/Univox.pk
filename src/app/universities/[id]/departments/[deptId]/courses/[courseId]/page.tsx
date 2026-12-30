@@ -52,15 +52,15 @@ export default async function CoursePage(props: { params: Promise<{ id: string; 
         ]}
         here={course.code || course.title}
       />
-      <header className="flex flex-wrap items-center justify-between gap-4">
+      <header className="card p-5 flex flex-wrap items-center justify-between gap-4">
         <div>
-          <h1 className="text-2xl font-display font-semibold">{course.code ? `${course.code}: ` : ''}{course.title}</h1>
+          <h1 className="text-2xl font-display font-extrabold">{course.code ? `${course.code}: ` : ''}{course.title}</h1>
           <p className="text-sm text-text-muted">
             {[semester, course.credits && `${course.credits} credit hours`, `${reviews.length} verified ${reviews.length === 1 ? 'review' : 'reviews'}`].filter(Boolean).join(' · ')}
           </p>
           {course.programs.length > 0 && <p className="text-sm text-text-muted">{course.programs.join(', ')}</p>}
-          {course.sourceUrl && <a href={course.sourceUrl} target="_blank" rel="noreferrer nofollow ugc" className="text-sm font-semibold text-primary">Official outline</a>}
-          {disputed && <p className="text-sm font-semibold text-danger">Disputed: a correction is being voted on</p>}
+          {course.sourceUrl && <a href={course.sourceUrl} target="_blank" rel="noreferrer nofollow ugc" className="text-sm font-bold text-primary">Official outline</a>}
+          {disputed && <p className="text-sm font-bold text-danger">Disputed: a correction is being voted on</p>}
         </div>
         {elsewhere ? (
           <p className="text-sm text-text-muted">Only students of this department can review it.</p>
@@ -79,7 +79,7 @@ export default async function CoursePage(props: { params: Promise<{ id: string; 
       )}
       {reviews.length > 0 && (
         <section className="card p-5">
-          <h2 className="font-display text-xl font-semibold mb-4">Ratings out of 5</h2>
+          <h2 className="font-display text-xl font-extrabold mb-4">Ratings out of 5</h2>
           <Criteria reviews={reviews} />
         </section>
       )}

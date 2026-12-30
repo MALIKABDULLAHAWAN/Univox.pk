@@ -29,22 +29,22 @@ export default async function AdminCoursesPage() {
 
   return (
     <>
-      <h1 className="font-display text-3xl font-semibold">Added by students</h1>
+      <h1 className="font-display text-3xl font-extrabold">Added by students</h1>
       {!queue.length && <p className="text-sm text-text-muted">Nothing is waiting.</p>}
       {queue.map(({ item, reason }) => (
         <ContributionCard key={item.id} item={item} note={where(item.department)}>
-          <p className="text-sm font-semibold">{reason ?? 'Classmates are still voting. You can decide now.'}</p>
+          <p className="text-sm font-bold">{reason ?? 'Classmates are still voting. You can decide now.'}</p>
           <ContributionDecision id={item.id} />
         </ContributionCard>
       ))}
-      {live.length > 0 && <h2 className="font-display text-xl font-semibold">Live</h2>}
+      {live.length > 0 && <h2 className="font-display text-xl font-extrabold">Live</h2>}
       {live.map((item) => (
         <ContributionCard key={item.id} item={item} note={where(item.department)}>
           <ContributionDecision id={item.id} live />
         </ContributionCard>
       ))}
       <section className="card space-y-3 p-5">
-        <h2 className="font-display text-xl font-semibold">Change a student&apos;s department</h2>
+        <h2 className="font-display text-xl font-extrabold">Change a student&apos;s department</h2>
         <ResetDepartment />
       </section>
     </>

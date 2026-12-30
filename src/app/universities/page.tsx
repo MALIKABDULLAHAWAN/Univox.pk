@@ -33,7 +33,7 @@ export default async function BrowseUniversitiesPage(props: { searchParams: Prom
 
   return (
     <div className="max-w-[1080px] mx-auto px-4 py-5">
-      <h1 className="text-3xl font-display font-semibold">Universities</h1>
+      <h1 className="text-3xl font-display font-extrabold">Universities</h1>
       <p className="text-text-muted text-sm mt-1 mb-4" role="status">
         Showing {Math.min(shown, results.length)} of {results.length}
       </p>
@@ -47,7 +47,7 @@ export default async function BrowseUniversitiesPage(props: { searchParams: Prom
       />
       {studyRows.length > 0 && (
         <section className="card mb-4 p-4">
-          <h2 className="font-display text-lg font-semibold">Programs and courses</h2>
+          <h2 className="font-display text-lg font-extrabold">Programs and courses</h2>
           <ul className="divide-y divide-border">
             {studyRows.map((r) => (
               <li key={`${r.href}-${r.title}`}>
@@ -63,7 +63,7 @@ export default async function BrowseUniversitiesPage(props: { searchParams: Prom
       )}
       {results.length > 0 && <UncheckedNote className="mb-4" />}
       {results.length ? (
-        <div className="border-t border-border md:grid md:grid-cols-2 md:gap-x-10">
+        <div className="mx-auto grid max-w-xl gap-4 md:max-w-none md:grid-cols-2 lg:grid-cols-3">
           {results.slice(0, shown).map((u) => <UniversityCard key={u.id} university={u} saved={saved.slugs.has(u.slug)} signedIn={saved.signedIn} />)}
         </div>
       ) : (

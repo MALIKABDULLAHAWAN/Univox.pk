@@ -1,7 +1,8 @@
 import type { Metadata } from 'next';
 import Link from 'next/link';
 import { notFound } from 'next/navigation';
-import { ChevronDown, ExternalLink } from 'lucide-react';
+import { BookOpen, ChevronDown, ExternalLink, PenLine, Scale } from 'lucide-react';
+import Avatar from '@/components/Avatar';
 import ReviewList from '@/components/ReviewList';
 import SaveButton from '@/components/SaveButton';
 import TierBadge from '@/components/TierBadge';
@@ -9,7 +10,7 @@ import UncheckedNote from '@/components/UncheckedNote';
 import WhatsAppLink from '@/components/WhatsAppLink';
 import Button from '@/components/ui/Button';
 import { formatPkr, getPublishedReviews, getUniversitySummaries } from '@/lib/data';
-import { shortName } from '@/lib/labels';
+import { compactPkr, shortName } from '@/lib/labels';
 import { prisma } from '@/lib/prisma';
 import { MIN_REVIEWS_THRESHOLD } from '@/lib/ranking';
 import { getSaved } from '@/lib/saved';
@@ -33,7 +34,7 @@ function Group({ title, count, open, children }: { title: string; count: number;
   if (!count) return null;
   return (
     <details open={open} className="group card">
-      <summary className="flex min-h-14 cursor-pointer list-none items-center justify-between gap-3 px-5 py-3 font-semibold [&::-webkit-details-marker]:hidden">
+      <summary className="flex min-h-14 cursor-pointer list-none items-center justify-between gap-3 px-5 py-3 font-bold [&::-webkit-details-marker]:hidden">
         <span className="min-w-0">{title} <span className="font-semibold text-text-muted">{count}</span></span>
         <ChevronDown className="h-5 w-5 shrink-0 transition-transform group-open:rotate-180" aria-hidden />
       </summary>
@@ -92,9 +93,9 @@ export default async function UniversityPage(props: { params: Promise<{ id: stri
     ['Also in', university.campusCities.join(', ')],
   ];
   const stats = [
-    ['Yearly fee from', summary.minFee === null ? 'Not listed' : formatPkr(summary.minFee)],
-    ['Student reviews', String(summary.reviewCount)],
-    ['Score', summary.score === null ? 'Not scored yet' : `${summary.score} out of 100`],
+    [String(summary.reviewCount), summary.reviewCount === 1 ? 'review' : 'reviews'],
+    [summary.minFee === null ? '–' : compactPkr(summary.minFee), 'PKR a year, from'],
+    [summary.score === null ? '–' : String(summary.score), summary.score === null ? 'no score yet' : 'score out of 100'],
   ];
 
   // With no reviews to read, the next best thing is a friend who studies there.
@@ -106,26 +107,33 @@ export default async function UniversityPage(props: { params: Promise<{ id: stri
 
   return (
     <div className="mx-auto max-w-2xl space-y-4 px-4 py-5">
-      <header className="space-y-3">
+      <header className="space-y-4">
+        <div className="flex items-center gap-4">
+          <Avatar name={summary.name} slug={summary.slug} size="lg" />
+          <dl className="grid min-w-0 flex-1 grid-cols-3 gap-1 text-center">
+            {stats.map(([value, label]) => (
+              <div key={label} className="flex min-w-0 flex-col-reverse">
+                <dt className="text-xs leading-tight text-text-muted">{label}</dt>
+                <dd className="font-display text-2xl font-extrabold tracking-tight">{value}</dd>
+              </div>
+            ))}
+          </dl>
+        </div>
         <div>
-          <h1 className="text-2xl font-semibold leading-tight">{summary.name}</h1>
-          <p className="mt-1 flex flex-wrap items-center gap-1 text-sm text-text-muted">
+          <h1 className="font-display text-2xl font-extrabold leading-tight">{summary.name}</h1>
+          <p className="mt-1 flex flex-wrap items-center gap-2 text-sm text-text-muted">
             {summary.city}{summary.sector ? ` · ${summary.sector}` : ''} <TierBadge tier={summary.tier} />
           </p>
         </div>
-        <dl className="divide-y divide-border border-y border-border text-sm">
-          {stats.map(([label, value]) => (
-            <div key={label} className="flex justify-between gap-4 py-2">
-              <dt className="text-text-muted">{label}</dt>
-              <dd className="text-right font-semibold">{value}</dd>
-            </div>
-          ))}
-        </dl>
-        <div className="flex flex-wrap items-center gap-2">
-          <Button variant="accent" href={`/review/new?university=${summary.slug}`}>Write a review</Button>
+        <div className="grid grid-cols-2 gap-2">
+          <Button variant="accent" href={`/review/new?university=${summary.slug}`} className="gap-2 px-3">
+            <PenLine className="h-4 w-4" aria-hidden /> Write a review
+          </Button>
           <SaveButton universityId={summary.id} slug={summary.slug} initialSaved={saved.slugs.has(summary.slug)} signedIn={saved.signedIn} />
-          <Button href={`/compare?u=${summary.slug}`} variant="secondary">Compare</Button>
-          <WhatsAppLink text={`Have a look at ${short} on univox:`} path={base}>Share on WhatsApp</WhatsAppLink>
+          <Button href={`/compare?u=${summary.slug}`} variant="secondary" className="gap-2 px-3">
+            <Scale className="h-4 w-4" aria-hidden /> Compare
+          </Button>
+          <WhatsAppLink className="px-3" text={`Have a look at ${short} on univox:`} path={base}>WhatsApp</WhatsAppLink>
         </div>
       </header>
 
@@ -143,7 +151,7 @@ export default async function UniversityPage(props: { params: Promise<{ id: stri
             prefetch={false}
             scroll={false}
             aria-current={tab === id ? 'page' : undefined}
-            className={`flex min-h-12 items-center justify-center border-b-[3px] text-sm font-semibold ${tab === id ? 'border-text text-text' : 'border-transparent text-text-muted'}`}
+            className={`flex min-h-12 items-center justify-center border-b-[3px] text-sm font-bold ${tab === id ? 'border-text text-text' : 'border-transparent text-text-muted'}`}
           >
             {label}
           </Link>
@@ -154,8 +162,9 @@ export default async function UniversityPage(props: { params: Promise<{ id: stri
         <div className="space-y-4">
           {university.programs.length > 0 && (
             <Link href={`${base}?tab=departments`} scroll={false} prefetch={false} className={`${card} flex items-center gap-3 hover:border-primary`}>
+              <BookOpen className="h-6 w-6 shrink-0 text-primary" aria-hidden />
               <span className="min-w-0 text-sm">
-                <span className="block font-semibold">{plans.length ? 'Courses by semester' : 'Programs offered'}</span>
+                <span className="block font-bold">{plans.length ? 'Courses by semester' : 'Programs offered'}</span>
                 <span className="text-text-muted">{plans.length ? `${plans.length} ${plans.length === 1 ? 'program' : 'programs'} so far` : `${university.programs.length} programs listed, courses not added yet`}</span>
               </span>
             </Link>
@@ -173,17 +182,17 @@ export default async function UniversityPage(props: { params: Promise<{ id: stri
             </dl>
             <div className="mt-2 flex flex-wrap gap-x-5">
               {university.websiteUrl && (
-                <a href={university.websiteUrl} target="_blank" rel="noreferrer" className="inline-flex min-h-11 items-center gap-1 text-sm font-semibold text-primary">
+                <a href={university.websiteUrl} target="_blank" rel="noreferrer" className="inline-flex min-h-11 items-center gap-1 text-sm font-bold text-primary">
                   Official website <ExternalLink className="h-3.5 w-3.5" aria-hidden />
                 </a>
               )}
-              <a href={HEC_LIST} target="_blank" rel="noreferrer" className="inline-flex min-h-11 items-center gap-1 text-sm font-semibold text-primary">
+              <a href={HEC_LIST} target="_blank" rel="noreferrer" className="inline-flex min-h-11 items-center gap-1 text-sm font-bold text-primary">
                 Check its status with HEC <ExternalLink className="h-3.5 w-3.5" aria-hidden />
               </a>
             </div>
           </section>
           <section className={card}>
-            <h2 className="mb-3 font-display text-lg font-semibold">Score</h2>
+            <h2 className="mb-3 font-display text-lg font-extrabold">Score</h2>
             {summary.breakdown ? (
               <ul className="space-y-4">
                 {[
@@ -195,10 +204,10 @@ export default async function UniversityPage(props: { params: Promise<{ id: stri
                   <li key={label as string}>
                     <div className="flex justify-between text-sm">
                       <span>{label}</span>
-                      <span className="font-semibold">{value}/100</span>
+                      <span className="font-bold">{value}/100</span>
                     </div>
-                    <div className="h-2.5 overflow-hidden rounded-md bg-surface-muted">
-                      <div className="h-full rounded-md bg-primary" style={{ width: `${value}%` }} />
+                    <div className="h-2.5 overflow-hidden rounded-full bg-surface-muted">
+                      <div className="h-full rounded-full bg-primary" style={{ width: `${value}%` }} />
                     </div>
                   </li>
                 ))}
@@ -206,7 +215,7 @@ export default async function UniversityPage(props: { params: Promise<{ id: stri
             ) : (
               <p className="text-sm text-text-muted">No score yet. It appears once {MIN_REVIEWS_THRESHOLD} verified students have reviewed, if a fee is listed.</p>
             )}
-            <Link href="/rankings/method" prefetch={false} className="mt-2 inline-flex min-h-11 items-center text-sm font-semibold text-primary">How scores work</Link>
+            <Link href="/rankings/method" prefetch={false} className="mt-2 inline-flex min-h-11 items-center text-sm font-bold text-primary">How scores work</Link>
           </section>
         </div>
       )}
@@ -218,13 +227,13 @@ export default async function UniversityPage(props: { params: Promise<{ id: stri
       {tab === 'fees' && (
         <div className="space-y-4">
           <section className={card}>
-            <h2 className="font-display text-lg font-semibold">Program fees</h2>
+            <h2 className="font-display text-lg font-extrabold">Program fees</h2>
             {!university.fees.length && <p className="mt-2 text-sm text-text-muted">No fee listed yet. We add one only when the university publishes it.</p>}
             <ul className="divide-y divide-border">
               {university.fees.map((fee) => (
                 <li key={fee.id} className="py-4">
                   <div className="font-semibold">{fee.programName}</div>
-                  <div className="font-display text-xl font-semibold">{formatPkr(fee.amount)} <span className="text-sm font-semibold text-text-muted">a year</span></div>
+                  <div className="font-display text-xl font-extrabold">{formatPkr(fee.amount)} <span className="text-sm font-semibold text-text-muted">a year</span></div>
                   {fee.academicYear && <div className="text-sm font-semibold">{fee.academicYear}</div>}
                   {fee.note && <div className="text-sm text-text-muted">{fee.note}</div>}
                   <div className="text-xs text-text-muted">
@@ -233,7 +242,7 @@ export default async function UniversityPage(props: { params: Promise<{ id: stri
                       : 'Not checked against the official schedule'}
                   </div>
                   {fee.sourceUrl && (
-                    <a href={fee.sourceUrl} target="_blank" rel="noreferrer" className="inline-flex min-h-11 items-center gap-1 text-sm font-semibold text-primary">
+                    <a href={fee.sourceUrl} target="_blank" rel="noreferrer" className="inline-flex min-h-11 items-center gap-1 text-sm font-bold text-primary">
                       Check on the university site <ExternalLink className="h-3.5 w-3.5" aria-hidden />
                     </a>
                   )}
@@ -242,7 +251,7 @@ export default async function UniversityPage(props: { params: Promise<{ id: stri
             </ul>
           </section>
           <section className={card}>
-            <h2 className="font-display text-lg font-semibold">Scholarships</h2>
+            <h2 className="font-display text-lg font-extrabold">Scholarships</h2>
             {university.scholarships.some((s) => !s.sourceUrl) && <p className="mb-3 text-xs text-text-muted">Not checked with the university. Confirm before you rely on one.</p>}
             {!university.scholarships.length && <p className="text-sm text-text-muted">None listed yet.</p>}
             <ul className="space-y-3">
@@ -251,7 +260,7 @@ export default async function UniversityPage(props: { params: Promise<{ id: stri
                   <div className="font-semibold">{s.title}</div>
                   <div className="text-sm text-text-muted">{s.coverage}</div>
                   {s.sourceUrl && (
-                    <a href={s.sourceUrl} target="_blank" rel="noreferrer" className="inline-flex min-h-11 items-center gap-1 text-sm font-semibold text-primary">
+                    <a href={s.sourceUrl} target="_blank" rel="noreferrer" className="inline-flex min-h-11 items-center gap-1 text-sm font-bold text-primary">
                       Read it on the university site <ExternalLink className="h-3.5 w-3.5" aria-hidden />
                     </a>
                   )}
@@ -271,7 +280,7 @@ export default async function UniversityPage(props: { params: Promise<{ id: stri
             <Button type="submit" variant="secondary">Search</Button>
           </form>
           )}
-          {departments.length > 0 && <h2 className="font-display text-lg font-semibold">Departments</h2>}
+          {departments.length > 0 && <h2 className="font-display text-lg font-extrabold">Departments</h2>}
           {departments.length > 0 && <p className="text-sm text-text-muted">Open a department to see its courses semester by semester.</p>}
           {schools.map((school) => (
             <Group key={school} title={school || (schools.length > 1 ? 'Schools and departments' : 'All departments')} count={departments.filter((d) => (d.school ?? '') === school).length} open={Boolean(deptQuery) || schools.length === 1 || !school}>
@@ -285,7 +294,7 @@ export default async function UniversityPage(props: { params: Promise<{ id: stri
               ))}
             </Group>
           ))}
-          <h2 className="pt-2 font-display text-lg font-semibold">Study plans by program</h2>
+          <h2 className="pt-2 font-display text-lg font-extrabold">Study plans by program</h2>
           {!plans.length && <p className={`${card} text-sm text-text-muted`}>Not added yet. We add a program only from the university&apos;s own plan of study.</p>}
           {plans.filter((p) => matches(p.name)).map((p) => (
             <Link key={p.id} href={`${base}/programs/${p.slug}`} prefetch={false} className={`${card} block hover:border-primary`}>
@@ -296,7 +305,7 @@ export default async function UniversityPage(props: { params: Promise<{ id: stri
 
           {listed.length > 0 && (
             <>
-              <h2 className="pt-2 font-display text-lg font-semibold">{plans.length ? 'Other programs offered' : 'Programs offered'}</h2>
+              <h2 className="pt-2 font-display text-lg font-extrabold">{plans.length ? 'Other programs offered' : 'Programs offered'}</h2>
               <p className="text-sm text-text-muted">Listed by the university. Their courses by semester aren&apos;t added yet.</p>
               {LEVELS.map(([level, label]) => (
                 <Group key={level} title={label} count={listed.filter((p) => p.level === level).length} open={Boolean(deptQuery) || level === 'Bachelor'}>

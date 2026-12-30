@@ -80,19 +80,20 @@ export default async function WriteReviewPage(props: { searchParams: Promise<{ u
 
   return (
     <div className="mx-auto max-w-2xl space-y-4 px-4 py-5">
-      <h1 className="font-display text-3xl font-semibold">Write a review</h1>
+      <h1 className="font-display text-3xl font-extrabold">Write a review</h1>
 
       {!university ? (
         <>
           <p className="font-semibold">Where do you study?</p>
           <SearchBox key={searchParams.q} action="/review/new" pick="review" label="Find your university" placeholder="Name, short name or city" defaultValue={searchParams.q} />
           {!matches.length && <p className="text-text-muted">No university matches. Try its short name or city.</p>}
-          <ul className="divide-y divide-border border-y border-border empty:hidden">
+          <ul className="grid grid-cols-2 gap-3 sm:grid-cols-3">
             {matches.slice(0, PICKER_SIZE).map((u) => (
               <li key={u.slug}>
-                <Link href={`/review/new?university=${u.slug}`} prefetch={false} className="flex min-h-12 flex-col justify-center py-2 hover:bg-surface-muted">
-                  <span className="font-semibold">{shortName(u.name)}</span>
-                  <span className="text-sm text-text-muted">{u.name}</span>
+                <Link href={`/review/new?university=${u.slug}`} prefetch={false} className="card flex h-full flex-col items-center gap-2 p-4 text-center hover:border-primary">
+                  <Avatar name={u.name} slug={u.slug} size="md" />
+                  <span className="font-display font-extrabold">{shortName(u.name)}</span>
+                  <span className="text-xs text-text-muted">{u.name}</span>
                 </Link>
               </li>
             ))}
@@ -103,13 +104,13 @@ export default async function WriteReviewPage(props: { searchParams: Promise<{ u
         <>
           <div className="card flex items-center gap-3 p-3">
             <Avatar name={university.name} slug={university.slug} />
-            <p className="min-w-0 flex-1 text-sm font-semibold">{university.name}</p>
-            <Link href="/review/new" className="inline-flex min-h-11 items-center px-2 text-sm font-semibold text-primary">Change</Link>
+            <p className="min-w-0 flex-1 text-sm font-bold">{university.name}</p>
+            <Link href="/review/new" className="inline-flex min-h-11 items-center px-2 text-sm font-bold text-primary">Change</Link>
           </div>
           <div className="card p-5">
             {alreadySent ? (
               <div className="space-y-4">
-                <h2 className="font-display text-xl font-semibold">You&apos;ve reviewed it this year</h2>
+                <h2 className="font-display text-xl font-extrabold">You&apos;ve reviewed it this year</h2>
                 <p className="text-sm text-text-muted">Each student gets one review of a university per academic year. You can read or change yours in your dashboard.</p>
                 <Button href="/dashboard">See my review</Button>
               </div>
@@ -117,7 +118,7 @@ export default async function WriteReviewPage(props: { searchParams: Promise<{ u
               <>
               {!user.departmentId && university.departments.length > 0 && (
                 <div className="mb-6 space-y-3 border-b border-border pb-6">
-                  <h2 className="font-display text-xl font-semibold">
+                  <h2 className="font-display text-xl font-extrabold">
                     {searchParams.course ? 'Choose your department to review this course' : 'Choose your department to review its courses'}
                   </h2>
                   <p className="text-sm text-text-muted">Or skip this and review the university below.</p>
@@ -146,11 +147,11 @@ export default async function WriteReviewPage(props: { searchParams: Promise<{ u
               </>
             ) : (
               <div className="space-y-4">
-                <h2 className="font-display text-xl font-semibold">First, show that you study here</h2>
+                <h2 className="font-display text-xl font-extrabold">First, show that you study here</h2>
                 <p className="text-sm text-text-muted">
                   {canEmail && university.emailDomains.length > 0 ? 'A code to your university email is all it takes.' : 'You can write as soon as it\u2019s sent.'} Your name stays hidden unless you choose to show it.
                 </p>
-                {affiliation?.status === 'REJECTED' && <p className="text-sm font-semibold">Your last request was not approved. You can try again.</p>}
+                {affiliation?.status === 'REJECTED' && <p className="text-sm font-bold">Your last request was not approved. You can try again.</p>}
                 <VerifyEnrolment
                   universityId={university.id}
                   emailDomains={canEmail ? university.emailDomains : []}

@@ -119,7 +119,7 @@ export function ReviewName({ reviewId, hidden }: { reviewId: string; hidden: boo
         <button
           type="button"
           disabled={busy}
-          className="min-h-11 px-2 font-semibold text-primary disabled:opacity-50"
+          className="min-h-11 px-2 font-bold text-primary disabled:opacity-50"
           onClick={() => (hidden ? window.confirm(SHOW_WARNING) : true) && save({ hideName: !hidden, reviewId }, 'Saved.')}
         >
           {hidden ? 'Show my name' : 'Hide my name'}
@@ -162,14 +162,14 @@ export function ThemePicker() {
   };
 
   return (
-    <div role="group" aria-label="Theme" className="grid grid-cols-3 gap-1 rounded-md bg-surface-muted p-1">
+    <div role="group" aria-label="Theme" className="grid grid-cols-3 gap-1 rounded-full bg-surface-muted p-1">
       {THEMES.map(([value, label, Icon]) => (
         <button
           key={value}
           type="button"
           aria-pressed={theme === value}
           onClick={() => choose(value)}
-          className={cn('flex min-h-11 items-center justify-center gap-2 rounded-md text-sm font-semibold', theme === value ? 'bg-surface text-text' : 'text-text-muted')}
+          className={cn('flex min-h-11 items-center justify-center gap-2 rounded-full text-sm font-bold', theme === value ? 'bg-surface text-text shadow-sm' : 'text-text-muted')}
         >
           <Icon className="h-4 w-4" aria-hidden />
           {label}

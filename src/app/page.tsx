@@ -1,16 +1,18 @@
 import Link from 'next/link';
+import Avatar from '@/components/Avatar';
 import ReviewList from '@/components/ReviewList';
 import SearchBox from '@/components/SearchBox';
 import UncheckedNote from '@/components/UncheckedNote';
 import UniversityCard from '@/components/UniversityCard';
+import Button from '@/components/ui/Button';
 import { getPublishedReviews, getUniversitySummaries } from '@/lib/data';
 import { filterUniversities, parseFilters } from '@/lib/filters';
-import { TIER_LABELS } from '@/lib/labels';
+import { shortName, TIER_LABELS } from '@/lib/labels';
 import { getSaved } from '@/lib/saved';
 
 export const dynamic = 'force-dynamic';
 
-const FEATURED = 20;
+const FEATURED = 12;
 
 export default async function Home() {
   const all = await getUniversitySummaries();
@@ -24,59 +26,81 @@ export default async function Home() {
   const programs = [...programCounts].sort((a, b) => b[1] - a[1]).slice(0, 6);
 
   return (
-    <div className="mx-auto max-w-[1080px] space-y-6 px-4 py-5">
-      <div className="space-y-3">
-        <h1 className="text-2xl font-semibold">University fees and student reviews in Pakistan</h1>
-        <SearchBox action="/universities" label="Search" placeholder="Search a university, city or course" />
-      </div>
+    <div className="mx-auto max-w-[1080px] space-y-5 px-4 py-4">
+      <h1 className="sr-only">UniVox: university fees and student reviews in Pakistan</h1>
 
-      <div className="space-y-1 text-sm">
-        {([
-          ['Province', provinces.map((p) => [p, `province=${encodeURIComponent(p)}`])],
-          ['Yearly fee', (Object.keys(TIER_LABELS) as (keyof typeof TIER_LABELS)[]).map((t) => [TIER_LABELS[t], `tier=${t}`])],
-          ['Program', programs.map(([name]) => [name, `program=${encodeURIComponent(name)}`])],
-        ] as [string, string[][]][]).map(([label, links]) => (
-          <nav key={label} aria-label={label} className="flex flex-wrap items-baseline gap-x-4">
-            <span className="w-full text-text-muted sm:w-24">{label}</span>
-            {links.map(([text, query]) => (
-              <Link key={text} href={`/universities?${query}`} prefetch={false} className="inline-flex min-h-9 items-center text-primary underline-offset-4 hover:underline">{text}</Link>
-            ))}
-          </nav>
+      <SearchBox action="/universities" label="Search" placeholder="Search a uni, city or course" />
+
+      <nav aria-label="Universities" className="scroll-row gap-3">
+        {feed.slice(0, 20).map((u) => (
+          <Link key={u.id} href={`/universities/${u.slug}`} prefetch={false} className="flex w-[72px] shrink-0 flex-col items-center gap-1.5">
+            <Avatar name={u.name} slug={u.slug} size="md" />
+            <span className="line-clamp-2 w-full break-words text-center text-xs font-semibold leading-tight">{shortName(u.name)}</span>
+          </Link>
         ))}
+      </nav>
+
+      <div className="space-y-2">
+        <h2 className="text-sm font-bold text-text-muted">By province</h2>
+        <nav aria-label="Province" className="scroll-row">
+          {provinces.map((province) => (
+            <Link key={province} href={`/universities?province=${encodeURIComponent(province)}`} prefetch={false} className="pill">{province}</Link>
+          ))}
+        </nav>
       </div>
 
-      <section>
+      <div className="space-y-2">
+        <h2 className="text-sm font-bold text-text-muted">By yearly fee or program</h2>
+        <nav aria-label="Yearly fee or program" className="scroll-row">
+          {(Object.keys(TIER_LABELS) as (keyof typeof TIER_LABELS)[]).map((tier) => (
+            <Link key={tier} href={`/universities?tier=${tier}`} prefetch={false} className="pill">{TIER_LABELS[tier]}</Link>
+          ))}
+          {programs.map(([name]) => (
+            <Link key={name} href={`/universities?program=${encodeURIComponent(name)}`} prefetch={false} className="pill">{name}</Link>
+          ))}
+        </nav>
+      </div>
+
+      <UncheckedNote />
+
+      {reviews.length > 0 ? (
+        <section className="mx-auto max-w-2xl space-y-3">
+          <h2 className="font-display text-xl font-extrabold">Latest from students</h2>
+          <ReviewList reviews={reviews} showUniversity />
+        </section>
+      ) : (
+        <section className="flex flex-col gap-4 rounded-3xl bg-primary p-5 text-on-primary sm:flex-row sm:items-center sm:justify-between">
+          <div>
+            <h2 className="font-display text-2xl font-extrabold leading-tight">No reviews yet. Yours could be first.</h2>
+            <p className="mt-1 text-sm">Study at one of these? Verify your enrolment, then say what it&apos;s like.</p>
+          </div>
+          <Link href="/review/new" className="inline-flex min-h-12 shrink-0 items-center justify-center rounded-full bg-accent px-6 font-bold text-on-accent">
+            Write a review
+          </Link>
+        </section>
+      )}
+
+      <section className="space-y-3">
         <div className="flex items-baseline justify-between gap-3">
-          <h2 className="text-lg font-semibold">{all.length} universities</h2>
-          <Link href="/universities" className="inline-flex min-h-11 items-center text-sm font-semibold text-primary">Filter and sort</Link>
+          <h2 className="font-display text-xl font-extrabold">{all.length} universities</h2>
+          <Link href="/universities" className="inline-flex min-h-11 items-center text-sm font-bold text-primary">Filter and sort</Link>
         </div>
-        <UncheckedNote className="pb-2" />
-        <div className="border-t border-border md:grid md:grid-cols-2 md:gap-x-10">
+        <div className="mx-auto grid max-w-xl gap-4 md:max-w-none md:grid-cols-2 lg:grid-cols-3">
           {feed.slice(0, FEATURED).map((u) => (
             <UniversityCard key={u.id} university={u} saved={saved.slugs.has(u.slug)} signedIn={saved.signedIn} />
           ))}
         </div>
         {all.length > FEATURED && (
-          <Link href="/universities" className="inline-flex min-h-11 items-center text-sm font-semibold text-primary">See all {all.length} universities</Link>
+          <div className="flex justify-center pt-3">
+            <Button variant="secondary" size="large" href="/universities">See all {all.length} universities</Button>
+          </div>
         )}
       </section>
 
-      <section className="max-w-2xl space-y-3">
-        <h2 className="text-lg font-semibold">Latest reviews</h2>
-        {reviews.length > 0 ? (
-          <ReviewList reviews={reviews} showUniversity />
-        ) : (
-          <p className="text-sm">
-            None yet. If you study at one of these universities, you can{' '}
-            <Link href="/review/new" className="font-semibold text-primary underline">write the first</Link>.
-          </p>
-        )}
-      </section>
-
-      <section className="max-w-2xl space-y-1 text-sm">
-        <h2 className="text-lg font-semibold">Who can review</h2>
-        <p>Students who show they study there, with a university email or a student card. Reviews appear straight away. Insults and names are turned back, and serious accusations are held for a check.</p>
-        <Link href="/static/how-verification-works" className="inline-flex min-h-11 items-center font-semibold text-primary">How reviews are checked</Link>
+      <section className="card space-y-2 p-5 text-sm">
+        <h2 className="font-display text-lg font-extrabold">Who can review</h2>
+        <p>Only students who prove they study there, with a university email or a student card. Their reviews show straight away. Insults and names are turned back, and serious accusations are held for a check.</p>
+        <Link href="/static/how-verification-works" className="inline-flex min-h-11 items-center font-bold text-primary">How reviews are checked</Link>
       </section>
     </div>
   );

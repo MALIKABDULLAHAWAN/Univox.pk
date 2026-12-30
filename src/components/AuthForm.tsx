@@ -33,23 +33,23 @@ export default function AuthForm({ mode, callbackUrl, google, initialError }: { 
 
   const back = `?callbackUrl=${encodeURIComponent(callbackUrl)}`;
   const reviewing = callbackUrl.startsWith('/review/new');
-  const tab = (active: boolean) => `flex min-h-11 items-center justify-center rounded-md text-sm font-semibold ${active ? 'bg-surface text-text' : 'text-text-muted'}`;
+  const tab = (active: boolean) => `flex min-h-11 items-center justify-center rounded-full text-sm font-bold ${active ? 'bg-surface text-text shadow-sm' : 'text-text-muted'}`;
 
   return (
     <div className="card mx-4 my-8 max-w-md space-y-5 p-6 sm:mx-auto">
-      <nav aria-label="Account" className="grid grid-cols-2 rounded-md bg-surface-muted p-1">
+      <nav aria-label="Account" className="grid grid-cols-2 rounded-full bg-surface-muted p-1">
         <Link href={`/auth/signup${back}`} replace aria-current={signup ? 'page' : undefined} className={tab(signup)}>I&apos;m new</Link>
         <Link href={`/auth/signin${back}`} replace aria-current={signup ? undefined : 'page'} className={tab(!signup)}>Sign in</Link>
       </nav>
       <div>
-        <h1 className="font-display text-2xl font-semibold">{signup ? 'Create your account' : 'Sign in'}</h1>
+        <h1 className="font-display text-2xl font-extrabold">{signup ? 'Create your account' : 'Welcome back'}</h1>
         {reviewing && (
           <p className="mt-1 text-sm text-text-muted">
             {signup ? 'Next you show that you study there, then you write your review. Your name stays hidden unless you choose to show it.' : 'Sign in to write your review.'}
           </p>
         )}
       </div>
-      {error && <p role="alert" className="rounded-md border border-danger p-3 text-sm text-danger">{error}</p>}
+      {error && <p role="alert" className="rounded-2xl border border-danger p-3 text-sm text-danger">{error}</p>}
       <form onSubmit={submit} className="space-y-4">
         {signup && <TextInput label="Name" autoComplete="nickname" helperText="A nickname is fine." required minLength={2} maxLength={60} value={name} onChange={(e) => setName(e.target.value)} />}
         <TextInput label="Email" type="email" required autoComplete="email" value={email} onChange={(e) => setEmail(e.target.value)} helperText={signup ? 'Any email you use. You show that you study there in the next step.' : undefined} />

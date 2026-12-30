@@ -18,9 +18,9 @@ export default function Criteria({ reviews }: { reviews: PublicReview[] }) {
       {CRITERIA.map(([key, label]) => {
         const values = reviews.flatMap((r) => r[key] ?? []);
         return (
-          <div key={key} className="p-4 bg-surface-muted rounded-md text-center">
+          <div key={key} className="p-4 bg-surface-muted rounded-2xl text-center">
             <dt className="text-xs text-text-muted">{label}</dt>
-            <dd className="text-2xl font-semibold text-primary">{values.length ? average(values).toFixed(1) : 'n/a'}</dd>
+            <dd className="text-2xl font-bold text-primary">{values.length ? average(values).toFixed(1) : 'n/a'}</dd>
           </div>
         );
       })}

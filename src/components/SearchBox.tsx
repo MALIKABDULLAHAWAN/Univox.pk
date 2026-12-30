@@ -2,7 +2,7 @@
 
 import { useEffect, useRef, useState } from 'react';
 import Link from 'next/link';
-import { Search as SearchIcon } from 'lucide-react';
+import { BookOpen, GraduationCap, Search as SearchIcon } from 'lucide-react';
 import Avatar from '@/components/Avatar';
 import { shortName } from '@/lib/labels';
 import { findUniversities, type SearchEntry } from '@/lib/search-entry';
@@ -66,8 +66,8 @@ export default function SearchBox({ action, label, placeholder, defaultValue = '
   const waiting = withCourses && study?.q !== typed;
   const matches = withCourses && study ? study.matches : null;
   const nothing = !universities.length && !matches?.programs.length && !matches?.courses.length;
-  const row = 'flex min-h-14 items-center gap-3 rounded-md px-2 py-1.5 hover:bg-surface-muted focus-visible:bg-surface-muted';
-  const heading = 'px-2 pb-1 pt-3 text-xs font-semibold text-text-muted';
+  const row = 'flex min-h-14 items-center gap-3 rounded-2xl px-2 py-1.5 hover:bg-surface-muted focus-visible:bg-surface-muted';
+  const heading = 'px-2 pb-1 pt-3 text-xs font-bold text-text-muted';
   const close = () => setOpen(false);
 
   return (
@@ -99,19 +99,19 @@ export default function SearchBox({ action, label, placeholder, defaultValue = '
             setOpen(true);
             loadIndex().then(setEntries);
           }}
-          className="field rounded-md pl-12"
+          className="field rounded-full pl-12"
         />
         {chosen.map((slug) => <input key={slug} type="hidden" name="u" value={slug} />)}
       </form>
 
       {open && typed.length > 1 && entries.length > 0 && (
-        <div className="absolute inset-x-0 top-full z-30 mt-2 max-h-[60vh] overflow-y-auto rounded-lg border border-border bg-surface p-2 shadow-xl" onMouseDown={(e) => e.preventDefault()}>
+        <div className="absolute inset-x-0 top-full z-30 mt-2 max-h-[60vh] overflow-y-auto rounded-3xl border border-border bg-surface p-2 shadow-xl" onMouseDown={(e) => e.preventDefault()}>
           {universities.length > 0 && <p className={heading}>Universities</p>}
           {universities.map((u) => (
             <Link key={u.slug} href={href(u.slug)} prefetch={false} onClick={close} className={row}>
               <Avatar name={u.name} slug={u.slug} />
               <span className="min-w-0">
-                <span className="line-clamp-2 text-sm font-semibold leading-tight">{u.name}</span>
+                <span className="line-clamp-2 text-sm font-bold leading-tight">{u.name}</span>
                 <span className="block truncate text-xs text-text-muted">{u.city}</span>
               </span>
             </Link>
@@ -119,8 +119,9 @@ export default function SearchBox({ action, label, placeholder, defaultValue = '
           {matches && matches.programs.length > 0 && <p className={heading}>Programs, semester by semester</p>}
           {matches?.programs.map((p) => (
             <Link key={p.href} href={p.href} prefetch={false} onClick={close} className={row}>
+              <GraduationCap className="mx-3 h-5 w-5 shrink-0 text-primary" aria-hidden />
               <span className="min-w-0">
-                <span className="line-clamp-2 text-sm font-semibold leading-tight">{p.name}</span>
+                <span className="line-clamp-2 text-sm font-bold leading-tight">{p.name}</span>
                 <span className="block truncate text-xs text-text-muted">{shortName(p.university)}</span>
               </span>
             </Link>
@@ -128,8 +129,9 @@ export default function SearchBox({ action, label, placeholder, defaultValue = '
           {matches && matches.courses.length > 0 && <p className={heading}>Courses</p>}
           {matches?.courses.map((c) => (
             <Link key={`${c.href}-${c.title}`} href={c.href} prefetch={false} onClick={close} className={row}>
+              <BookOpen className="mx-3 h-5 w-5 shrink-0 text-primary" aria-hidden />
               <span className="min-w-0">
-                <span className="line-clamp-2 text-sm font-semibold leading-tight">{c.title}</span>
+                <span className="line-clamp-2 text-sm font-bold leading-tight">{c.title}</span>
                 <span className="block truncate text-xs text-text-muted">{shortName(c.university)} · Semester {c.semester}</span>
               </span>
             </Link>

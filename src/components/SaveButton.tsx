@@ -2,6 +2,7 @@
 
 import { useEffect, useState } from 'react';
 import { useRouter } from 'next/navigation';
+import { Bookmark } from 'lucide-react';
 import Button from '@/components/ui/Button';
 import { apiRequest } from '@/components/api-client';
 import { readShortlist, withSaved, writeShortlist } from '@/lib/shortlist';
@@ -33,14 +34,17 @@ export default function SaveButton({ universityId, slug, initialSaved, signedIn,
     }
   };
 
+  const icon = <Bookmark className={`h-5 w-5 ${saved ? 'fill-primary text-primary' : ''}`} aria-hidden />;
+
   return (
     <div className="shrink-0">
       {compact ? (
-        <button type="button" onClick={toggle} aria-pressed={saved} className="min-h-11 text-sm font-semibold text-primary underline-offset-4 hover:underline">
-          {saved ? 'Saved' : 'Save'}
+        <button type="button" onClick={toggle} aria-pressed={saved} aria-label={saved ? 'Remove from saved' : 'Save'} className="grid h-11 w-11 place-items-center rounded-full hover:bg-surface-muted">
+          {icon}
         </button>
       ) : (
-        <Button type="button" variant="secondary" onClick={toggle} aria-pressed={saved} className="w-full">
+        <Button type="button" variant="secondary" onClick={toggle} aria-pressed={saved} className="w-full gap-2">
+          {icon}
           {saved ? 'Saved' : 'Save'}
         </Button>
       )}

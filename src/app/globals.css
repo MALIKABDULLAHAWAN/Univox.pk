@@ -2,56 +2,55 @@
 @tailwind components;
 @tailwind utilities;
 
-/* Colors are RGB channels so Tailwind can add opacity. Paper, ink and one green. */
+/* Colors are RGB channels so Tailwind can add opacity. Cobalt leads, lime marks
+   the one action we want, and everything else stays neutral. */
 :root {
-  --background: 255 255 255;
+  --background: 244 244 248;
   --surface: 255 255 255;
-  --surface-muted: 244 244 240;
-  --border: 221 220 213;
-  --text: 28 28 25;
-  --text-muted: 90 89 82;
-  --primary: 16 92 70;
+  --surface-muted: 235 236 243;
+  --border: 223 224 233;
+  --text: 15 16 22;
+  --text-muted: 82 85 102;
+  --primary: 47 62 240;
   --on-primary: 255 255 255;
-  --primary-soft: 232 240 236;
-  --accent: 16 92 70;
-  --on-accent: 255 255 255;
-  --star: 154 72 0;
-  --danger: 176 24 56;
+  --primary-soft: 231 233 255;
+  --accent: 212 245 60;
+  --on-accent: 20 23 10;
+  --star: 180 82 0;
+  --danger: 190 24 66;
   color-scheme: light;
 }
 
 :root[data-theme='dark'] {
-  --background: 19 19 17;
-  --surface: 25 25 23;
-  --surface-muted: 35 35 32;
-  --border: 56 55 50;
-  --text: 236 235 230;
-  --text-muted: 171 169 160;
-  --primary: 116 192 161;
-  --on-primary: 9 32 23;
-  --primary-soft: 29 48 40;
-  --accent: 116 192 161;
-  --on-accent: 9 32 23;
-  --star: 240 170 80;
-  --danger: 255 134 152;
+  --background: 10 10 14;
+  --surface: 21 22 28;
+  --surface-muted: 32 34 43;
+  --border: 45 48 61;
+  --text: 244 244 247;
+  --text-muted: 168 171 186;
+  --primary: 146 155 255;
+  --on-primary: 12 13 32;
+  --primary-soft: 32 36 84;
+  --accent: 212 245 60;
+  --on-accent: 20 23 10;
+  --star: 255 168 61;
+  --danger: 255 128 152;
   color-scheme: dark;
 }
 
 @media (prefers-color-scheme: dark) {
   :root:not([data-theme='light']) {
-    --background: 19 19 17;
-    --surface: 25 25 23;
-    --surface-muted: 35 35 32;
-    --border: 56 55 50;
-    --text: 236 235 230;
-    --text-muted: 171 169 160;
-    --primary: 116 192 161;
-    --on-primary: 9 32 23;
-    --primary-soft: 29 48 40;
-    --accent: 116 192 161;
-    --on-accent: 9 32 23;
-    --star: 240 170 80;
-    --danger: 255 134 152;
+    --background: 10 10 14;
+    --surface: 21 22 28;
+    --surface-muted: 32 34 43;
+    --border: 45 48 61;
+    --text: 244 244 247;
+    --text-muted: 168 171 186;
+    --primary: 146 155 255;
+    --on-primary: 12 13 32;
+    --primary-soft: 32 36 84;
+    --star: 255 168 61;
+    --danger: 255 128 152;
     color-scheme: dark;
   }
 }
@@ -78,13 +77,13 @@
 
 @layer components {
   .card {
-    @apply rounded-lg border border-border bg-surface;
+    @apply rounded-3xl border border-border bg-surface;
   }
   .field {
-    @apply w-full min-h-12 rounded-md border border-text-muted/60 bg-surface px-4 text-base text-text placeholder:text-text-muted;
+    @apply w-full min-h-12 rounded-2xl border border-text-muted/60 bg-surface px-4 text-base text-text placeholder:text-text-muted;
   }
   .pill {
-    @apply inline-flex min-h-11 items-center gap-1.5 whitespace-nowrap rounded-md border border-border bg-surface px-4 text-sm font-medium hover:border-primary;
+    @apply inline-flex min-h-11 items-center gap-1.5 whitespace-nowrap rounded-full border border-border bg-surface px-4 text-sm font-semibold hover:border-primary;
   }
   .scroll-row {
     @apply -mx-4 flex gap-2 overflow-x-auto px-4 pb-1;

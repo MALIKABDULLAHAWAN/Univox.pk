@@ -1,5 +1,5 @@
 import type { Metadata } from 'next';
-import { Figtree } from 'next/font/google';
+import { Bricolage_Grotesque, Figtree } from 'next/font/google';
 import TopBar from '@/components/layout/TopBar';
 import BottomNav from '@/components/layout/BottomNav';
 import Footer from '@/components/layout/Footer';
@@ -7,6 +7,7 @@ import { siteUrl } from '@/lib/site';
 import './globals.css';
 
 const body = Figtree({ subsets: ['latin'], variable: '--font-body' });
+const display = Bricolage_Grotesque({ subsets: ['latin'], variable: '--font-display' });
 
 const description = 'University fees, courses and reviews from verified students in Pakistan.';
 
@@ -23,12 +24,12 @@ const applyTheme = `try{var t=localStorage.getItem('theme');if(t==='light'||t===
 
 export default function RootLayout({ children }: { children: React.ReactNode }) {
   return (
-    <html lang="en" className={`${body.variable}`} suppressHydrationWarning>
+    <html lang="en" className={`${body.variable} ${display.variable}`} suppressHydrationWarning>
       <head>
         <script dangerouslySetInnerHTML={{ __html: applyTheme }} />
       </head>
       <body className="bg-background text-text font-sans antialiased pb-24 md:pb-0">
-        <a href="#main" className="sr-only focus:not-sr-only focus:fixed focus:left-3 focus:top-3 focus:z-50 focus:rounded-md focus:bg-primary focus:px-4 focus:py-3 focus:text-sm focus:font-semibold focus:text-on-primary">
+        <a href="#main" className="sr-only focus:not-sr-only focus:fixed focus:left-3 focus:top-3 focus:z-50 focus:rounded-full focus:bg-primary focus:px-4 focus:py-3 focus:text-sm focus:font-bold focus:text-on-primary">
           Skip to content
         </a>
         <TopBar />

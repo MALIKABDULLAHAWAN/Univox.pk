@@ -17,7 +17,7 @@ function Section({ title, about, children }: { title: string; about?: string; ch
   return (
     <section className="card space-y-4 p-5">
       <div>
-        <h2 className="text-xl font-display font-semibold">{title}</h2>
+        <h2 className="text-xl font-display font-extrabold">{title}</h2>
         {about && <p className="mt-1 text-sm text-text-muted">{about}</p>}
       </div>
       {children}
@@ -68,19 +68,33 @@ export default async function DashboardPage(props: { searchParams: Promise<{ tab
     ['Saved', savedCount],
     ['Confirmations', reviews.reduce((n, r) => n + r._count.confirmations, 0)],
   ];
-  const tabStyle = (active: boolean) => `flex min-h-11 items-center justify-center rounded-md text-sm font-semibold ${active ? 'bg-surface text-text' : 'text-text-muted'}`;
+  const tabStyle = (active: boolean) => `flex min-h-11 items-center justify-center rounded-full text-sm font-bold ${active ? 'bg-surface text-text shadow-sm' : 'text-text-muted'}`;
 
   return (
     <div className="max-w-[720px] mx-auto px-4 lg:px-8 py-8 space-y-6">
-      <header className="space-y-3">
-        <div className="min-w-0">
-          <h1 className="truncate text-2xl font-semibold">{user.name || 'Your account'}</h1>
-          <p className="truncate text-sm text-text-muted">{user.email}</p>
-          <p className="mt-1 text-sm">
-            {admin ? 'Admin' : verified.length ? `Verified student · ${credibility}` : 'Not verified yet'}
-          </p>
-          {!admin && <p className="text-sm text-text-muted">{stats.map(([label, value]) => `${label}: ${value}`).join(' · ')}</p>}
+      <header className="card space-y-5 p-5">
+        <div className="flex items-center gap-4">
+          <span aria-hidden className="grid h-16 w-16 shrink-0 place-items-center rounded-3xl bg-primary font-display text-2xl font-extrabold text-on-primary">
+            {(user.name || user.email || '?').trim().charAt(0).toUpperCase()}
+          </span>
+          <div className="min-w-0">
+            <h1 className="truncate text-2xl font-display font-extrabold">{user.name || 'Your account'}</h1>
+            <p className="truncate text-sm text-text-muted">{user.email}</p>
+            <p className="mt-2 inline-block rounded-full bg-primary-soft px-3 py-1 text-xs font-bold text-primary">
+              {admin ? 'Admin' : verified.length ? `Verified student · ${credibility}` : 'Not verified yet'}
+            </p>
+          </div>
         </div>
+        {!admin && (
+          <dl className="grid grid-cols-3 gap-2 text-center">
+            {stats.map(([label, value]) => (
+              <div key={label} className="flex flex-col-reverse rounded-2xl bg-surface-muted py-3">
+                <dt className="text-xs text-text-muted">{label}</dt>
+                <dd className="font-display text-2xl font-extrabold">{value}</dd>
+              </div>
+            ))}
+          </dl>
+        )}
         <div className="flex flex-wrap gap-2">
           <Button href="/saved" variant="secondary">Saved universities</Button>
           {admin && <Button href="/admin">Admin</Button>}
@@ -88,7 +102,7 @@ export default async function DashboardPage(props: { searchParams: Promise<{ tab
       </header>
 
       {!admin && (
-        <nav aria-label="Account" className="grid grid-cols-2 rounded-md bg-surface-muted p-1">
+        <nav aria-label="Account" className="grid grid-cols-2 rounded-full bg-surface-muted p-1">
           <Link href="/dashboard" aria-current={settings ? undefined : 'page'} className={tabStyle(!settings)}>My reviews</Link>
           <Link href="/dashboard?tab=settings" aria-current={settings ? 'page' : undefined} className={tabStyle(settings)}>Settings</Link>
         </nav>
@@ -137,15 +151,15 @@ export default async function DashboardPage(props: { searchParams: Promise<{ tab
                 <ul className="space-y-2">
                   {affiliations.map((a) => (
                     <li key={a.id} className="flex flex-wrap items-center justify-between gap-2 text-sm">
-                      <Link href={`/universities/${a.university.slug}`} className="font-semibold">{a.university.name}</Link>
-                      <span className="rounded-md bg-surface-muted px-3 py-1 text-xs font-semibold">{VERIFICATION[a.status]}</span>
+                      <Link href={`/universities/${a.university.slug}`} className="font-bold">{a.university.name}</Link>
+                      <span className="rounded-full bg-surface-muted px-3 py-1 text-xs font-bold">{VERIFICATION[a.status]}</span>
                     </li>
                   ))}
                 </ul>
                 <Button href="/review/new" variant="secondary">Verify or write a review</Button>
                 {department ? (
                   <p className="text-sm">
-                    Your department: <Link href={`/universities/${department.university.slug}/departments/${department.slug}`} className="font-semibold">{department.name}</Link>, {department.university.name}. Only a univox admin can change it.
+                    Your department: <Link href={`/universities/${department.university.slug}/departments/${department.slug}`} className="font-bold">{department.name}</Link>, {department.university.name}. Only a univox admin can change it.
                   </p>
                 ) : choices.some((u) => u.departments.length) ? (
                   <DepartmentPicker
@@ -171,7 +185,7 @@ export default async function DashboardPage(props: { searchParams: Promise<{ tab
           </Section>
 
           <Section title="Your data" about="A file with your profile, reviews and saved universities.">
-            <a href="/api/account/export" download className="inline-flex h-11 items-center justify-center rounded-md border border-border bg-surface px-5 text-sm font-semibold hover:bg-surface-muted">
+            <a href="/api/account/export" download className="inline-flex h-11 items-center justify-center rounded-full border border-border bg-surface px-5 text-sm font-bold hover:bg-surface-muted">
               Download my data
             </a>
             <p className="text-sm"><Link href="/privacy" className="text-primary">Privacy Policy</Link></p>

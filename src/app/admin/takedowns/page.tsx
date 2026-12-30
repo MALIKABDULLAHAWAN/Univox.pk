@@ -33,7 +33,7 @@ export default async function AdminTakedownsPage() {
         </p>
         <p className="whitespace-pre-line break-words text-sm">{t.details}</p>
         {link && (
-          <Link href={link} prefetch={false} className="inline-flex min-h-11 items-center text-sm font-semibold text-primary">
+          <Link href={link} prefetch={false} className="inline-flex min-h-11 items-center text-sm font-bold text-primary">
             Find the review
           </Link>
         )}
@@ -44,7 +44,7 @@ export default async function AdminTakedownsPage() {
 
   return (
     <>
-      <h1 className="font-display text-3xl font-semibold">Removal requests</h1>
+      <h1 className="font-display text-3xl font-extrabold">Removal requests</h1>
       {open.map(card)}
       {!open.length && <p className="text-sm text-text-muted">Nothing waiting.</p>}
       {handled.length > 0 && (

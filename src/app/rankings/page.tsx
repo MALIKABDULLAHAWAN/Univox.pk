@@ -1,5 +1,6 @@
 import type { Metadata } from 'next';
 import Link from 'next/link';
+import Avatar from '@/components/Avatar';
 import FilterForm from '@/components/FilterForm';
 import UncheckedNote from '@/components/UncheckedNote';
 import Button from '@/components/ui/Button';
@@ -31,10 +32,10 @@ export default async function RankingsPage(props: { searchParams: Promise<Record
 
   return (
     <div className="mx-auto max-w-2xl px-4 py-5">
-      <h1 className="font-display text-3xl font-semibold">Rankings</h1>
+      <h1 className="font-display text-3xl font-extrabold">Rankings</h1>
       <p className="mb-4 mt-1 text-sm text-text-muted">
         A university gets a rank once {MIN_REVIEWS_THRESHOLD} verified students have reviewed it.{' '}
-        <Link href="/rankings/method" className="font-semibold text-primary">How scores work</Link>
+        <Link href="/rankings/method" className="font-bold text-primary">How scores work</Link>
       </p>
 
       <nav aria-label="Sort by" className="scroll-row mb-3">
@@ -54,9 +55,10 @@ export default async function RankingsPage(props: { searchParams: Promise<Record
         {results.slice(0, shown).map((u) => (
           <li key={u.id}>
             <Link href={`/universities/${u.slug}`} className="flex items-center gap-3 p-3 hover:bg-surface-muted">
-              <span className="w-8 shrink-0 text-center font-display text-lg font-semibold">{ranks.get(u.id) ?? '–'}</span>
+              <span className="w-8 shrink-0 text-center font-display text-lg font-extrabold">{ranks.get(u.id) ?? '–'}</span>
+              <Avatar name={u.name} slug={u.slug} />
               <span className="min-w-0 flex-1">
-                <span className="line-clamp-2 font-semibold leading-tight">{u.name}</span>
+                <span className="line-clamp-2 font-bold leading-tight">{u.name}</span>
                 <span className="block text-sm text-text-muted">{u.feeRange.replace(' / year', ' a year')}</span>
                 <span className="block text-xs text-text-muted">
                   {u.city} · {u.reviewCount} {u.reviewCount === 1 ? 'review' : 'reviews'}
@@ -68,7 +70,7 @@ export default async function RankingsPage(props: { searchParams: Promise<Record
                   </span>
                 )}
               </span>
-              {u.score !== null && <span className="shrink-0 text-right text-lg font-semibold">{u.score}<span className="block text-xs font-normal text-text-muted">score</span></span>}
+              {u.score !== null && <span className="rounded-full bg-accent px-3 py-1 font-display font-extrabold text-on-accent">{u.score}</span>}
             </Link>
           </li>
         ))}
