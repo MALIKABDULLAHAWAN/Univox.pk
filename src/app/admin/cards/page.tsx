@@ -15,7 +15,7 @@ export default async function AdminCardsPage() {
 
   return (
     <>
-      <h1 className="font-display text-3xl font-bold">Card checks</h1>
+      <h1 className="font-display text-3xl font-extrabold">Card checks</h1>
       <p className="text-sm text-text-muted">Verifying a student also publishes the reviews they wrote while waiting, if the filter passes them.</p>
       {affiliations.map((a) => (
         <article key={a.id} className="card space-y-3 p-5">

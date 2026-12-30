@@ -92,6 +92,12 @@
   .scroll-row::-webkit-scrollbar {
     display: none;
   }
+  /* With a mouse a hidden sideways scroll is hard to find, so wide screens wrap. */
+  @media (min-width: 768px) {
+    .scroll-row {
+      @apply mx-0 flex-wrap overflow-visible px-0;
+    }
+  }
 }
 
 .theme-sun {
@@ -109,5 +115,11 @@
   }
   :root:not([data-theme='light']) .theme-moon {
     display: none;
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .animate-pulse {
+    animation: none;
   }
 }

@@ -44,7 +44,7 @@ export default async function AdminTakedownsPage() {
 
   return (
     <>
-      <h1 className="font-display text-3xl font-bold">Removal requests</h1>
+      <h1 className="font-display text-3xl font-extrabold">Removal requests</h1>
       {open.map(card)}
       {!open.length && <p className="text-sm text-text-muted">Nothing waiting.</p>}
       {handled.length > 0 && (

@@ -19,6 +19,8 @@ const TextInput = forwardRef<HTMLInputElement, TextInputProps>(({
 }, ref) => {
   const inputId = id || label.toLowerCase().replace(/\s+/g, '-');
 
+  const noteId = errorText || helperText ? `${inputId}-note` : undefined;
+
   return (
     <div className="flex flex-col gap-1.5 w-full">
       <label htmlFor={inputId} className="text-sm font-medium text-text">
@@ -28,6 +30,8 @@ const TextInput = forwardRef<HTMLInputElement, TextInputProps>(({
         ref={ref}
         id={inputId}
         disabled={disabled}
+        aria-describedby={noteId}
+        aria-invalid={errorText ? true : undefined}
         className={cn(
           'field disabled:opacity-50 disabled:cursor-not-allowed',
           errorText && 'border-danger',
@@ -36,9 +40,9 @@ const TextInput = forwardRef<HTMLInputElement, TextInputProps>(({
         {...props}
       />
       {errorText ? (
-        <p className="text-xs text-danger">{errorText}</p>
+        <p id={noteId} className="text-xs text-danger">{errorText}</p>
       ) : helperText ? (
-        <p className="text-xs text-text-muted">{helperText}</p>
+        <p id={noteId} className="text-xs text-text-muted">{helperText}</p>
       ) : null}
     </div>
   );
