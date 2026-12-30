@@ -116,7 +116,7 @@ export default async function DepartmentPage(props: { params: Promise<{ id: stri
               <p className="text-xs text-text-muted">
                 {[
                   c.code,
-                  c.credits && `${c.credits} credit ${c.credits === 1 ? 'hour' : 'hours'}`,
+                  c.credits && `${c.credits} credit ${c.credits === '1' ? 'hour' : 'hours'}`,
                   reviewed.get(c.id ?? '') ? `${reviewed.get(c.id ?? '')} ${reviewed.get(c.id ?? '') === 1 ? 'review' : 'reviews'}` : 'No reviews yet',
                 ].filter(Boolean).join(' · ')}
               </p>
