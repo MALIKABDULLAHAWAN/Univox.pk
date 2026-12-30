@@ -1,5 +1,5 @@
 /** Loads the plans of study in prisma/programs/*.json. Safe to repeat on every deploy. */
-import { createHash } from 'node:crypto';
+import { createHash, randomUUID } from 'node:crypto';
 import { existsSync, readdirSync, readFileSync } from 'node:fs';
 import type { Prisma, PrismaClient } from '@prisma/client';
 
@@ -51,7 +51,8 @@ export async function syncPrograms(prisma: PrismaClient, entries: UniversityProg
     const university = universities.get(entry.university);
     if (!university) throw new Error(`prisma/programs names an unknown university: ${entry.university}`);
     const stored = new Map(university.programs.map((p) => [p.slug, p.contentHash]));
-    const listed: Prisma.ProgramCreateManyInput[] = [];
+    const added: Prisma.ProgramCreateManyInput[] = [];
+    const addedCourses: Prisma.ProgramCourseCreateManyInput[] = [];
 
     // A name without a plan goes once the file has the plan under its own name.
     const inFile = new Set(entry.programs.map((p) => p.slug));
@@ -73,23 +74,31 @@ export async function syncPrograms(prisma: PrismaClient, entries: UniversityProg
         checkedOn: new Date(program.checked),
         contentHash,
       };
-      if (!program.semesters.length && !stored.has(program.slug)) {
-        listed.push({ universityId: university.id, slug: program.slug, ...facts });
-        continue;
-      }
       const courses = program.semesters.flatMap(({ semester, courses }) =>
         courses.map((course, position) => ({ semester, position, code: course.code, title: course.title, credits: course.credits }))
       );
+      if (!stored.has(program.slug)) {
+        const id = randomUUID();
+        added.push({ id, universityId: university.id, slug: program.slug, ...facts });
+        addedCourses.push(...courses.map((course) => ({ programId: id, ...course })));
+        continue;
+      }
       const key = { universityId_slug: { universityId: university.id, slug: program.slug } };
       // One transaction, so a page never shows half a plan.
-      await prisma.program.upsert({
+      await prisma.program.update({
         where: key,
-        create: { universityId: university.id, slug: program.slug, ...facts, courses: { createMany: { data: courses } } },
-        update: { ...facts, courses: { deleteMany: {}, createMany: { data: courses } } },
+        data: { ...facts, courses: { deleteMany: {}, createMany: { data: courses } } },
       });
       written++;
     }
-    if (listed.length) written += (await prisma.program.createMany({ data: listed })).count;
+    // New programs go in together: a deploy reaches the database from far away, so each trip counts.
+    if (added.length) {
+      await prisma.$transaction([
+        prisma.program.createMany({ data: added }),
+        prisma.programCourse.createMany({ data: addedCourses }),
+      ]);
+      written += added.length;
+    }
   }
   const total = entries.reduce((sum, e) => sum + e.programs.length, 0);
   const plans = entries.reduce((sum, e) => sum + e.programs.filter((p) => p.semesters.length).length, 0);

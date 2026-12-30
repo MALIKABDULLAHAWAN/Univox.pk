@@ -1,100 +1,632 @@
-{
- "university": "comsats-islamabad",
- "programs": [
-  {
-   "slug": "bs-software-engineering",
-   "name": "BS Software Engineering",
-   "level": "Bachelor",
-   "offeredBy": "Published on the Lahore campus Computer Science site",
-   "catalogueYear": "Spring 2022 onwards",
-   "totalCredits": 133,
-   "note": "A tentative plan for students who started from Spring 2022; newer batches may follow a different scheme. The page prints no credit hours for the elective slots. Pre-medical students must also pass two non-credit courses, Mathematics 1 (Semester 1) and Calculus 1 (Semester 2), within one year.",
-   "source": "https://lahore.comsats.edu.pk/cs/Files/BSSE-structure-SP22-Onwards.pdf",
-   "checked": "2026-12-24",
-   "semesters": [
-    {
-     "semester": 1,
-     "courses": [
-      {"code": "CSC101", "title": "Introduction to ICT", "credits": "3 (2-1)"},
-      {"code": "HUM100", "title": "English Comprehension and Composition", "credits": "3 (3-0)"},
-      {"code": "HUM110", "title": "Islamic Studies", "credits": "3 (3-0)"},
-      {"code": "HUM111", "title": "Pakistan Studies", "credits": "3 (3-0)"},
-      {"code": "PHY121", "title": "Applied Physics for Engineers", "credits": "4 (3-1)"}
-     ]
-    },
-    {
-     "semester": 2,
-     "courses": [
-      {"code": "CSC103", "title": "Programming Fundamentals", "credits": "4 (3-1)"},
-      {"code": "HUM102", "title": "Report Writing Skills", "credits": "3 (3-0)"},
-      {"code": "CSC291", "title": "Software Engineering Concepts", "credits": "3 (3-0)"},
-      {"code": "CSC102", "title": "Discrete Structures", "credits": "3 (3-0)"},
-      {"code": null, "title": "University Electives 1/4", "credits": null}
-     ]
-    },
-    {
-     "semester": 3,
-     "courses": [
-      {"code": "CSC241", "title": "Object Oriented Programming", "credits": "4 (3-1)"},
-      {"code": "CSE302", "title": "Software Quality Engineering", "credits": "3 (3-0)"},
-      {"code": "MTH231", "title": "Linear Algebra", "credits": "3 (3-0)"},
-      {"code": "MTH104", "title": "Calculus and Analytic Geometry", "credits": "3 (3-0)"},
-      {"code": null, "title": "University Electives 2/4", "credits": null}
-     ]
-    },
-    {
-     "semester": 4,
-     "courses": [
-      {"code": "CSC211", "title": "Data Structures and Algorithms", "credits": "4 (3-1)"},
-      {"code": "CSC340", "title": "Computer Networks", "credits": "4 (3-1)"},
-      {"code": "CSE303", "title": "Software Design and Architecture", "credits": "3 (2-1)"},
-      {"code": "HUM103", "title": "Communication Skills", "credits": "3 (3-0)"},
-      {"code": "MTH262", "title": "Statistics and Probability Theory", "credits": "3 (3-0)"}
-     ]
-    },
-    {
-     "semester": 5,
-     "courses": [
-      {"code": "CSC270", "title": "Database Systems", "credits": "4 (3-1)"},
-      {"code": "CSC323", "title": "Principles of Operating Systems", "credits": "4 (3-1)"},
-      {"code": "CSC410", "title": "Professional Practices", "credits": "3 (3-0)"},
-      {"code": "CSE305", "title": "Software Requirement Engineering", "credits": "3 (3-0)"},
-      {"code": null, "title": "Software Engineering Supporting Courses 1/3", "credits": null},
-      {"code": null, "title": "Software Engineering Elective Courses 1/5", "credits": null}
-     ]
-    },
-    {
-     "semester": 6,
-     "courses": [
-      {"code": "CSE325", "title": "Software Construction and Development", "credits": "3 (3-0)"},
-      {"code": "CSE327", "title": "Software Re-Engineering", "credits": "3 (3-0)"},
-      {"code": "CSC336", "title": "Web Technologies", "credits": "3 (2-1)"},
-      {"code": "CSC432", "title": "Information Security", "credits": "3 (3-0)"},
-      {"code": null, "title": "Software Engineering Elective Courses 2/5", "credits": null},
-      {"code": null, "title": "Software Engineering Elective Courses 3/5", "credits": null}
-     ]
-    },
-    {
-     "semester": 7,
-     "courses": [
-      {"code": "CSC356", "title": "Human Computer Interaction", "credits": "3 (2-1)"},
-      {"code": "CSE494", "title": "Software Project Management", "credits": "3 (3-0)"},
-      {"code": "CSE498", "title": "Senior Design Project I", "credits": "2 (0-2)"},
-      {"code": null, "title": "Software Engineering Supporting Courses 2/3", "credits": null},
-      {"code": null, "title": "Software Engineering Elective Courses 4/5", "credits": null}
-     ]
-    },
-    {
-     "semester": 8,
-     "courses": [
-      {"code": "CSE499", "title": "Senior Design Project II", "credits": "4 (0-4)"},
-      {"code": null, "title": "University Electives 3/4", "credits": null},
-      {"code": null, "title": "University Electives 4/4", "credits": null},
-      {"code": null, "title": "Software Engineering Supporting Courses 3/3", "credits": null},
-      {"code": null, "title": "Computer Science Elective Courses 5/5", "credits": null}
-     ]
-    }
-   ]
-  }
- ]
-}
+{"university": "comsats-islamabad", "programs": [
+ {"slug": "bs-software-engineering", "name": "BS Software Engineering", "level": "Bachelor", "offeredBy": "Published on the Lahore campus Computer Science site", "catalogueYear": "Spring 2022 onwards", "totalCredits": 133, "note": "A tentative plan for students who started from Spring 2022; newer batches may follow a different scheme. The page prints no credit hours for the elective slots. Pre-medical students must also pass two non-credit courses, Mathematics 1 (Semester 1) and Calculus 1 (Semester 2), within one year.", "source": "https://lahore.comsats.edu.pk/cs/Files/BSSE-structure-SP22-Onwards.pdf", "checked": "2026-12-24", "semesters": [
+  {"semester": 1, "courses": [
+   {"code": "CSC101", "title": "Introduction to ICT", "credits": "3 (2-1)"},
+   {"code": "HUM100", "title": "English Comprehension and Composition", "credits": "3 (3-0)"},
+   {"code": "HUM110", "title": "Islamic Studies", "credits": "3 (3-0)"},
+   {"code": "HUM111", "title": "Pakistan Studies", "credits": "3 (3-0)"},
+   {"code": "PHY121", "title": "Applied Physics for Engineers", "credits": "4 (3-1)"}
+  ]},
+  {"semester": 2, "courses": [
+   {"code": "CSC103", "title": "Programming Fundamentals", "credits": "4 (3-1)"},
+   {"code": "HUM102", "title": "Report Writing Skills", "credits": "3 (3-0)"},
+   {"code": "CSC291", "title": "Software Engineering Concepts", "credits": "3 (3-0)"},
+   {"code": "CSC102", "title": "Discrete Structures", "credits": "3 (3-0)"},
+   {"code": null, "title": "University Electives 1/4", "credits": null}
+  ]},
+  {"semester": 3, "courses": [
+   {"code": "CSC241", "title": "Object Oriented Programming", "credits": "4 (3-1)"},
+   {"code": "CSE302", "title": "Software Quality Engineering", "credits": "3 (3-0)"},
+   {"code": "MTH231", "title": "Linear Algebra", "credits": "3 (3-0)"},
+   {"code": "MTH104", "title": "Calculus and Analytic Geometry", "credits": "3 (3-0)"},
+   {"code": null, "title": "University Electives 2/4", "credits": null}
+  ]},
+  {"semester": 4, "courses": [
+   {"code": "CSC211", "title": "Data Structures and Algorithms", "credits": "4 (3-1)"},
+   {"code": "CSC340", "title": "Computer Networks", "credits": "4 (3-1)"},
+   {"code": "CSE303", "title": "Software Design and Architecture", "credits": "3 (2-1)"},
+   {"code": "HUM103", "title": "Communication Skills", "credits": "3 (3-0)"},
+   {"code": "MTH262", "title": "Statistics and Probability Theory", "credits": "3 (3-0)"}
+  ]},
+  {"semester": 5, "courses": [
+   {"code": "CSC270", "title": "Database Systems", "credits": "4 (3-1)"},
+   {"code": "CSC323", "title": "Principles of Operating Systems", "credits": "4 (3-1)"},
+   {"code": "CSC410", "title": "Professional Practices", "credits": "3 (3-0)"},
+   {"code": "CSE305", "title": "Software Requirement Engineering", "credits": "3 (3-0)"},
+   {"code": null, "title": "Software Engineering Supporting Courses 1/3", "credits": null},
+   {"code": null, "title": "Software Engineering Elective Courses 1/5", "credits": null}
+  ]},
+  {"semester": 6, "courses": [
+   {"code": "CSE325", "title": "Software Construction and Development", "credits": "3 (3-0)"},
+   {"code": "CSE327", "title": "Software Re-Engineering", "credits": "3 (3-0)"},
+   {"code": "CSC336", "title": "Web Technologies", "credits": "3 (2-1)"},
+   {"code": "CSC432", "title": "Information Security", "credits": "3 (3-0)"},
+   {"code": null, "title": "Software Engineering Elective Courses 2/5", "credits": null},
+   {"code": null, "title": "Software Engineering Elective Courses 3/5", "credits": null}
+  ]},
+  {"semester": 7, "courses": [
+   {"code": "CSC356", "title": "Human Computer Interaction", "credits": "3 (2-1)"},
+   {"code": "CSE494", "title": "Software Project Management", "credits": "3 (3-0)"},
+   {"code": "CSE498", "title": "Senior Design Project I", "credits": "2 (0-2)"},
+   {"code": null, "title": "Software Engineering Supporting Courses 2/3", "credits": null},
+   {"code": null, "title": "Software Engineering Elective Courses 4/5", "credits": null}
+  ]},
+  {"semester": 8, "courses": [
+   {"code": "CSE499", "title": "Senior Design Project II", "credits": "4 (0-4)"},
+   {"code": null, "title": "University Electives 3/4", "credits": null},
+   {"code": null, "title": "University Electives 4/4", "credits": null},
+   {"code": null, "title": "Software Engineering Supporting Courses 3/3", "credits": null},
+   {"code": null, "title": "Computer Science Elective Courses 5/5", "credits": null}
+  ]}
+ ]},
+ {"slug": "bs-computer-science", "name": "BS Computer Science", "level": "Bachelor", "offeredBy": "Department of Computer Science (plan published by the Lahore campus)", "catalogueYear": "Effective from Spring 2022", "totalCredits": 133, "note": "The campus also links a structure for Spring 2023 onwards, so newer batches may follow a different plan. No credits are printed for the elective slots. Mathematics 1 (Semester 1) and Calculus 1 (Semester 2) are also listed, marked with an asterisk.", "source": "https://lahore.comsats.edu.pk/cs/Files/BSCS-structure-SP22-Onwards.pdf", "checked": "2026-12-30", "semesters": [
+  {"semester": 1, "courses": [
+   {"code": "CSC101", "title": "Introduction to ICT", "credits": "3 (2-1)"},
+   {"code": "HUM100", "title": "English Comprehension and Composition", "credits": "3 (3-0)"},
+   {"code": "HUM110", "title": "Islamic Studies", "credits": "3 (3-0)"},
+   {"code": "HUM111", "title": "Pakistan Studies", "credits": "3 (3-0)"},
+   {"code": "PHY121", "title": "Applied Physics for Engineers", "credits": "4 (3-1)"}
+  ]},
+  {"semester": 2, "courses": [
+   {"code": "CSC103", "title": "Programming Fundamentals", "credits": "4 (3-1)"},
+   {"code": "HUM102", "title": "Report Writing Skills", "credits": "3 (3-0)"},
+   {"code": "EEE241", "title": "Digital Logic Design", "credits": "4 (3-1)"},
+   {"code": "CSC102", "title": "Discrete Structures", "credits": "3 (3-0)"},
+   {"code": null, "title": "University Electives 1/4", "credits": null}
+  ]},
+  {"semester": 3, "courses": [
+   {"code": "CSC241", "title": "Object Oriented Programming", "credits": "4 (3-1)"},
+   {"code": "CSC291", "title": "Software Engineering Concepts", "credits": "3 (3-0)"},
+   {"code": "MTH231", "title": "Linear Algebra", "credits": "3 (3-0)"},
+   {"code": "MTH104", "title": "Calculus and Analytic Geometry", "credits": "3 (3-0)"},
+   {"code": null, "title": "University Electives 2/4", "credits": null}
+  ]},
+  {"semester": 4, "courses": [
+   {"code": "CSC211", "title": "Data Structures and Algorithms", "credits": "4 (3-1)"},
+   {"code": "CSC340", "title": "Computer Networks", "credits": "4 (3-1)"},
+   {"code": "CSC325", "title": "Computer Organization and Assembly Language", "credits": "4 (3-1)"},
+   {"code": "HUM103", "title": "Communication Skills", "credits": "3 (3-0)"},
+   {"code": null, "title": "Computer Science Supporting Courses 1/3", "credits": null}
+  ]},
+  {"semester": 5, "courses": [
+   {"code": "CSC270", "title": "Database Systems", "credits": "4 (3-1)"},
+   {"code": "CSC323", "title": "Principles of Operating Systems", "credits": "4 (3-1)"},
+   {"code": "CSC410", "title": "Professional Practices", "credits": "3 (3-0)"},
+   {"code": "MTH262", "title": "Statistics and Probability Theory", "credits": "3 (3-0)"},
+   {"code": null, "title": "Computer Science Supporting Courses 2/3", "credits": null},
+   {"code": null, "title": "Computer Science Elective Courses 1/5", "credits": null}
+  ]},
+  {"semester": 6, "courses": [
+   {"code": "CSC312", "title": "Theory of Automata", "credits": "3 (3-0)"},
+   {"code": "CSC301", "title": "Design and Analysis of Algorithms", "credits": "3 (3-0)"},
+   {"code": "CSC334", "title": "Parallel and Distributed Computing", "credits": "3 (2-1)"},
+   {"code": "CSC432", "title": "Information Security", "credits": "3 (3-0)"},
+   {"code": null, "title": "Computer Science Elective Courses 2/5", "credits": null},
+   {"code": null, "title": "Computer Science Elective Courses 3/5", "credits": null}
+  ]},
+  {"semester": 7, "courses": [
+   {"code": "CSC441", "title": "Compiler Construction", "credits": "3 (2-1)"},
+   {"code": "CSC462", "title": "Artificial Intelligence", "credits": "4 (3-1)"},
+   {"code": "CSC498", "title": "Senior Design Project I", "credits": "2 (0-2)"},
+   {"code": null, "title": "Computer Science Supporting Courses 3/3", "credits": null},
+   {"code": null, "title": "Computer Science Elective Courses 4/5", "credits": null}
+  ]},
+  {"semester": 8, "courses": [
+   {"code": "CSC499", "title": "Senior Design Project II", "credits": "4 (0-4)"},
+   {"code": null, "title": "University Electives 3/4", "credits": null},
+   {"code": null, "title": "University Electives 4/4", "credits": null},
+   {"code": null, "title": "Computer Science Elective Courses 5/5", "credits": null}
+  ]}
+ ]},
+ {"slug": "bs-artificial-intelligence", "name": "BS Artificial Intelligence", "level": "Bachelor", "offeredBy": "Department of Computer Science (plan published by the Lahore campus)", "catalogueYear": "Effective from Spring 2022", "totalCredits": 132, "note": "Newer batches may follow a different plan. No credits are printed for the elective slots. Mathematics 1 (Semester 1) and Calculus 1 (Semester 2) are also listed, marked with an asterisk.", "source": "https://lahore.comsats.edu.pk/cs/downloads/Spring2023Batch.pdf", "checked": "2026-12-30", "semesters": [
+  {"semester": 1, "courses": [
+   {"code": "CSC101", "title": "Introduction to ICT", "credits": "3"},
+   {"code": "HUM100", "title": "English Comprehension and Composition", "credits": "3"},
+   {"code": "HUM110", "title": "Islamic Studies", "credits": "3"},
+   {"code": "HUM111", "title": "Pakistan Studies", "credits": "3"},
+   {"code": null, "title": "University Electives 1/4", "credits": null}
+  ]},
+  {"semester": 2, "courses": [
+   {"code": "CSC103", "title": "Programming Fundamentals", "credits": "4"},
+   {"code": "HUM102", "title": "Report Writing Skills", "credits": "3"},
+   {"code": "EEE241", "title": "Digital Logic Design", "credits": "4"},
+   {"code": "CSC102", "title": "Discrete Structures", "credits": "3"},
+   {"code": "CSC291", "title": "Software Engineering Concepts", "credits": "3"}
+  ]},
+  {"semester": 3, "courses": [
+   {"code": "CSC241", "title": "Object Oriented Programming", "credits": "4"},
+   {"code": "HUM103", "title": "Communication Skills", "credits": "3"},
+   {"code": "MTH231", "title": "Linear Algebra", "credits": "3"},
+   {"code": "MTH104", "title": "Calculus and Analytic Geometry", "credits": "3"},
+   {"code": "AIC262", "title": "Introduction to Artificial Intelligence", "credits": "4"}
+  ]},
+  {"semester": 4, "courses": [
+   {"code": "CSC211", "title": "Data Structures and Algorithms", "credits": "4"},
+   {"code": "CSC340", "title": "Computer Networks", "credits": "4"},
+   {"code": "CSC325", "title": "Computer Organization and Assembly Language", "credits": "4"},
+   {"code": "AIC270", "title": "Programming for Artificial Intelligence", "credits": "3"},
+   {"code": null, "title": "University Electives 2/4", "credits": null}
+  ]},
+  {"semester": 5, "courses": [
+   {"code": "CSC270", "title": "Database Systems", "credits": "4"},
+   {"code": "CSC323", "title": "Principles of Operating Systems", "credits": "4"},
+   {"code": "AIC410", "title": "Professional Practices in AI", "credits": "3"},
+   {"code": "MTH262", "title": "Statistics and Probability Theory", "credits": "3"},
+   {"code": "AIC372", "title": "Knowledge Representation and Reasoning", "credits": "3"},
+   {"code": null, "title": "Artificial Intelligence Elective Courses 1/4", "credits": null}
+  ]},
+  {"semester": 6, "courses": [
+   {"code": "MTH242", "title": "Differential Equations", "credits": "3"},
+   {"code": "CSC301", "title": "Design and Analysis of Algorithms", "credits": "3"},
+   {"code": "CSC334", "title": "Parallel and Distributed Computing", "credits": "3"},
+   {"code": "AIC354", "title": "Machine Learning Fundamentals", "credits": "3"},
+   {"code": "AIC365", "title": "Natural Language Processing", "credits": "3"},
+   {"code": null, "title": "Artificial Intelligence Elective Courses 2/4", "credits": null}
+  ]},
+  {"semester": 7, "courses": [
+   {"code": "CSC432", "title": "Information Security", "credits": "3"},
+   {"code": "AIC380", "title": "Artificial Neural Networks", "credits": "3"},
+   {"code": "AIC498", "title": "Final Year Project-I", "credits": "2"},
+   {"code": "AIC341", "title": "Introduction to Computer Vision", "credits": "3"},
+   {"code": null, "title": "Artificial Intelligence Elective Courses 3/4", "credits": null}
+  ]},
+  {"semester": 8, "courses": [
+   {"code": "AIC499", "title": "Final Year Project-II", "credits": "4"},
+   {"code": null, "title": "University Electives 3/4", "credits": null},
+   {"code": null, "title": "University Electives 4/4", "credits": null},
+   {"code": null, "title": "Artificial Intelligence Elective Courses 4/4", "credits": null}
+  ]}
+ ]},
+ {"slug": "bs-computer-engineering", "name": "BS Computer Engineering", "level": "Bachelor", "offeredBy": "Department of Computer Engineering (plan published by the Lahore campus)", "catalogueYear": "Effective from Fall 2025", "totalCredits": 134, "note": "134 is the minimum; some electives carry 3 or 4 credits, so the total can reach 138.", "source": "https://lahore.comsats.edu.pk/ce/downloads/sos-bsce.pdf", "checked": "2026-12-30", "semesters": [
+  {"semester": 1, "courses": [
+   {"code": "HUM104", "title": "Functional English", "credits": "3 (3-0)"},
+   {"code": "HUM112", "title": "Islamic Studies", "credits": "2 (2-0)"},
+   {"code": "MTH104", "title": "Calculus and Analytic Geometry", "credits": "3 (3-0)"},
+   {"code": "PHY124", "title": "Applied Physics", "credits": "3 (2-1)"},
+   {"code": "CSC101", "title": "Applications of Information and Communication Technologies", "credits": "3 (2-1)"},
+   {"code": "MTH211", "title": "Discrete Mathematics", "credits": "3 (3-0)"}
+  ]},
+  {"semester": 2, "courses": [
+   {"code": "HUM113", "title": "Ideology and Constitution of Pakistan", "credits": "2 (2-0)"},
+   {"code": "MTH231", "title": "Linear Algebra", "credits": "3 (3-0)"},
+   {"code": "CPE214", "title": "Computer-Aided Engineering Design", "credits": "1 (0-1)"},
+   {"code": "CSC103", "title": "Programming Fundamentals", "credits": "4 (3-1)"},
+   {"code": "CPE122", "title": "Linear Circuit Analysis", "credits": "4 (3-1)"},
+   {"code": null, "title": "Arts and Humanities Elective", "credits": "2 (2-0)"}
+  ]},
+  {"semester": 3, "courses": [
+   {"code": "MTH242", "title": "Differential Equations", "credits": "3 (3-0)"},
+   {"code": "CSC291", "title": "Software Engineering", "credits": "3 (3-0)"},
+   {"code": "CSC241", "title": "Object Oriented Programming", "credits": "4 (3-1)"},
+   {"code": "CPE241", "title": "Digital Logic Design", "credits": "4 (3-1)"},
+   {"code": "CPE231", "title": "Electronic Devices and Circuits", "credits": "4 (3-1)"}
+  ]},
+  {"semester": 4, "courses": [
+   {"code": "CPE251", "title": "Probability Methods in Engineering", "credits": "3 (3-0)"},
+   {"code": "CPE223", "title": "Signals and Systems", "credits": "4 (3-1)"},
+   {"code": "CSC211", "title": "Data Structures", "credits": "4 (3-1)"},
+   {"code": "CSC270", "title": "Database Systems", "credits": "4 (3-1)"},
+   {"code": null, "title": "Natural Sciences Elective", "credits": "3"}
+  ]},
+  {"semester": 5, "courses": [
+   {"code": "ECO290", "title": "Fundamentals of Engineering Economics", "credits": "2 (2-0)"},
+   {"code": "CPE343", "title": "Computer Organization and Architecture", "credits": "4 (3-1)"},
+   {"code": "CPE324", "title": "Digital Signal Processing", "credits": "4 (3-1)"},
+   {"code": "CSC323", "title": "Operating Systems", "credits": "3 (2-1)"},
+   {"code": "CPE342", "title": "Microprocessor Systems and Interfacing", "credits": "4 (3-1)"}
+  ]},
+  {"semester": 6, "courses": [
+   {"code": "CPE344", "title": "Digital System Design", "credits": "4 (3-1)"},
+   {"code": "CPE314", "title": "Data Communication and Computer Networks", "credits": "4 (3-1)"},
+   {"code": "CPE462", "title": "Artificial Intelligence", "credits": "3 (2-1)"},
+   {"code": "HUM120", "title": "Expository Writing", "credits": "3 (3-0)"},
+   {"code": null, "title": "Computer Engineering Depth Elective I", "credits": "4 (3-1)"}
+  ]},
+  {"semester": 7, "courses": [
+   {"code": "EGG103", "title": "Workplace Safety and Health", "credits": "1 (1-0)"},
+   {"code": "MGT207", "title": "Introduction to Project Management", "credits": "2 (2-0)"},
+   {"code": "CPE345", "title": "Embedded Systems Workshop", "credits": "1 (0-1)"},
+   {"code": "EGG498", "title": "Final Year Project (Part I)", "credits": "3 (0-3)"},
+   {"code": null, "title": "Computer Engineering Depth Elective II", "credits": "3 or 4"},
+   {"code": null, "title": "Multi-Disciplinary Engineering Elective I", "credits": "3"},
+   {"code": "HUM117", "title": "Pakistan Studies", "credits": "2 (2-0)"},
+   {"code": "HUM161", "title": "Understanding of Holy Quran-I (Fehm-e-Quran-I)", "credits": "1 (0-1)"}
+  ]},
+  {"semester": 8, "courses": [
+   {"code": "HUM208", "title": "Civics and Community Engagement", "credits": "2 (2-0)"},
+   {"code": "MGT250", "title": "Introduction to Entrepreneurship", "credits": "2 (2-0)"},
+   {"code": "EGG499", "title": "Final Year Project (Part II)", "credits": "3 (0-3)"},
+   {"code": null, "title": "Computer Engineering Depth Elective III", "credits": "3 or 4"},
+   {"code": null, "title": "Multi-Disciplinary Engineering Elective", "credits": "3 or 4"},
+   {"code": "HUM162", "title": "Understanding of Holy Quran-II (Fehm-e-Quran-II)", "credits": "1 (0-1)"}
+  ]}
+ ]},
+ {"slug": "bs-electrical-engineering", "name": "BS Electrical Engineering", "level": "Bachelor", "offeredBy": "Department of Electrical Engineering (plan published by the Lahore campus)", "catalogueYear": "Effective from Fall 2023", "totalCredits": 133, "note": "The document gives 133 to 136 credits, because some electives carry 3 or 4 credits.", "source": "https://lahore.comsats.edu.pk/ee/downloads/sos-bsee.pdf", "checked": "2026-12-30", "semesters": [
+  {"semester": 1, "courses": [
+   {"code": "HUM104", "title": "Functional English", "credits": "3 (3-0)"},
+   {"code": "CSC101", "title": "Applications of Information and Communication Technologies", "credits": "3 (2-1)"},
+   {"code": "PHY124", "title": "Applied Physics", "credits": "3 (2-1)"},
+   {"code": "MTH114", "title": "Calculus and Analytic Geometry", "credits": "3 (3-0)"},
+   {"code": "EEE121", "title": "Electric Circuits Analysis I", "credits": "4 (3-1)"},
+   {"code": "EEE113", "title": "Engineering Drawing", "credits": "1 (0-1)"}
+  ]},
+  {"semester": 2, "courses": [
+   {"code": "HUM112", "title": "Islamic Studies", "credits": "2 (2-0)"},
+   {"code": "MTH105", "title": "Multivariable Calculus", "credits": "3 (3-0)"},
+   {"code": "CSC103", "title": "Programming Fundamentals", "credits": "4 (3-1)"},
+   {"code": "EEE222", "title": "Electric Circuits Analysis II", "credits": "4 (3-1)"},
+   {"code": "EEE241", "title": "Digital Logic Design", "credits": "4 (3-1)"}
+  ]},
+  {"semester": 3, "courses": [
+   {"code": "MTH231", "title": "Linear Algebra", "credits": "3 (3-0)"},
+   {"code": "MTH242", "title": "Differential Equations", "credits": "3 (3-0)"},
+   {"code": "CSC241", "title": "Object Oriented Programming", "credits": "4 (3-1)"},
+   {"code": "EEE231", "title": "Electronics I", "credits": "4 (3-1)"},
+   {"code": "EEE251", "title": "Probability Methods in Engineering", "credits": "3 (3-0)"}
+  ]},
+  {"semester": 4, "courses": [
+   {"code": "HUM208", "title": "Civics and Community Engagement", "credits": "2 (2-0)"},
+   {"code": "EEE223", "title": "Signals and Systems", "credits": "4 (3-1)"},
+   {"code": "EEE261", "title": "Electromagnetic Theory", "credits": "3 (3-0)"},
+   {"code": "EEE371", "title": "Electric Machines", "credits": "4 (3-1)"},
+   {"code": "CSC211", "title": "Data Structures", "credits": "4 (3-1)"}
+  ]},
+  {"semester": 5, "courses": [
+   {"code": "EEE351", "title": "Principles of Communication Systems", "credits": "4 (3-1)"},
+   {"code": "HUM113", "title": "Ideology and Constitution of Pakistan", "credits": "2 (2-0)"},
+   {"code": "EEE325", "title": "Control Systems", "credits": "4 (3-1)"},
+   {"code": null, "title": "Depth Elective (Core)-I", "credits": "3 or 4"},
+   {"code": "EEE342", "title": "Microprocessor Systems and Interfacing", "credits": "4 (3-1)"}
+  ]},
+  {"semester": 6, "courses": [
+   {"code": "HUM120", "title": "Expository Writing", "credits": "3 (3-0)"},
+   {"code": "MTH375", "title": "Numerical Computations", "credits": "3 (2-1)"},
+   {"code": "EEE324", "title": "Digital Signal Processing", "credits": "4 (3-1)"},
+   {"code": null, "title": "Depth Elective (Core)-II", "credits": "3 or 4"},
+   {"code": "EEE375", "title": "Power Distribution and Utilization", "credits": "4 (3-1)"}
+  ]},
+  {"semester": 7, "courses": [
+   {"code": null, "title": "Arts and Humanities Elective", "credits": "2 (2-0)"},
+   {"code": "EGG101", "title": "Engineering Professionalism", "credits": "3 (3-0)"},
+   {"code": "ECO290", "title": "Fundamentals of Engineering Economics", "credits": "2 (2-0)"},
+   {"code": null, "title": "Depth Elective-I", "credits": "4 (3-1)"},
+   {"code": null, "title": "Depth Elective-II", "credits": "3"},
+   {"code": "EGG498", "title": "Final Year Project (Part I)", "credits": "3 (0-3)"}
+  ]},
+  {"semester": 8, "courses": [
+   {"code": "MEE102", "title": "Engineering Mechanics and Thermodynamics", "credits": "3 (3-0)"},
+   {"code": "MGT250", "title": "Introduction to Entrepreneurship", "credits": "2 (2-0)"},
+   {"code": "MGT462", "title": "Project Planning and Management", "credits": "3 (3-0)"},
+   {"code": null, "title": "Depth Elective-III", "credits": "3 or 4"},
+   {"code": "EGG499", "title": "Final Year Project (Part II)", "credits": "3 (0-3)"}
+  ]}
+ ]},
+ {"slug": "bs-chemical-engineering", "name": "BS Chemical Engineering", "level": "Bachelor", "offeredBy": "Department of Chemical Engineering (Lahore campus)", "catalogueYear": "Fall 2026 intake", "totalCredits": 140, "note": "The internship is done in the summer semester after Semester 6 and carries no credit.", "source": "https://lahore.comsats.edu.pk/chemical/downloads/sos-FA26.pdf", "checked": "2026-12-30", "semesters": [
+  {"semester": 1, "courses": [
+   {"code": "MTH101", "title": "Calculus I", "credits": "3 (3-0)"},
+   {"code": "PHY132", "title": "Physics for Chemical Engineers", "credits": "4 (3-1)"},
+   {"code": "EEE113", "title": "Engineering Drawing", "credits": "1 (0-1)"},
+   {"code": "HUM104", "title": "Functional English", "credits": "3 (3-0)"},
+   {"code": "CHE111", "title": "Introduction to Chemical Engineering", "credits": "2 (2-0)"},
+   {"code": "CHE141", "title": "General Engineering", "credits": "3 (2-1)"},
+   {"code": "HUM161", "title": "Fehm-e-Quran I", "credits": "1 (0-1)"}
+  ]},
+  {"semester": 2, "courses": [
+   {"code": "MTH102", "title": "Calculus II", "credits": "3 (3-0)"},
+   {"code": "CHM100", "title": "Chemistry I", "credits": "4 (3-1)"},
+   {"code": "HUM208", "title": "Civics and Community Engagement", "credits": "2 (2-0)"},
+   {"code": "HUM112", "title": "Islamic Studies", "credits": "2 (2-0)"},
+   {"code": "CHE113", "title": "Chemical Process Principles", "credits": "3 (3-0)"},
+   {"code": "HUM120", "title": "Expository Writing", "credits": "3 (3-0)"},
+   {"code": "EGG100", "title": "Year 1 Project", "credits": "1 (0-1)"}
+  ]},
+  {"semester": 3, "courses": [
+   {"code": "MTH242", "title": "Differential Equations", "credits": "3 (3-0)"},
+   {"code": "EEE111", "title": "Introduction to Computers and Computing", "credits": "1 (0-1)"},
+   {"code": "HUM123", "title": "Fundamentals of Philosophy", "credits": "2 (2-0)"},
+   {"code": "HUM113", "title": "Ideology and Constitution of Pakistan", "credits": "2 (2-0)"},
+   {"code": "CHM201", "title": "Chemistry II", "credits": "4 (3-1)"},
+   {"code": "CHE214", "title": "Fluid Mechanics for Chemical Engineers", "credits": "4 (3-1)"},
+   {"code": "HUM117", "title": "Pakistan Studies", "credits": "2 (2-0)"}
+  ]},
+  {"semester": 4, "courses": [
+   {"code": "CSC141", "title": "Introduction to Computer Programming", "credits": "4 (3-1)"},
+   {"code": "CHE223", "title": "Fuels and Energy", "credits": "3 (2-1)"},
+   {"code": "CHE112", "title": "Particulate Technology", "credits": "3 (2-1)"},
+   {"code": "CHE215", "title": "Thermodynamics I for Chemical Engineers", "credits": "2 (2-0)"},
+   {"code": "CHE221", "title": "Chemical Process Industries", "credits": "2 (2-0)"},
+   {"code": "CHE222", "title": "Transport Phenomena", "credits": "3 (3-0)"},
+   {"code": "EGG200", "title": "Year 2 Project", "credits": "1 (0-1)"}
+  ]},
+  {"semester": 5, "courses": [
+   {"code": "MTH375", "title": "Numerical Computations", "credits": "4 (3-1)"},
+   {"code": "HUM130", "title": "Fundamentals of Sociology", "credits": "2 (2-0)"},
+   {"code": "CHE316", "title": "Unit Processes", "credits": "2 (2-0)"},
+   {"code": "CHE324", "title": "Mass Transfer Operations", "credits": "4 (3-1)"},
+   {"code": "CHE325", "title": "Heat Transfer Operations", "credits": "4 (3-1)"},
+   {"code": "CHE313", "title": "Occupational Health and Safety", "credits": "1 (1-0)"},
+   {"code": "HUM162", "title": "Fehm-e-Quran II", "credits": "1 (0-1)"}
+  ]},
+  {"semester": 6, "courses": [
+   {"code": "ECO302", "title": "Process Economics", "credits": "3 (3-0)"},
+   {"code": "CHE331", "title": "Chemical Reaction Engineering", "credits": "4 (3-1)"},
+   {"code": "CHE332", "title": "Thermodynamics II for Chemical Engineers", "credits": "3 (2-1)"},
+   {"code": "CHE333", "title": "Simultaneous Heat and Mass Transfer Operations", "credits": "4 (3-1)"},
+   {"code": "CHE242", "title": "Engineering Materials", "credits": "2 (2-0)"},
+   {"code": "EGG300", "title": "Year 3 Project", "credits": "1 (0-1)"},
+   {"code": "EGG497", "title": "Internship (summer after Semester 6)", "credits": "0"}
+  ]},
+  {"semester": 7, "courses": [
+   {"code": "CHE426", "title": "Process Instrumentation", "credits": "2 (2-0)"},
+   {"code": "CHE427", "title": "Process Control", "credits": "3 (2-1)"},
+   {"code": "CHE435", "title": "Chemical Engineering Plant Design", "credits": "3 (3-0)"},
+   {"code": "CHE437", "title": "Process Modeling and Simulation", "credits": "3 (2-1)"},
+   {"code": null, "title": "Elective I", "credits": "3 (3-0)"},
+   {"code": "EGG498", "title": "Final Year Project (Part I)", "credits": "3 (0-3)"}
+  ]},
+  {"semester": 8, "courses": [
+   {"code": "CHE429", "title": "Maintenance Engineering and Safety", "credits": "2 (2-0)"},
+   {"code": "CHE438", "title": "Biochemical Engineering", "credits": "3 (3-0)"},
+   {"code": "CHE447", "title": "Artificial Intelligence for Chemical Engineers", "credits": "3 (3-0)"},
+   {"code": "ENP475", "title": "International Entrepreneurship", "credits": "3 (3-0)"},
+   {"code": null, "title": "Elective II", "credits": "3 (3-0)"},
+   {"code": "EGG499", "title": "Final Year Project (Part II)", "credits": "3 (0-3)"}
+  ]}
+ ]},
+ {"slug": "bs-business-administration", "name": "BS Business Administration", "level": "Bachelor", "offeredBy": "Department of Management Sciences (plan published by the Lahore campus)", "catalogueYear": null, "totalCredits": 132, "note": null, "source": "https://lahore.comsats.edu.pk/ms/bsba.aspx", "checked": "2026-12-30", "semesters": [
+  {"semester": 1, "courses": [
+   {"code": "MGT161", "title": "Quantitative Analysis for Management I", "credits": "3"},
+   {"code": "HUM104", "title": "Functional English", "credits": "3"},
+   {"code": "CSC101", "title": "Applications of Information and Communication Technologies", "credits": "3 (2-1)"},
+   {"code": "MGT100", "title": "Introduction to Business", "credits": "3"},
+   {"code": "HUM112", "title": "Islamic Studies", "credits": "2"},
+   {"code": "MGT132", "title": "Principles of Accounting", "credits": "3"}
+  ]},
+  {"semester": 2, "courses": [
+   {"code": "MGT191", "title": "Financial Accounting", "credits": "3"},
+   {"code": "MGT162", "title": "Quantitative Analysis for Management II", "credits": "3"},
+   {"code": "MGT210", "title": "Fundamentals of Marketing", "credits": "3"},
+   {"code": "HUM120", "title": "Expository Writing", "credits": "3"},
+   {"code": "MGT101", "title": "Introduction to Management", "credits": "3"},
+   {"code": "HUM113", "title": "Ideology and Constitution of Pakistan", "credits": "2"}
+  ]},
+  {"semester": 3, "courses": [
+   {"code": "ACC201", "title": "Cost and Management Accounting", "credits": "3"},
+   {"code": "HUM122", "title": "Fundamentals of Psychology", "credits": "2"},
+   {"code": "MGT311", "title": "Marketing Management in Digital Era", "credits": "3"},
+   {"code": "MGT173", "title": "Programming Language for Business Analytics", "credits": "3"},
+   {"code": "CSC210", "title": "Professional Practices", "credits": "2"},
+   {"code": "MGT300", "title": "Organizational Behavior", "credits": "3"}
+  ]},
+  {"semester": 4, "courses": [
+   {"code": "FSN246", "title": "Contemporary Nutrition", "credits": "3"},
+   {"code": "MGT232", "title": "Business Finance", "credits": "3"},
+   {"code": "MGT250", "title": "Introduction to Entrepreneurship", "credits": "2"},
+   {"code": "HUM208", "title": "Civics and Community Engagement", "credits": "2"},
+   {"code": "MGT243", "title": "E-Business", "credits": "3"},
+   {"code": "HRM350", "title": "Human Resource Management", "credits": "3"},
+   {"code": "MGT399", "title": "Internship", "credits": "3"}
+  ]},
+  {"semester": 5, "courses": [
+   {"code": "MGT330", "title": "Financial Management", "credits": "3"},
+   {"code": null, "title": "Language Elective", "credits": "3"},
+   {"code": "MTH264", "title": "Statistical Inference", "credits": "3"},
+   {"code": "MGT387", "title": "Databases for Business", "credits": "3 (2-1)"},
+   {"code": "LAW300", "title": "Corporate Law", "credits": "3"},
+   {"code": "ECO400", "title": "Business Economics", "credits": "3"}
+  ]},
+  {"semester": 6, "courses": [
+   {"code": "MGT362", "title": "Production and Operations Management", "credits": "3"},
+   {"code": "MGT380", "title": "Global Business Management", "credits": "3"},
+   {"code": "MGT301", "title": "Research Tools and Techniques", "credits": "3"},
+   {"code": null, "title": "Major Specialization 1", "credits": "3"},
+   {"code": null, "title": "Major Specialization 2", "credits": "3"}
+  ]},
+  {"semester": 7, "courses": [
+   {"code": "MGT461", "title": "Project Management", "credits": "3"},
+   {"code": "MGT401", "title": "Corporate Governance", "credits": "3"},
+   {"code": null, "title": "Major Specialization 3", "credits": "3"},
+   {"code": null, "title": "Major Specialization 4", "credits": "3"},
+   {"code": null, "title": "Major Specialization 5", "credits": "3"}
+  ]},
+  {"semester": 8, "courses": [
+   {"code": "MGT499", "title": "Capstone Project", "credits": "3"},
+   {"code": "MGT470", "title": "Strategic Management", "credits": "3"},
+   {"code": null, "title": "Major Specialization 6", "credits": "3"},
+   {"code": null, "title": "Major Specialization 7", "credits": "3"},
+   {"code": null, "title": "Major Specialization 8", "credits": "3"}
+  ]}
+ ]},
+ {"slug": "bs-business-data-analytics", "name": "BS Business Data Analytics", "level": "Bachelor", "offeredBy": "Department of Management Sciences (plan published by the Lahore campus)", "catalogueYear": null, "totalCredits": null, "note": "The document prints 21 as the Semester 5 total, but the courses it lists there add up to 18. It states no program total.", "source": "https://lahore.comsats.edu.pk/ms/files/sos-bbd.pdf", "checked": "2026-12-30", "semesters": [
+  {"semester": 1, "courses": [
+   {"code": "MGT173", "title": "Programming Language for Business Analytics", "credits": "3 (2-1)"},
+   {"code": "MGT132", "title": "Principles of Accounting", "credits": "3 (3-0)"},
+   {"code": "MGT101", "title": "Introduction to Management", "credits": "3 (3-0)"},
+   {"code": "MGT172", "title": "Mathematics for Business Analytics", "credits": "3 (3-0)"},
+   {"code": "MGT171", "title": "Computing Technologies for Business", "credits": "3 (2-1)"},
+   {"code": "HUM112", "title": "Islamic Studies", "credits": "2 (2-0)"}
+  ]},
+  {"semester": 2, "courses": [
+   {"code": "MGT174", "title": "Fundamentals of Business Analytics", "credits": "3 (2-1)"},
+   {"code": "MGT240", "title": "Statistics for Business Analytics", "credits": "3 (3-0)"},
+   {"code": "ACC201", "title": "Cost and Management Accounting", "credits": "3 (3-0)"},
+   {"code": "MGT272", "title": "Advanced Mathematics for Business Analytics", "credits": "3 (3-0)"},
+   {"code": "HUM100", "title": "Functional English", "credits": "3 (3-0)"},
+   {"code": "HUM113", "title": "Ideology and Constitution of Pakistan", "credits": "2 (2-0)"}
+  ]},
+  {"semester": 3, "courses": [
+   {"code": "MGT174", "title": "Business Data Analysis", "credits": "3 (2-1)"},
+   {"code": "MGT311", "title": "Marketing Management in Digital Era", "credits": "3 (3-0)"},
+   {"code": "MGT232", "title": "Business Finance", "credits": "3 (3-0)"},
+   {"code": "FSN246", "title": "Contemporary Nutrition", "credits": "3 (3-0)"},
+   {"code": "CSC210", "title": "Professional Practices", "credits": "2 (2-0)"},
+   {"code": "HUM120", "title": "Expository Writing", "credits": "3 (3-0)"}
+  ]},
+  {"semester": 4, "courses": [
+   {"code": "MGT244", "title": "Business Applications Using Machine Learning", "credits": "3 (2-1)"},
+   {"code": "MGT385", "title": "Data & Dashboards", "credits": "3 (2-1)"},
+   {"code": "MGT350", "title": "Human Resource Management", "credits": "3 (3-0)"},
+   {"code": "MGT250", "title": "Introduction to Entrepreneurship", "credits": "2 (2-0)"},
+   {"code": "HUM208", "title": "Civic and Community Engagement", "credits": "2 (2-0)"},
+   {"code": "HUM122", "title": "Fundamentals of Psychology", "credits": "2 (2-0)"}
+  ]},
+  {"semester": 5, "courses": [
+   {"code": "MGT389", "title": "NLP for Business", "credits": "3 (3-0)"},
+   {"code": "MGT387", "title": "Databases for Business", "credits": "3 (2-1)"},
+   {"code": "MGT330", "title": "Financial Management", "credits": "3 (3-0)"},
+   {"code": "MGT301", "title": "Research Tools and Techniques", "credits": "3 (3-0)"},
+   {"code": "DSC293", "title": "Data Science Fundamentals", "credits": "3 (2-1)"},
+   {"code": null, "title": "Internship", "credits": "3 (3-0)"}
+  ]},
+  {"semester": 6, "courses": [
+   {"code": "MGT388", "title": "Deep Learning for Business", "credits": "3 (2-1)"},
+   {"code": "MGT461", "title": "Project Management", "credits": "3 (3-0)"},
+   {"code": "CSC211", "title": "Data Structures", "credits": "3 (2-1)"},
+   {"code": "CSC262", "title": "Artificial Intelligence", "credits": "3 (2-1)"},
+   {"code": null, "title": "Major Specialization I", "credits": "3 (3-0)"},
+   {"code": null, "title": "Major Specialization II", "credits": "3 (3-0)"}
+  ]},
+  {"semester": 7, "courses": [
+   {"code": "MGT488", "title": "Advanced Deep Learning for Business", "credits": "3 (2-1)"},
+   {"code": "MGT470", "title": "Strategic Management", "credits": "3 (3-0)"},
+   {"code": "DSC306", "title": "Data Mining", "credits": "3 (2-1)"},
+   {"code": null, "title": "Major Specialization III", "credits": "3 (3-0)"},
+   {"code": null, "title": "Major Specialization IV", "credits": "3 (3-0)"}
+  ]},
+  {"semester": 8, "courses": [
+   {"code": null, "title": "Major Specialization V", "credits": "3 (3-0)"},
+   {"code": null, "title": "Major Specialization VI", "credits": "3 (3-0)"},
+   {"code": null, "title": "Major Specialization VII", "credits": "3 (3-0)"},
+   {"code": null, "title": "Major Specialization VIII", "credits": "3 (3-0)"},
+   {"code": null, "title": "Final Year Project", "credits": "6 (6-0)"}
+  ]}
+ ]},
+ {"slug": "bs-chemistry", "name": "BS Chemistry", "level": "Bachelor", "offeredBy": "Department of Chemistry (plan published by the Lahore campus)", "catalogueYear": null, "totalCredits": null, "note": "Papers I to VI and the two labs in the final year are not named on the page.", "source": "https://lahore.comsats.edu.pk/chemistry/bschemistry.aspx", "checked": "2026-12-30", "semesters": [
+  {"semester": 1, "courses": [
+   {"code": "HUM104", "title": "Functional English", "credits": "3 (3-0)"},
+   {"code": "BIO100", "title": "Fundamentals of Biology", "credits": "3 (2-1)"},
+   {"code": "MTH103", "title": "Exploring Quantitative Skills", "credits": "3 (3-0)"},
+   {"code": "HUM110", "title": "Islamic Studies", "credits": "2 (2-0)"},
+   {"code": "CHM101", "title": "General Chemistry", "credits": "3 (3-0)"},
+   {"code": "ENV101", "title": "Fundamentals of Environmental Sciences", "credits": "3 (3-0)"}
+  ]},
+  {"semester": 2, "courses": [
+   {"code": "HUM120", "title": "Expository Writing", "credits": "3 (3-0)"},
+   {"code": "HUM208", "title": "Civics and Community Engagement", "credits": "2 (2-0)"},
+   {"code": "CSC101", "title": "Applications of Information and Communication Technologies", "credits": "3 (2-1)"},
+   {"code": "MTH114", "title": "Tools for Quantitative Reasoning", "credits": "3 (3-0)"},
+   {"code": "CHM161", "title": "Organic Chemistry", "credits": "4 (3-1)"},
+   {"code": "CHM131", "title": "Biochemistry", "credits": "4 (3-1)"}
+  ]},
+  {"semester": 3, "courses": [
+   {"code": "HUM130", "title": "Fundamentals of Sociology", "credits": "2 (2-0)"},
+   {"code": "MTH161", "title": "Introduction to Statistics", "credits": "3 (3-0)"},
+   {"code": "HUM113", "title": "Ideology and Constitution of Pakistan", "credits": "2 (2-0)"},
+   {"code": "CHM121", "title": "Environmental Chemistry", "credits": "3 (3-0)"},
+   {"code": "CHM171", "title": "Physical Chemistry", "credits": "4 (3-1)"},
+   {"code": "CHM111", "title": "Analytical Chemistry", "credits": "4 (3-1)"}
+  ]},
+  {"semester": 4, "courses": [
+   {"code": "HUM432", "title": "Arabic", "credits": "2 (2-0)"},
+   {"code": "PHY103", "title": "Heat and Thermodynamics", "credits": "3 (3-0)"},
+   {"code": "MGT250", "title": "Introduction to Entrepreneurship", "credits": "2 (2-0)"},
+   {"code": "CHM141", "title": "Applied Chemistry", "credits": "4 (3-1)"},
+   {"code": "CHM151", "title": "Inorganic Chemistry", "credits": "4 (3-1)"}
+  ]},
+  {"semester": 5, "courses": [
+   {"code": "MTH365", "title": "Mathematical Statistics", "credits": "3 (3-0)"},
+   {"code": "CHM251", "title": "Inorganic Chemistry-I", "credits": "3 (3-0)"},
+   {"code": "CHM261", "title": "Organic Chemistry-I", "credits": "4 (3-1)"},
+   {"code": "CHM271", "title": "Physical Chemistry-I", "credits": "4 (3-1)"},
+   {"code": "CHM212", "title": "Analytical Chemistry-I", "credits": "4 (3-1)"}
+  ]},
+  {"semester": 6, "courses": [
+   {"code": "CHM351", "title": "Inorganic Chemistry-II", "credits": "4 (3-1)"},
+   {"code": "CHM361", "title": "Organic Chemistry-II", "credits": "4 (3-1)"},
+   {"code": "CHM371", "title": "Physical Chemistry-II", "credits": "4 (3-1)"},
+   {"code": "CHM391", "title": "Analytical Chemistry-II", "credits": "3 (3-0)"}
+  ]},
+  {"semester": 7, "courses": [
+   {"code": null, "title": "Paper-I", "credits": "3 (3-0)"},
+   {"code": null, "title": "Paper-II", "credits": "3 (3-0)"},
+   {"code": null, "title": "Paper-III", "credits": "3 (3-0)"},
+   {"code": null, "title": "Lab-I", "credits": "1 (0-1)"},
+   {"code": null, "title": "Elective Course-I", "credits": "3 (3-0)"},
+   {"code": "CHM499", "title": "Capstone Project I", "credits": "3 (0-3)"}
+  ]},
+  {"semester": 8, "courses": [
+   {"code": null, "title": "Paper-IV", "credits": "3 (3-0)"},
+   {"code": null, "title": "Paper-V", "credits": "3 (3-0)"},
+   {"code": null, "title": "Paper-VI", "credits": "3 (3-0)"},
+   {"code": null, "title": "Lab-2", "credits": "1 (0-1)"},
+   {"code": null, "title": "Elective Course-II", "credits": "3 (3-0)"},
+   {"code": "CHM499", "title": "Capstone Project II", "credits": "3 (0-3)"}
+  ]}
+ ]},
+ {"slug": "bs-mechanical-engineering", "name": "BS Mechanical Engineering", "level": "Bachelor", "offeredBy": "Department of Mechanical Engineering (Sahiwal, Wah)", "catalogueYear": null, "totalCredits": null, "note": null, "source": "https://ww2.comsats.edu.pk/ro/Prospectus/UG_Prospectus/Undergraduate%20Guide%202025-26.pdf", "checked": "2026-12-30", "semesters": []},
+ {"slug": "bs-civil-engineering", "name": "BS Civil Engineering", "level": "Bachelor", "offeredBy": "Department of Civil Engineering (Abbottabad, Wah, Sahiwal)", "catalogueYear": null, "totalCredits": null, "note": null, "source": "https://ww2.comsats.edu.pk/ro/Prospectus/UG_Prospectus/Undergraduate%20Guide%202025-26.pdf", "checked": "2026-12-30", "semesters": []},
+ {"slug": "bs-data-science", "name": "BS Data Science", "level": "Bachelor", "offeredBy": "Department of Computer Science", "catalogueYear": null, "totalCredits": null, "note": null, "source": "https://ww2.comsats.edu.pk/ro/Prospectus/UG_Prospectus/Undergraduate%20Guide%202025-26.pdf", "checked": "2026-12-30", "semesters": []},
+ {"slug": "bs-cyber-security", "name": "BS Cyber Security", "level": "Bachelor", "offeredBy": "Department of Computer Science", "catalogueYear": null, "totalCredits": null, "note": null, "source": "https://ww2.comsats.edu.pk/ro/Prospectus/UG_Prospectus/Undergraduate%20Guide%202025-26.pdf", "checked": "2026-12-30", "semesters": []},
+ {"slug": "bs-accounting-and-finance", "name": "BS Accounting and Finance", "level": "Bachelor", "offeredBy": "Department of Management Sciences (Islamabad, Lahore, Wah, Attock, Vehari)", "catalogueYear": null, "totalCredits": null, "note": null, "source": "https://ww2.comsats.edu.pk/ro/Prospectus/UG_Prospectus/Undergraduate%20Guide%202025-26.pdf", "checked": "2026-12-30", "semesters": []},
+ {"slug": "bs-auditing-and-taxation", "name": "BS Auditing and Taxation", "level": "Bachelor", "offeredBy": "Department of Management Sciences (Islamabad)", "catalogueYear": null, "totalCredits": null, "note": null, "source": "https://ww2.comsats.edu.pk/ro/Prospectus/UG_Prospectus/Undergraduate%20Guide%202025-26.pdf", "checked": "2026-12-30", "semesters": []},
+ {"slug": "bs-economics", "name": "BS Economics", "level": "Bachelor", "offeredBy": "Department of Economics (Islamabad, Abbottabad, Lahore, Vehari)", "catalogueYear": null, "totalCredits": null, "note": null, "source": "https://ww2.comsats.edu.pk/ro/Prospectus/UG_Prospectus/Undergraduate%20Guide%202025-26.pdf", "checked": "2026-12-30", "semesters": []},
+ {"slug": "bs-economics-with-data-science", "name": "BS Economics with Data Science", "level": "Bachelor", "offeredBy": "Department of Economics (Islamabad, Lahore, Vehari)", "catalogueYear": null, "totalCredits": null, "note": null, "source": "https://ww2.comsats.edu.pk/ro/Prospectus/UG_Prospectus/Undergraduate%20Guide%202025-26.pdf", "checked": "2026-12-30", "semesters": []},
+ {"slug": "bs-development-studies", "name": "BS Development Studies", "level": "Bachelor", "offeredBy": "Department of Development Studies (Abbottabad)", "catalogueYear": null, "totalCredits": null, "note": null, "source": "https://ww2.comsats.edu.pk/ro/Prospectus/UG_Prospectus/Undergraduate%20Guide%202025-26.pdf", "checked": "2026-12-30", "semesters": []},
+ {"slug": "bs-psychology", "name": "BS Psychology", "level": "Bachelor", "offeredBy": "Department of Humanities (Islamabad, Abbottabad, Lahore, Wah)", "catalogueYear": null, "totalCredits": null, "note": null, "source": "https://ww2.comsats.edu.pk/ro/Prospectus/UG_Prospectus/Undergraduate%20Guide%202025-26.pdf", "checked": "2026-12-30", "semesters": []},
+ {"slug": "bs-media-and-communication-studies", "name": "BS Media and Communication Studies", "level": "Bachelor", "offeredBy": "Department of Humanities (Islamabad, Lahore, Vehari)", "catalogueYear": null, "totalCredits": null, "note": null, "source": "https://ww2.comsats.edu.pk/ro/Prospectus/UG_Prospectus/Undergraduate%20Guide%202025-26.pdf", "checked": "2026-12-30", "semesters": []},
+ {"slug": "bs-english", "name": "BS English", "level": "Bachelor", "offeredBy": "Department of Humanities (Islamabad, Abbottabad, Lahore, Attock, Sahiwal, Vehari)", "catalogueYear": null, "totalCredits": null, "note": null, "source": "https://ww2.comsats.edu.pk/ro/Prospectus/UG_Prospectus/Undergraduate%20Guide%202025-26.pdf", "checked": "2026-12-30", "semesters": []},
+ {"slug": "bs-international-relations", "name": "BS International Relations", "level": "Bachelor", "offeredBy": "Department of Humanities (Islamabad)", "catalogueYear": null, "totalCredits": null, "note": null, "source": "https://ww2.comsats.edu.pk/ro/Prospectus/UG_Prospectus/Undergraduate%20Guide%202025-26.pdf", "checked": "2026-12-30", "semesters": []},
+ {"slug": "bs-statistics", "name": "BS Statistics", "level": "Bachelor", "offeredBy": "Department of Statistics (Lahore)", "catalogueYear": null, "totalCredits": null, "note": null, "source": "https://ww2.comsats.edu.pk/ro/Prospectus/UG_Prospectus/Undergraduate%20Guide%202025-26.pdf", "checked": "2026-12-30", "semesters": []},
+ {"slug": "bs-mathematics", "name": "BS Mathematics", "level": "Bachelor", "offeredBy": "Department of Mathematics (Islamabad, Abbottabad, Lahore, Attock, Sahiwal, Vehari)", "catalogueYear": null, "totalCredits": null, "note": null, "source": "https://ww2.comsats.edu.pk/ro/Prospectus/UG_Prospectus/Undergraduate%20Guide%202025-26.pdf", "checked": "2026-12-30", "semesters": []},
+ {"slug": "bs-mathematics-with-data-science", "name": "BS Mathematics with Data Science", "level": "Bachelor", "offeredBy": "Department of Mathematics", "catalogueYear": null, "totalCredits": null, "note": null, "source": "https://ww2.comsats.edu.pk/ro/Prospectus/UG_Prospectus/Undergraduate%20Guide%202025-26.pdf", "checked": "2026-12-30", "semesters": []},
+ {"slug": "bs-geology", "name": "BS Geology", "level": "Bachelor", "offeredBy": "Department of Earth Sciences (Abbottabad)", "catalogueYear": null, "totalCredits": null, "note": null, "source": "https://ww2.comsats.edu.pk/ro/Prospectus/UG_Prospectus/Undergraduate%20Guide%202025-26.pdf", "checked": "2026-12-30", "semesters": []},
+ {"slug": "bs-geophysics", "name": "BS Geophysics", "level": "Bachelor", "offeredBy": "Department of Earth Sciences (Abbottabad)", "catalogueYear": null, "totalCredits": null, "note": null, "source": "https://ww2.comsats.edu.pk/ro/Prospectus/UG_Prospectus/Undergraduate%20Guide%202025-26.pdf", "checked": "2026-12-30", "semesters": []},
+ {"slug": "bs-remote-sensing-and-gis", "name": "BS Remote Sensing & GIS", "level": "Bachelor", "offeredBy": "Department of Meteorology (Islamabad)", "catalogueYear": null, "totalCredits": null, "note": null, "source": "https://ww2.comsats.edu.pk/ro/Prospectus/UG_Prospectus/Undergraduate%20Guide%202025-26.pdf", "checked": "2026-12-30", "semesters": []},
+ {"slug": "bs-electronics-and-computing", "name": "BS Electronics and Computing", "level": "Bachelor", "offeredBy": "Department of Physics (Islamabad, Lahore)", "catalogueYear": null, "totalCredits": null, "note": null, "source": "https://ww2.comsats.edu.pk/ro/Prospectus/UG_Prospectus/Undergraduate%20Guide%202025-26.pdf", "checked": "2026-12-30", "semesters": []},
+ {"slug": "bs-physics", "name": "BS Physics", "level": "Bachelor", "offeredBy": "Department of Physics (Islamabad, Lahore)", "catalogueYear": null, "totalCredits": null, "note": null, "source": "https://ww2.comsats.edu.pk/ro/Prospectus/UG_Prospectus/Undergraduate%20Guide%202025-26.pdf", "checked": "2026-12-30", "semesters": []},
+ {"slug": "bs-bioinformatics", "name": "BS Bioinformatics", "level": "Bachelor", "offeredBy": "Department of Biosciences", "catalogueYear": null, "totalCredits": null, "note": null, "source": "https://ww2.comsats.edu.pk/ro/Prospectus/UG_Prospectus/Undergraduate%20Guide%202025-26.pdf", "checked": "2026-12-30", "semesters": []},
+ {"slug": "bs-biosciences", "name": "BS Biosciences", "level": "Bachelor", "offeredBy": "Department of Biosciences", "catalogueYear": null, "totalCredits": null, "note": null, "source": "https://ww2.comsats.edu.pk/ro/Prospectus/UG_Prospectus/Undergraduate%20Guide%202025-26.pdf", "checked": "2026-12-30", "semesters": []},
+ {"slug": "bs-food-science-and-nutrition", "name": "BS Food Science and Nutrition", "level": "Bachelor", "offeredBy": "Department of Biosciences", "catalogueYear": null, "totalCredits": null, "note": null, "source": "https://ww2.comsats.edu.pk/ro/Prospectus/UG_Prospectus/Undergraduate%20Guide%202025-26.pdf", "checked": "2026-12-30", "semesters": []},
+ {"slug": "bs-biochemistry", "name": "BS Biochemistry", "level": "Bachelor", "offeredBy": "Department of Biosciences", "catalogueYear": null, "totalCredits": null, "note": null, "source": "https://ww2.comsats.edu.pk/ro/Prospectus/UG_Prospectus/Undergraduate%20Guide%202025-26.pdf", "checked": "2026-12-30", "semesters": []},
+ {"slug": "bs-environmental-sciences", "name": "BS Environmental Sciences", "level": "Bachelor", "offeredBy": "Department of Environmental Sciences (Abbottabad, Vehari)", "catalogueYear": null, "totalCredits": null, "note": null, "source": "https://ww2.comsats.edu.pk/ro/Prospectus/UG_Prospectus/Undergraduate%20Guide%202025-26.pdf", "checked": "2026-12-30", "semesters": []},
+ {"slug": "bs-agriculture", "name": "BS Agriculture", "level": "Bachelor", "offeredBy": "Department of Environmental Sciences (Sahiwal, Vehari)", "catalogueYear": null, "totalCredits": null, "note": null, "source": "https://ww2.comsats.edu.pk/ro/Prospectus/UG_Prospectus/Undergraduate%20Guide%202025-26.pdf", "checked": "2026-12-30", "semesters": []},
+ {"slug": "pharm-d", "name": "Pharm-D", "level": "Bachelor", "offeredBy": "Department of Pharmacy (Lahore, Abbottabad)", "catalogueYear": null, "totalCredits": null, "note": null, "source": "https://ww2.comsats.edu.pk/ro/Prospectus/UG_Prospectus/Undergraduate%20Guide%202025-26.pdf", "checked": "2026-12-30", "semesters": []},
+ {"slug": "bs-biotechnology", "name": "BS Biotechnology", "level": "Bachelor", "offeredBy": "Department of Biotechnology", "catalogueYear": null, "totalCredits": null, "note": null, "source": "https://ww2.comsats.edu.pk/ro/Prospectus/UG_Prospectus/Undergraduate%20Guide%202025-26.pdf", "checked": "2026-12-30", "semesters": []},
+ {"slug": "bs-microbiology", "name": "BS Microbiology", "level": "Bachelor", "offeredBy": "Department of Biotechnology", "catalogueYear": null, "totalCredits": null, "note": null, "source": "https://ww2.comsats.edu.pk/ro/Prospectus/UG_Prospectus/Undergraduate%20Guide%202025-26.pdf", "checked": "2026-12-30", "semesters": []},
+ {"slug": "bs-medical-lab-technology", "name": "BS Medical Lab Technology", "level": "Bachelor", "offeredBy": "Department of Biotechnology", "catalogueYear": null, "totalCredits": null, "note": null, "source": "https://ww2.comsats.edu.pk/ro/Prospectus/UG_Prospectus/Undergraduate%20Guide%202025-26.pdf", "checked": "2026-12-30", "semesters": []},
+ {"slug": "bachelor-of-architecture-barch", "name": "Bachelor of Architecture (BArch)", "level": "Bachelor", "offeredBy": "Department of Architecture and Design", "catalogueYear": null, "totalCredits": null, "note": null, "source": "https://ww2.comsats.edu.pk/ro/Prospectus/UG_Prospectus/Undergraduate%20Guide%202025-26.pdf", "checked": "2026-12-30", "semesters": []},
+ {"slug": "bachelor-of-interior-design", "name": "Bachelor of Interior Design", "level": "Bachelor", "offeredBy": "Department of Architecture and Design", "catalogueYear": null, "totalCredits": null, "note": null, "source": "https://ww2.comsats.edu.pk/ro/Prospectus/UG_Prospectus/Undergraduate%20Guide%202025-26.pdf", "checked": "2026-12-30", "semesters": []},
+ {"slug": "bachelor-of-design", "name": "Bachelor of Design", "level": "Bachelor", "offeredBy": "Department of Art and Design", "catalogueYear": null, "totalCredits": null, "note": null, "source": "https://ww2.comsats.edu.pk/ro/Prospectus/UG_Prospectus/Undergraduate%20Guide%202025-26.pdf", "checked": "2026-12-30", "semesters": []},
+ {"slug": "bachelor-of-fine-arts", "name": "Bachelor of Fine Arts", "level": "Bachelor", "offeredBy": "Department of Art and Design", "catalogueYear": null, "totalCredits": null, "note": null, "source": "https://ww2.comsats.edu.pk/ro/Prospectus/UG_Prospectus/Undergraduate%20Guide%202025-26.pdf", "checked": "2026-12-30", "semesters": []},
+ {"slug": "ms-economics", "name": "MS Economics", "level": "Master", "offeredBy": "Department of Economics (Lahore)", "catalogueYear": null, "totalCredits": null, "note": null, "source": "https://lahore.comsats.edu.pk/admissions/graduate.aspx", "checked": "2026-12-30", "semesters": []},
+ {"slug": "phd-economics", "name": "PhD Economics", "level": "Doctorate", "offeredBy": "Department of Economics (Lahore)", "catalogueYear": null, "totalCredits": null, "note": null, "source": "https://lahore.comsats.edu.pk/admissions/graduate.aspx", "checked": "2026-12-30", "semesters": []},
+ {"slug": "ms-english-linguistics", "name": "MS English Linguistics", "level": "Master", "offeredBy": "Department of Humanities (Lahore)", "catalogueYear": null, "totalCredits": null, "note": null, "source": "https://lahore.comsats.edu.pk/admissions/graduate.aspx", "checked": "2026-12-30", "semesters": []},
+ {"slug": "ms-clinical-psychology", "name": "MS Clinical Psychology", "level": "Master", "offeredBy": "Department of Humanities (Lahore)", "catalogueYear": null, "totalCredits": null, "note": null, "source": "https://lahore.comsats.edu.pk/admissions/graduate.aspx", "checked": "2026-12-30", "semesters": []},
+ {"slug": "mba", "name": "MBA", "level": "Master", "offeredBy": "Department of Management Sciences (Lahore)", "catalogueYear": null, "totalCredits": null, "note": null, "source": "https://lahore.comsats.edu.pk/admissions/graduate.aspx", "checked": "2026-12-30", "semesters": []},
+ {"slug": "ms-project-management", "name": "MS Project Management", "level": "Master", "offeredBy": "Department of Management Sciences (Lahore)", "catalogueYear": null, "totalCredits": null, "note": null, "source": "https://lahore.comsats.edu.pk/admissions/graduate.aspx", "checked": "2026-12-30", "semesters": []},
+ {"slug": "ms-management-science", "name": "MS Management Science", "level": "Master", "offeredBy": "Department of Management Sciences (Lahore)", "catalogueYear": null, "totalCredits": null, "note": null, "source": "https://lahore.comsats.edu.pk/admissions/graduate.aspx", "checked": "2026-12-30", "semesters": []},
+ {"slug": "phd-management-sciences", "name": "PhD Management Sciences", "level": "Doctorate", "offeredBy": "Department of Management Sciences (Lahore)", "catalogueYear": null, "totalCredits": null, "note": null, "source": "https://lahore.comsats.edu.pk/admissions/graduate.aspx", "checked": "2026-12-30", "semesters": []},
+ {"slug": "ms-chemical-engineering", "name": "MS Chemical Engineering", "level": "Master", "offeredBy": "Department of Chemical Engineering (Lahore)", "catalogueYear": null, "totalCredits": null, "note": null, "source": "https://lahore.comsats.edu.pk/admissions/graduate.aspx", "checked": "2026-12-30", "semesters": []},
+ {"slug": "ms-energy-and-environmental-engineering", "name": "MS Energy and Environmental Engineering", "level": "Master", "offeredBy": "Department of Chemical Engineering (Lahore)", "catalogueYear": null, "totalCredits": null, "note": null, "source": "https://lahore.comsats.edu.pk/admissions/graduate.aspx", "checked": "2026-12-30", "semesters": []},
+ {"slug": "ms-process-systems-engineering", "name": "MS Process Systems Engineering", "level": "Master", "offeredBy": "Department of Chemical Engineering (Lahore)", "catalogueYear": null, "totalCredits": null, "note": null, "source": "https://lahore.comsats.edu.pk/admissions/graduate.aspx", "checked": "2026-12-30", "semesters": []},
+ {"slug": "phd-chemical-engineering", "name": "PhD Chemical Engineering", "level": "Doctorate", "offeredBy": "Department of Chemical Engineering (Lahore)", "catalogueYear": null, "totalCredits": null, "note": null, "source": "https://lahore.comsats.edu.pk/admissions/graduate.aspx", "checked": "2026-12-30", "semesters": []},
+ {"slug": "ms-electrical-engineering", "name": "MS Electrical Engineering", "level": "Master", "offeredBy": "Department of Electrical Engineering (Lahore)", "catalogueYear": null, "totalCredits": null, "note": null, "source": "https://lahore.comsats.edu.pk/admissions/graduate.aspx", "checked": "2026-12-30", "semesters": []},
+ {"slug": "ms-energy-systems-engineering", "name": "MS Energy Systems Engineering", "level": "Master", "offeredBy": "Department of Electrical Engineering (Lahore)", "catalogueYear": null, "totalCredits": null, "note": null, "source": "https://lahore.comsats.edu.pk/admissions/graduate.aspx", "checked": "2026-12-30", "semesters": []},
+ {"slug": "phd-electrical-engineering", "name": "PhD Electrical Engineering", "level": "Doctorate", "offeredBy": "Department of Electrical Engineering (Lahore)", "catalogueYear": null, "totalCredits": null, "note": null, "source": "https://lahore.comsats.edu.pk/admissions/graduate.aspx", "checked": "2026-12-30", "semesters": []},
+ {"slug": "ms-artificial-intelligence-engineering", "name": "MS Artificial Intelligence Engineering", "level": "Master", "offeredBy": "Department of Computer Engineering (Lahore)", "catalogueYear": null, "totalCredits": null, "note": null, "source": "https://lahore.comsats.edu.pk/admissions/graduate.aspx", "checked": "2026-12-30", "semesters": []},
+ {"slug": "ms-computer-engineering", "name": "MS Computer Engineering", "level": "Master", "offeredBy": "Department of Computer Engineering (Lahore)", "catalogueYear": null, "totalCredits": null, "note": null, "source": "https://lahore.comsats.edu.pk/admissions/graduate.aspx", "checked": "2026-12-30", "semesters": []},
+ {"slug": "phd-computer-engineering", "name": "PhD Computer Engineering", "level": "Doctorate", "offeredBy": "Department of Computer Engineering (Lahore)", "catalogueYear": null, "totalCredits": null, "note": null, "source": "https://lahore.comsats.edu.pk/admissions/graduate.aspx", "checked": "2026-12-30", "semesters": []},
+ {"slug": "ms-computer-science", "name": "MS Computer Science", "level": "Master", "offeredBy": "Department of Computer Science (Lahore)", "catalogueYear": null, "totalCredits": null, "note": null, "source": "https://lahore.comsats.edu.pk/admissions/graduate.aspx", "checked": "2026-12-30", "semesters": []},
+ {"slug": "ms-cyber-security", "name": "MS Cyber Security", "level": "Master", "offeredBy": "Department of Computer Science (Lahore)", "catalogueYear": null, "totalCredits": null, "note": null, "source": "https://lahore.comsats.edu.pk/admissions/graduate.aspx", "checked": "2026-12-30", "semesters": []},
+ {"slug": "phd-computer-science", "name": "PhD Computer Science", "level": "Doctorate", "offeredBy": "Department of Computer Science (Lahore)", "catalogueYear": null, "totalCredits": null, "note": null, "source": "https://lahore.comsats.edu.pk/admissions/graduate.aspx", "checked": "2026-12-30", "semesters": []},
+ {"slug": "ms-chemistry", "name": "MS Chemistry", "level": "Master", "offeredBy": "Department of Chemistry (Lahore)", "catalogueYear": null, "totalCredits": null, "note": null, "source": "https://lahore.comsats.edu.pk/admissions/graduate.aspx", "checked": "2026-12-30", "semesters": []},
+ {"slug": "phd-chemistry", "name": "PhD Chemistry", "level": "Doctorate", "offeredBy": "Department of Chemistry (Lahore)", "catalogueYear": null, "totalCredits": null, "note": null, "source": "https://lahore.comsats.edu.pk/admissions/graduate.aspx", "checked": "2026-12-30", "semesters": []},
+ {"slug": "ms-mathematics", "name": "MS Mathematics", "level": "Master", "offeredBy": "Department of Mathematics (Lahore)", "catalogueYear": null, "totalCredits": null, "note": null, "source": "https://lahore.comsats.edu.pk/admissions/graduate.aspx", "checked": "2026-12-30", "semesters": []},
+ {"slug": "phd-mathematics", "name": "PhD Mathematics", "level": "Doctorate", "offeredBy": "Department of Mathematics (Lahore)", "catalogueYear": null, "totalCredits": null, "note": null, "source": "https://lahore.comsats.edu.pk/admissions/graduate.aspx", "checked": "2026-12-30", "semesters": []},
+ {"slug": "ms-pharmacy", "name": "MS Pharmacy", "level": "Master", "offeredBy": "Department of Pharmacy (Lahore)", "catalogueYear": null, "totalCredits": null, "note": null, "source": "https://lahore.comsats.edu.pk/admissions/graduate.aspx", "checked": "2026-12-30", "semesters": []},
+ {"slug": "ms-physics", "name": "MS Physics", "level": "Master", "offeredBy": "Department of Physics (Lahore)", "catalogueYear": null, "totalCredits": null, "note": null, "source": "https://lahore.comsats.edu.pk/admissions/graduate.aspx", "checked": "2026-12-30", "semesters": []},
+ {"slug": "phd-physics", "name": "PhD Physics", "level": "Doctorate", "offeredBy": "Department of Physics (Lahore)", "catalogueYear": null, "totalCredits": null, "note": null, "source": "https://lahore.comsats.edu.pk/admissions/graduate.aspx", "checked": "2026-12-30", "semesters": []},
+ {"slug": "ms-data-analytics", "name": "MS Data Analytics", "level": "Master", "offeredBy": "Department of Statistics (Lahore)", "catalogueYear": null, "totalCredits": null, "note": null, "source": "https://lahore.comsats.edu.pk/admissions/graduate.aspx", "checked": "2026-12-30", "semesters": []},
+ {"slug": "ms-statistics", "name": "MS Statistics", "level": "Master", "offeredBy": "Department of Statistics (Lahore)", "catalogueYear": null, "totalCredits": null, "note": null, "source": "https://lahore.comsats.edu.pk/admissions/graduate.aspx", "checked": "2026-12-30", "semesters": []},
+ {"slug": "phd-statistics", "name": "PhD Statistics", "level": "Doctorate", "offeredBy": "Department of Statistics (Lahore)", "catalogueYear": null, "totalCredits": null, "note": null, "source": "https://lahore.comsats.edu.pk/admissions/graduate.aspx", "checked": "2026-12-30", "semesters": []}
+]}

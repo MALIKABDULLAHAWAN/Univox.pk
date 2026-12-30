@@ -1,0 +1,405 @@
+{"university": "quaid-i-azam-university", "programs": [
+ {"slug": "bs-electronics", "name": "BS Electronics", "level": "Bachelor", "offeredBy": "Department of Electronics, Faculty of Natural Sciences", "catalogueYear": "Fall 2023", "totalCredits": 132, "note": null, "source": "https://ele.qau.edu.pk/?page_id=89", "checked": "2026-12-30", "semesters": [
+  {"semester": 1, "courses": [
+   {"code": "EN-101", "title": "Functional English", "credits": "3"},
+   {"code": "PS-100", "title": "Ideology and Constitution of Pakistan", "credits": "2"},
+   {"code": "IT-100", "title": "Application of Information and Communication Technology", "credits": "2+1"},
+   {"code": "MA-101", "title": "Calculus and Analytic Geometry I", "credits": "3"},
+   {"code": "PH-101", "title": "Introduction to Mechanics and Waves", "credits": "2"},
+   {"code": "PH-191", "title": "Introduction to Mechanics and Waves Lab", "credits": "1"},
+   {"code": "CS-105", "title": "Problem Solving and Programming", "credits": "2+1"}
+  ]},
+  {"semester": 2, "courses": [
+   {"code": "EN-200", "title": "Expository Writing", "credits": "3"},
+   {"code": "IS-100 / ET-101", "title": "Islamic Studies (for Muslims) / Religious Education (for non-Muslims)", "credits": "2"},
+   {"code": "MA-102", "title": "Calculus and Analytic Geometry II", "credits": "3"},
+   {"code": "PH-103", "title": "Electricity and Magnetism", "credits": "2"},
+   {"code": "EL-110", "title": "Digital Logic Design", "credits": "2+1"},
+   {"code": "PH-193", "title": "Electricity and Magnetism Lab", "credits": "1"},
+   {"code": "CS-121", "title": "Object Oriented Programming", "credits": "3+1"}
+  ]},
+  {"semester": 3, "courses": [
+   {"code": "GE-XXX", "title": "Civics and Community Management", "credits": "2"},
+   {"code": "GE-XXX", "title": "Natural Science (e.g. CH-100 / BY-201)", "credits": "3"},
+   {"code": "GE-XXX", "title": "Arts & Humanities / History / Philosophy", "credits": "2"},
+   {"code": "EL-201", "title": "Engineering Mathematics-I", "credits": "3"},
+   {"code": "EL-202", "title": "Basic Circuit Theory", "credits": "3+1"},
+   {"code": "EL-203", "title": "Computer Architecture and Assembly Language", "credits": "3+1"}
+  ]},
+  {"semester": 4, "courses": [
+   {"code": "GE-XXX", "title": "Social Science / Psychology / IR", "credits": "2"},
+   {"code": "GE-205", "title": "Quantitative Analysis", "credits": "3"},
+   {"code": "MS-100", "title": "Entrepreneurship", "credits": "2"},
+   {"code": "EL-211", "title": "Signals and Systems", "credits": "3"},
+   {"code": "EL-212", "title": "Engineering Mathematics-II", "credits": "3"},
+   {"code": "EL-213", "title": "Electronics-I", "credits": "3+1"}
+  ]},
+  {"semester": 5, "courses": [
+   {"code": "EL-301", "title": "Engineering Electromagnetics", "credits": "3"},
+   {"code": "EL-302", "title": "Control Systems", "credits": "3"},
+   {"code": "EL-303", "title": "Signal Processing", "credits": "3+1"},
+   {"code": "EL-304", "title": "Microcontroller Interfacing", "credits": "3+1"},
+   {"code": "ST-101", "title": "Introduction to Probability and Statistics", "credits": "3"}
+  ]},
+  {"semester": 6, "courses": [
+   {"code": "EL-311", "title": "Electronics-II", "credits": "3+1"},
+   {"code": "EL-312", "title": "Digital Design using VHDL", "credits": "3+1"},
+   {"code": "EL-313", "title": "Communication Theory", "credits": "3+1"},
+   {"code": "EL-314", "title": "Machine Learning", "credits": "3+1"}
+  ]},
+  {"semester": 7, "courses": [
+   {"code": "EL-400", "title": "Project-I", "credits": "3"},
+   {"code": "EL-401", "title": "Electrical Machines", "credits": "2"},
+   {"code": "EL-402", "title": "Field Experience / Internship", "credits": "3"},
+   {"code": "EL-491", "title": "Operating Systems and Networks Lab", "credits": "2"},
+   {"code": "EL-4XX", "title": "Electronics Elective-I", "credits": "3"},
+   {"code": "EL-4XX", "title": "Electronics Elective-II", "credits": "3"}
+  ]},
+  {"semester": 8, "courses": [
+   {"code": "EL-411", "title": "Project-II", "credits": "3"},
+   {"code": "EL-412", "title": "Engineering Project Management", "credits": "2"},
+   {"code": "EL-493", "title": "Application Development Laboratory", "credits": "2"},
+   {"code": "EL-4XX", "title": "Electronics Elective-III", "credits": "3"},
+   {"code": "EL-4XX", "title": "Electronics Elective-IV", "credits": "3"}
+  ]}
+ ]},
+ {"slug": "bs-biotechnology", "name": "BS Biotechnology", "level": "Bachelor", "offeredBy": "Department of Biotechnology, Faculty of Biological Sciences", "catalogueYear": null, "totalCredits": 136, "note": "The page prints credit hours per semester, not per course. In semester 8 the research project can be replaced by two electives.", "source": "https://bit.qau.edu.pk/department/degrees/bs-hons-biotechnology/", "checked": "2026-12-30", "semesters": [
+  {"semester": 1, "courses": [
+   {"code": null, "title": "English-I", "credits": null},
+   {"code": null, "title": "Pakistan Studies", "credits": null},
+   {"code": null, "title": "Mathematics-I (Pre-Calculus)", "credits": null},
+   {"code": null, "title": "Ecology, Biodiversity & Evolution-I", "credits": null},
+   {"code": null, "title": "Organic Chemistry", "credits": null},
+   {"code": null, "title": "Cell Biology", "credits": null}
+  ]},
+  {"semester": 2, "courses": [
+   {"code": null, "title": "English-II", "credits": null},
+   {"code": null, "title": "Islamic Studies / Ethics", "credits": null},
+   {"code": null, "title": "Bio-Mathematics", "credits": null},
+   {"code": null, "title": "Inorganic Chemistry", "credits": null},
+   {"code": null, "title": "Ecology, Biodiversity & Evolution-II", "credits": null},
+   {"code": null, "title": "Microbiology", "credits": null}
+  ]},
+  {"semester": 3, "courses": [
+   {"code": null, "title": "English-III", "credits": null},
+   {"code": null, "title": "Introduction to Computer Science", "credits": null},
+   {"code": null, "title": "Physical Chemistry", "credits": null},
+   {"code": null, "title": "Social Sciences Course", "credits": null},
+   {"code": null, "title": "Biochemistry-I", "credits": null},
+   {"code": null, "title": "Genetics", "credits": null}
+  ]},
+  {"semester": 4, "courses": [
+   {"code": null, "title": "Biological Physics", "credits": null},
+   {"code": null, "title": "Social Sciences Course", "credits": null},
+   {"code": null, "title": "Analytical Chemistry & Instrumentation", "credits": null},
+   {"code": null, "title": "Probability & Biostatistics", "credits": null},
+   {"code": null, "title": "Biochemistry-II", "credits": null}
+  ]},
+  {"semester": 5, "courses": [
+   {"code": null, "title": "Introduction to Biotechnology", "credits": null},
+   {"code": null, "title": "Immunology", "credits": null},
+   {"code": null, "title": "Molecular Biology", "credits": null},
+   {"code": null, "title": "Methods in Molecular Biology", "credits": null},
+   {"code": null, "title": "Principles of Biochemical Engineering", "credits": null},
+   {"code": null, "title": "Bioinformatics", "credits": null}
+  ]},
+  {"semester": 6, "courses": [
+   {"code": null, "title": "Genetic Resources & Conservation", "credits": null},
+   {"code": null, "title": "Microbial Biotechnology", "credits": null},
+   {"code": null, "title": "Agriculture Biotechnology", "credits": null},
+   {"code": null, "title": "Food Biotechnology", "credits": null},
+   {"code": null, "title": "Research Methodology & Skill Enhancement", "credits": null},
+   {"code": null, "title": "Elective Course I", "credits": null}
+  ]},
+  {"semester": 7, "courses": [
+   {"code": null, "title": "Health Biotechnology", "credits": null},
+   {"code": null, "title": "Biosafety & Bioethics", "credits": null},
+   {"code": null, "title": "Genomics and Proteomics", "credits": null},
+   {"code": null, "title": "Recombinant DNA Technology", "credits": null},
+   {"code": null, "title": "Elective Course II", "credits": null},
+   {"code": null, "title": "Elective Course III", "credits": null}
+  ]},
+  {"semester": 8, "courses": [
+   {"code": null, "title": "Environmental Biotechnology", "credits": null},
+   {"code": null, "title": "Industrial Biotechnology", "credits": null},
+   {"code": null, "title": "Elective Course IV", "credits": null},
+   {"code": null, "title": "Research Project (or Elective V and Elective VI)", "credits": null}
+  ]}
+ ]},
+ {"slug": "bs-history", "name": "BS History", "level": "Bachelor", "offeredBy": "Department of History, Faculty of Social Sciences", "catalogueYear": null, "totalCredits": 131, "note": "An optional 6-credit thesis (HI/150) can be done in semester 8.", "source": "http://hist.qau.edu.pk/bs-courses/", "checked": "2026-12-30", "semesters": [
+  {"semester": 1, "courses": [
+   {"code": "ISL/100", "title": "Islamic Studies (or HI/102 Ethics)", "credits": "3"},
+   {"code": "HI/104", "title": "Computer Skills for Social Sciences", "credits": "2"},
+   {"code": "ENG/101", "title": "English I: Reading & Writing Skills", "credits": "3"},
+   {"code": "HI/108", "title": "Introduction to History", "credits": "3"},
+   {"code": "SPIR/100", "title": "Introduction to Political Science", "credits": "3"},
+   {"code": "HI/135", "title": "History of South Asia, 600-1500", "credits": "3"}
+  ]},
+  {"semester": 2, "courses": [
+   {"code": "ENG/102", "title": "English II: Composition Writing", "credits": "3"},
+   {"code": "HI/117", "title": "Introduction to Geography", "credits": "3"},
+   {"code": "SOC/100", "title": "Introduction to Sociology", "credits": "3"},
+   {"code": "HI/136", "title": "History of South Asia, 1500-1800", "credits": "3"},
+   {"code": "HI/131", "title": "A Survey of the World Civilizations", "credits": "3"},
+   {"code": "PS/100", "title": "Pakistan Studies", "credits": "3"}
+  ]},
+  {"semester": 3, "courses": [
+   {"code": null, "title": "English III: Communication and Presentation Skills", "credits": "3"},
+   {"code": "HI/109", "title": "Everyday Science", "credits": "3"},
+   {"code": "HI/120", "title": "Introduction to Psychology", "credits": "3"},
+   {"code": "HI/137", "title": "History of South Asia, 1800-1947", "credits": "3"},
+   {"code": "HI/133", "title": "A Survey of European Civilization", "credits": "3"},
+   {"code": "HI/110", "title": "Logic and Critical Thinking", "credits": "3"}
+  ]},
+  {"semester": 4, "courses": [
+   {"code": "SPIR/201", "title": "Introduction to International Relations", "credits": "3"},
+   {"code": "HI/123", "title": "Introduction to Public Policy and Governance", "credits": "3"},
+   {"code": "HI/138", "title": "History of Pakistan from 1947 to Date", "credits": "3"},
+   {"code": "HI/134", "title": "The Modern World Since 1900", "credits": "3"},
+   {"code": "HI/132", "title": "A Survey of the Muslim Civilization till 1258", "credits": "3"}
+  ]},
+  {"semester": 5, "courses": [
+   {"code": "HI/139", "title": "Methods for Historical Research (Theory)", "credits": "3"},
+   {"code": "HI/116", "title": "Introduction to Economics", "credits": "3"},
+   {"code": null, "title": "Optional Course", "credits": "3"},
+   {"code": null, "title": "Optional Course", "credits": "3"},
+   {"code": null, "title": "Optional Course", "credits": "3"},
+   {"code": null, "title": "Optional Course", "credits": "3"}
+  ]},
+  {"semester": 6, "courses": [
+   {"code": "HI/140", "title": "Methods for Historical Research (Applied)", "credits": "3"},
+   {"code": null, "title": "Optional Course", "credits": "3"},
+   {"code": null, "title": "Optional Course", "credits": "3"},
+   {"code": null, "title": "Optional Course", "credits": "3"},
+   {"code": null, "title": "Optional Course", "credits": "3"},
+   {"code": null, "title": "Optional Course", "credits": "3"}
+  ]},
+  {"semester": 7, "courses": [
+   {"code": "HI/141", "title": "Philosophy of History", "credits": "3"},
+   {"code": null, "title": "Optional Course", "credits": "3"},
+   {"code": null, "title": "Optional Course", "credits": "3"},
+   {"code": null, "title": "Optional Course", "credits": "3"},
+   {"code": null, "title": "Optional Course", "credits": "3"}
+  ]},
+  {"semester": 8, "courses": [
+   {"code": "HI/142", "title": "Historiography", "credits": "3"},
+   {"code": null, "title": "Optional Course", "credits": "3"},
+   {"code": null, "title": "Optional Course", "credits": "3"},
+   {"code": null, "title": "Optional Course", "credits": "3"}
+  ]}
+ ]},
+ {"slug": "bs-economics", "name": "BS Economics", "level": "Bachelor", "offeredBy": "School of Economics, Faculty of Social Sciences", "catalogueYear": "Students admitted in 2016 and onwards", "totalCredits": 132, "note": "The page prints the number of courses per semester, not credit hours per course. From semester 6 this shows the Economics specialization; Economics and Finance, Development Economics and International Economics have some different courses.", "source": "https://eco.qau.edu.pk/bs-economics/scheme-of-studies-for-bs-economics/", "checked": "2026-12-30", "semesters": [
+  {"semester": 1, "courses": [
+   {"code": "EC151", "title": "Functional English", "credits": null},
+   {"code": "EC153 / EC154", "title": "Islamic Studies / Comparative Religions", "credits": null},
+   {"code": null, "title": "General Course 1", "credits": null},
+   {"code": null, "title": "General Course 2", "credits": null},
+   {"code": "EC101", "title": "Principles of Microeconomics", "credits": null},
+   {"code": "EC111", "title": "Basic Mathematics", "credits": null}
+  ]},
+  {"semester": 2, "courses": [
+   {"code": "EC152", "title": "English Comprehension and Composition", "credits": null},
+   {"code": "EC155", "title": "Pakistan Studies", "credits": null},
+   {"code": null, "title": "General Course 3", "credits": null},
+   {"code": null, "title": "General Course 4", "credits": null},
+   {"code": "EC105", "title": "Principles of Macroeconomics", "credits": null},
+   {"code": "EC112", "title": "Basic Statistics", "credits": null}
+  ]},
+  {"semester": 3, "courses": [
+   {"code": "EC251", "title": "Writing Skills", "credits": null},
+   {"code": "EC257", "title": "Ethics", "credits": null},
+   {"code": null, "title": "General Course 5", "credits": null},
+   {"code": null, "title": "General Course 6", "credits": null},
+   {"code": "EC201", "title": "Intermediate Microeconomics", "credits": null},
+   {"code": "EC211", "title": "Mathematical Economics-I", "credits": null}
+  ]},
+  {"semester": 4, "courses": [
+   {"code": "EC252", "title": "Communication Skills", "credits": null},
+   {"code": null, "title": "General Course 7 (preferably a non-English language course)", "credits": null},
+   {"code": "EC256", "title": "Computer Skills", "credits": null},
+   {"code": "EC205", "title": "Intermediate Macroeconomics", "credits": null},
+   {"code": "EC212", "title": "Inferential Statistics", "credits": null}
+  ]},
+  {"semester": 5, "courses": [
+   {"code": "EC312", "title": "Econometrics", "credits": null},
+   {"code": "EC321", "title": "Monetary Economics", "credits": null},
+   {"code": "EC341", "title": "Financial Economics", "credits": null},
+   {"code": "EC361", "title": "International Economics", "credits": null},
+   {"code": "EC381", "title": "Development Economics", "credits": null}
+  ]},
+  {"semester": 6, "courses": [
+   {"code": "EC301", "title": "Microeconomic Analysis", "credits": null},
+   {"code": "EC305", "title": "Macroeconomic Analysis", "credits": null},
+   {"code": "EC322", "title": "Public Sector Economics", "credits": null},
+   {"code": "EC302", "title": "Economics of Information and Game Theory", "credits": null},
+   {"code": "EC311", "title": "Mathematical Economics-II", "credits": null}
+  ]},
+  {"semester": 7, "courses": [
+   {"code": "EC401", "title": "General Equilibrium and Welfare Economics", "credits": null},
+   {"code": "EC406", "title": "Dynamic Macroeconomics", "credits": null},
+   {"code": "EC412", "title": "Econometrics of Time Series and Panel Data", "credits": null},
+   {"code": null, "title": "Optional Course 1", "credits": null},
+   {"code": null, "title": "Optional Course 2", "credits": null}
+  ]},
+  {"semester": 8, "courses": [
+   {"code": "EC413", "title": "Applied Economics", "credits": null},
+   {"code": "EC423", "title": "Economy of Pakistan", "credits": null},
+   {"code": "EC439", "title": "Viva Voce Examination", "credits": null},
+   {"code": null, "title": "Optional Course 3", "credits": null},
+   {"code": null, "title": "Optional Course 4", "credits": null},
+   {"code": null, "title": "Optional Course 5", "credits": null}
+  ]}
+ ]},
+ {"slug": "bs-computer-science", "name": "BS Computer Science", "level": "Bachelor", "offeredBy": "Department of Computer Sciences, Faculty of Natural Sciences", "catalogueYear": "Fall 2026 onwards", "totalCredits": null, "note": "Students who joined in Fall 2025 follow an earlier scheme with a different order of courses. A non-credit field experience falls in semester 8.", "source": "https://cs.qau.edu.pk/doc/scheme-2026.pdf", "checked": "2026-12-30", "semesters": [
+  {"semester": 1, "courses": [
+   {"code": "FQ-101", "title": "Understanding Quran-I", "credits": "1 (0+1)"},
+   {"code": "EN-100", "title": "Functional English", "credits": "3 (3+0)"},
+   {"code": "CSC-110", "title": "Applications of Information and Communication Technologies", "credits": "3 (2+1)"},
+   {"code": null, "title": "Social Science Elective", "credits": "2 (2+0)"},
+   {"code": "CSC-104", "title": "Problem Solving and Programming", "credits": "4 (3+1)"},
+   {"code": "MA-101", "title": "Calculus & Analytical Geometry", "credits": "3 (3+0)"}
+  ]},
+  {"semester": 2, "courses": [
+   {"code": "MA-203", "title": "Discrete Mathematics (QR-I)", "credits": "3 (3+0)"},
+   {"code": "PK-101", "title": "Pakistan Studies", "credits": "2 (2+0)"},
+   {"code": "FQ-102", "title": "Understanding Quran-II (for Muslim students)", "credits": "1 (0+1)"},
+   {"code": "CSC-121", "title": "Object Oriented Programming", "credits": "4 (3+1)"},
+   {"code": "CSC-103", "title": "Introduction to Computer Organization", "credits": "3 (3+0)"},
+   {"code": "EN-102", "title": "Expository Writing", "credits": "3 (3+0)"}
+  ]},
+  {"semester": 3, "courses": [
+   {"code": "MA-104", "title": "Fundamentals of Linear Algebra", "credits": "3 (3+0)"},
+   {"code": null, "title": "Natural Science Elective", "credits": "3 (3+0)"},
+   {"code": "IS-100", "title": "Islamic Studies / Ethics", "credits": "2 (2+0)"},
+   {"code": "CSC-211", "title": "Data Structures", "credits": "4 (3+1)"},
+   {"code": "CSC-224", "title": "Database Systems", "credits": "4 (3+1)"}
+  ]},
+  {"semester": 4, "courses": [
+   {"code": "SW-100", "title": "Civics and Community Engagement", "credits": "2 (2+0)"},
+   {"code": "PK-100", "title": "Ideology and Constitution of Pakistan", "credits": "2 (2+0)"},
+   {"code": "CSC-226", "title": "Operating Systems", "credits": "3 (3+0)"},
+   {"code": "CSC-227", "title": "Software Engineering", "credits": "4 (3+1)"},
+   {"code": "CSC-228", "title": "Computer Architecture & Assembly Language", "credits": "4 (3+1)"},
+   {"code": "CSC-331", "title": "Theory of Automata", "credits": "3 (3+0)"}
+  ]},
+  {"semester": 5, "courses": [
+   {"code": "CSC-312", "title": "Computer Communication & Networks", "credits": "3 (3+0)"},
+   {"code": "ST-101", "title": "Probability and Statistics (QR-II)", "credits": "3 (3+0)"},
+   {"code": "CSC-414", "title": "Artificial Intelligence", "credits": "3 (3+0)"},
+   {"code": "CSC-311", "title": "Analysis & Design of Algorithms", "credits": "3 (3+0)"},
+   {"code": null, "title": "IDS-III", "credits": "3 (3+0)"},
+   {"code": null, "title": "IDS-IV", "credits": "3 (3+0)"}
+  ]},
+  {"semester": 6, "courses": [
+   {"code": "CSC-418", "title": "Cloud Computing", "credits": "3"},
+   {"code": "CSC-411", "title": "Compiler Construction", "credits": "3"},
+   {"code": "CSC-413", "title": "Information Security", "credits": "3"},
+   {"code": null, "title": "Elective-I", "credits": "3"},
+   {"code": null, "title": "Elective-II", "credits": "3"},
+   {"code": null, "title": "Elective-III", "credits": "3"}
+  ]},
+  {"semester": 7, "courses": [
+   {"code": "CSC-488", "title": "Software Entrepreneurship", "credits": "2 (2+0)"},
+   {"code": null, "title": "Elective-IV", "credits": "3"},
+   {"code": null, "title": "Elective-V", "credits": "3"},
+   {"code": null, "title": "Elective-VI", "credits": "3"},
+   {"code": "CSC-419", "title": "Professional Certification", "credits": "3"},
+   {"code": null, "title": "Arts and Humanities Elective", "credits": "2 (2+0)"}
+  ]},
+  {"semester": 8, "courses": [
+   {"code": "CSC-499", "title": "Final Year Project", "credits": "6"},
+   {"code": "CSC-418", "title": "Field Experience (non-credit)", "credits": "0"},
+   {"code": null, "title": "Elective-VII", "credits": "3"},
+   {"code": null, "title": "Elective-VIII", "credits": "3"}
+  ]}
+ ]},
+ {"slug": "bs-chemistry", "name": "BS Chemistry", "level": "Bachelor", "offeredBy": "Faculty of Natural Sciences", "catalogueYear": null, "totalCredits": null, "note": null, "source": "https://qau.edu.pk/admissions-for-undergraduate-bs-ba-llb-pharm-d-morning-programme-on-regular-self-finance-basis-fall-semester-2026/", "checked": "2026-12-30", "semesters": []},
+ {"slug": "bs-geophysics", "name": "BS Geophysics", "level": "Bachelor", "offeredBy": "Faculty of Natural Sciences", "catalogueYear": null, "totalCredits": null, "note": null, "source": "https://qau.edu.pk/admissions-for-undergraduate-bs-ba-llb-pharm-d-morning-programme-on-regular-self-finance-basis-fall-semester-2026/", "checked": "2026-12-30", "semesters": []},
+ {"slug": "bs-information-technology", "name": "BS Information Technology", "level": "Bachelor", "offeredBy": "Faculty of Natural Sciences", "catalogueYear": null, "totalCredits": null, "note": null, "source": "https://qau.edu.pk/admissions-for-undergraduate-bs-ba-llb-pharm-d-morning-programme-on-regular-self-finance-basis-fall-semester-2026/", "checked": "2026-12-30", "semesters": []},
+ {"slug": "bs-mathematics", "name": "BS Mathematics", "level": "Bachelor", "offeredBy": "Faculty of Natural Sciences", "catalogueYear": null, "totalCredits": null, "note": null, "source": "https://qau.edu.pk/admissions-for-undergraduate-bs-ba-llb-pharm-d-morning-programme-on-regular-self-finance-basis-fall-semester-2026/", "checked": "2026-12-30", "semesters": []},
+ {"slug": "bs-physics", "name": "BS Physics", "level": "Bachelor", "offeredBy": "Faculty of Natural Sciences", "catalogueYear": null, "totalCredits": null, "note": null, "source": "https://qau.edu.pk/admissions-for-undergraduate-bs-ba-llb-pharm-d-morning-programme-on-regular-self-finance-basis-fall-semester-2026/", "checked": "2026-12-30", "semesters": []},
+ {"slug": "bs-statistics", "name": "BS Statistics", "level": "Bachelor", "offeredBy": "Faculty of Natural Sciences", "catalogueYear": null, "totalCredits": null, "note": null, "source": "https://qau.edu.pk/admissions-for-undergraduate-bs-ba-llb-pharm-d-morning-programme-on-regular-self-finance-basis-fall-semester-2026/", "checked": "2026-12-30", "semesters": []},
+ {"slug": "bs-biochemistry", "name": "BS Biochemistry", "level": "Bachelor", "offeredBy": "Faculty of Biological Sciences", "catalogueYear": null, "totalCredits": null, "note": null, "source": "https://qau.edu.pk/admissions-for-undergraduate-bs-ba-llb-pharm-d-morning-programme-on-regular-self-finance-basis-fall-semester-2026/", "checked": "2026-12-30", "semesters": []},
+ {"slug": "bs-bioinformatics", "name": "BS Bioinformatics", "level": "Bachelor", "offeredBy": "Faculty of Biological Sciences", "catalogueYear": null, "totalCredits": null, "note": null, "source": "https://qau.edu.pk/admissions-for-undergraduate-bs-ba-llb-pharm-d-morning-programme-on-regular-self-finance-basis-fall-semester-2026/", "checked": "2026-12-30", "semesters": []},
+ {"slug": "bs-botany", "name": "BS Botany", "level": "Bachelor", "offeredBy": "Faculty of Biological Sciences", "catalogueYear": null, "totalCredits": null, "note": null, "source": "https://qau.edu.pk/admissions-for-undergraduate-bs-ba-llb-pharm-d-morning-programme-on-regular-self-finance-basis-fall-semester-2026/", "checked": "2026-12-30", "semesters": []},
+ {"slug": "bs-environmental-sciences", "name": "BS Environmental Sciences", "level": "Bachelor", "offeredBy": "Faculty of Biological Sciences", "catalogueYear": null, "totalCredits": null, "note": null, "source": "https://qau.edu.pk/admissions-for-undergraduate-bs-ba-llb-pharm-d-morning-programme-on-regular-self-finance-basis-fall-semester-2026/", "checked": "2026-12-30", "semesters": []},
+ {"slug": "bs-microbiology", "name": "BS Microbiology", "level": "Bachelor", "offeredBy": "Faculty of Biological Sciences", "catalogueYear": null, "totalCredits": null, "note": null, "source": "https://qau.edu.pk/admissions-for-undergraduate-bs-ba-llb-pharm-d-morning-programme-on-regular-self-finance-basis-fall-semester-2026/", "checked": "2026-12-30", "semesters": []},
+ {"slug": "bs-zoology", "name": "BS Zoology", "level": "Bachelor", "offeredBy": "Faculty of Biological Sciences", "catalogueYear": null, "totalCredits": null, "note": null, "source": "https://qau.edu.pk/admissions-for-undergraduate-bs-ba-llb-pharm-d-morning-programme-on-regular-self-finance-basis-fall-semester-2026/", "checked": "2026-12-30", "semesters": []},
+ {"slug": "doctor-of-pharmacy-pharm-d", "name": "Doctor of Pharmacy (Pharm-D)", "level": "Bachelor", "offeredBy": "Faculty of Biological Sciences", "catalogueYear": null, "totalCredits": null, "note": null, "source": "https://qau.edu.pk/admissions-for-undergraduate-bs-ba-llb-pharm-d-morning-programme-on-regular-self-finance-basis-fall-semester-2026/", "checked": "2026-12-30", "semesters": []},
+ {"slug": "bs-anthropology", "name": "BS Anthropology", "level": "Bachelor", "offeredBy": "Faculty of Social Sciences", "catalogueYear": null, "totalCredits": null, "note": null, "source": "https://qau.edu.pk/admissions-for-undergraduate-bs-ba-llb-pharm-d-morning-programme-on-regular-self-finance-basis-fall-semester-2026/", "checked": "2026-12-30", "semesters": []},
+ {"slug": "bs-tourism-and-hospitality", "name": "BS Tourism & Hospitality", "level": "Bachelor", "offeredBy": "Faculty of Social Sciences", "catalogueYear": null, "totalCredits": null, "note": null, "source": "https://qau.edu.pk/admissions-for-undergraduate-bs-ba-llb-pharm-d-morning-programme-on-regular-self-finance-basis-fall-semester-2026/", "checked": "2026-12-30", "semesters": []},
+ {"slug": "bs-archaeology", "name": "BS Archaeology", "level": "Bachelor", "offeredBy": "Faculty of Social Sciences", "catalogueYear": null, "totalCredits": null, "note": null, "source": "https://qau.edu.pk/admissions-for-undergraduate-bs-ba-llb-pharm-d-morning-programme-on-regular-self-finance-basis-fall-semester-2026/", "checked": "2026-12-30", "semesters": []},
+ {"slug": "bs-business-administration", "name": "BS Business Administration", "level": "Bachelor", "offeredBy": "Faculty of Social Sciences", "catalogueYear": null, "totalCredits": null, "note": null, "source": "https://qau.edu.pk/admissions-for-undergraduate-bs-ba-llb-pharm-d-morning-programme-on-regular-self-finance-basis-fall-semester-2026/", "checked": "2026-12-30", "semesters": []},
+ {"slug": "bs-defence-and-strategic-studies", "name": "BS Defence & Strategic Studies", "level": "Bachelor", "offeredBy": "Faculty of Social Sciences", "catalogueYear": null, "totalCredits": null, "note": null, "source": "https://qau.edu.pk/admissions-for-undergraduate-bs-ba-llb-pharm-d-morning-programme-on-regular-self-finance-basis-fall-semester-2026/", "checked": "2026-12-30", "semesters": []},
+ {"slug": "bs-english", "name": "BS English", "level": "Bachelor", "offeredBy": "Faculty of Social Sciences", "catalogueYear": null, "totalCredits": null, "note": null, "source": "https://qau.edu.pk/admissions-for-undergraduate-bs-ba-llb-pharm-d-morning-programme-on-regular-self-finance-basis-fall-semester-2026/", "checked": "2026-12-30", "semesters": []},
+ {"slug": "bs-international-relations", "name": "BS International Relations", "level": "Bachelor", "offeredBy": "Faculty of Social Sciences", "catalogueYear": null, "totalCredits": null, "note": null, "source": "https://qau.edu.pk/admissions-for-undergraduate-bs-ba-llb-pharm-d-morning-programme-on-regular-self-finance-basis-fall-semester-2026/", "checked": "2026-12-30", "semesters": []},
+ {"slug": "bs-political-science", "name": "BS Political Science", "level": "Bachelor", "offeredBy": "Faculty of Social Sciences", "catalogueYear": null, "totalCredits": null, "note": null, "source": "https://qau.edu.pk/admissions-for-undergraduate-bs-ba-llb-pharm-d-morning-programme-on-regular-self-finance-basis-fall-semester-2026/", "checked": "2026-12-30", "semesters": []},
+ {"slug": "bs-public-administration", "name": "BS Public Administration", "level": "Bachelor", "offeredBy": "Faculty of Social Sciences", "catalogueYear": null, "totalCredits": null, "note": null, "source": "https://qau.edu.pk/admissions-for-undergraduate-bs-ba-llb-pharm-d-morning-programme-on-regular-self-finance-basis-fall-semester-2026/", "checked": "2026-12-30", "semesters": []},
+ {"slug": "bs-pakistan-studies", "name": "BS Pakistan Studies", "level": "Bachelor", "offeredBy": "Faculty of Social Sciences", "catalogueYear": null, "totalCredits": null, "note": null, "source": "https://qau.edu.pk/admissions-for-undergraduate-bs-ba-llb-pharm-d-morning-programme-on-regular-self-finance-basis-fall-semester-2026/", "checked": "2026-12-30", "semesters": []},
+ {"slug": "bs-psychology", "name": "BS Psychology", "level": "Bachelor", "offeredBy": "Faculty of Social Sciences", "catalogueYear": null, "totalCredits": null, "note": null, "source": "https://qau.edu.pk/admissions-for-undergraduate-bs-ba-llb-pharm-d-morning-programme-on-regular-self-finance-basis-fall-semester-2026/", "checked": "2026-12-30", "semesters": []},
+ {"slug": "bs-sociology", "name": "BS Sociology", "level": "Bachelor", "offeredBy": "Faculty of Social Sciences", "catalogueYear": null, "totalCredits": null, "note": null, "source": "https://qau.edu.pk/admissions-for-undergraduate-bs-ba-llb-pharm-d-morning-programme-on-regular-self-finance-basis-fall-semester-2026/", "checked": "2026-12-30", "semesters": []},
+ {"slug": "bs-social-work", "name": "BS Social Work", "level": "Bachelor", "offeredBy": "Faculty of Social Sciences", "catalogueYear": null, "totalCredits": null, "note": null, "source": "https://qau.edu.pk/admissions-for-undergraduate-bs-ba-llb-pharm-d-morning-programme-on-regular-self-finance-basis-fall-semester-2026/", "checked": "2026-12-30", "semesters": []},
+ {"slug": "bs-gender-studies", "name": "BS Gender Studies", "level": "Bachelor", "offeredBy": "Faculty of Social Sciences", "catalogueYear": null, "totalCredits": null, "note": null, "source": "https://qau.edu.pk/admissions-for-undergraduate-bs-ba-llb-pharm-d-morning-programme-on-regular-self-finance-basis-fall-semester-2026/", "checked": "2026-12-30", "semesters": []},
+ {"slug": "llb", "name": "LLB", "level": "Bachelor", "offeredBy": "Faculty of Social Sciences", "catalogueYear": null, "totalCredits": null, "note": null, "source": "https://qau.edu.pk/admissions-for-undergraduate-bs-ba-llb-pharm-d-morning-programme-on-regular-self-finance-basis-fall-semester-2026/", "checked": "2026-12-30", "semesters": []},
+ {"slug": "bs-governance-and-policy-studies", "name": "BS Governance & Policy Studies", "level": "Bachelor", "offeredBy": "Faculty of Social Sciences", "catalogueYear": null, "totalCredits": null, "note": null, "source": "https://qau.edu.pk/admissions-for-undergraduate-bs-ba-llb-pharm-d-morning-programme-on-regular-self-finance-basis-fall-semester-2026/", "checked": "2026-12-30", "semesters": []},
+ {"slug": "mphil-ms-biochemistry", "name": "MPhil/MS Biochemistry", "level": "Master", "offeredBy": "Faculty of Biological Sciences", "catalogueYear": null, "totalCredits": null, "note": null, "source": "https://qau.edu.pk/admission-notice-for-mphil-ms-programme-fall-semester-2026/", "checked": "2026-12-30", "semesters": []},
+ {"slug": "mphil-ms-bioinformatics", "name": "MPhil/MS Bioinformatics", "level": "Master", "offeredBy": "Faculty of Biological Sciences", "catalogueYear": null, "totalCredits": null, "note": null, "source": "https://qau.edu.pk/admission-notice-for-mphil-ms-programme-fall-semester-2026/", "checked": "2026-12-30", "semesters": []},
+ {"slug": "mphil-ms-biotechnology", "name": "MPhil/MS Biotechnology", "level": "Master", "offeredBy": "Faculty of Biological Sciences", "catalogueYear": null, "totalCredits": null, "note": null, "source": "https://qau.edu.pk/admission-notice-for-mphil-ms-programme-fall-semester-2026/", "checked": "2026-12-30", "semesters": []},
+ {"slug": "mphil-ms-environmental-sciences", "name": "MPhil/MS Environmental Sciences", "level": "Master", "offeredBy": "Faculty of Biological Sciences", "catalogueYear": null, "totalCredits": null, "note": null, "source": "https://qau.edu.pk/admission-notice-for-mphil-ms-programme-fall-semester-2026/", "checked": "2026-12-30", "semesters": []},
+ {"slug": "mphil-ms-microbiology", "name": "MPhil/MS Microbiology", "level": "Master", "offeredBy": "Faculty of Biological Sciences", "catalogueYear": null, "totalCredits": null, "note": null, "source": "https://qau.edu.pk/admission-notice-for-mphil-ms-programme-fall-semester-2026/", "checked": "2026-12-30", "semesters": []},
+ {"slug": "mphil-ms-plant-sciences", "name": "MPhil/MS Plant Sciences", "level": "Master", "offeredBy": "Faculty of Biological Sciences", "catalogueYear": null, "totalCredits": null, "note": null, "source": "https://qau.edu.pk/admission-notice-for-mphil-ms-programme-fall-semester-2026/", "checked": "2026-12-30", "semesters": []},
+ {"slug": "mphil-ms-pharmacy", "name": "MPhil/MS Pharmacy", "level": "Master", "offeredBy": "Faculty of Biological Sciences", "catalogueYear": null, "totalCredits": null, "note": null, "source": "https://qau.edu.pk/admission-notice-for-mphil-ms-programme-fall-semester-2026/", "checked": "2026-12-30", "semesters": []},
+ {"slug": "mphil-ms-zoology", "name": "MPhil/MS Zoology", "level": "Master", "offeredBy": "Faculty of Biological Sciences", "catalogueYear": null, "totalCredits": null, "note": null, "source": "https://qau.edu.pk/admission-notice-for-mphil-ms-programme-fall-semester-2026/", "checked": "2026-12-30", "semesters": []},
+ {"slug": "mphil-ms-chemistry", "name": "MPhil/MS Chemistry", "level": "Master", "offeredBy": "Faculty of Natural Sciences", "catalogueYear": null, "totalCredits": null, "note": null, "source": "https://qau.edu.pk/admission-notice-for-mphil-ms-programme-fall-semester-2026/", "checked": "2026-12-30", "semesters": []},
+ {"slug": "mphil-ms-earth-sciences", "name": "MPhil/MS Earth Sciences", "level": "Master", "offeredBy": "Faculty of Natural Sciences", "catalogueYear": null, "totalCredits": null, "note": null, "source": "https://qau.edu.pk/admission-notice-for-mphil-ms-programme-fall-semester-2026/", "checked": "2026-12-30", "semesters": []},
+ {"slug": "mphil-ms-electronics", "name": "MPhil/MS Electronics", "level": "Master", "offeredBy": "Faculty of Natural Sciences", "catalogueYear": null, "totalCredits": null, "note": null, "source": "https://qau.edu.pk/admission-notice-for-mphil-ms-programme-fall-semester-2026/", "checked": "2026-12-30", "semesters": []},
+ {"slug": "mphil-ms-mathematics", "name": "MPhil/MS Mathematics", "level": "Master", "offeredBy": "Faculty of Natural Sciences", "catalogueYear": null, "totalCredits": null, "note": null, "source": "https://qau.edu.pk/admission-notice-for-mphil-ms-programme-fall-semester-2026/", "checked": "2026-12-30", "semesters": []},
+ {"slug": "mphil-ms-physics", "name": "MPhil/MS Physics", "level": "Master", "offeredBy": "Faculty of Natural Sciences", "catalogueYear": null, "totalCredits": null, "note": null, "source": "https://qau.edu.pk/admission-notice-for-mphil-ms-programme-fall-semester-2026/", "checked": "2026-12-30", "semesters": []},
+ {"slug": "mphil-ms-statistics", "name": "MPhil/MS Statistics", "level": "Master", "offeredBy": "Faculty of Natural Sciences", "catalogueYear": null, "totalCredits": null, "note": null, "source": "https://qau.edu.pk/admission-notice-for-mphil-ms-programme-fall-semester-2026/", "checked": "2026-12-30", "semesters": []},
+ {"slug": "mphil-computer-science", "name": "MPhil Computer Science", "level": "Master", "offeredBy": "Faculty of Natural Sciences", "catalogueYear": null, "totalCredits": null, "note": null, "source": "https://qau.edu.pk/admission-notice-for-mphil-ms-programme-fall-semester-2026/", "checked": "2026-12-30", "semesters": []},
+ {"slug": "ms-information-technology", "name": "MS Information Technology", "level": "Master", "offeredBy": "Faculty of Natural Sciences", "catalogueYear": null, "totalCredits": null, "note": null, "source": "https://qau.edu.pk/admission-notice-for-mphil-ms-programme-fall-semester-2026/", "checked": "2026-12-30", "semesters": []},
+ {"slug": "mphil-ms-anthropology", "name": "MPhil/MS Anthropology", "level": "Master", "offeredBy": "Faculty of Social Sciences", "catalogueYear": null, "totalCredits": null, "note": null, "source": "https://qau.edu.pk/admission-notice-for-mphil-ms-programme-fall-semester-2026/", "checked": "2026-12-30", "semesters": []},
+ {"slug": "mphil-ms-american-studies", "name": "MPhil/MS American Studies", "level": "Master", "offeredBy": "Faculty of Social Sciences", "catalogueYear": null, "totalCredits": null, "note": null, "source": "https://qau.edu.pk/admission-notice-for-mphil-ms-programme-fall-semester-2026/", "checked": "2026-12-30", "semesters": []},
+ {"slug": "mphil-ms-archaeology-and-civilization", "name": "MPhil/MS Archaeology & Civilization", "level": "Master", "offeredBy": "Faculty of Social Sciences", "catalogueYear": null, "totalCredits": null, "note": null, "source": "https://qau.edu.pk/admission-notice-for-mphil-ms-programme-fall-semester-2026/", "checked": "2026-12-30", "semesters": []},
+ {"slug": "mphil-ms-defence-and-strategic-studies", "name": "MPhil/MS Defence & Strategic Studies", "level": "Master", "offeredBy": "Faculty of Social Sciences", "catalogueYear": null, "totalCredits": null, "note": null, "source": "https://qau.edu.pk/admission-notice-for-mphil-ms-programme-fall-semester-2026/", "checked": "2026-12-30", "semesters": []},
+ {"slug": "mphil-ms-economics", "name": "MPhil/MS Economics", "level": "Master", "offeredBy": "Faculty of Social Sciences", "catalogueYear": null, "totalCredits": null, "note": null, "source": "https://qau.edu.pk/admission-notice-for-mphil-ms-programme-fall-semester-2026/", "checked": "2026-12-30", "semesters": []},
+ {"slug": "mphil-ms-english", "name": "MPhil/MS English", "level": "Master", "offeredBy": "Faculty of Social Sciences", "catalogueYear": null, "totalCredits": null, "note": null, "source": "https://qau.edu.pk/admission-notice-for-mphil-ms-programme-fall-semester-2026/", "checked": "2026-12-30", "semesters": []},
+ {"slug": "mphil-ms-gender-studies", "name": "MPhil/MS Gender Studies", "level": "Master", "offeredBy": "Faculty of Social Sciences", "catalogueYear": null, "totalCredits": null, "note": null, "source": "https://qau.edu.pk/admission-notice-for-mphil-ms-programme-fall-semester-2026/", "checked": "2026-12-30", "semesters": []},
+ {"slug": "mphil-ms-history", "name": "MPhil/MS History", "level": "Master", "offeredBy": "Faculty of Social Sciences", "catalogueYear": null, "totalCredits": null, "note": null, "source": "https://qau.edu.pk/admission-notice-for-mphil-ms-programme-fall-semester-2026/", "checked": "2026-12-30", "semesters": []},
+ {"slug": "mphil-ms-history-and-culture", "name": "MPhil/MS History & Culture", "level": "Master", "offeredBy": "Faculty of Social Sciences", "catalogueYear": null, "totalCredits": null, "note": null, "source": "https://qau.edu.pk/admission-notice-for-mphil-ms-programme-fall-semester-2026/", "checked": "2026-12-30", "semesters": []},
+ {"slug": "mphil-ms-intelligence-and-security-studies", "name": "MPhil/MS Intelligence & Security Studies", "level": "Master", "offeredBy": "Faculty of Social Sciences", "catalogueYear": null, "totalCredits": null, "note": null, "source": "https://qau.edu.pk/admission-notice-for-mphil-ms-programme-fall-semester-2026/", "checked": "2026-12-30", "semesters": []},
+ {"slug": "mphil-ms-international-relations", "name": "MPhil/MS International Relations", "level": "Master", "offeredBy": "Faculty of Social Sciences", "catalogueYear": null, "totalCredits": null, "note": null, "source": "https://qau.edu.pk/admission-notice-for-mphil-ms-programme-fall-semester-2026/", "checked": "2026-12-30", "semesters": []},
+ {"slug": "mphil-ms-management-sciences", "name": "MPhil/MS Management Sciences", "level": "Master", "offeredBy": "Faculty of Social Sciences", "catalogueYear": null, "totalCredits": null, "note": null, "source": "https://qau.edu.pk/admission-notice-for-mphil-ms-programme-fall-semester-2026/", "checked": "2026-12-30", "semesters": []},
+ {"slug": "mphil-ms-pakistan-studies", "name": "MPhil/MS Pakistan Studies", "level": "Master", "offeredBy": "Faculty of Social Sciences", "catalogueYear": null, "totalCredits": null, "note": null, "source": "https://qau.edu.pk/admission-notice-for-mphil-ms-programme-fall-semester-2026/", "checked": "2026-12-30", "semesters": []},
+ {"slug": "mphil-ms-psychology", "name": "MPhil/MS Psychology", "level": "Master", "offeredBy": "Faculty of Social Sciences", "catalogueYear": null, "totalCredits": null, "note": null, "source": "https://qau.edu.pk/admission-notice-for-mphil-ms-programme-fall-semester-2026/", "checked": "2026-12-30", "semesters": []},
+ {"slug": "mphil-ms-sociology", "name": "MPhil/MS Sociology", "level": "Master", "offeredBy": "Faculty of Social Sciences", "catalogueYear": null, "totalCredits": null, "note": null, "source": "https://qau.edu.pk/admission-notice-for-mphil-ms-programme-fall-semester-2026/", "checked": "2026-12-30", "semesters": []},
+ {"slug": "ms-criminology", "name": "MS Criminology", "level": "Master", "offeredBy": "Faculty of Social Sciences", "catalogueYear": null, "totalCredits": null, "note": null, "source": "https://qau.edu.pk/admission-notice-for-mphil-ms-programme-fall-semester-2026/", "checked": "2026-12-30", "semesters": []},
+ {"slug": "mba", "name": "MBA", "level": "Master", "offeredBy": "Faculty of Social Sciences", "catalogueYear": null, "totalCredits": null, "note": null, "source": "https://qau.edu.pk/admission-notice-for-mphil-ms-programme-fall-semester-2026/", "checked": "2026-12-30", "semesters": []},
+ {"slug": "phd-biochemistry", "name": "PhD Biochemistry", "level": "Doctorate", "offeredBy": "Faculty of Biological Sciences", "catalogueYear": null, "totalCredits": null, "note": null, "source": "https://qau.edu.pk/admission-notice-for-phd-programme-fall-semester-2026/", "checked": "2026-12-30", "semesters": []},
+ {"slug": "phd-bioinformatics", "name": "PhD Bioinformatics", "level": "Doctorate", "offeredBy": "Faculty of Biological Sciences", "catalogueYear": null, "totalCredits": null, "note": null, "source": "https://qau.edu.pk/admission-notice-for-phd-programme-fall-semester-2026/", "checked": "2026-12-30", "semesters": []},
+ {"slug": "phd-biotechnology", "name": "PhD Biotechnology", "level": "Doctorate", "offeredBy": "Faculty of Biological Sciences", "catalogueYear": null, "totalCredits": null, "note": null, "source": "https://qau.edu.pk/admission-notice-for-phd-programme-fall-semester-2026/", "checked": "2026-12-30", "semesters": []},
+ {"slug": "phd-environmental-sciences", "name": "PhD Environmental Sciences", "level": "Doctorate", "offeredBy": "Faculty of Biological Sciences", "catalogueYear": null, "totalCredits": null, "note": null, "source": "https://qau.edu.pk/admission-notice-for-phd-programme-fall-semester-2026/", "checked": "2026-12-30", "semesters": []},
+ {"slug": "phd-microbiology", "name": "PhD Microbiology", "level": "Doctorate", "offeredBy": "Faculty of Biological Sciences", "catalogueYear": null, "totalCredits": null, "note": null, "source": "https://qau.edu.pk/admission-notice-for-phd-programme-fall-semester-2026/", "checked": "2026-12-30", "semesters": []},
+ {"slug": "phd-plant-sciences", "name": "PhD Plant Sciences", "level": "Doctorate", "offeredBy": "Faculty of Biological Sciences", "catalogueYear": null, "totalCredits": null, "note": null, "source": "https://qau.edu.pk/admission-notice-for-phd-programme-fall-semester-2026/", "checked": "2026-12-30", "semesters": []},
+ {"slug": "phd-pharmacy", "name": "PhD Pharmacy", "level": "Doctorate", "offeredBy": "Faculty of Biological Sciences", "catalogueYear": null, "totalCredits": null, "note": null, "source": "https://qau.edu.pk/admission-notice-for-phd-programme-fall-semester-2026/", "checked": "2026-12-30", "semesters": []},
+ {"slug": "phd-zoology", "name": "PhD Zoology", "level": "Doctorate", "offeredBy": "Faculty of Biological Sciences", "catalogueYear": null, "totalCredits": null, "note": null, "source": "https://qau.edu.pk/admission-notice-for-phd-programme-fall-semester-2026/", "checked": "2026-12-30", "semesters": []},
+ {"slug": "phd-chemistry", "name": "PhD Chemistry", "level": "Doctorate", "offeredBy": "Faculty of Natural Sciences", "catalogueYear": null, "totalCredits": null, "note": null, "source": "https://qau.edu.pk/admission-notice-for-phd-programme-fall-semester-2026/", "checked": "2026-12-30", "semesters": []},
+ {"slug": "phd-computer-science", "name": "PhD Computer Science", "level": "Doctorate", "offeredBy": "Faculty of Natural Sciences", "catalogueYear": null, "totalCredits": null, "note": null, "source": "https://qau.edu.pk/admission-notice-for-phd-programme-fall-semester-2026/", "checked": "2026-12-30", "semesters": []},
+ {"slug": "phd-earth-sciences", "name": "PhD Earth Sciences", "level": "Doctorate", "offeredBy": "Faculty of Natural Sciences", "catalogueYear": null, "totalCredits": null, "note": null, "source": "https://qau.edu.pk/admission-notice-for-phd-programme-fall-semester-2026/", "checked": "2026-12-30", "semesters": []},
+ {"slug": "phd-electronics", "name": "PhD Electronics", "level": "Doctorate", "offeredBy": "Faculty of Natural Sciences", "catalogueYear": null, "totalCredits": null, "note": null, "source": "https://qau.edu.pk/admission-notice-for-phd-programme-fall-semester-2026/", "checked": "2026-12-30", "semesters": []},
+ {"slug": "phd-information-technology", "name": "PhD Information Technology", "level": "Doctorate", "offeredBy": "Faculty of Natural Sciences", "catalogueYear": null, "totalCredits": null, "note": null, "source": "https://qau.edu.pk/admission-notice-for-phd-programme-fall-semester-2026/", "checked": "2026-12-30", "semesters": []},
+ {"slug": "phd-mathematics", "name": "PhD Mathematics", "level": "Doctorate", "offeredBy": "Faculty of Natural Sciences", "catalogueYear": null, "totalCredits": null, "note": null, "source": "https://qau.edu.pk/admission-notice-for-phd-programme-fall-semester-2026/", "checked": "2026-12-30", "semesters": []},
+ {"slug": "phd-physics", "name": "PhD Physics", "level": "Doctorate", "offeredBy": "Faculty of Natural Sciences", "catalogueYear": null, "totalCredits": null, "note": null, "source": "https://qau.edu.pk/admission-notice-for-phd-programme-fall-semester-2026/", "checked": "2026-12-30", "semesters": []},
+ {"slug": "phd-statistics", "name": "PhD Statistics", "level": "Doctorate", "offeredBy": "Faculty of Natural Sciences", "catalogueYear": null, "totalCredits": null, "note": null, "source": "https://qau.edu.pk/admission-notice-for-phd-programme-fall-semester-2026/", "checked": "2026-12-30", "semesters": []},
+ {"slug": "phd-anthropology", "name": "PhD Anthropology", "level": "Doctorate", "offeredBy": "Faculty of Social Sciences", "catalogueYear": null, "totalCredits": null, "note": null, "source": "https://qau.edu.pk/admission-notice-for-phd-programme-fall-semester-2026/", "checked": "2026-12-30", "semesters": []},
+ {"slug": "phd-american-studies", "name": "PhD American Studies", "level": "Doctorate", "offeredBy": "Faculty of Social Sciences", "catalogueYear": null, "totalCredits": null, "note": null, "source": "https://qau.edu.pk/admission-notice-for-phd-programme-fall-semester-2026/", "checked": "2026-12-30", "semesters": []},
+ {"slug": "phd-defence-and-strategic-studies", "name": "PhD Defence & Strategic Studies", "level": "Doctorate", "offeredBy": "Faculty of Social Sciences", "catalogueYear": null, "totalCredits": null, "note": null, "source": "https://qau.edu.pk/admission-notice-for-phd-programme-fall-semester-2026/", "checked": "2026-12-30", "semesters": []},
+ {"slug": "phd-economics", "name": "PhD Economics", "level": "Doctorate", "offeredBy": "Faculty of Social Sciences", "catalogueYear": null, "totalCredits": null, "note": null, "source": "https://qau.edu.pk/admission-notice-for-phd-programme-fall-semester-2026/", "checked": "2026-12-30", "semesters": []},
+ {"slug": "phd-english", "name": "PhD English", "level": "Doctorate", "offeredBy": "Faculty of Social Sciences", "catalogueYear": null, "totalCredits": null, "note": null, "source": "https://qau.edu.pk/admission-notice-for-phd-programme-fall-semester-2026/", "checked": "2026-12-30", "semesters": []},
+ {"slug": "phd-history", "name": "PhD History", "level": "Doctorate", "offeredBy": "Faculty of Social Sciences", "catalogueYear": null, "totalCredits": null, "note": null, "source": "https://qau.edu.pk/admission-notice-for-phd-programme-fall-semester-2026/", "checked": "2026-12-30", "semesters": []},
+ {"slug": "phd-history-and-culture", "name": "PhD History & Culture", "level": "Doctorate", "offeredBy": "Faculty of Social Sciences", "catalogueYear": null, "totalCredits": null, "note": null, "source": "https://qau.edu.pk/admission-notice-for-phd-programme-fall-semester-2026/", "checked": "2026-12-30", "semesters": []},
+ {"slug": "phd-international-relations", "name": "PhD International Relations", "level": "Doctorate", "offeredBy": "Faculty of Social Sciences", "catalogueYear": null, "totalCredits": null, "note": null, "source": "https://qau.edu.pk/admission-notice-for-phd-programme-fall-semester-2026/", "checked": "2026-12-30", "semesters": []},
+ {"slug": "phd-pakistan-studies", "name": "PhD Pakistan Studies", "level": "Doctorate", "offeredBy": "Faculty of Social Sciences", "catalogueYear": null, "totalCredits": null, "note": null, "source": "https://qau.edu.pk/admission-notice-for-phd-programme-fall-semester-2026/", "checked": "2026-12-30", "semesters": []},
+ {"slug": "phd-psychology", "name": "PhD Psychology", "level": "Doctorate", "offeredBy": "Faculty of Social Sciences", "catalogueYear": null, "totalCredits": null, "note": null, "source": "https://qau.edu.pk/admission-notice-for-phd-programme-fall-semester-2026/", "checked": "2026-12-30", "semesters": []},
+ {"slug": "phd-sociology", "name": "PhD Sociology", "level": "Doctorate", "offeredBy": "Faculty of Social Sciences", "catalogueYear": null, "totalCredits": null, "note": null, "source": "https://qau.edu.pk/admission-notice-for-phd-programme-fall-semester-2026/", "checked": "2026-12-30", "semesters": []}
+]}
