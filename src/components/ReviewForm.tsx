@@ -168,10 +168,12 @@ export default function ReviewForm({ universityId, inviteHref, departments, prog
   return (
     <form onSubmit={submit} className="space-y-6">
       <div ref={stars}>
-        <h2 className="font-display text-xl font-extrabold">How is it overall?</h2>
-        <div className="-ml-2 mt-1 flex flex-wrap items-center gap-x-3">
+        <div className="flex items-baseline justify-between gap-3">
+          <h2 className="font-display text-xl font-extrabold">How is it overall?</h2>
+          <span className="font-bold text-primary" aria-hidden>{WORDS[data.ratings.overall ?? 0]}</span>
+        </div>
+        <div className="-ml-2 mt-1">
           <Stars label="Overall" large value={data.ratings.overall ?? 0} onChange={rate('overall')} />
-          <span className="font-bold" aria-hidden>{WORDS[data.ratings.overall ?? 0]}</span>
         </div>
       </div>
 
