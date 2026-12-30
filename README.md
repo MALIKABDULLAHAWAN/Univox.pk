@@ -1,6 +1,9 @@
 # UniVox PK
 
 Verified student reviews and a budget-adjusted university ranking for Pakistan.
+
+**Live site:** https://univox-pk.vercel.app
+
 The full specification is in `UniVox PK Project Plan.md` and `docs/plan/`.
 
 ## Run it
@@ -19,7 +22,9 @@ To get a moderator account, sign up in the app, set `SEED_ADMIN_EMAIL` to that
 address and run `npm run db:seed` again.
 
 `npm test` checks the ranking, review, verification, upload and filter rules.
-`npm run typecheck` checks t## Departments and what students add
+`npm run typecheck` checks types.
+
+## Departments and what students add
 
 A department page lists its courses semester by semester, read from the study
 plans of the Bachelor's programs it offers (`src/lib/plan-courses.ts`). A plan
@@ -87,8 +92,6 @@ at 250. Accepted university domains are in `prisma/seed.ts`.
 Free limits to watch: 500 MB database, 1 GB files and 5 GB egress on Supabase
 (a free project pauses after a week without activity); 1 million function calls,
 4 CPU hours and 100 GB transfer a month on Vercel.
-
-ypes.
 
 ## How a review reaches the page
 
