@@ -14,7 +14,7 @@ export default function TopBar() {
   const router = useRouter();
 
   useEffect(() => {
-    fetch('/api/auth/session')
+    fetch(process.env.NEXT_PUBLIC_VERCEL_ENV === 'preview' ? '/demo/session' : '/api/auth/session')
       .then((r) => r.json())
       .then(async (s) => {
         setSignedIn(Boolean(s?.user));

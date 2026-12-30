@@ -2,9 +2,11 @@ import { getServerSession } from 'next-auth';
 import { redirect } from 'next/navigation';
 import { authOptions } from '@/lib/auth';
 import { prisma } from '@/lib/prisma';
+import { demoState, isDemo } from '@/lib/preview/demo';
 
 /** The signed-in user as the database sees them now, not as the token remembers. */
 export async function getCurrentUser() {
+  if (isDemo()) return (await demoState()) === 'out' ? null : { id: 'preview', name: 'Preview', email: null, role: 'STUDENT' as const, deletedAt: null };
   const session = await getServerSession(authOptions);
   if (!session?.user?.id) return null;
   const user = await prisma.user.findUnique({
