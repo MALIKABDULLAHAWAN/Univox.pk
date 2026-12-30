@@ -117,7 +117,7 @@ export default async function DepartmentPage(props: { params: Promise<{ id: stri
                 {[
                   c.code,
                   c.credits && `${c.credits} credit ${c.credits === '1' ? 'hour' : 'hours'}`,
-                  reviewed.get(c.id ?? '') ? `${reviewed.get(c.id ?? '')} ${reviewed.get(c.id ?? '') === 1 ? 'review' : 'reviews'}` : 'No reviews yet',
+                  reviewed.get(c.id ?? '') && `${reviewed.get(c.id ?? '')} ${reviewed.get(c.id ?? '') === 1 ? 'review' : 'reviews'}`,
                 ].filter(Boolean).join(' · ')}
               </p>
               {/* A long list of programs buries the title, so past two it is a count. */}
