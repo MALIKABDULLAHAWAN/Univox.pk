@@ -55,7 +55,8 @@ export default async function RankingsPage(props: { searchParams: Promise<Record
         {results.slice(0, shown).map((u) => (
           <li key={u.id}>
             <Link href={`/universities/${u.slug}`} className="flex items-center gap-3 p-3 hover:bg-surface-muted">
-              <span className="w-8 shrink-0 text-center font-display text-lg font-extrabold">{ranks.get(u.id) ?? '–'}</span>
+              {/* No column of dashes while nobody has a rank yet. */}
+              {ranks.size > 0 && <span className="w-8 shrink-0 text-center font-display text-lg font-extrabold">{ranks.get(u.id) ?? '–'}</span>}
               <Avatar name={u.name} slug={u.slug} />
               <span className="min-w-0 flex-1">
                 <span className="line-clamp-2 font-bold leading-tight">{u.name}</span>

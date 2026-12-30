@@ -1,3 +1,4 @@
+import type { Metadata } from 'next';
 import Link from 'next/link';
 import { notFound } from 'next/navigation';
 import { AddContribution } from '@/components/ContributionActions';
@@ -13,6 +14,13 @@ import { prisma } from '@/lib/prisma';
 import { getCurrentUser } from '@/lib/session';
 
 export const dynamic = 'force-dynamic';
+
+export async function generateMetadata(props: { params: Promise<{ id: string; deptId: string; courseId: string }> }): Promise<Metadata> {
+  const { id, deptId, courseId } = await props.params;
+  const found = await prisma.department.findFirst({ where: { slug: deptId, university: { slug: id } }, select: { id: true, university: { select: { name: true } } } });
+  const course = found && (await departmentCourses(found.id)).find((c) => c.slug === courseId || c.planSlug === courseId || c.aliases.includes(courseId));
+  return found && course ? { title: `${course.title}, ${shortName(found.university.name)} · UniVox PK` } : {};
+}
 
 export default async function CoursePage(props: { params: Promise<{ id: string; deptId: string; courseId: string }> }) {
   const params = await props.params;
