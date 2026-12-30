@@ -1,5 +1,6 @@
 import Link from 'next/link';
-import { DeleteAccount, EditReview } from '@/components/DashboardActions';
+import { NameForm, NameOnReviews, PasswordForm, ReviewName, ThemePicker } from '@/components/AccountSettings';
+import { DeleteAccount, EditReview, SignOut } from '@/components/DashboardActions';
 import Button from '@/components/ui/Button';
 import { prisma } from '@/lib/prisma';
 import { CONFIRMATIONS_FOR_BADGE } from '@/lib/review-rules';
@@ -9,10 +10,25 @@ export const dynamic = 'force-dynamic';
 
 const card = 'card p-6 space-y-3';
 const STATUS = { PENDING: 'Held for a check', PUBLISHED: 'Published', REJECTED: 'Removed', FLAGGED: 'Hidden after reports' };
+const VERIFICATION = { VERIFIED: 'Verified', PENDING: 'Waiting', REJECTED: 'Not approved' };
 
-export default async function DashboardPage() {
-  const user = await requirePageUser('/dashboard');
-  const [reviews, affiliations] = await Promise.all([
+function Section({ title, about, children }: { title: string; about?: string; children: React.ReactNode }) {
+  return (
+    <section className="card space-y-4 p-6">
+      <div>
+        <h2 className="text-xl font-display font-bold">{title}</h2>
+        {about && <p className="mt-1 text-sm text-text-muted">{about}</p>}
+      </div>
+      {children}
+    </section>
+  );
+}
+
+export default async function DashboardPage(props: { searchParams: Promise<{ tab?: string }> }) {
+  const { tab } = await props.searchParams;
+  const user = await requirePageUser(tab === 'settings' ? '/dashboard?tab=settings' : '/dashboard');
+  const admin = isAdmin(user);
+  const [reviews, affiliations, savedCount, login] = await Promise.all([
     prisma.review.findMany({
       where: { userId: user.id },
       include: {
@@ -23,6 +39,8 @@ export default async function DashboardPage() {
       orderBy: { createdAt: 'desc' },
     }),
     prisma.affiliation.findMany({ where: { userId: user.id }, include: { university: true } }),
+    prisma.savedUniversity.count({ where: { userId: user.id } }),
+    prisma.user.findUnique({ where: { id: user.id }, select: { password: true } }),
   ]);
 
   // A visible badge only. It does not weight any rating.
@@ -30,59 +48,132 @@ export default async function DashboardPage() {
   const upheld = reviews.reduce((n, r) => n + r._count.flags, 0);
   const credibility = upheld > confirmed ? 'Under review' : confirmed >= 3 ? 'Trusted' : confirmed >= 1 ? 'Confirmed' : 'New';
 
+  // An admin has no reviews of their own to manage, only the account.
+  const settings = admin || tab === 'settings';
+  const verified = affiliations.filter((a) => a.status === 'VERIFIED');
+  const stats = [
+    ['Reviews', reviews.length],
+    ['Saved', savedCount],
+    ['Confirmations', reviews.reduce((n, r) => n + r._count.confirmations, 0)],
+  ];
+  const tabStyle = (active: boolean) => `flex min-h-11 items-center justify-center rounded-full text-sm font-bold ${active ? 'bg-surface text-text shadow-sm' : 'text-text-muted'}`;
+
   return (
-    <div className="max-w-[960px] mx-auto px-4 lg:px-8 py-8 space-y-6">
-      <div className="flex flex-wrap items-center justify-between gap-3">
-        <div>
-          <h1 className="text-3xl font-display font-bold">Dashboard</h1>
-          <p className="text-sm text-text-muted">{user.name} · Credibility: {credibility}</p>
+    <div className="max-w-[720px] mx-auto px-4 lg:px-8 py-8 space-y-6">
+      <header className="card space-y-5 p-6">
+        <div className="flex items-center gap-4">
+          <span aria-hidden className="grid h-16 w-16 shrink-0 place-items-center rounded-3xl bg-primary font-display text-2xl font-extrabold text-on-primary">
+            {(user.name || user.email || '?').trim().charAt(0).toUpperCase()}
+          </span>
+          <div className="min-w-0">
+            <h1 className="truncate text-2xl font-display font-extrabold">{user.name || 'Your account'}</h1>
+            <p className="truncate text-sm text-text-muted">{user.email}</p>
+            <p className="mt-2 inline-block rounded-full bg-primary-soft px-3 py-1 text-xs font-bold text-primary">
+              {admin ? 'Admin' : verified.length ? `Verified student · ${credibility}` : 'Not verified yet'}
+            </p>
+          </div>
         </div>
-        <div className="flex gap-2">
-          <Button href="/saved" variant="secondary">Saved</Button>
-          {isAdmin(user) && <Button href="/admin">Admin</Button>}
+        {!admin && (
+          <dl className="grid grid-cols-3 gap-2 text-center">
+            {stats.map(([label, value]) => (
+              <div key={label} className="rounded-2xl bg-surface-muted py-3">
+                <dd className="font-display text-2xl font-extrabold">{value}</dd>
+                <dt className="text-xs text-text-muted">{label}</dt>
+              </div>
+            ))}
+          </dl>
+        )}
+        <div className="flex flex-wrap gap-2">
+          <Button href="/saved" variant="secondary">Saved universities</Button>
+          {admin && <Button href="/admin">Admin</Button>}
         </div>
-      </div>
+      </header>
 
-      {!isAdmin(user) && (
-        <>
-          <section className={card}>
-            <h2 className="text-xl font-display font-medium">Verification</h2>
-            {!affiliations.length && <p className="text-sm text-text-muted">You have not verified a university yet.</p>}
-            {affiliations.map((a) => (
-              <p key={a.id} className="text-sm">
-                {a.university.name}: <strong>{a.status === 'VERIFIED' ? 'Verified' : a.status === 'PENDING' ? 'Waiting' : 'Not approved'}</strong>
-              </p>
-            ))}
-            <Link href="/review/new" className="text-sm text-primary">Verify or write a review</Link>
-          </section>
-
-          <section className="space-y-4">
-            <h2 className="text-xl font-display font-medium">My reviews</h2>
-            {!reviews.length && <p className="text-sm text-text-muted">You have not written any reviews yet.</p>}
-            {reviews.map((r) => (
-              <article key={r.id} className={card}>
-                <div className="flex flex-wrap justify-between gap-2 text-sm">
-                  <strong>{r.university.name} · {r.program} · {r.academicYear}</strong>
-                  <span>{STATUS[r.status]}</span>
-                </div>
-                <p className="text-sm whitespace-pre-line break-words">{r.comment}</p>
-                <p className="text-xs text-text-muted">
-                  {r.overallRating}/5 · {r._count.confirmations} confirmations · {r._count.evidence} evidence files
-                </p>
-                {r.actions[0]?.reason && <p className="text-sm">Note from univox: {r.actions[0].reason}</p>}
-                {r.status !== 'REJECTED' && (
-                  <EditReview reviewId={r.id} comment={r.comment} canAddEvidence={(r.status === 'PENDING' || r.status === 'PUBLISHED') && r._count.evidence < 3} />
-                )}
-              </article>
-            ))}
-          </section>
-        </>
+      {!admin && (
+        <nav aria-label="Account" className="grid grid-cols-2 rounded-full bg-surface-muted p-1">
+          <Link href="/dashboard" aria-current={settings ? undefined : 'page'} className={tabStyle(!settings)}>My reviews</Link>
+          <Link href="/dashboard?tab=settings" aria-current={settings ? 'page' : undefined} className={tabStyle(settings)}>Settings</Link>
+        </nav>
       )}
 
-      <section className={card}>
-        <h2 className="text-xl font-display font-medium">Account</h2>
-        <DeleteAccount />
-      </section>
+      {!settings ? (
+        <section className="space-y-4">
+          <h2 className="sr-only">My reviews</h2>
+          {!reviews.length && (
+            <div className={card}>
+              <p className="text-sm text-text-muted">You have not written any reviews yet.</p>
+              <Button href="/review/new">{verified.length ? 'Write a review' : 'Verify and write a review'}</Button>
+            </div>
+          )}
+          {reviews.map((r) => (
+            <article key={r.id} className={card}>
+              <div className="flex flex-wrap justify-between gap-2 text-sm">
+                <strong>{r.university.name} · {r.program} · {r.academicYear}</strong>
+                <span>{STATUS[r.status]}</span>
+              </div>
+              <p className="text-sm whitespace-pre-line break-words">{r.comment}</p>
+              <p className="text-xs text-text-muted">
+                {r.overallRating}/5 · {r._count.confirmations} confirmations · {r._count.evidence} evidence files
+              </p>
+              {r.actions[0]?.reason && <p className="text-sm">Note from univox: {r.actions[0].reason}</p>}
+              {r.status !== 'REJECTED' && (
+                <>
+                  <EditReview reviewId={r.id} comment={r.comment} canAddEvidence={(r.status === 'PENDING' || r.status === 'PUBLISHED') && r._count.evidence < 3} />
+                  <ReviewName reviewId={r.id} hidden={r.isAnonymous} />
+                </>
+              )}
+            </article>
+          ))}
+        </section>
+      ) : (
+        <>
+          <Section title="Profile">
+            <NameForm name={user.name ?? ''} />
+            <p className="text-sm text-text-muted">You sign in with <strong className="break-all text-text">{user.email}</strong></p>
+          </Section>
+
+          {!admin && (
+            <>
+              <Section title="Your university" about="Verifying lets you write reviews.">
+                {!affiliations.length && <p className="text-sm">You have not verified a university yet.</p>}
+                <ul className="space-y-2">
+                  {affiliations.map((a) => (
+                    <li key={a.id} className="flex flex-wrap items-center justify-between gap-2 text-sm">
+                      <Link href={`/universities/${a.university.slug}`} className="font-bold">{a.university.name}</Link>
+                      <span className="rounded-full bg-surface-muted px-3 py-1 text-xs font-bold">{VERIFICATION[a.status]}</span>
+                    </li>
+                  ))}
+                </ul>
+                <Button href="/review/new" variant="secondary">Verify or write a review</Button>
+              </Section>
+
+              <Section title="Privacy" about="Whether other people see your name on your reviews.">
+                <NameOnReviews total={reviews.length} shown={reviews.filter((r) => !r.isAnonymous).length} />
+              </Section>
+            </>
+          )}
+
+          <Section title="Password">
+            {login?.password ? <PasswordForm /> : <p className="text-sm">You sign in with Google, so there is no password here.</p>}
+          </Section>
+
+          <Section title="Appearance" about="Saved on this device.">
+            <ThemePicker />
+          </Section>
+
+          <Section title="Your data" about="A file with your profile, reviews and saved universities.">
+            <a href="/api/account/export" download className="inline-flex h-11 items-center justify-center rounded-full border border-border bg-surface px-5 text-sm font-bold hover:bg-surface-muted">
+              Download my data
+            </a>
+            <p className="text-sm"><Link href="/privacy" className="text-primary">Privacy Policy</Link></p>
+          </Section>
+
+          <Section title="Account">
+            <SignOut />
+            <DeleteAccount />
+          </Section>
+        </>
+      )}
     </div>
   );
 }
