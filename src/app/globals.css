@@ -112,3 +112,8 @@
 vercel-live-feedback {
   display: none !important;
 }
+
+/* Preview only: phones draw no scrollbar. */
+html {
+  scrollbar-width: none;
+}
