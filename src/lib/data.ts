@@ -6,6 +6,7 @@ import { prisma } from '@/lib/prisma';
 import { PUBLIC_DATA, PUBLIC_DATA_SECONDS } from '@/lib/public-cache';
 import { scoreUniversities } from '@/lib/ranking';
 import { CONFIRMATIONS_FOR_BADGE, pseudonymFor } from '@/lib/review-rules';
+import { screenComment } from '@/lib/screening';
 import { pseudonymSecret } from '@/lib/server-env';
 
 export function formatPkr(amount: number) {
@@ -75,6 +76,7 @@ const reviewInclude = {
   user: { select: { name: true } },
   university: { select: { name: true, slug: true } },
   _count: { select: { confirmations: true, evidence: true } },
+  actions: { where: { action: 'approve' }, select: { id: true }, take: 1 },
 } satisfies Prisma.ReviewInclude;
 
 async function loadPublishedReviews(
@@ -90,8 +92,9 @@ async function loadPublishedReviews(
   });
 
   return reviews.map((r) => {
+    // A display name is free text, so one the filter would stop is never shown.
     const pseudonym =
-      r.isAnonymous || !r.user.name
+      r.isAnonymous || !r.user.name || screenComment(r.user.name).outcome !== 'clean'
         ? pseudonymFor(r.userId, r.universityId, pseudonymSecret())
         : r.user.name;
     return {
@@ -108,7 +111,8 @@ async function loadPublishedReviews(
       text: r.comment,
       confirmations: r._count.confirmations,
       isConfirmed: r._count.confirmations >= CONFIRMATIONS_FOR_BADGE,
-      hasEvidence: r._count.evidence > 0,
+      // Photos are private, so the badge waits until an admin has seen the review.
+      hasEvidence: r._count.evidence > 0 && r.actions.length > 0,
     };
   });
 }

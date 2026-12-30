@@ -37,7 +37,7 @@ export default function AboutPage() {
             <li>Verify enrollment via email or document</li>
             <li>Rate on 5 criteria with stars</li>
             <li>Write an honest review</li>
-            <li>A moderator reads it, then verified students can confirm it</li>
+            <li>It shows at once if you are verified and it passes our filter. Verified students can then confirm or report it</li>
           </ol>
         </div>
         <div className="space-y-4">

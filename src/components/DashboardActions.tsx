@@ -13,11 +13,11 @@ export function EditReview({ reviewId, comment, canAddEvidence }: { reviewId: st
   const [message, setMessage] = useState('');
   const router = useRouter();
 
-  const run = async (action: () => Promise<unknown>, done: string) => {
+  const run = async <T,>(action: () => Promise<T>, done: string | ((result: T) => string)) => {
     setMessage('');
     try {
-      await action();
-      setMessage(done);
+      const result = await action();
+      setMessage(typeof done === 'function' ? done(result) : done);
       setEditing(false);
       router.refresh();
     } catch (e) {
@@ -31,7 +31,10 @@ export function EditReview({ reviewId, comment, canAddEvidence }: { reviewId: st
         <>
           <textarea value={text} onChange={(e) => setText(e.target.value)} aria-label="Your review" className="w-full h-32 p-3 rounded-xl border border-border bg-surface text-sm" />
           <div className="flex gap-2">
-            <Button type="button" size="compact" onClick={() => run(() => apiRequest(`/api/reviews/${reviewId}`, 'PATCH', { comment: text }), 'Saved. It will be checked again before it is shown.')}>
+            <Button type="button" size="compact" onClick={() => run(
+              () => apiRequest(`/api/reviews/${reviewId}`, 'PATCH', { comment: text }),
+              (saved) => (saved.status === 'PUBLISHED' ? 'Saved. Your new version is live.' : 'Saved. It is held for a check before it shows.')
+            )}>
               Save new version
             </Button>
             <Button type="button" size="compact" variant="secondary" onClick={() => setEditing(false)}>Cancel</Button>

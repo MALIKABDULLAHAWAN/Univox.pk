@@ -3,12 +3,12 @@ import { DeleteAccount, EditReview } from '@/components/DashboardActions';
 import Button from '@/components/ui/Button';
 import { prisma } from '@/lib/prisma';
 import { CONFIRMATIONS_FOR_BADGE } from '@/lib/review-rules';
-import { isModerator, requirePageUser } from '@/lib/session';
+import { isAdmin, requirePageUser } from '@/lib/session';
 
 export const dynamic = 'force-dynamic';
 
 const card = 'card p-6 space-y-3';
-const STATUS = { PENDING: 'Waiting for a moderator', PUBLISHED: 'Published', REJECTED: 'Removed', FLAGGED: 'Flagged' };
+const STATUS = { PENDING: 'Held for a check', PUBLISHED: 'Published', REJECTED: 'Removed', FLAGGED: 'Hidden after reports' };
 
 export default async function DashboardPage() {
   const user = await requirePageUser('/dashboard');
@@ -39,41 +39,45 @@ export default async function DashboardPage() {
         </div>
         <div className="flex gap-2">
           <Button href="/saved" variant="secondary">Saved</Button>
-          {isModerator(user) && <Button href="/moderation" variant="secondary">Moderation</Button>}
+          {isAdmin(user) && <Button href="/admin">Admin</Button>}
         </div>
       </div>
 
-      <section className={card}>
-        <h2 className="text-xl font-display font-medium">Verification</h2>
-        {!affiliations.length && <p className="text-sm text-text-muted">You have not verified a university yet.</p>}
-        {affiliations.map((a) => (
-          <p key={a.id} className="text-sm">
-            {a.university.name}: <strong>{a.status === 'VERIFIED' ? 'Verified' : a.status === 'PENDING' ? 'Waiting' : 'Not approved'}</strong>
-          </p>
-        ))}
-        <Link href="/review/new" className="text-sm text-primary">Verify or write a review</Link>
-      </section>
+      {!isAdmin(user) && (
+        <>
+          <section className={card}>
+            <h2 className="text-xl font-display font-medium">Verification</h2>
+            {!affiliations.length && <p className="text-sm text-text-muted">You have not verified a university yet.</p>}
+            {affiliations.map((a) => (
+              <p key={a.id} className="text-sm">
+                {a.university.name}: <strong>{a.status === 'VERIFIED' ? 'Verified' : a.status === 'PENDING' ? 'Waiting' : 'Not approved'}</strong>
+              </p>
+            ))}
+            <Link href="/review/new" className="text-sm text-primary">Verify or write a review</Link>
+          </section>
 
-      <section className="space-y-4">
-        <h2 className="text-xl font-display font-medium">My reviews</h2>
-        {!reviews.length && <p className="text-sm text-text-muted">You have not written any reviews yet.</p>}
-        {reviews.map((r) => (
-          <article key={r.id} className={card}>
-            <div className="flex flex-wrap justify-between gap-2 text-sm">
-              <strong>{r.university.name} · {r.program} · {r.academicYear}</strong>
-              <span>{STATUS[r.status]}</span>
-            </div>
-            <p className="text-sm whitespace-pre-line break-words">{r.comment}</p>
-            <p className="text-xs text-text-muted">
-              {r.overallRating}/5 · {r._count.confirmations} confirmations · {r._count.evidence} evidence files
-            </p>
-            {r.actions[0]?.reason && <p className="text-sm">Moderator: {r.actions[0].reason}</p>}
-            {r.status !== 'REJECTED' && (
-              <EditReview reviewId={r.id} comment={r.comment} canAddEvidence={r.status === 'PENDING' && r._count.evidence < 3} />
-            )}
-          </article>
-        ))}
-      </section>
+          <section className="space-y-4">
+            <h2 className="text-xl font-display font-medium">My reviews</h2>
+            {!reviews.length && <p className="text-sm text-text-muted">You have not written any reviews yet.</p>}
+            {reviews.map((r) => (
+              <article key={r.id} className={card}>
+                <div className="flex flex-wrap justify-between gap-2 text-sm">
+                  <strong>{r.university.name} · {r.program} · {r.academicYear}</strong>
+                  <span>{STATUS[r.status]}</span>
+                </div>
+                <p className="text-sm whitespace-pre-line break-words">{r.comment}</p>
+                <p className="text-xs text-text-muted">
+                  {r.overallRating}/5 · {r._count.confirmations} confirmations · {r._count.evidence} evidence files
+                </p>
+                {r.actions[0]?.reason && <p className="text-sm">Note from univox: {r.actions[0].reason}</p>}
+                {r.status !== 'REJECTED' && (
+                  <EditReview reviewId={r.id} comment={r.comment} canAddEvidence={(r.status === 'PENDING' || r.status === 'PUBLISHED') && r._count.evidence < 3} />
+                )}
+              </article>
+            ))}
+          </section>
+        </>
+      )}
 
       <section className={card}>
         <h2 className="text-xl font-display font-medium">Account</h2>

@@ -1,9 +1,18 @@
 import { z } from 'zod';
 import { ApiError, isDuplicate, readJson, requireReviewer, requireUser, route } from '@/lib/api';
 import { getPublishedReviews } from '@/lib/data';
+import { allowRequest } from '@/lib/limiter';
 import { prisma } from '@/lib/prisma';
-import { academicYearFor, hashReview, MAX_COMMENT_LENGTH, MIN_COMMENT_LENGTH } from '@/lib/review-rules';
-import { screenComment } from '@/lib/screening';
+import { refreshPublicData } from '@/lib/public-cache';
+import {
+  academicYearFor,
+  hashReview,
+  MAX_COMMENT_LENGTH,
+  MIN_COMMENT_LENGTH,
+  REVIEWS_PER_DAY,
+  statusForReview,
+} from '@/lib/review-rules';
+import { rephraseMessage, screenComment } from '@/lib/screening';
 
 const star = z.number().int().min(1).max(5);
 
@@ -29,7 +38,7 @@ export const POST = route(async (request) => {
   const input = await readJson(request, reviewSchema);
   const { verified } = await requireReviewer(user.id, input.universityId);
   if (!verified && (await prisma.review.count({ where: { userId: user.id, universityId: input.universityId } })) > 0) {
-    throw new ApiError(409, 'You can add another review once a moderator has checked your card');
+    throw new ApiError(409, 'You can add another review once your card has been checked');
   }
 
   let departmentId = input.departmentId ?? null;
@@ -50,10 +59,13 @@ export const POST = route(async (request) => {
     }
   }
 
-  const screening = screenComment(input.comment);
-  if (screening.outcome === 'rephrase') {
-    throw new ApiError(422, 'Please rephrase: your comment contains insulting language');
+  // The program is shown with the review, so it is checked too.
+  const screening = screenComment(`${input.comment}\n${input.program}`);
+  if (screening.outcome === 'rephrase') throw new ApiError(422, rephraseMessage(screening));
+  if (!(await allowRequest('review', user.id, REVIEWS_PER_DAY, 24 * 60 * 60 * 1000))) {
+    throw new ApiError(429, 'That is a lot of reviews for one day. Try again tomorrow.');
   }
+  const status = statusForReview({ verified, outcome: screening.outcome });
 
   const createdAt = new Date();
   const academicYear = academicYearFor(createdAt);
@@ -79,12 +91,14 @@ export const POST = route(async (request) => {
         comment: input.comment,
         isAnonymous: input.isAnonymous,
         screeningNotes: screening.reasons,
+        status,
         hash,
         createdAt,
         revisions: { create: { comment: input.comment, hash, createdAt } },
       },
     });
-    return { success: true, reviewId: review.id };
+    if (status === 'PUBLISHED') refreshPublicData();
+    return { success: true, reviewId: review.id, status, reasons: screening.reasons };
   } catch (error) {
     if (isDuplicate(error)) throw new ApiError(409, 'You have already reviewed this for the current academic year');
     throw error;

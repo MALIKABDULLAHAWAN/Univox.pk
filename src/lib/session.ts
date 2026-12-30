@@ -1,5 +1,5 @@
 import { getServerSession } from 'next-auth';
-import { redirect } from 'next/navigation';
+import { notFound, redirect } from 'next/navigation';
 import { authOptions } from '@/lib/auth';
 import { prisma } from '@/lib/prisma';
 
@@ -14,8 +14,18 @@ export async function getCurrentUser() {
   return user && !user.deletedAt ? user : null;
 }
 
-export function isModerator(user: { role: string }) {
-  return user.role === 'MODERATOR' || user.role === 'ADMIN';
+export function isAdmin(user: { role: string }) {
+  return user.role === 'ADMIN';
+}
+
+/**
+ * Every admin page calls this before reading anything. To everyone else, signed
+ * in or not, the page does not exist.
+ */
+export async function requireAdminPage() {
+  const user = await getCurrentUser();
+  if (!user || !isAdmin(user)) notFound();
+  return user;
 }
 
 /** Pages a newcomer reaches first can ask for the sign-up form instead. */
