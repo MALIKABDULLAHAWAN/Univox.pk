@@ -18,8 +18,9 @@ export function isModerator(user: { role: string }) {
   return user.role === 'MODERATOR' || user.role === 'ADMIN';
 }
 
-export async function requirePageUser(returnTo: string) {
+/** Pages a newcomer reaches first can ask for the sign-up form instead. */
+export async function requirePageUser(returnTo: string, form: 'signin' | 'signup' = 'signin') {
   const user = await getCurrentUser();
-  if (!user) redirect(`/auth/signin?callbackUrl=${encodeURIComponent(returnTo)}`);
+  if (!user) redirect(`/auth/${form}?callbackUrl=${encodeURIComponent(returnTo)}`);
   return user;
 }

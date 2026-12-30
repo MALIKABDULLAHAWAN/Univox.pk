@@ -1,0 +1,106 @@
+{
+ "university": "allama-iqbal-open-university",
+ "programs": [
+  {
+   "slug": "bs-computer-science",
+   "name": "BS Computer Science",
+   "level": "Bachelor",
+   "offeredBy": null,
+   "catalogueYear": null,
+   "totalCredits": 130,
+   "note": "Face-to-face program (codes 5117 & 5118). Domain electives are chosen from a specialization list. The two Pre-Calculus courses are non-credit and are for students without Intermediate Mathematics.",
+   "source": "https://www.aiou.edu.pk/bs-computer-science-5117-5118",
+   "checked": "2026-12-24",
+   "semesters": [
+    {
+     "semester": 1,
+     "courses": [
+      {"code": "CS3504", "title": "Computer Programming", "credits": "3+1"},
+      {"code": "CS3503", "title": "Applications of Information & Communication Technologies", "credits": "2+1"},
+      {"code": "MATH3516", "title": "Discrete Mathematics", "credits": "3"},
+      {"code": "ENGL3505", "title": "Functional English", "credits": "3"},
+      {"code": "MATH3502", "title": "Calculus-I", "credits": "3"},
+      {"code": "MGT3504", "title": "Introduction to Management", "credits": "2"},
+      {"code": "MATH3517", "title": "Pre-Calculus-I (Non-Credit)", "credits": null}
+     ]
+    },
+    {
+     "semester": 2,
+     "courses": [
+      {"code": "CS3506", "title": "Object Oriented Programming", "credits": "3+1"},
+      {"code": "MATH3512", "title": "Linear Algebra", "credits": "3"},
+      {"code": "CS3509", "title": "Digital Logic Design", "credits": "3+1"},
+      {"code": "MATH3509", "title": "Calculus-II", "credits": "3"},
+      {"code": "MATH3518", "title": "Pre-Calculus-II (Non-Credit)", "credits": null},
+      {"code": "URD3503", "title": "Pakistani Adab-1", "credits": "2"},
+      {"code": "TFSR3502", "title": "Fehm e Quran I", "credits": "1"},
+      {"code": "PKST3501", "title": "Pakistan Studies", "credits": "2"}
+     ]
+    },
+    {
+     "semester": 3,
+     "courses": [
+      {"code": "CS4521", "title": "Data Structures and Algorithms", "credits": "3+1"},
+      {"code": "CS4523", "title": "Artificial Intelligence", "credits": "2+1"},
+      {"code": "CS4524", "title": "Computer Networks", "credits": "2+1"},
+      {"code": "CS4525", "title": "Software Engineering", "credits": "3"},
+      {"code": "SOC3503", "title": "Civics and Community Engagement", "credits": "2"},
+      {"code": "TFSR4501", "title": "Fehm e Quran II", "credits": "1"},
+      {"code": "ENVS4501", "title": "Basics of Environmental Science", "credits": "2+1"}
+     ]
+    },
+    {
+     "semester": 4,
+     "courses": [
+      {"code": "CS4542", "title": "Computer Organization & Architecture", "credits": "3+1"},
+      {"code": "ITHD3501/HADH3501", "title": "Islamic Studies/Ethics", "credits": "2"},
+      {"code": "CS4527", "title": "Theory of Automata", "credits": "3"},
+      {"code": "PKST3502", "title": "Ideology and Constitution of Pakistan", "credits": "2"},
+      {"code": "ENGL3504", "title": "Expository Writing", "credits": "3"},
+      {"code": "MGT3503", "title": "Entrepreneurship", "credits": "2"},
+      {"code": "CS5502", "title": "Operating Systems", "credits": "2+1"}
+     ]
+    },
+    {
+     "semester": 5,
+     "courses": [
+      {"code": "CS3507", "title": "Database Systems", "credits": "3+1"},
+      {"code": null, "title": "Domain Elective 1", "credits": "3"},
+      {"code": "PHY4509", "title": "Applied Physics", "credits": "2+1"},
+      {"code": "STAT4509", "title": "Statistics and Probability", "credits": "3"},
+      {"code": "CS6507", "title": "Internship/Field Experience", "credits": "0+3"}
+     ]
+    },
+    {
+     "semester": 6,
+     "courses": [
+      {"code": "CS4522", "title": "Information Security", "credits": "2+1"},
+      {"code": null, "title": "Domain Elective 2", "credits": "3"},
+      {"code": null, "title": "Domain Elective 3", "credits": "3"},
+      {"code": null, "title": "Domain Elective 4", "credits": "3"},
+      {"code": "SERT3501", "title": "Seerat-e-Tayyaba (Non-Credit)", "credits": null}
+     ]
+    },
+    {
+     "semester": 7,
+     "courses": [
+      {"code": "CS5515", "title": "Cloud Computing", "credits": "2+1"},
+      {"code": null, "title": "Domain Elective 5", "credits": "3"},
+      {"code": null, "title": "Domain Elective 6", "credits": "3"},
+      {"code": "CS6525", "title": "Mobile Application Development", "credits": "2+1"},
+      {"code": "CS6501", "title": "Final Year Project – I", "credits": "0+2"}
+     ]
+    },
+    {
+     "semester": 8,
+     "courses": [
+      {"code": "CS6504", "title": "Final Year Project – II", "credits": "0+4"},
+      {"code": "CS6502", "title": "Analysis and Design of Algorithm", "credits": "3"},
+      {"code": null, "title": "Domain Elective 7", "credits": "3"},
+      {"code": null, "title": "Domain Elective 8", "credits": "3"}
+     ]
+    }
+   ]
+  }
+ ]
+}

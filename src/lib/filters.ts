@@ -12,6 +12,8 @@ export type FilterableUniversity = {
   reviewCount: number;
   minFee: number | null;
   programs: string[];
+  /** Programs with a study plan here, which may have no fee listed. */
+  plans?: string[];
   departments: string[];
 };
 
@@ -91,7 +93,7 @@ export function filterUniversities<T extends FilterableUniversity>(universities:
   const words = q.split(/\s+/).filter(Boolean);
   const result = universities.filter((u) => {
     const haystack = [
-      u.name, ...citiesOf(u), u.province, PROVINCE_ALIASES[u.province] ?? '', u.sector ?? '', ...u.programs, ...u.departments,
+      u.name, ...citiesOf(u), u.province, PROVINCE_ALIASES[u.province] ?? '', u.sector ?? '', ...u.programs, ...(u.plans ?? []), ...u.departments,
     ].join(' ').toLowerCase();
     if (!words.every((word) => haystack.includes(word))) return false;
     if (filters.city && !citiesOf(u).includes(filters.city)) return false;

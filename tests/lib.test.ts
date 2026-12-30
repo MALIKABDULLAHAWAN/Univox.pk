@@ -27,7 +27,13 @@ import { passwordProblems } from '../src/lib/password.ts';
 import { safeCallbackPath } from '../src/lib/safe-redirect.ts';
 import { filterOptions, filterUniversities, parseFilters, type FilterableUniversity } from '../src/lib/filters.ts';
 import { loadDirectory } from '../prisma/directory.ts';
+import { loadDepartments } from '../prisma/departments.ts';
+import { loadPrograms } from '../prisma/programs.ts';
 import { compactPkr, monogram, shortName } from '../src/lib/labels.ts';
+import { parseShortlist, SHORTLIST_MAX, withSaved } from '../src/lib/shortlist.ts';
+import { findUniversities, type SearchEntry } from '../src/lib/search-entry.ts';
+import { siteUrl } from '../src/lib/site.ts';
+import { studyWords } from '../src/lib/study-words.ts';
 
 const uni = (id: string, fee: number, stars: number[], program = 'BS Computer Science'): ScoringUniversity => ({
   id,
@@ -505,6 +511,45 @@ test('the university list is complete and every value is usable', () => {
   assert.equal(new Set(domains).size, domains.length);
 });
 
+test('every plan of study is complete and says where it came from', () => {
+  const listed = new Set(loadDirectory().map((u) => u.slug));
+  const all = loadPrograms();
+  assert.equal(new Set(all.map((u) => u.university)).size, all.length);
+  for (const { university, programs } of all) {
+    assert.ok(listed.has(university), university);
+    assert.equal(new Set(programs.map((p) => p.slug)).size, programs.length, university);
+    for (const p of programs) {
+      const name = `${university} ${p.slug}`;
+      assert.match(p.slug, /^[a-z0-9]+(-[a-z0-9]+)*$/, name);
+      assert.match(p.source, /^https?:\/\//, name);
+      assert.ok(!Number.isNaN(Date.parse(p.checked)), name);
+      assert.deepEqual(p.semesters.map((s) => s.semester), p.semesters.map((_, i) => i + 1), name);
+      // None means the plan has not been read. Anything else must be whole.
+      assert.ok(!p.semesters.length || p.semesters.length >= (p.level === 'Bachelor' ? 8 : 3), name);
+      assert.ok(['Bachelor', 'Master', 'Doctorate'].includes(p.level), name);
+      for (const s of p.semesters) {
+        assert.ok(s.courses.length >= 1 && s.courses.every((c) => c.title.length > 2), `${name} semester ${s.semester}`);
+      }
+    }
+  }
+});
+
+test('every department names its university and its source', () => {
+  const listed = new Set(loadDirectory().map((u) => u.slug));
+  const all = loadDepartments();
+  assert.equal(new Set(all.map((u) => u.university)).size, all.length);
+  for (const { university, checked, departments } of all) {
+    assert.ok(listed.has(university), university);
+    assert.ok(!Number.isNaN(Date.parse(checked)), university);
+    assert.equal(new Set(departments.map((d) => d.slug)).size, departments.length, university);
+    for (const d of departments) {
+      assert.match(d.slug, /^[a-z0-9]+(-[a-z0-9]+)*$/, `${university} ${d.slug}`);
+      assert.ok(d.name.length > 2, `${university} ${d.slug}`);
+      assert.match(d.source, /^https?:\/\//, `${university} ${d.slug}`);
+    }
+  }
+});
+
 test('unscored universities sort after scored ones', () => {
   const list = [listed('A', {}), listed('B', { score: 40 }), listed('C', { score: 90 })];
   assert.deepEqual(filterUniversities(list, parseFilters({})).map((u) => u.name), ['C', 'B', 'A']);
@@ -541,4 +586,35 @@ test('the sign-in secret is derived from the server key when none is set', () =>
   assert.equal(authSecret({ NEXT_PUBLIC_SUPABASE_PUBLISHABLE_KEY: 'public' }), undefined);
   assert.throws(() => pseudonymSecret({ NODE_ENV: 'production' }));
   assert.equal(pseudonymSecret({ NODE_ENV: 'development' }), 'development-only');
+});
+
+test('a shortlist without an account survives odd cookies and stays small', () => {
+  assert.deepEqual(parseShortlist(undefined), []);
+  assert.deepEqual(parseShortlist('nust-islamabad.<script>..giki-topi.nust-islamabad'), ['nust-islamabad', 'giki-topi']);
+  assert.deepEqual(withSaved(['a', 'b'], 'c', true), ['c', 'a', 'b']);
+  assert.deepEqual(withSaved(['a', 'b'], 'a', false), ['b']);
+  const full = Array.from({ length: SHORTLIST_MAX }, (_, i) => `u-${i}`);
+  const next = withSaved(full, 'new', true);
+  assert.equal(next.length, SHORTLIST_MAX);
+  assert.equal(next[0], 'new');
+  assert.ok(!next.includes(full.at(-1)!));
+});
+
+test('the search box finds universities the way the results page does', () => {
+  const entries: SearchEntry[] = loadDirectory().map((u) => [u.slug, u.name, u.city, u.province, u.campusCities ?? []]);
+  const first = (q: string) => findUniversities(entries, q)[0]?.slug;
+  assert.equal(first('nust'), 'nust-islamabad');
+  assert.equal(first('punjab university'), 'university-of-the-punjab');
+  assert.equal(first('zzzz'), undefined);
+});
+
+test('course search looks up only real words', () => {
+  assert.deepEqual(studyWords('  Data Structures & Algorithms '), ['data', 'structures', 'algorithms']);
+  assert.deepEqual(studyWords('Introduction to the CS-201'), ['introduction', 'cs', '201']);
+  assert.deepEqual(studyWords('%_ of a'), []);
+});
+
+test('shared links carry the address of the live site', () => {
+  assert.equal(siteUrl({ NEXTAUTH_URL: 'https://a.pk/' }), 'https://a.pk');
+  assert.equal(siteUrl({ VERCEL_PROJECT_PRODUCTION_URL: 'b.vercel.app' }), 'https://b.vercel.app');
 });

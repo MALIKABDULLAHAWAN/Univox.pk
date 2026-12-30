@@ -21,6 +21,7 @@ export default function VerifyEnrolment({
   const [busy, setBusy] = useState(false);
   const [email, setEmail] = useState('');
   const [entering, setEntering] = useState(codePending);
+  const [codeUnavailable, setCodeUnavailable] = useState(false);
   const router = useRouter();
 
   const run = async (action: () => Promise<void>) => {
@@ -29,7 +30,10 @@ export default function VerifyEnrolment({
     try {
       await action();
     } catch (e) {
-      setMessage((e as Error).message);
+      const { message } = e as Error;
+      setMessage(message);
+      // The server points to the card when no code can be sent.
+      if (/student card/i.test(message)) setCodeUnavailable(true);
     } finally {
       setBusy(false);
     }
@@ -60,6 +64,9 @@ export default function VerifyEnrolment({
       setMessage('Sent. A moderator will check it and then you can write your review.');
       router.refresh();
     });
+
+  // A moderator has to look at every card, so it is offered only when a code cannot be used.
+  const offerCard = emailDomains.length === 0 || codeUnavailable;
 
   return (
     <div className="space-y-6">
@@ -107,21 +114,23 @@ export default function VerifyEnrolment({
             <Button type="submit" disabled={busy}>Email me a code</Button>
           </form>
         ))}
-      <form
-        className="space-y-3"
-        onSubmit={(e) => {
-          e.preventDefault();
-          sendCard(new FormData(e.currentTarget));
-        }}
-      >
-        <p className="text-sm font-medium">
-          {emailDomains.length > 0 ? 'No university email? Have' : 'Have'} a moderator check your student card or fee voucher
-        </p>
-        <input name="note" required minLength={5} aria-label="Department and program" placeholder="Department and program" className="field" />
-        <input name="file" type="file" required accept="image/jpeg,image/png" aria-label="Photo of card or voucher" className="block w-full text-sm file:mr-3 file:min-h-11 file:rounded-full file:border-0 file:bg-primary-soft file:px-4 file:font-bold file:text-primary" />
-        <p className="text-xs text-text-muted">JPEG or PNG up to 4 MB. Deleted once a moderator has decided.</p>
-        <Button type="submit" variant="secondary" disabled={busy}>Send for checking</Button>
-      </form>
+      {offerCard && (
+        <form
+          className="space-y-3"
+          onSubmit={(e) => {
+            e.preventDefault();
+            sendCard(new FormData(e.currentTarget));
+          }}
+        >
+          <p className="text-sm font-medium">
+            {emailDomains.length > 0 ? 'Or have' : 'Have'} a moderator check your student card or fee voucher
+          </p>
+          <input name="note" required minLength={5} aria-label="Department and program" placeholder="Department and program" className="field" />
+          <input name="file" type="file" required accept="image/jpeg,image/png" aria-label="Photo of card or voucher" className="block w-full text-sm file:mr-3 file:min-h-11 file:rounded-full file:border-0 file:bg-primary-soft file:px-4 file:font-bold file:text-primary" />
+          <p className="text-xs text-text-muted">JPEG or PNG up to 4 MB. Deleted once a moderator has decided.</p>
+          <Button type="submit" variant="secondary" disabled={busy}>Send for checking</Button>
+        </form>
+      )}
       {message && <p role="status" className="text-sm font-medium">{message}</p>}
     </div>
   );

@@ -53,8 +53,8 @@ fees or paid listings means moving to a paid plan.
 Preview and production builds share one database. Schema changes that would
 lose data stop the build.
 
-Students verify with a code sent to their university email, or with a card or
-voucher photo that a moderator checks. The email option stays hidden until both
+Students verify with a code sent to their university email. A card or voucher
+photo that a moderator checks is offered only where a code cannot be used. The email option stays hidden until both
 of these are set, and a redeploy picks them up:
 
 | Variable | Value |
@@ -100,6 +100,8 @@ flowchart LR
 ## Before launch
 
 - **Universities** come from `prisma/universities.json`: every institution on HEC's recognized list, with the page each fact was read on. Edit that file and deploy to add or correct one. A university is never removed by a deploy.
+- **Courses by semester** come from `prisma/programs/<university>.json`, one file per university, copied from its own plan of study with the link and the batch it is for. A program with an empty `semesters` list is one the university offers whose plan has not been read; the site says so. Never fill a gap from another source.
+- **Departments** come from `prisma/departments/<university>.json`. A deploy adds and corrects them and never removes one, because reviews can point to it.
 - **Fees** without a date have not been checked against official schedules. The site says so on each one.
 - **Email verification** prints its link to the server log in development and needs an email provider in production.
 - **Not built yet:** Urdu interface and right-to-left layout, magic-link sign-in, AI comment screening, instructor pages, theme toggle, Lighthouse CI, end-to-end tests.

@@ -1,0 +1,10 @@
+{"university": "university-of-engineering-and-technology-mardan", "checked": "2026-12-30", "departments": [
+ {"slug": "electrical-engineering", "name": "Department of Electrical Engineering", "school": null, "source": "https://uetmardan.edu.pk/"},
+ {"slug": "software-engineering", "name": "Department of Software Engineering", "school": null, "source": "https://uetmardan.edu.pk/"},
+ {"slug": "telecommunication-engineering", "name": "Department of Telecommunication Engineering", "school": null, "source": "https://uetmardan.edu.pk/"},
+ {"slug": "computer-science", "name": "Department of Computer Science", "school": null, "source": "https://uetmardan.edu.pk/"},
+ {"slug": "mechanical-engineering", "name": "Department of Mechanical Engineering", "school": null, "source": "https://uetmardan.edu.pk/"},
+ {"slug": "civil-engineering", "name": "Department of Civil Engineering", "school": null, "source": "https://uetmardan.edu.pk/"},
+ {"slug": "natural-sciences-and-humanities", "name": "Department of Natural Sciences and Humanities", "school": null, "source": "https://uetmardan.edu.pk/"},
+ {"slug": "center-of-artificial-intelligence", "name": "Center of Artificial Intelligence", "school": null, "source": "https://uetmardan.edu.pk/"}
+]}

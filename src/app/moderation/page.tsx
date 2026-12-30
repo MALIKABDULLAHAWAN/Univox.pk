@@ -14,7 +14,12 @@ export default async function ModerationPage() {
   const [reviews, affiliations, takedowns] = await Promise.all([
     prisma.review.findMany({
       where: { OR: [{ status: 'PENDING' }, { flags: { some: { status: 'OPEN' } } }] },
-      include: { university: true, evidence: true, flags: { where: { status: 'OPEN' } } },
+      include: {
+        university: true,
+        evidence: true,
+        flags: { where: { status: 'OPEN' } },
+        user: { select: { deletedAt: true, affiliations: { select: { universityId: true, status: true } } } },
+      },
       orderBy: { createdAt: 'asc' },
       take: 50,
     }),
@@ -27,6 +32,9 @@ export default async function ModerationPage() {
     prisma.takedownRequest.findMany({ where: { resolvedAt: null }, orderBy: { createdAt: 'asc' }, take: 50 }),
   ]);
 
+  const cardOf = (r: (typeof reviews)[number]) => r.user.affiliations.find((a) => a.universityId === r.universityId)?.status;
+  const canApprove = (r: (typeof reviews)[number]) => Boolean(r.user.deletedAt) || cardOf(r) === 'VERIFIED';
+
   return (
     <div className="max-w-[960px] mx-auto px-4 lg:px-8 py-8 space-y-8">
       <h1 className="text-3xl font-display font-bold">Moderation Queue</h1>
@@ -37,12 +45,17 @@ export default async function ModerationPage() {
           <article key={r.id} className={card}>
             <p className="text-sm font-medium">{r.university.name} · {r.program} · {r.overallRating}/5 · {r.status === 'PENDING' ? 'New or edited' : 'Published, flagged'}</p>
             <p className="text-sm whitespace-pre-line break-words">{r.comment}</p>
+            {!canApprove(r) && (
+              <p className="text-sm font-bold">
+                {cardOf(r) === 'REJECTED' ? "This student's card was not approved, so the review can't go up." : "Check this student's card first, under Enrolment checks below."}
+              </p>
+            )}
             {r.screeningNotes.length > 0 && <p className="text-sm text-star">Check: {r.screeningNotes.join('; ')}</p>}
             {r.flags.map((f) => <p key={f.id} className="text-sm text-danger">Flag: {f.reason.replace('_', ' ').toLowerCase()} {f.comment}</p>)}
             {r.evidence.map((e, i) => (
               <a key={e.id} href={`/api/evidence/${e.id}`} target="_blank" rel="noreferrer" className="inline-block mr-3 text-sm text-primary">Evidence {i + 1}</a>
             ))}
-            {r.userId === user.id ? <p className="text-sm">Another moderator must decide your own review.</p> : <ReviewDecision reviewId={r.id} hash={r.hash} />}
+            {r.userId === user.id ? <p className="text-sm">Another moderator must decide your own review.</p> : <ReviewDecision reviewId={r.id} hash={r.hash} canApprove={canApprove(r)} />}
           </article>
         ))}
         {!reviews.length && <p className="text-sm text-text-muted">Nothing waiting.</p>}

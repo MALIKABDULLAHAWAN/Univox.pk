@@ -1,0 +1,545 @@
+{
+ "university": "university-of-the-punjab",
+ "programs": [
+  {
+   "slug": "bs-computer-science",
+   "name": "BS Computer Science",
+   "level": "Bachelor",
+   "offeredBy": "Department of Computer Science, Faculty of Computing & Information Technology, University of the Punjab, Lahore",
+   "catalogueYear": "Fall 2026",
+   "totalCredits": 130,
+   "note": "Electives are chosen from a list; the plan names one suggested course for each elective slot. Two non-credit Math Deficiency courses (MD-001, MD-002) are also listed in semesters 1 and 2 and do not count towards the total.",
+   "source": "https://pu.edu.pk/images/file/Course-Outlines/Annex-A%20(BSCS-Fall%202026).pdf",
+   "checked": "2026-12-24",
+   "semesters": [
+    {
+     "semester": 1,
+     "courses": [
+      {"code": "GE-160", "title": "Applications of Information & Communication Technologies", "credits": "2+1"},
+      {"code": "CSC-110", "title": "Programming Fundamentals", "credits": "3"},
+      {"code": "CSC-110-L", "title": "Programming Fundamentals Lab", "credits": "0+1"},
+      {"code": "GE-161", "title": "Discrete Structures", "credits": "3"},
+      {"code": "GE-162", "title": "Functional English", "credits": "3"},
+      {"code": "GE-163", "title": "Introduction to Economics", "credits": "2"},
+      {"code": "GE-166", "title": "Pakistan Studies", "credits": "2"},
+      {"code": "GE-167", "title": "Fehm-e-Quran – I", "credits": "0+1"}
+     ]
+    },
+    {
+     "semester": 2,
+     "courses": [
+      {"code": "CSC-111", "title": "Object Oriented Programming", "credits": "3"},
+      {"code": "CSC-111-L", "title": "Object Oriented Programming Lab", "credits": "0+1"},
+      {"code": "CSC-112", "title": "Digital Logic Design", "credits": "3"},
+      {"code": "CSC-112-L", "title": "Digital Logic Design Lab", "credits": "0+1"},
+      {"code": "GE-164", "title": "Probability & Statistics", "credits": "3"},
+      {"code": "GE-165", "title": "Expository Writing", "credits": "3"},
+      {"code": "GE-168", "title": "Fehm-e-Quran – II", "credits": "0+1"},
+      {"code": "CSI-130", "title": "Calculus and Analytical Geometry", "credits": "3"}
+     ]
+    },
+    {
+     "semester": 3,
+     "courses": [
+      {"code": "CSC-210", "title": "Data Structures", "credits": "3"},
+      {"code": "CSC-210-L", "title": "Data Structures Lab", "credits": "0+1"},
+      {"code": "CSC-215", "title": "Computer Organization & Architecture (Assembly language included)", "credits": "2+1"},
+      {"code": "GE-260", "title": "Civics and Community Engagement", "credits": "2"},
+      {"code": "GE-261", "title": "Ideology and Constitution of Pakistan", "credits": "2"},
+      {"code": "GE-264", "title": "Islamic Studies (Religious Education / Ethics for non-Muslim students)", "credits": "2"},
+      {"code": "GE-265", "title": "Entrepreneurship", "credits": "2"},
+      {"code": "CSI-230", "title": "Linear Algebra", "credits": "3"}
+     ]
+    },
+    {
+     "semester": 4,
+     "courses": [
+      {"code": "CSC-211", "title": "Database Systems", "credits": "3"},
+      {"code": "CSC-211-L", "title": "Database Systems Lab", "credits": "0+1"},
+      {"code": "CSC-212", "title": "Design & Analysis of Algorithms", "credits": "3"},
+      {"code": "CSC-213", "title": "Operating Systems", "credits": "3"},
+      {"code": "CSC-213-L", "title": "Operating Systems Lab", "credits": "0+1"},
+      {"code": "CSC-214", "title": "Software Engineering", "credits": "3"},
+      {"code": "GE-263", "title": "Professional Practices", "credits": "2"},
+      {"code": "GE-262", "title": "Applied Physics", "credits": "2+1"}
+     ]
+    },
+    {
+     "semester": 5,
+     "courses": [
+      {"code": "CSC-310", "title": "Computer Networks", "credits": "3"},
+      {"code": "CSC-311", "title": "Artificial Intelligence", "credits": "3"},
+      {"code": "CSC-312", "title": "Theory of Automata", "credits": "3"},
+      {"code": "CSE-323", "title": "Web Technologies / Elective I", "credits": "3"},
+      {"code": "CSI-330", "title": "Digital Marketing & E-Commerce", "credits": "3"},
+      {"code": "CSI-331", "title": "Project Management", "credits": "3"}
+     ]
+    },
+    {
+     "semester": 6,
+     "courses": [
+      {"code": "CSC-313", "title": "Information Security", "credits": "3"},
+      {"code": "CSC-314", "title": "Cloud Computing", "credits": "3"},
+      {"code": "CSE-320", "title": "Parallel & Distributed Computing / Elective II", "credits": "3"},
+      {"code": "CSE-321", "title": "Software Quality Engineering / Elective III", "credits": "3"},
+      {"code": "CSE-322", "title": "Machine Learning / Elective IV", "credits": "3"}
+     ]
+    },
+    {
+     "semester": 7,
+     "courses": [
+      {"code": "CSE-420", "title": "Software Construction & Development / Elective V", "credits": "3"},
+      {"code": "CSE-421", "title": "Computer Vision / Elective VI", "credits": "3"},
+      {"code": "CSE-422", "title": "Mobile Application Development / Elective VII", "credits": "3"},
+      {"code": "CSE-428", "title": "Game Design and Development / Elective VIII", "credits": "3"},
+      {"code": "CSY-440", "title": "Final Year Project – I", "credits": "0+3"}
+     ]
+    },
+    {
+     "semester": 8,
+     "courses": [
+      {"code": "CSY-441", "title": "Final Year Project – II", "credits": "0+3"},
+      {"code": "CSP-450", "title": "Professional Certification", "credits": "0+3"},
+      {"code": "CSF-470", "title": "Internship", "credits": "0+3"}
+     ]
+    }
+   ]
+  },
+  {
+   "slug": "bs-software-engineering",
+   "name": "BS Software Engineering",
+   "level": "Bachelor",
+   "offeredBy": "Faculty of Computing & Information Technology, University of the Punjab, Lahore",
+   "catalogueYear": null,
+   "totalCredits": 134,
+   "note": "From the plan document dated 7 August 2024. Newer intakes should check with the department which plan applies to them. Domain electives are chosen from a list. Two non-credit Math Deficiency courses (MD-001, MD-002) are also listed in semesters 1 and 2 and do not count towards the total.",
+   "source": "https://pucit.edu.pk/wp-content/uploads/2024/09/BS-Software-Engineering.pdf",
+   "checked": "2026-12-24",
+   "semesters": [
+    {
+     "semester": 1,
+     "courses": [
+      {"code": "CC-112", "title": "Programming Fundamentals", "credits": "3"},
+      {"code": "CC-110", "title": "Digital Logic Design", "credits": "2"},
+      {"code": "CC-110-L", "title": "Digital Logic Design Lab", "credits": "0+1"},
+      {"code": "GE-167", "title": "Discrete Structures", "credits": "3"},
+      {"code": "GE-190", "title": "Functional English", "credits": "3"},
+      {"code": "GE-160", "title": "Applications of Information & Communication Technologies", "credits": "2+1"},
+      {"code": "CC-112-L", "title": "Programming Fundamentals Lab", "credits": "0+1"},
+      {"code": "HQ-001", "title": "Quran Translation – I", "credits": "0.5"}
+     ]
+    },
+    {
+     "semester": 2,
+     "courses": [
+      {"code": "CC-211", "title": "Object Oriented Programming", "credits": "3"},
+      {"code": "MS-251", "title": "Probability and Statistics", "credits": "3"},
+      {"code": "CC-210", "title": "Computer Organization and Assembly Language", "credits": "2+1"},
+      {"code": "GE-191", "title": "Expository Writing", "credits": "3"},
+      {"code": "GE-168", "title": "Ideology and Constitution of Pakistan", "credits": "2"},
+      {"code": "GE-163", "title": "Islamic Studies", "credits": "2"},
+      {"code": "CC-211-L", "title": "Object Oriented Programming Lab", "credits": "0+1"},
+      {"code": "HQ-002", "title": "Quran Translation – II", "credits": "0.5"}
+     ]
+    },
+    {
+     "semester": 3,
+     "courses": [
+      {"code": "CC-213", "title": "Data Structures", "credits": "3"},
+      {"code": "GE-363", "title": "Civics and Community Management", "credits": "2"},
+      {"code": "CC-215", "title": "Database Systems", "credits": "3"},
+      {"code": "CC-215-L", "title": "Database Systems Lab", "credits": "0+1"},
+      {"code": "CC-212", "title": "Software Engineering", "credits": "3"},
+      {"code": "GE-169", "title": "Applied Physics", "credits": "2+1"},
+      {"code": "GE-262", "title": "Professional Practices", "credits": "2"},
+      {"code": "CC-213-L", "title": "Data Structures Lab", "credits": "0+1"},
+      {"code": "HQ-003", "title": "Quran Translation – III", "credits": "0.5"}
+     ]
+    },
+    {
+     "semester": 4,
+     "courses": [
+      {"code": "CC-313", "title": "Analysis of Algorithms", "credits": "3"},
+      {"code": "DS-221", "title": "Software Requirement Engineering", "credits": "2+1"},
+      {"code": "GE-162", "title": "Calculus and Analytical Geometry", "credits": "3"},
+      {"code": "CC-311", "title": "Operating Systems", "credits": "2+1"},
+      {"code": "CC-310", "title": "Artificial Intelligence", "credits": "2+1"},
+      {"code": "MS-252", "title": "Linear Algebra", "credits": "3"},
+      {"code": "HQ-004", "title": "Quran Translation – IV", "credits": "0.5"}
+     ]
+    },
+    {
+     "semester": 5,
+     "courses": [
+      {"code": "CC-214", "title": "Computer Networks", "credits": "2+1"},
+      {"code": "DS-322", "title": "Software Design & Architecture", "credits": "3"},
+      {"code": "ES-432", "title": "Data Science / Domain Elective", "credits": "2+1"},
+      {"code": "ES-332", "title": "Web Technologies / Domain Elective", "credits": "2+1"},
+      {"code": "MS-253", "title": "Multivariable Calculus", "credits": "3"},
+      {"code": "GE-192", "title": "Introduction to Management", "credits": "2"},
+      {"code": "HQ-005", "title": "Quran Translation – V", "credits": "0.5"}
+     ]
+    },
+    {
+     "semester": 6,
+     "courses": [
+      {"code": "DS-323", "title": "Parallel and Distributed Computing", "credits": "2+1"},
+      {"code": "DS-324", "title": "Software Construction & Development", "credits": "2+1"},
+      {"code": "ES-333", "title": "Theory of Automata and Formal Languages / Domain Elective", "credits": "3"},
+      {"code": "ES-334", "title": "Mobile Application Development / Domain Elective", "credits": "2+1"},
+      {"code": "ES-331", "title": "Machine Learning / Domain Elective", "credits": "2+1"},
+      {"code": "MS-254", "title": "Technical and Business Writing", "credits": "3"},
+      {"code": "HQ-006", "title": "Quran Translation – VI", "credits": "0.5"}
+     ]
+    },
+    {
+     "semester": 7,
+     "courses": [
+      {"code": "CC-312", "title": "Information Security", "credits": "2+1"},
+      {"code": "DS-425", "title": "Software Quality Engineering", "credits": "2+1"},
+      {"code": "ES-431", "title": "Cloud Computing / Domain Elective", "credits": "2+1"},
+      {"code": "ES-335", "title": "Computer Vision / Domain Elective", "credits": "2+1"},
+      {"code": "CC-411", "title": "Final Year Project - I", "credits": "0+2"},
+      {"code": "HQ-007", "title": "Quran Translation – VII", "credits": "0.5"}
+     ]
+    },
+    {
+     "semester": 8,
+     "courses": [
+      {"code": "GE-362", "title": "Entrepreneurship", "credits": "2"},
+      {"code": "DS-426", "title": "Software Project Management", "credits": "2+1"},
+      {"code": "UE-272", "title": "Introduction to Marketing", "credits": "3"},
+      {"code": "CC-412", "title": "Final Year Project – II", "credits": "0+4"},
+      {"code": "HQ-008", "title": "Quran Translation – VIII", "credits": "0.5"}
+     ]
+    }
+   ]
+  },
+  {
+   "slug": "bs-data-science",
+   "name": "BS Data Science",
+   "level": "Bachelor",
+   "offeredBy": "Department of Data Science, Faculty of Computing & Information Technology, University of the Punjab, Lahore",
+   "catalogueYear": null,
+   "totalCredits": 134,
+   "note": "The plan document carries no date (its web address points to September 2024). Newer intakes should check with the department which plan applies to them. Some course codes are left out. Two non-credit Math Deficiency courses (MD-001, MD-002) are also listed in semesters 1 and 2 and do not count towards the total.",
+   "source": "https://pucit.edu.pk/wp-content/uploads/2024/09/BS-Data-Science.pdf",
+   "checked": "2026-12-24",
+   "semesters": [
+    {
+     "semester": 1,
+     "courses": [
+      {"code": "HQ-001", "title": "Quran Translation I", "credits": "0.5"},
+      {"code": "GE-190", "title": "Functional English", "credits": "3 (3-0)"},
+      {"code": "GE-168", "title": "Ideology and Constitution of Pakistan", "credits": "2 (2-0)"},
+      {"code": "GE-160", "title": "Applications of Information and Communication Technologies", "credits": "3 (2-1)"},
+      {"code": "GE-163", "title": "Islamic Studies", "credits": "2 (2-0)"},
+      {"code": "CC-112", "title": "Programming Fundamentals", "credits": "3 (3-0)"},
+      {"code": "CC-112-L", "title": "Programming Fundamentals Lab", "credits": "1 (0-1)"}
+     ]
+    },
+    {
+     "semester": 2,
+     "courses": [
+      {"code": "HQ-002", "title": "Quran Translation II", "credits": "0.5"},
+      {"code": "GE-169", "title": "Applied Physics", "credits": "3 (2-1)"},
+      {"code": "MS-251", "title": "Probability and Statistics", "credits": "3 (3-0)"},
+      {"code": null, "title": "Expository Writing", "credits": "3 (3-0)"},
+      {"code": "CC-110", "title": "Digital Logic Design", "credits": "2 (2-0)"},
+      {"code": "CC-110-L", "title": "Digital Logic Design Lab", "credits": "1 (0-1)"},
+      {"code": "CC-211", "title": "Object Oriented Programming", "credits": "3 (3-0)"},
+      {"code": "CC-211-L", "title": "Object Oriented Programming Lab", "credits": "1 (0-1)"}
+     ]
+    },
+    {
+     "semester": 3,
+     "courses": [
+      {"code": "HQ-003", "title": "Quran Translation III", "credits": "0.5"},
+      {"code": "GE-162", "title": "Calculus and Analytic Geometry", "credits": "3 (3-0)"},
+      {"code": "CC-210", "title": "Computer Organization and Assembly Language", "credits": "3 (2-1)"},
+      {"code": "GE-167", "title": "Discrete Structures", "credits": "3 (3-0)"},
+      {"code": "CC-213", "title": "Data Structures", "credits": "3 (3-0)"},
+      {"code": "CC-213-L", "title": "Data Structures Lab", "credits": "1 (0-3)"},
+      {"code": "DD-221", "title": "Introduction to Data Science", "credits": "3 (2-1)"},
+      {"code": "MS-252", "title": "Linear Algebra", "credits": "3 (3-0)"}
+     ]
+    },
+    {
+     "semester": 4,
+     "courses": [
+      {"code": "HQ-004", "title": "Quran Translation IV", "credits": "0.5"},
+      {"code": "MS-253", "title": "Multivariable Calculus", "credits": "3 (3-0)"},
+      {"code": "DD-222", "title": "Data Visualization", "credits": "3 (2-1)"},
+      {"code": "CC-215", "title": "Database Systems", "credits": "3 (3-0)"},
+      {"code": "CC-215-L", "title": "Database Systems Lab", "credits": "1 (0-3)"},
+      {"code": "CC-310", "title": "Artificial Intelligence", "credits": "3 (2-1)"},
+      {"code": "CC-214", "title": "Computer Networks", "credits": "3 (2-1)"},
+      {"code": "DD-223", "title": "Advanced Statistics", "credits": "3 (2-1)"}
+     ]
+    },
+    {
+     "semester": 5,
+     "courses": [
+      {"code": "HQ-005", "title": "Quran Translation V", "credits": "0.5"},
+      {"code": "CC-311", "title": "Operating Systems", "credits": "3 (2-1)"},
+      {"code": "GE-363", "title": "Civics and Community Engagement", "credits": "2 (2-0)"},
+      {"code": "CC-313", "title": "Analysis of Algorithms", "credits": "3 (3-0)"},
+      {"code": "DD-321", "title": "Data Warehousing and Business Intelligence", "credits": "3 (2-1)"},
+      {"code": "ED-323", "title": "Web Technologies", "credits": "3 (2-1)"},
+      {"code": "DD-322", "title": "Data Mining and Machine Learning", "credits": "3 (3-0)"}
+     ]
+    },
+    {
+     "semester": 6,
+     "courses": [
+      {"code": "HQ-006", "title": "Quran Translation VI", "credits": "0.5"},
+      {"code": null, "title": "Introduction to Marketing", "credits": "3 (3-0)"},
+      {"code": null, "title": "Information Security", "credits": "3 (2-1)"},
+      {"code": null, "title": "Software Engineering", "credits": "3 (3-0)"},
+      {"code": "ED-321", "title": "Deep Learning", "credits": "3 (2-1)"},
+      {"code": "ED-322", "title": "Natural Language Processing", "credits": "3 (2-1)"},
+      {"code": "ED-335", "title": "Computer Vision", "credits": "3 (2-1)"}
+     ]
+    },
+    {
+     "semester": 7,
+     "courses": [
+      {"code": "HQ-007", "title": "Quran Translation VII", "credits": "0.5"},
+      {"code": "MS-254", "title": "Technical and Business Writing", "credits": "3 (3-0)"},
+      {"code": "GE-362", "title": "Entrepreneurship", "credits": "2 (2-0)"},
+      {"code": "ED-333", "title": "Theory of Automata and Formal Languages", "credits": "3 (2-1)"},
+      {"code": "ED-421", "title": "Big Data Analytics", "credits": "3 (2-1)"},
+      {"code": "ED-324", "title": "Software Construction and Development", "credits": "3 (2-1)"},
+      {"code": null, "title": "Final Year Project-1", "credits": "2 (0-6)"}
+     ]
+    },
+    {
+     "semester": 8,
+     "courses": [
+      {"code": "HQ-008", "title": "Quran Translation VIII", "credits": "0.5"},
+      {"code": null, "title": "Introduction to Management", "credits": "2 (2-0)"},
+      {"code": null, "title": "Parallel and Distributed Computing", "credits": "3 (2-1)"},
+      {"code": null, "title": "Professional Practices", "credits": "2 (2-0)"},
+      {"code": null, "title": "Final Year Project-2", "credits": "4 (0-12)"}
+     ]
+    }
+   ]
+  },
+  {
+   "slug": "bs-information-technology",
+   "name": "BS Information Technology",
+   "level": "Bachelor",
+   "offeredBy": "Department of Information Technology, Faculty of Computing & Information Technology, University of the Punjab, Lahore",
+   "catalogueYear": null,
+   "totalCredits": 134,
+   "note": "From the plan document dated 8 August 2024 (version 1.2.4). Newer intakes should check with the department which plan applies to them. Figures in brackets are theory and lab contact hours. Two non-credit Math Deficiency courses (MD-001, MD-002) are also listed in semesters 1 and 2 and do not count towards the total.",
+   "source": "https://pucit.edu.pk/wp-content/uploads/2024/09/BS-Information-Technology.pdf",
+   "checked": "2026-12-24",
+   "semesters": [
+    {
+     "semester": 1,
+     "courses": [
+      {"code": "GE-160", "title": "Applications of Information & Communication Technologies", "credits": "2 (2-0)"},
+      {"code": "GE-160-L", "title": "Applications of Information & Communication Technologies Lab", "credits": "1 (0-3)"},
+      {"code": "GE-169", "title": "Applied Physics", "credits": "3 (2-3)"},
+      {"code": "CC-110", "title": "Digital Logic Design", "credits": "2 (2-0)"},
+      {"code": "CC-110-L", "title": "Digital Logic Design Lab", "credits": "1 (0-3)"},
+      {"code": "GE-163", "title": "Islamic Studies", "credits": "2 (2-0)"},
+      {"code": "GE-168", "title": "Ideology and Constitution of Pakistan", "credits": "2 (2-0)"},
+      {"code": "GE-190", "title": "Functional English", "credits": "3 (3-0)"},
+      {"code": "HQ-001", "title": "Quran Translation – I", "credits": "0.5"}
+     ]
+    },
+    {
+     "semester": 2,
+     "courses": [
+      {"code": "CC-112", "title": "Programming Fundamentals", "credits": "3 (3-0)"},
+      {"code": "CC-112-L", "title": "Programming Fundamentals Lab", "credits": "1 (0-3)"},
+      {"code": "CC-214", "title": "Computer Networks", "credits": "3 (2-3)"},
+      {"code": "GE-167", "title": "Discrete Structures", "credits": "3 (3-0)"},
+      {"code": "GE-191", "title": "Expository Writing", "credits": "3 (3-0)"},
+      {"code": "UE-272", "title": "Introduction to Marketing", "credits": "3 (3-0)"},
+      {"code": "HQ-002", "title": "Quran Translation – II", "credits": "0.5"}
+     ]
+    },
+    {
+     "semester": 3,
+     "courses": [
+      {"code": "CC-211", "title": "Object Oriented Programming", "credits": "3 (3-0)"},
+      {"code": "CC-211-L", "title": "Object Oriented Programming Lab", "credits": "1 (0-3)"},
+      {"code": "CC-210", "title": "Computer Organization & Assembly Language", "credits": "3 (2-3)"},
+      {"code": "CC-215", "title": "Database Systems", "credits": "3 (3-0)"},
+      {"code": "CC-215-L", "title": "Database Systems Lab", "credits": "1 (0-3)"},
+      {"code": "CC-212", "title": "Software Engineering", "credits": "3 (3-0)"},
+      {"code": "GE-162", "title": "Calculus & Analytical Geometry", "credits": "3 (3-0)"},
+      {"code": "HQ-003", "title": "Quran Translation – III", "credits": "0.5"}
+     ]
+    },
+    {
+     "semester": 4,
+     "courses": [
+      {"code": "CC-213", "title": "Data Structures", "credits": "3 (3-0)"},
+      {"code": "CC-213-L", "title": "Data Structures Lab", "credits": "1 (0-3)"},
+      {"code": "CC-311", "title": "Operating Systems", "credits": "3 (2-3)"},
+      {"code": "CC-312", "title": "Information Security", "credits": "3 (2-3)"},
+      {"code": "MS-253", "title": "Multivariable Calculus", "credits": "3 (3-0)"},
+      {"code": "MS-251", "title": "Probability and Statistics", "credits": "3 (3-0)"},
+      {"code": "GE-192", "title": "Introduction to Management", "credits": "2 (2-0)"},
+      {"code": "HQ-004", "title": "Quran Translation – IV", "credits": "0.5"}
+     ]
+    },
+    {
+     "semester": 5,
+     "courses": [
+      {"code": "CC-310", "title": "Artificial Intelligence", "credits": "3 (2-3)"},
+      {"code": "CC-313", "title": "Analysis of Algorithms", "credits": "3 (3-0)"},
+      {"code": "DI-322", "title": "Web Technologies", "credits": "3 (2-3)"},
+      {"code": "DI-328", "title": "Parallel & Distributed Computing", "credits": "3 (2-3)"},
+      {"code": "MS-252", "title": "Linear Algebra", "credits": "3 (3-0)"},
+      {"code": "GE-262", "title": "Professional Practices", "credits": "2 (2-0)"},
+      {"code": "HQ-005", "title": "Quran Translation – V", "credits": "0.5"}
+     ]
+    },
+    {
+     "semester": 6,
+     "courses": [
+      {"code": "EI-330", "title": "Software Project Management", "credits": "3 (3-0)"},
+      {"code": "EI-333", "title": "Mobile Application Development", "credits": "3 (2-3)"},
+      {"code": "EI-335", "title": "Machine Learning", "credits": "3 (2-3)"},
+      {"code": "EI-425", "title": "Software Quality Engineering", "credits": "3 (3-0)"},
+      {"code": "EI-331", "title": "Software Construction & Development", "credits": "3 (2-3)"},
+      {"code": "GE-362", "title": "Entrepreneurship", "credits": "2 (2-0)"},
+      {"code": "HQ-006", "title": "Quran Translation – VI", "credits": "0.5"}
+     ]
+    },
+    {
+     "semester": 7,
+     "courses": [
+      {"code": "CC-411", "title": "Final Year Project – I", "credits": "2 (0-6)"},
+      {"code": "DI-324", "title": "Database Administration and Management", "credits": "3 (2-3)"},
+      {"code": "DI-323", "title": "System and Network Administration", "credits": "3 (2-3)"},
+      {"code": "EI-236", "title": "Global IT Services and Workspace", "credits": "3 (2-3)"},
+      {"code": "EI-339", "title": "Cloud Computing", "credits": "3 (2-3)"},
+      {"code": "HQ-007", "title": "Quran Translation – VII", "credits": "0.5"}
+     ]
+    },
+    {
+     "semester": 8,
+     "courses": [
+      {"code": "CC-412", "title": "Final Year Project – II", "credits": "4 (0-12)"},
+      {"code": "DI-327", "title": "Information Technology Infrastructure", "credits": "3 (2-3)"},
+      {"code": "DI-325", "title": "Cyber Security", "credits": "3 (2-3)"},
+      {"code": "MS-254", "title": "Technical and Business Writing", "credits": "3 (3-0)"},
+      {"code": "GE-363", "title": "Civics and Community Management", "credits": "2 (2-0)"},
+      {"code": "HQ-008", "title": "Quran Translation – VIII", "credits": "0.5"}
+     ]
+    }
+   ]
+  },
+  {
+   "slug": "bsc-electrical-engineering",
+   "name": "B.Sc. (Engg.) Electrical Engineering",
+   "level": "Bachelor",
+   "offeredBy": "Institute of Electrical, Electronics & Computer Engineering, University of the Punjab",
+   "catalogueYear": null,
+   "totalCredits": 138,
+   "note": "Depth and flexible electives are chosen from a list. Translation of Holy Quran / Ethics runs through all semesters and adds 1 credit in each of semesters 2, 4, 6 and 8, on top of the 138. Fundamentals of Chemistry (ICS students) and Additional Mathematics (F.Sc. Pre-Medical students) are extra zero-credit courses in semester 1.",
+   "source": "https://pu.edu.pk/images/image/Departments/IEECE/B.Sc-(Engg.)-Electrical-Engineering.pdf",
+   "checked": "2026-12-24",
+   "semesters": [
+    {
+     "semester": 1,
+     "courses": [
+      {"code": "CS1101", "title": "Applications of Information & Communication Technologies", "credits": "2+1"},
+      {"code": "MD1102", "title": "Computer Hardware Engineering", "credits": "3"},
+      {"code": "EE1103", "title": "Linear Circuit Analysis", "credits": "3+1"},
+      {"code": "EE1104", "title": "Electrical Workshop Practice", "credits": "0+1"},
+      {"code": "NS1105", "title": "Calculus & Analytical Geometry", "credits": "3"},
+      {"code": "NS1106", "title": "Applied Physics", "credits": "2+1"},
+      {"code": "HQ4201/ET4299", "title": "Translation of Holy Quran / Ethics", "credits": "0"}
+     ]
+    },
+    {
+     "semester": 2,
+     "courses": [
+      {"code": "EE1201", "title": "Electronic Devices and Circuits", "credits": "3+1"},
+      {"code": "CS1202", "title": "Computer Programming", "credits": "3+1"},
+      {"code": "EE1203", "title": "Engineering Drawing", "credits": "0+1"},
+      {"code": "NS1204", "title": "Complex Variables & Transforms", "credits": "3"},
+      {"code": "NS1205", "title": "Differential Equations", "credits": "3"},
+      {"code": "HS1206", "title": "Ideology and Constitution of Pakistan", "credits": "2"},
+      {"code": "HQ4201/ET4299", "title": "Translation of Holy Quran / Ethics", "credits": null}
+     ]
+    },
+    {
+     "semester": 3,
+     "courses": [
+      {"code": "EE2101", "title": "Electrical Network Analysis", "credits": "3+1"},
+      {"code": "EE2102", "title": "Digital Logic Design", "credits": "3+1"},
+      {"code": "CS2103", "title": "Data Structures & Algorithms", "credits": "3+1"},
+      {"code": "NS2104", "title": "Linear Algebra", "credits": "3"},
+      {"code": "HS2105", "title": "Functional English", "credits": "3"},
+      {"code": "HQ4201/ET4299", "title": "Translation of Holy Quran / Ethics", "credits": "0"}
+     ]
+    },
+    {
+     "semester": 4,
+     "courses": [
+      {"code": "EE2201", "title": "Signals and Systems", "credits": "3+1"},
+      {"code": "EE2202", "title": "Probability and Statistics for Engineers", "credits": "3"},
+      {"code": "EE2203", "title": "Electrical Machines", "credits": "3+1"},
+      {"code": "NS2204", "title": "Numerical Analysis", "credits": "3"},
+      {"code": "HS2205", "title": "Engineering Economics", "credits": "2"},
+      {"code": "HS2206", "title": "Communication and Presentation Skills", "credits": "2"},
+      {"code": "HQ4201/ET4299", "title": "Translation of Holy Quran / Ethics", "credits": null}
+     ]
+    },
+    {
+     "semester": 5,
+     "courses": [
+      {"code": "EE3101", "title": "Electromagnetic Field Theory", "credits": "3"},
+      {"code": "EE3102", "title": "Communication Systems", "credits": "3+1"},
+      {"code": "EE3103", "title": "Microprocessors and Interfacing", "credits": "3+1"},
+      {"code": "HS3104", "title": "Civics & Community Engagements", "credits": "2"},
+      {"code": "MS3105", "title": "Project Management", "credits": "2"},
+      {"code": "HS3106", "title": "Islamic Studies/Ethics", "credits": "2"},
+      {"code": "HQ4201/ET4299", "title": "Translation of Holy Quran / Ethics", "credits": "0"}
+     ]
+    },
+    {
+     "semester": 6,
+     "courses": [
+      {"code": "EE3201", "title": "Power Distribution and Utilization", "credits": "3+1"},
+      {"code": "EE3202", "title": "Linear Control System", "credits": "3+1"},
+      {"code": "MD3203", "title": "Occupational Health & Safety", "credits": "1"},
+      {"code": "EE32XX", "title": "Depth Elective (Core) - I", "credits": "3+1"},
+      {"code": "EE32XX", "title": "Flexible Elective – I", "credits": "3"},
+      {"code": "HQ4201/ET4299", "title": "Translation of Holy Quran / Ethics", "credits": null}
+     ]
+    },
+    {
+     "semester": 7,
+     "courses": [
+      {"code": "HS4101", "title": "Expository Writing", "credits": "3"},
+      {"code": "MS4102", "title": "Entrepreneurship", "credits": "2"},
+      {"code": "EE4103", "title": "Final Year Design Project I", "credits": "0+2"},
+      {"code": "EE41XX", "title": "Depth Elective (Core) - II", "credits": "3+1"},
+      {"code": "EE41XX", "title": "Depth Elective - III", "credits": "3+1"},
+      {"code": "EE41XX", "title": "Depth Elective - IV", "credits": "3+1"},
+      {"code": "HQ4201/ET4299", "title": "Translation of Holy Quran / Ethics", "credits": "0"}
+     ]
+    },
+    {
+     "semester": 8,
+     "courses": [
+      {"code": "EE4103", "title": "Final Year Design Project II", "credits": "0+4"},
+      {"code": "EE42XX", "title": "Depth Elective - V", "credits": "3+1"},
+      {"code": "EE42XX", "title": "Flexible Elective – II", "credits": "3+1"},
+      {"code": "EE42XX", "title": "Flexible Elective – III", "credits": "3+1"},
+      {"code": "HQ4201/ET4299", "title": "Translation of Holy Quran / Ethics", "credits": null}
+     ]
+    }
+   ]
+  }
+ ]
+}

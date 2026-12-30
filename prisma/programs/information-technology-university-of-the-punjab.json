@@ -1,0 +1,106 @@
+{
+ "university": "information-technology-university-of-the-punjab",
+ "programs": [
+  {
+   "slug": "bs-computer-science",
+   "name": "BS Computer Science",
+   "level": "Bachelor",
+   "offeredBy": null,
+   "catalogueYear": "BSCS 2022 Scheme of Studies",
+   "totalCredits": 135,
+   "note": "This is the 2022 scheme. ITU also publishes separate 2023, 2024, 2025 and 2026 schemes as images on the same page, so newer batches should follow those. Starred credits are not counted in the semester or program totals; Foundation Math is only for pre-medical students.",
+   "source": "https://itu.edu.pk/admissions/bs-computer-science/",
+   "checked": "2026-12-24",
+   "semesters": [
+    {
+     "semester": 1,
+     "courses": [
+      {"code": "HU102", "title": "English Composition and Comprehension", "credits": "3"},
+      {"code": "MT110", "title": "Calculus and Analytical Geometry", "credits": "3"},
+      {"code": "HU161", "title": "Pakistan Studies", "credits": "3"},
+      {"code": "CS102", "title": "Computing Fundamentals and Programming", "credits": "4"},
+      {"code": "CS103", "title": "Intro to Info. & Comm. Technologies (ICT)", "credits": "3"},
+      {"code": "QT101", "title": "Quran Translation-I", "credits": "1*"},
+      {"code": "MT160", "title": "Foundation Math-I", "credits": "3*"}
+     ]
+    },
+    {
+     "semester": 2,
+     "courses": [
+      {"code": "CS152", "title": "Object Oriented Programming", "credits": "4"},
+      {"code": "HU202", "title": "Communication Skills", "credits": "3"},
+      {"code": "MT232", "title": "Differential Equations", "credits": "3"},
+      {"code": "PH122", "title": "Basic Electronics", "credits": "4"},
+      {"code": "HU150", "title": "Islamic Studies", "credits": "2"},
+      {"code": "MT161", "title": "Foundation Math-II", "credits": "3*"}
+     ]
+    },
+    {
+     "semester": 3,
+     "courses": [
+      {"code": "MT121", "title": "Linear Algebra", "credits": "3"},
+      {"code": "EE233", "title": "Digital Logic Design", "credits": "4"},
+      {"code": "CS244", "title": "Data Structures and Algorithms", "credits": "4"},
+      {"code": "CS231", "title": "Discrete Structures", "credits": "3"},
+      {"code": null, "title": "University Elective-I", "credits": "3"},
+      {"code": "QT102", "title": "Quran Translation-II", "credits": "1*"}
+     ]
+    },
+    {
+     "semester": 4,
+     "courses": [
+      {"code": "CS387", "title": "Computer Architecture & Assembly Language", "credits": "4"},
+      {"code": "CS264", "title": "Design & Analysis of Algorithms", "credits": "3"},
+      {"code": "CS254", "title": "Database Systems", "credits": "4"},
+      {"code": "MT242", "title": "Multivariate Calculus", "credits": "3"},
+      {"code": null, "title": "University Elective-II", "credits": "3"}
+     ]
+    },
+    {
+     "semester": 5,
+     "courses": [
+      {"code": "CS354", "title": "Probability and Statistics", "credits": "3"},
+      {"code": "CS333", "title": "Artificial Intelligence", "credits": "4"},
+      {"code": "CS344", "title": "Operating Systems", "credits": "4"},
+      {"code": null, "title": "Computer Science Elective-I", "credits": "3"},
+      {"code": null, "title": "Computer Science Elective-II", "credits": "3"},
+      {"code": "QT103", "title": "Quran Translation-III", "credits": "1*"}
+     ]
+    },
+    {
+     "semester": 6,
+     "courses": [
+      {"code": "CS375", "title": "Theory of Automata", "credits": "3"},
+      {"code": "CS300", "title": "Parallel and Distributed Computing", "credits": "3"},
+      {"code": "CS365", "title": "Data Communication & Computer Networks", "credits": "4"},
+      {"code": null, "title": "Computer Science Elective-III", "credits": "3"},
+      {"code": null, "title": "Computer Science Elective-IV", "credits": "3"},
+      {"code": null, "title": "Professional Practices", "credits": "3"}
+     ]
+    },
+    {
+     "semester": 7,
+     "courses": [
+      {"code": "SS200", "title": "Technical and Business Writing", "credits": "3"},
+      {"code": "MT433", "title": "Numerical Computing", "credits": "3"},
+      {"code": "CS453", "title": "Software Engineering", "credits": "3"},
+      {"code": "CS426", "title": "Compiler Construction", "credits": "3"},
+      {"code": "CS491", "title": "Final Year Project-I", "credits": "3"},
+      {"code": null, "title": "Computer Science Elective-V", "credits": "3"},
+      {"code": "QT104", "title": "Quran Translation-IV", "credits": "1*"}
+     ]
+    },
+    {
+     "semester": 8,
+     "courses": [
+      {"code": "CS446", "title": "Information Security", "credits": "3"},
+      {"code": "CS492", "title": "Final Year Project-II", "credits": "3"},
+      {"code": null, "title": "Computer Science Elective-VI", "credits": "3"},
+      {"code": null, "title": "University Elective-III", "credits": "3"},
+      {"code": null, "title": "University Elective-IV", "credits": "3"}
+     ]
+    }
+   ]
+  }
+ ]
+}

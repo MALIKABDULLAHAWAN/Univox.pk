@@ -1,0 +1,971 @@
+{"university": "university-of-engineering-and-technology-peshawar", "programs": [
+ {"slug": "bs-computer-science", "name": "BS Computer Science", "level": "Bachelor", "offeredBy": "Department of Computer Science", "catalogueYear": null, "totalCredits": 130, "note": "This is the pre-engineering track. Pre-medical students take non-credit Maths-I and Maths-II in the first two semesters, and their calculus courses move one semester later. Domain electives are chosen later. The document does not state a batch.", "source": "https://www.uetpeshawar.edu.pk/wp-content/uploads/2025/03/Scheme-of-Studies-BS-CS-and-BS-DS-CS-IT.pdf", "checked": "2026-12-24", "semesters": [
+  {"semester": 1, "courses": [
+   {"code": "CS-101", "title": "Applications of ICT", "credits": "3"},
+   {"code": "CS-102", "title": "Programming Fundamentals", "credits": "4"},
+   {"code": "CS-103", "title": "Discrete Structures", "credits": "3"},
+   {"code": "BSI-122", "title": "Calculus and Analytic Geometry", "credits": "3"},
+   {"code": "BSI-131", "title": "Functional English", "credits": "3"}
+  ]},
+  {"semester": 2, "courses": [
+   {"code": "CS-104", "title": "Object Oriented Programming", "credits": "4"},
+   {"code": "CS-105", "title": "Digital Logic Design", "credits": "3"},
+   {"code": "CS-106", "title": "Database Systems", "credits": "4"},
+   {"code": "BSI-112", "title": "Multivariable Calculus", "credits": "3"},
+   {"code": "BSI-101", "title": "Islamic Studies", "credits": "2"}
+  ]},
+  {"semester": 3, "courses": [
+   {"code": "CS-201", "title": "Computer Org. & Assembly Language", "credits": "3"},
+   {"code": "CS-202", "title": "Automata Theory", "credits": "3"},
+   {"code": "CS-203", "title": "Data Structures", "credits": "4"},
+   {"code": "CS-204", "title": "Software Engineering", "credits": "3"},
+   {"code": "BSI-351", "title": "Statistics & Probability", "credits": "3"},
+   {"code": null, "title": "General Education I", "credits": "2"}
+  ]},
+  {"semester": 4, "courses": [
+   {"code": "CS-205", "title": "Artificial Intelligence", "credits": "3"},
+   {"code": "CS-206", "title": "Operating Systems", "credits": "3"},
+   {"code": "CS-207", "title": "Introduction to Data Science", "credits": "3"},
+   {"code": "BSI-111", "title": "Linear Algebra", "credits": "3"},
+   {"code": null, "title": "Domain Elective I", "credits": "3"},
+   {"code": null, "title": "General Education II", "credits": "3"}
+  ]},
+  {"semester": 5, "courses": [
+   {"code": "CS-301", "title": "HCI & Computer Graphics", "credits": "3"},
+   {"code": "CS-302", "title": "Computer Networks", "credits": "3"},
+   {"code": "CS-303", "title": "Analysis of Algorithms", "credits": "3"},
+   {"code": "CS-304", "title": "Information Security", "credits": "3"},
+   {"code": null, "title": "Elective Supporting (Social Science)", "credits": "3"},
+   {"code": null, "title": "Domain Elective 2", "credits": "3"}
+  ]},
+  {"semester": 6, "courses": [
+   {"code": "CS-305", "title": "Compiler Construction", "credits": "3"},
+   {"code": "CS-306", "title": "Parallel & Distributed Computing", "credits": "3"},
+   {"code": "CS-307", "title": "Advanced Database Management Systems", "credits": "3"},
+   {"code": "BSI-141", "title": "Communication and Presentation Skills", "credits": "3"},
+   {"code": null, "title": "Domain Elective 3", "credits": "3"},
+   {"code": null, "title": "Domain Elective 4", "credits": "3"}
+  ]},
+  {"semester": 7, "courses": [
+   {"code": "CS-400", "title": "Final Year Project I", "credits": "3"},
+   {"code": "CS-401", "title": "Expository Writing", "credits": "3"},
+   {"code": "CS-402", "title": "Entrepreneurship", "credits": "2"},
+   {"code": null, "title": "Domain Elective 5", "credits": "3"},
+   {"code": null, "title": "Domain Elective 6", "credits": "3"}
+  ]},
+  {"semester": 8, "courses": [
+   {"code": "CS-400", "title": "Final Year Project II", "credits": "3"},
+   {"code": "BSI-110", "title": "Ideology and Constitution of Pakistan", "credits": "2"},
+   {"code": "CS-403", "title": "Ethical & Legal Issues in Computing", "credits": "2"},
+   {"code": null, "title": "Civics and Community Engagement", "credits": "2"},
+   {"code": null, "title": "Domain Elective 7", "credits": "3"}
+  ]}
+ ]},
+ {"slug": "bsc-civil-engineering", "name": "BSc Civil Engineering", "level": "Bachelor", "offeredBy": "Department of Civil Engineering (Peshawar, Nowshera and Bannu campuses)", "catalogueYear": "2026-27 prospectus", "totalCredits": 140, "note": "The Nowshera and Bannu campuses follow the same scheme as the Peshawar campus.", "source": "https://www.uetpeshawar.edu.pk/wp-content/uploads/2026/08/UG-Prospectus-2026-27-17-08-2026.pdf", "checked": "2026-12-30", "semesters": [
+  {"semester": 1, "courses": [
+   {"code": "BSI-133", "title": "Functional English", "credits": "3"},
+   {"code": "BSI-102", "title": "Fehm-e-Quran-I", "credits": "1"},
+   {"code": "BSI-101", "title": "Islamic Studies", "credits": "2"},
+   {"code": "BSI-110", "title": "Pakistan Studies", "credits": "2"},
+   {"code": "BSI-120", "title": "Professional Ethics", "credits": "2"},
+   {"code": "CE-112", "title": "Engineering Drawing for Civil Engineers", "credits": "1+2"},
+   {"code": "CE-118", "title": "Applications of ICT", "credits": "2+1"},
+   {"code": "EE106L", "title": "Electrical Technology", "credits": "0+1"}
+  ]},
+  {"semester": 2, "courses": [
+   {"code": "BSI-134", "title": "Expository Writing", "credits": "3"},
+   {"code": "BSI-203", "title": "Fehm-e-Quran-II", "credits": "1"},
+   {"code": "BSI-109", "title": "Ideology and Constitution of Pakistan", "credits": "2"},
+   {"code": "BSI-112", "title": "Linear Algebra and Differential Equations", "credits": "3"},
+   {"code": "BSI-123", "title": "Calculus and Analytical Geometry", "credits": "3"},
+   {"code": "ME-191", "title": "Mechanical Tech. & Heavy Constr. Machinery", "credits": "2"},
+   {"code": "CE-230", "title": "Computer Aided Drawing for Civil Engineering", "credits": "1+1"},
+   {"code": "CE-117", "title": "Engineering Mechanics", "credits": "2+1"}
+  ]},
+  {"semester": 3, "courses": [
+   {"code": "BSI-211", "title": "Quantitative Reasoning-I", "credits": "3"},
+   {"code": "CE-120", "title": "Building Construction Engineering", "credits": "2"},
+   {"code": "CE-231", "title": "Computer Programming", "credits": "1+1"},
+   {"code": "CE-122", "title": "Civil Engineering Materials", "credits": "2+1"},
+   {"code": "CE-217", "title": "Engineering Geology & Seismology", "credits": "2"},
+   {"code": "CE-226", "title": "Surveying-I", "credits": "2+1"},
+   {"code": "CE-225", "title": "Mechanics of Solids-I", "credits": "2+1"}
+  ]},
+  {"semester": 4, "courses": [
+   {"code": "BSI-212", "title": "Quantitative Reasoning-II", "credits": "3"},
+   {"code": "CE-206", "title": "Fluid Mechanics-I", "credits": "2+1"},
+   {"code": "CE-210", "title": "Intro. to Architecture & Urban Planning", "credits": "2"},
+   {"code": "CE-228", "title": "Mechanics of Solids-II", "credits": "2+1"},
+   {"code": "CE-215", "title": "Structural Analysis-I", "credits": "3"},
+   {"code": "CE-229", "title": "Surveying-II", "credits": "2+1"}
+  ]},
+  {"semester": 5, "courses": [
+   {"code": "CE-336L", "title": "Building Information Modeling (BIM)", "credits": "0+1"},
+   {"code": "BSI-121", "title": "Civics and Community Engagement", "credits": "2"},
+   {"code": "CE-324", "title": "Environmental Engineering-I", "credits": "2"},
+   {"code": "CE-330", "title": "Fluid Mechanics-II", "credits": "3+1"},
+   {"code": "CE-331", "title": "Geotechnical Engineering-I", "credits": "2+1"},
+   {"code": "CE-310", "title": "Transportation Engineering-I", "credits": "2"},
+   {"code": "CE-301", "title": "Structural Analysis-II", "credits": "3"},
+   {"code": "CE-318L", "title": "GIS & Remote Sensing Lab", "credits": "0+1"}
+  ]},
+  {"semester": 6, "courses": [
+   {"code": "CE-333", "title": "Environmental Engineering-II", "credits": "2+1"},
+   {"code": "CE-335", "title": "Geotechnical Engineering-II", "credits": "2+1"},
+   {"code": "CE-303", "title": "Hydraulics", "credits": "2"},
+   {"code": "CE-320", "title": "Reinforced Concrete Design-I", "credits": "3+1"},
+   {"code": "CE-311", "title": "Transportation Engineering-II", "credits": "3+1"},
+   {"code": "BSI-243", "title": "Numerical Analysis and Computer Applications", "credits": "2"}
+  ]},
+  {"semester": 7, "courses": [
+   {"code": "CE-430", "title": "Foundation Engineering", "credits": "2"},
+   {"code": "CE-436", "title": "Entrepreneurship", "credits": "2"},
+   {"code": "CE-421", "title": "Quantity Surveying & Civil Engg. Practice", "credits": "2+1"},
+   {"code": "CE-431", "title": "Engineering Hydrology", "credits": "2"},
+   {"code": "CE-416", "title": "Reinforced Concrete Design-II", "credits": "3+1"},
+   {"code": "CE-409", "title": "Steel Structures", "credits": "2"},
+   {"code": "CE-411", "title": "FYDP Part-I", "credits": "0+3"}
+  ]},
+  {"semester": 8, "courses": [
+   {"code": "CE-438", "title": "Project Management and Engineering Law", "credits": "2"},
+   {"code": "CE-439", "title": "Occupational Health & Safety", "credits": "1"},
+   {"code": "CE-440", "title": "AI for Civil Engineers", "credits": "0+1"},
+   {"code": "CE-412", "title": "Intro. to Str. Dynamics & Earthquake Engg.", "credits": "2"},
+   {"code": "CE-437", "title": "Human Resource Management", "credits": "2"},
+   {"code": "CE-432L", "title": "Hydraulic and Hydrology Lab", "credits": "0+1"},
+   {"code": "CE-402", "title": "Irrigation Engineering", "credits": "3"},
+   {"code": "CE-411", "title": "FYDP Part-II", "credits": "0+3"}
+  ]}
+ ]},
+ {"slug": "bsc-agricultural-engineering", "name": "BSc Agricultural Engineering", "level": "Bachelor", "offeredBy": "Department of Agricultural Engineering", "catalogueYear": "2026-27 prospectus", "totalCredits": 140, "note": null, "source": "https://www.uetpeshawar.edu.pk/wp-content/uploads/2026/08/UG-Prospectus-2026-27-17-08-2026.pdf", "checked": "2026-12-30", "semesters": [
+  {"semester": 1, "courses": [
+   {"code": "BSI-101", "title": "Islamic Studies", "credits": "2"},
+   {"code": "AE-104L", "title": "Fundamentals of Computer & Applications", "credits": "2+1"},
+   {"code": "AE-105", "title": "Basic Agriculture", "credits": "2"},
+   {"code": "AE-107", "title": "Engineering Mechanics", "credits": "3+1"},
+   {"code": "AE-108", "title": "Engineering Drawing", "credits": "2+1"},
+   {"code": "BSI-110", "title": "Pakistan Studies", "credits": "2"},
+   {"code": "IE-124L", "title": "Workshop Practice", "credits": "0+1"}
+  ]},
+  {"semester": 2, "courses": [
+   {"code": "AE-101", "title": "Soil Science", "credits": "2+1"},
+   {"code": "AE-102", "title": "Engineering Materials", "credits": "2+1"},
+   {"code": "AE-106", "title": "Mechanics of Materials", "credits": "2+1"},
+   {"code": "BSI-102", "title": "Fehm-e-Quran-I", "credits": "1"},
+   {"code": "BSI-109", "title": "Ideology and Constitution of Pakistan", "credits": "2"},
+   {"code": "BSI-111", "title": "Linear Algebra", "credits": "3"},
+   {"code": "BSI-142", "title": "English Composition and Comprehension", "credits": "3"}
+  ]},
+  {"semester": 3, "courses": [
+   {"code": "BSI-203", "title": "Fehm-e-Quran-II", "credits": "1"},
+   {"code": "AE-201L", "title": "Computer Programming", "credits": "1+1"},
+   {"code": "AE-203", "title": "Soil and Water Conservation Engineering", "credits": "3"},
+   {"code": "AE-210", "title": "Civics and Community Engagement", "credits": "2"},
+   {"code": "AE-211", "title": "Occupational Health & Safety", "credits": "1"},
+   {"code": "BSI-122", "title": "Calculus", "credits": "3"},
+   {"code": "CE-226", "title": "Surveying-I", "credits": "2+1"},
+   {"code": "CE-331", "title": "Geotechnical Engineering-I", "credits": "2+1"}
+  ]},
+  {"semester": 4, "courses": [
+   {"code": "BSI-120", "title": "Professional Ethics", "credits": "2"},
+   {"code": "AE-202", "title": "Machine Design", "credits": "3"},
+   {"code": "AE-204", "title": "Fluid Mechanics", "credits": "3+1"},
+   {"code": "AE-208", "title": "Quantity Survey and Cost Estimation", "credits": "2"},
+   {"code": "AE-209L", "title": "Computer Aided Design", "credits": "0+1"},
+   {"code": "BSI-242", "title": "Numerical Analysis", "credits": "3"},
+   {"code": "CE-229", "title": "Surveying-II", "credits": "2+1"}
+  ]},
+  {"semester": 5, "courses": [
+   {"code": "AE-206", "title": "Agricultural Process Engineering", "credits": "2+1"},
+   {"code": "AE-302", "title": "Engineering Hydrology", "credits": "2"},
+   {"code": "AE-303", "title": "Alternate Energy Resources", "credits": "2"},
+   {"code": "AE-307", "title": "Engg Economics & Project Management", "credits": "2"},
+   {"code": "AE-308", "title": "AI Applications in Agricultural Engineering", "credits": "2"},
+   {"code": "BSI-351", "title": "Probability and Statistics", "credits": "3"},
+   {"code": "CE-324", "title": "Environmental Engineering-I", "credits": "2"}
+  ]},
+  {"semester": 6, "courses": [
+   {"code": "AE-301", "title": "Ground Water Hydrology", "credits": "3+1"},
+   {"code": "AE-304L", "title": "Geographic Information System (GIS)", "credits": "0+1"},
+   {"code": "AE-305", "title": "Farm Irrigation Systems", "credits": "3"},
+   {"code": "AE-306", "title": "Farm Machinery & Earth Moving Equipment", "credits": "3+1"},
+   {"code": "AE-308", "title": "Technical Writing and Presentation Skills", "credits": "3"},
+   {"code": "CE-333", "title": "Environmental Engineering-II", "credits": "2+1"}
+  ]},
+  {"semester": 7, "courses": [
+   {"code": "AE-401", "title": "IC Engines and Tractors", "credits": "3+1"},
+   {"code": "AE-402", "title": "Open Channel Hydraulics", "credits": "3"},
+   {"code": "AE-403", "title": "Landscape Engineering", "credits": "2"},
+   {"code": "AE-404", "title": "Drainage Engineering", "credits": "3+1"},
+   {"code": "AE-411", "title": "Final Year Design Project", "credits": "0+3"},
+   {"code": "AE-412", "title": "Entrepreneurship", "credits": "2"}
+  ]},
+  {"semester": 8, "courses": [
+   {"code": "AE-406", "title": "Design of Agricultural Machinery", "credits": "3"},
+   {"code": "AE-407", "title": "Farm Structures", "credits": "2"},
+   {"code": "AE-408", "title": "On-Farm Water Management", "credits": "3+1"},
+   {"code": "AE-409", "title": "Environment and Sustainability", "credits": "2"},
+   {"code": "AE-411", "title": "Final Year Design Project", "credits": "0+3"},
+   {"code": "CE-402", "title": "Irrigation Engineering", "credits": "3"}
+  ]}
+ ]},
+ {"slug": "bsc-mining-engineering", "name": "BSc Mining Engineering", "level": "Bachelor", "offeredBy": "Department of Mining Engineering", "catalogueYear": "2026-27 prospectus", "totalCredits": 137, "note": "A first aid course and a survey camp are also required for the degree.", "source": "https://www.uetpeshawar.edu.pk/wp-content/uploads/2026/08/UG-Prospectus-2026-27-17-08-2026.pdf", "checked": "2026-12-30", "semesters": [
+  {"semester": 1, "courses": [
+   {"code": "MinE-101", "title": "Mining Engineering Fundamentals", "credits": "3"},
+   {"code": "BSI-116", "title": "Applied Chemistry", "credits": "2+1"},
+   {"code": "BSI-110", "title": "Pakistan Studies", "credits": "2"},
+   {"code": "BSI-133", "title": "Functional English", "credits": "3"},
+   {"code": "MinE-107", "title": "Application of ICT", "credits": "2+1"},
+   {"code": "EE-209", "title": "Applied Electricity", "credits": "2+1"}
+  ]},
+  {"semester": 2, "courses": [
+   {"code": "MinE-106", "title": "Physical Geology", "credits": "3+1"},
+   {"code": "BSI-162", "title": "Engineering Mechanics", "credits": "3+1"},
+   {"code": "BSI-111", "title": "Linear Algebra", "credits": "3"},
+   {"code": "ME-104", "title": "Engineering Drawing & Graphics", "credits": "1+2"},
+   {"code": "BSI-101", "title": "Islamic Studies", "credits": "2"},
+   {"code": "BSI-109", "title": "Ideology and Constitution of Pakistan", "credits": "2"}
+  ]},
+  {"semester": 3, "courses": [
+   {"code": "MinE-201", "title": "Explosive and Blasting Engineering", "credits": "3"},
+   {"code": "MinE-**", "title": "Technical Electives-I & II", "credits": "3"},
+   {"code": "MinE-216", "title": "Introduction to Computing and Programming", "credits": "2+1"},
+   {"code": "BSI-123", "title": "Calculus & Analytical Geometry", "credits": "3"},
+   {"code": "CE-206", "title": "Fluid Mechanics", "credits": "3+1"},
+   {"code": "BSI-102", "title": "Fehm-e-Quran-I", "credits": "1"}
+  ]},
+  {"semester": 4, "courses": [
+   {"code": "BSI-134", "title": "Expository Writing", "credits": "3"},
+   {"code": "MinE-304", "title": "Rock Mechanics", "credits": "3+1"},
+   {"code": "BSI-231", "title": "Differential Equations", "credits": "3"},
+   {"code": "BSI-351", "title": "Probability & Statistics", "credits": "3"},
+   {"code": "ME-209", "title": "Applied Thermodynamics", "credits": "3+1"},
+   {"code": "BSI-203", "title": "Fehm-e-Quran-II", "credits": "1"}
+  ]},
+  {"semester": 5, "courses": [
+   {"code": "MinE-**", "title": "Technical Electives-I & II", "credits": "3"},
+   {"code": "MinE-301", "title": "Surface Mine Design", "credits": "3"},
+   {"code": "MinE-302", "title": "Underground Mine Design", "credits": "3"},
+   {"code": "MinE-300L", "title": "Mine Design Lab", "credits": "0+1"},
+   {"code": "MinE-325", "title": "Mine Surveying", "credits": "3+1"},
+   {"code": "BSI-242", "title": "Numerical Analysis", "credits": "3"}
+  ]},
+  {"semester": 6, "courses": [
+   {"code": "MinE-326", "title": "Engineering Economics", "credits": "2"},
+   {"code": "MinE-327", "title": "Project Management", "credits": "2"},
+   {"code": "MinE-404", "title": "Mineral Processing-I", "credits": "3+1"},
+   {"code": "MinE-313", "title": "Applied AI and Machine Learning", "credits": "2+1"},
+   {"code": "MinE-426", "title": "Environmental Aspects of Mining", "credits": "3"},
+   {"code": "MinE-311", "title": "Ore Reserves Estimation", "credits": "3+1"}
+  ]},
+  {"semester": 7, "courses": [
+   {"code": "BSI*", "title": "Arts and Humanities Elective", "credits": "2"},
+   {"code": "MinE-410", "title": "Mineral Processing-II", "credits": "3+1"},
+   {"code": "MinE-409", "title": "Mine Ventilation", "credits": "3"},
+   {"code": "MinE-407L", "title": "FYDP (Part-I)", "credits": "0+3"},
+   {"code": "BSI-121", "title": "Civics and Community Engagement", "credits": "2"},
+   {"code": "MinE-408", "title": "Mine Hazards & Safety", "credits": "2"}
+  ]},
+  {"semester": 8, "courses": [
+   {"code": "MinE-407L", "title": "FYDP (Part-II)", "credits": "0+3"},
+   {"code": "MinE-***", "title": "Technical Electives-III", "credits": "3"},
+   {"code": "MinE-413", "title": "Mining Laws and Policies", "credits": "3"},
+   {"code": "MinE-414L", "title": "Mine Ventilation and Safety Lab", "credits": "0+1"},
+   {"code": "MinE-427", "title": "Entrepreneurship", "credits": "2"},
+   {"code": "MinE-428", "title": "Occupational Health and Safety", "credits": "1"},
+   {"code": "MinE-403", "title": "Mine Power, Drainage & Material Handling", "credits": "3"}
+  ]}
+ ]},
+ {"slug": "bsc-electrical-engineering-computing-ai", "name": "BSc Electrical Engineering (Computing and Artificial Intelligence)", "level": "Bachelor", "offeredBy": "Department of Electrical Engineering (Peshawar)", "catalogueYear": "2026-27 prospectus", "totalCredits": 136, "note": "Semesters 1 and 2 are the same for all three electrical engineering streams.", "source": "https://www.uetpeshawar.edu.pk/wp-content/uploads/2026/08/UG-Prospectus-2026-27-17-08-2026.pdf", "checked": "2026-12-30", "semesters": [
+  {"semester": 1, "courses": [
+   {"code": "BSI-151", "title": "Electricity and Magnetism", "credits": "3+1"},
+   {"code": "ME-100", "title": "Engineering Drawing", "credits": "0+1"},
+   {"code": "EE-121", "title": "Computer Fundamentals", "credits": "2+1"},
+   {"code": "BSI-101", "title": "Islamic Studies", "credits": "2"},
+   {"code": "BSI-120", "title": "Professional Ethics", "credits": "2"},
+   {"code": "BSI-142", "title": "English Composition and Comprehension", "credits": "3"},
+   {"code": "BSI-102", "title": "Fehm-e-Quran-I", "credits": "1"},
+   {"code": "BSI-109", "title": "Ideology and Constitution of Pakistan", "credits": "2"}
+  ]},
+  {"semester": 2, "courses": [
+   {"code": "BSI-111", "title": "Linear Algebra", "credits": "3"},
+   {"code": "EE-170", "title": "Computer Programming", "credits": "3+1"},
+   {"code": "BSI-162", "title": "Engineering Mechanics", "credits": "3"},
+   {"code": "EE-157", "title": "Workshop Technology", "credits": "0+1"},
+   {"code": "BSI-122", "title": "Calculus", "credits": "3"},
+   {"code": "BSI-203", "title": "Fehm-e-Quran-II", "credits": "1"},
+   {"code": "BSI-110", "title": "Pak Studies", "credits": "2"}
+  ]},
+  {"semester": 3, "courses": [
+   {"code": "BSI-231", "title": "Differential Equations", "credits": "3"},
+   {"code": "EE-225", "title": "Digital Logic Design", "credits": "3+1"},
+   {"code": "EE-200", "title": "Circuit Analysis-I", "credits": "3+1"},
+   {"code": "EE-287", "title": "Engineering Economics", "credits": "2"},
+   {"code": "BSI-121", "title": "Civics and Community Engagement", "credits": "2"},
+   {"code": "EE-251", "title": "Introduction to AI Programming", "credits": "2+1"}
+  ]},
+  {"semester": 4, "courses": [
+   {"code": "EE-202", "title": "Probability & Random Variables", "credits": "3"},
+   {"code": "EE-326", "title": "Microprocessor Based System Design", "credits": "3+1"},
+   {"code": "EE-201", "title": "Circuit Analysis-II", "credits": "3+1"},
+   {"code": "EE-363", "title": "Electromagnetic Field Theory", "credits": "3"},
+   {"code": "EE-345", "title": "Electronic Devices & Circuits", "credits": "3+1"}
+  ]},
+  {"semester": 5, "courses": [
+   {"code": "EE-336", "title": "Electrical Measurements & Instrumentation", "credits": "3+1"},
+   {"code": "BSI-242", "title": "Numerical Analysis", "credits": "3"},
+   {"code": "EE-351", "title": "Operating Systems", "credits": "3+1"},
+   {"code": "EE-3XX", "title": "Elective-I", "credits": "3+1"},
+   {"code": "BSI-362", "title": "Complex Variables and Transforms", "credits": "3"}
+  ]},
+  {"semester": 6, "courses": [
+   {"code": "EE-312", "title": "Signal & Systems", "credits": "3+1"},
+   {"code": "EE-286", "title": "Technical Report Writing & Presentation Skills", "credits": "3"},
+   {"code": "CSE-408", "title": "Digital Image Processing", "credits": "3+1"},
+   {"code": "EE-391", "title": "Communication System", "credits": "3+1"}
+  ]},
+  {"semester": 7, "courses": [
+   {"code": "EE-496", "title": "Computer Communication Networks", "credits": "3+1"},
+   {"code": "EE-443", "title": "Entrepreneurship", "credits": "2"},
+   {"code": "EE-440", "title": "Electrical Machines", "credits": "3+1"},
+   {"code": "EE-4XX", "title": "Elective-II", "credits": "3+1"},
+   {"code": "EE-4XX", "title": "Elective-III", "credits": "3"}
+  ]},
+  {"semester": 8, "courses": [
+   {"code": "EE-481", "title": "Control Systems", "credits": "4"},
+   {"code": "EE-388", "title": "Engineering Management", "credits": "2"},
+   {"code": "EE-4XX", "title": "Elective-IV", "credits": "3"},
+   {"code": "EE-478", "title": "Project", "credits": "6"}
+  ]}
+ ]},
+ {"slug": "bsc-electrical-engineering-power", "name": "BSc Electrical Engineering (Power)", "level": "Bachelor", "offeredBy": "Department of Electrical Engineering (Peshawar)", "catalogueYear": "2026-27 prospectus", "totalCredits": 138, "note": "Semesters 1 and 2 are the same for all three electrical engineering streams.", "source": "https://www.uetpeshawar.edu.pk/wp-content/uploads/2026/08/UG-Prospectus-2026-27-17-08-2026.pdf", "checked": "2026-12-30", "semesters": [
+  {"semester": 1, "courses": [
+   {"code": "BSI-151", "title": "Electricity and Magnetism", "credits": "3+1"},
+   {"code": "ME-100", "title": "Engineering Drawing", "credits": "0+1"},
+   {"code": "EE-121", "title": "Computer Fundamentals", "credits": "2+1"},
+   {"code": "BSI-101", "title": "Islamic Studies", "credits": "2"},
+   {"code": "BSI-120", "title": "Professional Ethics", "credits": "2"},
+   {"code": "BSI-142", "title": "English Composition and Comprehension", "credits": "3"},
+   {"code": "BSI-102", "title": "Fehm-e-Quran-I", "credits": "1"},
+   {"code": "BSI-109", "title": "Ideology and Constitution of Pakistan", "credits": "2"}
+  ]},
+  {"semester": 2, "courses": [
+   {"code": "BSI-111", "title": "Linear Algebra", "credits": "3"},
+   {"code": "EE-170", "title": "Computer Programming", "credits": "3+1"},
+   {"code": "BSI-162", "title": "Engineering Mechanics", "credits": "3"},
+   {"code": "EE-157", "title": "Workshop Technology", "credits": "0+1"},
+   {"code": "BSI-122", "title": "Calculus", "credits": "3"},
+   {"code": "BSI-203", "title": "Fehm-e-Quran-II", "credits": "1"},
+   {"code": "BSI-110", "title": "Pak Studies", "credits": "2"}
+  ]},
+  {"semester": 3, "courses": [
+   {"code": "BSI-231", "title": "Differential Equations", "credits": "3"},
+   {"code": "EE-225", "title": "Digital Logic Design", "credits": "3+1"},
+   {"code": "EE-200", "title": "Circuit Analysis-I", "credits": "3+1"},
+   {"code": "EE-287", "title": "Engineering Economics", "credits": "2"},
+   {"code": "BSI-121", "title": "Civics and Community Engagement", "credits": "2"}
+  ]},
+  {"semester": 4, "courses": [
+   {"code": "EE-202", "title": "Probability & Random Variables", "credits": "3"},
+   {"code": "EE-326", "title": "Microprocessor Based System Design", "credits": "3+1"},
+   {"code": "EE-201", "title": "Circuit Analysis-II", "credits": "3+1"},
+   {"code": "EE-363", "title": "Electromagnetic Field Theory", "credits": "3"},
+   {"code": "EE-345", "title": "Electronic Devices & Circuits", "credits": "3+1"}
+  ]},
+  {"semester": 5, "courses": [
+   {"code": "EE-336", "title": "Electrical Measurements & Instrumentation", "credits": "3+1"},
+   {"code": "BSI-242", "title": "Numerical Analysis", "credits": "3"},
+   {"code": "EE-497", "title": "Electronic Circuits-II", "credits": "3+1"},
+   {"code": "EE-3XX", "title": "Elective-I (Power Generation)", "credits": "3"},
+   {"code": "BSI-362", "title": "Complex Variables & Transforms", "credits": "3"}
+  ]},
+  {"semester": 6, "courses": [
+   {"code": "EE-312", "title": "Signals & Systems", "credits": "3+1"},
+   {"code": "EE-286", "title": "Technical Report Writing & Presentation Skills", "credits": "3"},
+   {"code": "EE-391", "title": "Communication System", "credits": "3+1"},
+   {"code": "ME-211", "title": "Applied Thermodynamics", "credits": "3"},
+   {"code": "EE-4XX", "title": "Elective-II (Power Electronics)", "credits": "3+1"}
+  ]},
+  {"semester": 7, "courses": [
+   {"code": "EE-4XX", "title": "Elective-III (Power System Analysis)", "credits": "3+1"},
+   {"code": "EE-4XX", "title": "Elective-IV (High Voltage Engineering)", "credits": "3+1"},
+   {"code": "EE-440", "title": "Electrical Machines", "credits": "3+1"},
+   {"code": "CE-230", "title": "Hydraulics & Hydraulics Machinery", "credits": "3"},
+   {"code": "EE-443", "title": "Entrepreneurship", "credits": "2"}
+  ]},
+  {"semester": 8, "courses": [
+   {"code": "EE-481", "title": "Control Systems", "credits": "4"},
+   {"code": "EE-401", "title": "Power Transmission & Distribution", "credits": "3"},
+   {"code": "EE-3XX", "title": "Elective-V (Power System Protection)", "credits": "3"},
+   {"code": "EE-388", "title": "Engineering Management", "credits": "2"},
+   {"code": "EE-478", "title": "Project", "credits": "6"}
+  ]}
+ ]},
+ {"slug": "bsc-electrical-engineering-communication", "name": "BSc Electrical Engineering (Communication)", "level": "Bachelor", "offeredBy": "Department of Electrical Engineering (Peshawar, Nowshera and Bannu campuses)", "catalogueYear": "2026-27 prospectus", "totalCredits": 136, "note": "Semesters 1 and 2 are the same for all three electrical engineering streams.", "source": "https://www.uetpeshawar.edu.pk/wp-content/uploads/2026/08/UG-Prospectus-2026-27-17-08-2026.pdf", "checked": "2026-12-30", "semesters": [
+  {"semester": 1, "courses": [
+   {"code": "BSI-151", "title": "Electricity and Magnetism", "credits": "3+1"},
+   {"code": "ME-100", "title": "Engineering Drawing", "credits": "0+1"},
+   {"code": "EE-121", "title": "Computer Fundamentals", "credits": "2+1"},
+   {"code": "BSI-101", "title": "Islamic Studies", "credits": "2"},
+   {"code": "BSI-120", "title": "Professional Ethics", "credits": "2"},
+   {"code": "BSI-142", "title": "English Composition and Comprehension", "credits": "3"},
+   {"code": "BSI-102", "title": "Fehm-e-Quran-I", "credits": "1"},
+   {"code": "BSI-109", "title": "Ideology and Constitution of Pakistan", "credits": "2"}
+  ]},
+  {"semester": 2, "courses": [
+   {"code": "BSI-111", "title": "Linear Algebra", "credits": "3"},
+   {"code": "EE-170", "title": "Computer Programming", "credits": "3+1"},
+   {"code": "BSI-162", "title": "Engineering Mechanics", "credits": "3"},
+   {"code": "EE-157", "title": "Workshop Technology", "credits": "0+1"},
+   {"code": "BSI-122", "title": "Calculus", "credits": "3"},
+   {"code": "BSI-203", "title": "Fehm-e-Quran-II", "credits": "1"},
+   {"code": "BSI-110", "title": "Pak Studies", "credits": "2"}
+  ]},
+  {"semester": 3, "courses": [
+   {"code": "BSI-231", "title": "Differential Equations", "credits": "3"},
+   {"code": "EE-225", "title": "Digital Logic Design", "credits": "3+1"},
+   {"code": "EE-200", "title": "Circuit Analysis-I", "credits": "3+1"},
+   {"code": "EE-287", "title": "Engineering Economics", "credits": "2"},
+   {"code": "BSI-121", "title": "Civics and Community Engagement", "credits": "2"}
+  ]},
+  {"semester": 4, "courses": [
+   {"code": "EE-202", "title": "Probability & Random Variables", "credits": "3"},
+   {"code": "EE-326", "title": "Microprocessor Based System Design", "credits": "3+1"},
+   {"code": "EE-201", "title": "Circuit Analysis-II", "credits": "3+1"},
+   {"code": "EE-363", "title": "Electromagnetic Field Theory", "credits": "3"},
+   {"code": "EE-345", "title": "Electronic Devices & Circuits", "credits": "3+1"}
+  ]},
+  {"semester": 5, "courses": [
+   {"code": "EE-336", "title": "Electrical Measurements & Instrumentation", "credits": "3+1"},
+   {"code": "BSI-242", "title": "Numerical Analysis", "credits": "3"},
+   {"code": "EE-497", "title": "Electronic Circuits-II", "credits": "3+1"},
+   {"code": "EE-271", "title": "OOPs & Data Structures", "credits": "2+1"},
+   {"code": "BSI-362", "title": "Complex Variables and Transforms", "credits": "3"}
+  ]},
+  {"semester": 6, "courses": [
+   {"code": "EE-312", "title": "Signal & Systems", "credits": "3+1"},
+   {"code": "EE-286", "title": "Technical Report Writing & Presentation Skills", "credits": "3"},
+   {"code": "CSE-303", "title": "Data Communication", "credits": "3+1"},
+   {"code": "EE-391", "title": "Communication System", "credits": "3+1"}
+  ]},
+  {"semester": 7, "courses": [
+   {"code": "EE-496", "title": "Computer Communication Networks", "credits": "3+1"},
+   {"code": "EE-4XX", "title": "Elective-I", "credits": "3+1"},
+   {"code": "EE-440", "title": "Electrical Machines", "credits": "3+1"},
+   {"code": "EE-4XX", "title": "Elective-II (Digital Signal Processing)", "credits": "3+1"},
+   {"code": "EE-443", "title": "Entrepreneurship", "credits": "2"}
+  ]},
+  {"semester": 8, "courses": [
+   {"code": "EE-481", "title": "Control Systems", "credits": "4"},
+   {"code": "EE-388", "title": "Engineering Management", "credits": "2"},
+   {"code": "EE-4XX", "title": "Elective-III (Wireless Communication)", "credits": "3"},
+   {"code": "EE-4XX", "title": "Elective-IV (Intro to Machine Learning)", "credits": "3"},
+   {"code": "EE-478", "title": "Project", "credits": "6"}
+  ]}
+ ]},
+ {"slug": "bsc-electronics-engineering", "name": "BSc Electronics Engineering", "level": "Bachelor", "offeredBy": "Department of Electronics Engineering (Abbottabad Campus)", "catalogueYear": "2026-27 prospectus", "totalCredits": 140, "note": null, "source": "https://www.uetpeshawar.edu.pk/wp-content/uploads/2026/08/UG-Prospectus-2026-27-17-08-2026.pdf", "checked": "2026-12-30", "semesters": [
+  {"semester": 1, "courses": [
+   {"code": "BSI-101", "title": "Islamic Studies", "credits": "2"},
+   {"code": "BSI-122", "title": "Calculus", "credits": "3"},
+   {"code": "BSI-142", "title": "English Composition & Comprehension", "credits": "2"},
+   {"code": "BSI-181", "title": "Applied Physics", "credits": "2+1"},
+   {"code": "ELE-103", "title": "Computer Fundamentals", "credits": "1+1"},
+   {"code": "ELE-220", "title": "Circuit Analysis-I", "credits": "3+1"},
+   {"code": "BSI-102", "title": "Fehm-e-Quran-I", "credits": "1"}
+  ]},
+  {"semester": 2, "courses": [
+   {"code": "BSI-110", "title": "Pakistan Studies", "credits": "2"},
+   {"code": "BSI-111", "title": "Linear Algebra", "credits": "3"},
+   {"code": "BSI-231", "title": "Differential Equations", "credits": "3"},
+   {"code": "ELE-101", "title": "Computer Programming", "credits": "2+1"},
+   {"code": "ELE-275", "title": "Occupational Health & Safety", "credits": "2"},
+   {"code": "ELE-203", "title": "Electronics Circuits-I", "credits": "3+1"},
+   {"code": "BSI-203", "title": "Fehm-e-Quran-II", "credits": "1"}
+  ]},
+  {"semester": 3, "courses": [
+   {"code": "ELE-273", "title": "Entrepreneurship", "credits": "2"},
+   {"code": "ELE-123", "title": "Electronics Workshop", "credits": "0+1"},
+   {"code": "BSI-362", "title": "Complex Variables", "credits": "3"},
+   {"code": "ELE-102", "title": "Object Oriented Programming", "credits": "3+1"},
+   {"code": "ELE-210", "title": "Digital Logic Design", "credits": "3+1"},
+   {"code": "ELE-221", "title": "Circuit Analysis-II", "credits": "3+1"}
+  ]},
+  {"semester": 4, "courses": [
+   {"code": "BSI-121", "title": "Civics and Community Engagement", "credits": "2"},
+   {"code": "ELE-222", "title": "Computer Aided Engg Design", "credits": "0+1"},
+   {"code": "ELE-240", "title": "Electromagnetic Field Theory", "credits": "3"},
+   {"code": "ELE-304", "title": "Electronics Circuits-II", "credits": "3+1"},
+   {"code": "ELE-311", "title": "Microprocessors Systems", "credits": "3+1"},
+   {"code": "ELE-322", "title": "Signals and Systems", "credits": "3+1"}
+  ]},
+  {"semester": 5, "courses": [
+   {"code": "BSI-109", "title": "Ideology and Constitution of Pakistan", "credits": "2"},
+   {"code": "ELE-202", "title": "Probability and RV", "credits": "3"},
+   {"code": "ELE-230", "title": "Electrical Machines", "credits": "3+1"},
+   {"code": "ELE-250", "title": "Instrumentation & Measurements", "credits": "3+1"},
+   {"code": "ELE-331", "title": "Power Electronics", "credits": "3+1"}
+  ]},
+  {"semester": 6, "courses": [
+   {"code": "BSI-323", "title": "TRW & Presentation Skills", "credits": "2"},
+   {"code": "ELE-305", "title": "VLSI Design", "credits": "3+1"},
+   {"code": "ELE-323", "title": "Analog and Digital Communication", "credits": "3+1"},
+   {"code": "ELE-361", "title": "Control Systems", "credits": "3+1"},
+   {"code": "ELE-421", "title": "Digital Signal Processing", "credits": "3+1"}
+  ]},
+  {"semester": 7, "courses": [
+   {"code": "ELE/CS-4XX", "title": "Elective I", "credits": "3+1"},
+   {"code": "ELE/CS-4XX", "title": "Elective II", "credits": "3"},
+   {"code": "ELE-187", "title": "Engineering Economics", "credits": "2"},
+   {"code": "BSI-120", "title": "Professional Ethics", "credits": "2"},
+   {"code": "ELE-417", "title": "Artificial Intelligence", "credits": "3+1"},
+   {"code": "ELE-499A", "title": "Electronic Engineering Project", "credits": "0+3"}
+  ]},
+  {"semester": 8, "courses": [
+   {"code": "ELE-488", "title": "Principles of Management", "credits": "3"},
+   {"code": "ELE/CS-4XX", "title": "Elective III", "credits": "3+1"},
+   {"code": "ELE/CS-4XX", "title": "Elective IV", "credits": "3"},
+   {"code": "ELE-441", "title": "Wave Propagation & Antenna", "credits": "3"},
+   {"code": "ELE-499B", "title": "Electronic Engineering Project", "credits": "0+3"}
+  ]}
+ ]},
+ {"slug": "bsc-computer-systems-engineering", "name": "BSc Computer Systems Engineering", "level": "Bachelor", "offeredBy": "Department of Computer Systems Engineering", "catalogueYear": "2026 curriculum", "totalCredits": null, "note": "The electives named in brackets are the ones printed in the 2026 curriculum; others may be offered. An 800-hour internship is also required.", "source": "https://www.uetpeshawar.edu.pk/wp-content/uploads/2026/07/DCSE_Curriculum_2026.pdf", "checked": "2026-12-30", "semesters": [
+  {"semester": 1, "courses": [
+   {"code": "BSI-101", "title": "Islamic Studies", "credits": "2 (2-0)"},
+   {"code": "CSE-212", "title": "Civics and Community Engagement", "credits": "2 (2-0)"},
+   {"code": "BSI-131", "title": "English Composition & Comprehension", "credits": "2 (2-0)"},
+   {"code": "CSE-101", "title": "Information and Communication Technology (ICT)", "credits": "4 (3-1)"},
+   {"code": "BSI-181", "title": "Applied Physics", "credits": "3 (2-1)"},
+   {"code": "ME-106", "title": "Engineering Workshop", "credits": "1 (0-1)"},
+   {"code": "BSI-110", "title": "Pakistan Studies", "credits": "2 (2-0)"}
+  ]},
+  {"semester": 2, "courses": [
+   {"code": "BSI-141", "title": "Communication & Presentation Skills", "credits": "2 (2-0)"},
+   {"code": "BSI-122", "title": "Calculus", "credits": "3 (3-0)"},
+   {"code": "CSE-102", "title": "Computer Programming", "credits": "4 (3-1)"},
+   {"code": "CSE-201", "title": "Circuit Analysis", "credits": "4 (3-1)"},
+   {"code": "BSI-111", "title": "Linear Algebra", "credits": "3 (3-0)"},
+   {"code": "CSE-211", "title": "Occupational Health & Safety", "credits": "1 (1-0)"}
+  ]},
+  {"semester": 3, "courses": [
+   {"code": "CSE-209", "title": "Probability Methods in Engineering", "credits": "3 (3-0)"},
+   {"code": "BSI-231", "title": "Differential Equations", "credits": "3 (3-0)"},
+   {"code": "CSE-202", "title": "Digital Logic Design", "credits": "4 (3-1)"},
+   {"code": "CSE-206", "title": "Electronics Circuits", "credits": "4 (3-1)"},
+   {"code": "CSE-208", "title": "Object Oriented Programming", "credits": "4 (3-1)"}
+  ]},
+  {"semester": 4, "courses": [
+   {"code": "CSE-204", "title": "Operating Systems", "credits": "4 (3-1)"},
+   {"code": "CSE-301", "title": "Signals & Systems", "credits": "4 (3-1)"},
+   {"code": "CSE-303", "title": "Computer Communication & Network", "credits": "4 (3-1)"},
+   {"code": "CSE-305", "title": "Engineering Economics", "credits": "2 (2-0)"},
+   {"code": "CSE-210", "title": "Data Structures & Algorithms", "credits": "4 (3-1)"}
+  ]},
+  {"semester": 5, "courses": [
+   {"code": "CSE-404", "title": "Software Engineering", "credits": "3 (3-0)"},
+   {"code": "CSE-425", "title": "Cyber Security (CEDE-I)", "credits": "3 (3-0)"},
+   {"code": "CSE-402", "title": "Digital Signal Processing", "credits": "4 (3-1)"},
+   {"code": "CSE-304", "title": "Computer Organization & Architecture", "credits": "4 (3-1)"},
+   {"code": "BSI-362", "title": "Complex Variables", "credits": "3 (3-0)"},
+   {"code": "BSI-102", "title": "Fahm-ul-Quran-1", "credits": "1 (1-0)"}
+  ]},
+  {"semester": 6, "courses": [
+   {"code": "BSI-120", "title": "Professional Ethics", "credits": "2 (2-0)"},
+   {"code": "CSE-307", "title": "Microprocessor Based System Design", "credits": "4 (3-1)"},
+   {"code": "CSE-308", "title": "Digital System Design", "credits": "4 (3-1)"},
+   {"code": "CSE-403", "title": "Database Management System", "credits": "4 (3-1)"},
+   {"code": "CSE-311", "title": "Technical Writing", "credits": "3 (3-0)"},
+   {"code": "BSI-102", "title": "Fahm-ul-Quran-2", "credits": "1 (1-0)"}
+  ]},
+  {"semester": 7, "courses": [
+   {"code": "CSE-401a", "title": "Final Year Project – I", "credits": "3 (0-3)"},
+   {"code": "CSE-422", "title": "Data Analytics (MDEE-I)", "credits": "3 (3-0)"},
+   {"code": "CSE-407", "title": "Artificial Intelligence", "credits": "3 (3-0)"},
+   {"code": "CSE-310", "title": "Control Engineering (CEDE-II)", "credits": "4 (3-1)"},
+   {"code": "CSE-411", "title": "Intro. to Game Development (CEDE-III)", "credits": "3 (3-0)"},
+   {"code": "BSI-109", "title": "Ideology and Constitution of Pakistan", "credits": "2 (2-0)"}
+  ]},
+  {"semester": 8, "courses": [
+   {"code": "CSE-401b", "title": "Final Year Project – II", "credits": "3 (0-3)"},
+   {"code": "CSE-312", "title": "Entrepreneurship", "credits": "2 (2-0)"},
+   {"code": "CSE-408", "title": "Digital Image Processing (MDEE-II)", "credits": "3 (3-0)"},
+   {"code": "CSE-4XX", "title": "MDEE-III", "credits": "3 (3-0)"},
+   {"code": "CSE-420", "title": "Embedded System Design (CEDE-IV)", "credits": "4 (3-1)"}
+  ]}
+ ]},
+ {"slug": "bsc-mechanical-engineering", "name": "BSc Mechanical Engineering", "level": "Bachelor", "offeredBy": "Department of Mechanical Engineering (Peshawar)", "catalogueYear": null, "totalCredits": null, "note": null, "source": "https://www.uetpeshawar.edu.pk/wp-content/uploads/2025/03/BSc_Mechanical_Engg_Syllabus_new.pdf", "checked": "2026-12-30", "semesters": [
+  {"semester": 1, "courses": [
+   {"code": "BSI-101", "title": "Islamic Studies", "credits": "2"},
+   {"code": "BSI-110", "title": "Pakistan Studies", "credits": "2"},
+   {"code": "BSI-122", "title": "Calculus", "credits": "3"},
+   {"code": "BSI-142", "title": "English Composition and Comprehension", "credits": "3"},
+   {"code": "ME-101", "title": "Computer Programming for Mechanical Engineering", "credits": "2"},
+   {"code": "EE-109", "title": "Basic Electrical and Electronics Engineering", "credits": "3"},
+   {"code": "EE-109L", "title": "Basic Electrical & Electronics Engineering Lab", "credits": "0+1"},
+   {"code": "ME-141", "title": "Workshop Practice", "credits": "0+1"}
+  ]},
+  {"semester": 2, "courses": [
+   {"code": "BSI-231", "title": "Differential Equations", "credits": "3"},
+   {"code": "BSI-143", "title": "Communication and Presentation Skills", "credits": "2"},
+   {"code": "ME-111", "title": "Engineering Statics", "credits": "3"},
+   {"code": "ME-121", "title": "Thermodynamics-I", "credits": "3"},
+   {"code": "ME-121L", "title": "Thermodynamics Lab", "credits": "0+1"},
+   {"code": "ME-112", "title": "Engineering Drawing and Graphics", "credits": "2"},
+   {"code": "ME-112L", "title": "Engineering Drawing and Graphics Lab", "credits": "0+1"},
+   {"code": "ME-113", "title": "Mechanics of Materials-I", "credits": "3"}
+  ]},
+  {"semester": 3, "courses": [
+   {"code": "BSI-111", "title": "Linear Algebra", "credits": "3"},
+   {"code": "ME-211", "title": "Engineering Dynamics", "credits": "3"},
+   {"code": "ME-211L", "title": "Engineering Dynamics Lab", "credits": "0+1"},
+   {"code": "ME-212", "title": "Mechanics of Materials-II", "credits": "3"},
+   {"code": "ME-212L", "title": "Mechanics of Materials Lab", "credits": "0+1"},
+   {"code": "ME-213", "title": "CAD-I", "credits": "0+1"},
+   {"code": "ME-221", "title": "Thermodynamics-II", "credits": "2"},
+   {"code": "ME-222", "title": "Fluid Mechanics-I", "credits": "3"}
+  ]},
+  {"semester": 4, "courses": [
+   {"code": "BSI-242", "title": "Numerical Analysis", "credits": "3"},
+   {"code": "ME-214", "title": "Engineering Metallurgy", "credits": "3"},
+   {"code": "ME-214L", "title": "Engineering Metallurgy Lab", "credits": "0+1"},
+   {"code": "ME-215", "title": "Design of Machine Elements-I", "credits": "3"},
+   {"code": "ME-223", "title": "Fluid Mechanics-II", "credits": "3"},
+   {"code": "ME-223L", "title": "Fluid Mechanics Lab", "credits": "0+1"},
+   {"code": "ME-201", "title": "Entrepreneurship", "credits": "2"},
+   {"code": "ME-202", "title": "Ethics & Legal Dimensions of Engineering", "credits": "2"}
+  ]},
+  {"semester": 5, "courses": [
+   {"code": "BSI-351", "title": "Probability and Statistics", "credits": "3"},
+   {"code": "ME-311", "title": "Design of Machine Elements-II", "credits": "3"},
+   {"code": "ME-331", "title": "Mechanics of Machines and Vibration", "credits": "3"},
+   {"code": "ME-331L", "title": "Mechanics of Machines and Vibration Lab", "credits": "0+1"},
+   {"code": "ME-312", "title": "Engineering Materials", "credits": "3"},
+   {"code": "ME-341", "title": "Manufacturing Processes", "credits": "3"},
+   {"code": "ME-341L", "title": "Manufacturing Processes Lab", "credits": "0+1"}
+  ]},
+  {"semester": 6, "courses": [
+   {"code": "ME-301", "title": "Engineering Economics", "credits": "3"},
+   {"code": "ME-342", "title": "Quality Engineering", "credits": "3"},
+   {"code": "ME-321", "title": "Power Plants-I", "credits": "3"},
+   {"code": "ME-332", "title": "Introduction to Mechatronics", "credits": "3"},
+   {"code": "ME-332L", "title": "Introduction to Mechatronics Lab", "credits": "0+1"},
+   {"code": "ME-313", "title": "CAD-II", "credits": "0+2"},
+   {"code": "ME-303", "title": "Technical Report Writing", "credits": "2"}
+  ]},
+  {"semester": 7, "courses": [
+   {"code": "ME-441", "title": "Production Automation", "credits": "3"},
+   {"code": "ME-441L", "title": "Production Automation Lab", "credits": "0+1"},
+   {"code": "ME-421", "title": "Power Plants-II", "credits": "3"},
+   {"code": "ME-421L", "title": "Power Plants Lab", "credits": "0+1"},
+   {"code": "ME-422", "title": "Heat and Mass Transfer", "credits": "3"},
+   {"code": "ME-423", "title": "Heating, Ventilating and Air Conditioning", "credits": "3"},
+   {"code": "ME-411", "title": "Project", "credits": "0+3"}
+  ]},
+  {"semester": 8, "courses": [
+   {"code": "ME-401", "title": "Health, Safety and Environment", "credits": "2"},
+   {"code": "ME-431", "title": "Measurement and Instrumentation", "credits": "2"},
+   {"code": "ME-432", "title": "Control Engineering", "credits": "3"},
+   {"code": "ME-433L", "title": "Measurement, Instrumentation & Control Lab", "credits": "0+1"},
+   {"code": "ME-424L", "title": "Heat Transfer and HVAC Lab", "credits": "0+1"},
+   {"code": "ME-442", "title": "Industrial Management", "credits": "3"},
+   {"code": "ME-411", "title": "Final Year Project", "credits": "3"}
+  ]}
+ ]},
+ {"slug": "bsc-industrial-engineering-nowshera", "name": "BSc Industrial Engineering (Nowshera Campus)", "level": "Bachelor", "offeredBy": "Department of Industrial Engineering (Jalozai, Nowshera Campus)", "catalogueYear": "2025 onwards", "totalCredits": null, "note": "This is the AI and Smart Manufacturing stream. The scheme prints no course codes.", "source": "https://www.uetpeshawar.edu.pk/wp-content/uploads/2025/04/Scheme-of-Studies_Industrial-Jalozai_2025-onwards.pdf", "checked": "2026-12-30", "semesters": [
+  {"semester": 1, "courses": [
+   {"code": null, "title": "Functional English", "credits": "3+0"},
+   {"code": null, "title": "Calculus and Analytical Geometry", "credits": "3+0"},
+   {"code": null, "title": "Applications of ICT", "credits": "2+1"},
+   {"code": null, "title": "Basic Electronics", "credits": "2+1"},
+   {"code": null, "title": "Engineering Drawing and Graphics", "credits": "0+2"},
+   {"code": null, "title": "Engineering Mechanics", "credits": "2+1"}
+  ]},
+  {"semester": 2, "courses": [
+   {"code": null, "title": "Linear Algebra and Differential Equations", "credits": "3+0"},
+   {"code": null, "title": "Workshop Practice", "credits": "0+1"},
+   {"code": null, "title": "Ideology and Constitution of Pakistan", "credits": "2+0"},
+   {"code": null, "title": "Basic Mechanical Engineering", "credits": "2+1"},
+   {"code": null, "title": "Materials Engineering", "credits": "3+1"},
+   {"code": null, "title": "Islamic Studies/Ethics", "credits": "2+0"},
+   {"code": null, "title": "Computer Aided Design", "credits": "0+1"}
+  ]},
+  {"semester": 3, "courses": [
+   {"code": null, "title": "Probability and Statistics", "credits": "3+0"},
+   {"code": null, "title": "Arts and Humanities Elective", "credits": "2+0"},
+   {"code": null, "title": "Social Sciences Elective", "credits": "2+0"},
+   {"code": null, "title": "Health, Safety & Environment", "credits": "2+0"},
+   {"code": null, "title": "Mechanics of Materials", "credits": "2+1"},
+   {"code": null, "title": "Numerical Analysis & Computer Application", "credits": "2+1"},
+   {"code": null, "title": "Computer Programming", "credits": "2+1"}
+  ]},
+  {"semester": 4, "courses": [
+   {"code": null, "title": "Logic & Critical Thinking", "credits": "3+0"},
+   {"code": null, "title": "Design of Mechanisms", "credits": "2+1"},
+   {"code": null, "title": "Manufacturing Systems", "credits": "2+1"},
+   {"code": null, "title": "Metrology & Statistical Quality Control", "credits": "2+1"},
+   {"code": null, "title": "Computer Simulation", "credits": "2+1"},
+   {"code": null, "title": "Environment and Sustainability", "credits": "2+0"}
+  ]},
+  {"semester": 5, "courses": [
+   {"code": null, "title": "Civics and Community Engagement", "credits": "2+0"},
+   {"code": null, "title": "Production Planning & Control", "credits": "2+1"},
+   {"code": null, "title": "Manufacturing Process", "credits": "2+1"},
+   {"code": null, "title": "Operations Research", "credits": "3+1"},
+   {"code": null, "title": "Work Study & Methods Engineering", "credits": "2+1"},
+   {"code": null, "title": "Project Management", "credits": "2+0"}
+  ]},
+  {"semester": 6, "courses": [
+   {"code": null, "title": "Industrial Facilities Design", "credits": "2+1"},
+   {"code": null, "title": "Human Factors Engineering", "credits": "2+1"},
+   {"code": null, "title": "Expository Writing", "credits": "3+0"},
+   {"code": null, "title": "Computer Aided Manufacturing", "credits": "2+1"},
+   {"code": null, "title": "Instrumentation and Control", "credits": "2+1"},
+   {"code": null, "title": "Management Sciences Elective", "credits": "2+0"}
+  ]},
+  {"semester": 7, "courses": [
+   {"code": null, "title": "Design of Experiment", "credits": "3+1"},
+   {"code": null, "title": "Industrial Repair and Maintenance", "credits": "2+1"},
+   {"code": null, "title": "Technical Elective-I", "credits": "3+0"},
+   {"code": null, "title": "Technical Elective-II", "credits": "3+0"},
+   {"code": null, "title": "FYDP (Part-I)", "credits": "0+3"}
+  ]},
+  {"semester": 8, "courses": [
+   {"code": null, "title": "Entrepreneurship", "credits": "2+0"},
+   {"code": null, "title": "Technical Elective-III", "credits": "3"},
+   {"code": null, "title": "Technical Elective-IV", "credits": "3"},
+   {"code": null, "title": "Technical Elective-V", "credits": "3"},
+   {"code": null, "title": "FYDP (Part-II)", "credits": "0+3"},
+   {"code": null, "title": "Production/Industrial Automation", "credits": "2+1"}
+  ]}
+ ]},
+ {"slug": "bsc-mechatronics-engineering", "name": "BSc Mechatronics Engineering", "level": "Bachelor", "offeredBy": "Department of Mechatronics Engineering", "catalogueYear": null, "totalCredits": 136, "note": null, "source": "https://www.uetpeshawar.edu.pk/wp-content/uploads/2025/03/Mechatronics_Syllabus.pdf", "checked": "2026-12-30", "semesters": [
+  {"semester": 1, "courses": [
+   {"code": "BSI-173", "title": "Calculus and Analytic Geometry", "credits": "3+0"},
+   {"code": "MtE-104L", "title": "Engineering Drawing", "credits": "0+2"},
+   {"code": "MtE-110", "title": "Electric Circuits Analysis", "credits": "3+1"},
+   {"code": "BSI-101", "title": "Islamic Studies", "credits": "2+0"},
+   {"code": "BSI-133", "title": "Functional English", "credits": "3+0"},
+   {"code": "MtE-119", "title": "Occupational Health and Safety", "credits": "1+0"},
+   {"code": "MtE-120", "title": "Applications of ICT", "credits": "2+1"}
+  ]},
+  {"semester": 2, "courses": [
+   {"code": "BSI-231", "title": "Differential Equations", "credits": "3+0"},
+   {"code": "MtE-115", "title": "Engineering Statics", "credits": "2+0"},
+   {"code": "MtE-132", "title": "Computer Programming", "credits": "2+1"},
+   {"code": "BSI-XXX", "title": "Applied Physics", "credits": "2+1"},
+   {"code": "MtE-XXX", "title": "Arts and Humanities Elective", "credits": "2+0"},
+   {"code": "MtE-205", "title": "Electronic Principles and Devices", "credits": "3+1"},
+   {"code": "MtE-113L", "title": "Workshop", "credits": "0+1"}
+  ]},
+  {"semester": 3, "courses": [
+   {"code": "BSI-111", "title": "Linear Algebra", "credits": "3+0"},
+   {"code": "MtE-211", "title": "Electronic Circuits Design", "credits": "3+1"},
+   {"code": "MtE-201", "title": "Engineering Dynamics", "credits": "3+0"},
+   {"code": "MtE-207L", "title": "Solid Modelling", "credits": "0+1"},
+   {"code": "MtE-221", "title": "Materials & Manufacturing Processes", "credits": "3+0"},
+   {"code": "MtE-232", "title": "Object-Oriented Programming & Data Structures", "credits": "2+1"}
+  ]},
+  {"semester": 4, "courses": [
+   {"code": "BSI-XXX", "title": "Multivariate Calculus and Transforms", "credits": "3+0"},
+   {"code": "MtE-226", "title": "Actuating Systems", "credits": "3+1"},
+   {"code": "MtE-222", "title": "Mechanics of Materials", "credits": "2+1"},
+   {"code": "MtE-231", "title": "Digital Logic Design", "credits": "2+1"},
+   {"code": "MtE-311", "title": "Fluid Mechanics", "credits": "2+1"},
+   {"code": "MtE-323", "title": "Theory of Machines", "credits": "2+0"}
+  ]},
+  {"semester": 5, "courses": [
+   {"code": "MtE-352", "title": "Probability and Statistics for Engineers", "credits": "2+0"},
+   {"code": "MtE-318", "title": "Microcontrollers and Embedded Systems", "credits": "2+2"},
+   {"code": "MtE-342", "title": "Design of Machine Elements", "credits": "3+0"},
+   {"code": "MtE-317", "title": "Transducers and Instrumentation", "credits": "3+1"},
+   {"code": "MtE-309", "title": "Modeling and Simulation", "credits": "2+1"},
+   {"code": "BSI-110", "title": "Pakistan Studies", "credits": "2+0"}
+  ]},
+  {"semester": 6, "courses": [
+   {"code": "MtE-350", "title": "Numerical Methods", "credits": "2+0"},
+   {"code": "MtE-325", "title": "Mechatronics System Design", "credits": "2+2"},
+   {"code": "MtE-354", "title": "Project Management", "credits": "2+0"},
+   {"code": "MtE-XXX", "title": "Technical Elective I", "credits": "3+0"},
+   {"code": "MtE-328", "title": "Control Systems", "credits": "3+1"},
+   {"code": "MtE-346", "title": "Fundamentals of Thermal Sciences", "credits": "2+0"}
+  ]},
+  {"semester": 7, "courses": [
+   {"code": "MtE-405", "title": "Robotics", "credits": "3+1"},
+   {"code": "BSI-XXX", "title": "Expository Writing", "credits": "3+0"},
+   {"code": "MtE-XXX", "title": "Technical Elective II", "credits": "3+0"},
+   {"code": "MtE-XXX", "title": "Social Sciences Elective", "credits": "2+0"},
+   {"code": "MtE-457", "title": "Artificial Intelligence", "credits": "1+1"},
+   {"code": "MtE-441L", "title": "FYP", "credits": "0+3"}
+  ]},
+  {"semester": 8, "courses": [
+   {"code": "MtE-XXX", "title": "Technical Elective III", "credits": "3+0"},
+   {"code": "MtE-422", "title": "Industrial Automation", "credits": "2+1"},
+   {"code": "MtE-355", "title": "Civics and Community Engagement", "credits": "1+1"},
+   {"code": "MtE-458", "title": "Entrepreneurship", "credits": "2+0"},
+   {"code": "MtE-441L", "title": "FYP", "credits": "0+3"}
+  ]}
+ ]},
+ {"slug": "bsc-energy-engineering", "name": "BSc Energy Engineering", "level": "Bachelor", "offeredBy": "US-Pakistan Center for Advanced Studies in Energy (USPCASE)", "catalogueYear": "Batch 4 onwards", "totalCredits": 136, "note": null, "source": "https://www.uetpeshawar.edu.pk/wp-content/uploads/2025/04/Curriculum-Batch-4-and-onwards-USPCASE.pdf", "checked": "2026-12-30", "semesters": [
+  {"semester": 1, "courses": [
+   {"code": "ENE-101", "title": "Metallurgy & Workshop Practices", "credits": "2+2"},
+   {"code": "ENE-102", "title": "Engineering Mechanics", "credits": "3+0"},
+   {"code": "BSI-101", "title": "Islamic Studies or Ethics", "credits": "2+0"},
+   {"code": "BSI-113", "title": "Linear Algebra & Calculus", "credits": "3+0"},
+   {"code": "BSI-181", "title": "Applied Physics", "credits": "2+1"},
+   {"code": "BSI-118", "title": "Organic & Inorganic Chemistry", "credits": "2+1"}
+  ]},
+  {"semester": 2, "courses": [
+   {"code": "ENE-111", "title": "Introduction to Energy Engineering", "credits": "2+0"},
+   {"code": "ENE-103", "title": "Manufacturing Engineering", "credits": "2+1"},
+   {"code": "BSI-142", "title": "Functional English", "credits": "3+0"},
+   {"code": "ENE-104", "title": "Engineering Drawing, Graphics, and CAD", "credits": "2+1"},
+   {"code": "ENE-105", "title": "Computer Programming", "credits": "2+1"},
+   {"code": "BSI-231", "title": "Differential Equations", "credits": "3+0"}
+  ]},
+  {"semester": 3, "courses": [
+   {"code": "ENE-231", "title": "Basic Electrical Circuits and Network Analysis", "credits": "2+1"},
+   {"code": "ENE-221", "title": "Engineering Thermodynamics", "credits": "2+1"},
+   {"code": "BSI-242", "title": "Numerical Analysis", "credits": "2+1"},
+   {"code": "BSI-110", "title": "Ideology and Constitution of Pakistan", "credits": "2+0"},
+   {"code": "ENE-212", "title": "Fluid Mechanics", "credits": "3+1"},
+   {"code": "ENE-202", "title": "Mechanics of Materials", "credits": "2+1"}
+  ]},
+  {"semester": 4, "courses": [
+   {"code": "ENE-201", "title": "Instrumentation & Measurements", "credits": "2+1"},
+   {"code": "ENE-241", "title": "Organizational Behavior", "credits": "2+0"},
+   {"code": "ENE-222", "title": "Solar Energy Systems", "credits": "3+1"},
+   {"code": "BSI-143", "title": "Expository Writing", "credits": "3+0"},
+   {"code": "BSI-351", "title": "Statistics and Probability", "credits": "3+0"},
+   {"code": "ENE-311", "title": "Heat and Mass Transfer", "credits": "2+1"}
+  ]},
+  {"semester": 5, "courses": [
+   {"code": "ENE-242", "title": "Engineering Management", "credits": "2+0"},
+   {"code": "ENE-312", "title": "Wind and Hydropower Conversion", "credits": "3+1"},
+   {"code": "ENE-314", "title": "Hydrogen & Fuel Cells", "credits": "2+1"},
+   {"code": "ENE-321", "title": "Boiler Engineering and Power Plants", "credits": "2+1"},
+   {"code": "ENE-331", "title": "Power Transmission, Distribution & Utilization", "credits": "3+1"}
+  ]},
+  {"semester": 6, "courses": [
+   {"code": "ENE-313", "title": "Energy Storage Technologies", "credits": "2+1"},
+   {"code": "ENE-316", "title": "RS & GIS for Renewable Energy Resources", "credits": "2+1"},
+   {"code": "ENE-332", "title": "Control Systems", "credits": "2+1"},
+   {"code": "ENE-323", "title": "Heating, Ventilation and Air Conditioning Systems", "credits": "3+1"},
+   {"code": "ENE-315", "title": "Photoactive Materials and Their Characterization", "credits": "2+1"},
+   {"code": "ENE-341", "title": "Entrepreneurship", "credits": "2+0"}
+  ]},
+  {"semester": 7, "courses": [
+   {"code": "ENE-411", "title": "Energy Conservation and Auditing", "credits": "2+1"},
+   {"code": "ENE-431", "title": "Smart Grid", "credits": "2+1"},
+   {"code": "ENE-401", "title": "Project and Report-I", "credits": "0+3"},
+   {"code": "ENE-XYZ", "title": "Elective-I", "credits": "2+1"},
+   {"code": "ENE-XYZ", "title": "Elective-II", "credits": "3+0"}
+  ]},
+  {"semester": 8, "courses": [
+   {"code": "ENE-432", "title": "Power Electronics", "credits": "2+1"},
+   {"code": "ENE-441", "title": "Energy Economics, Policy and Management", "credits": "2+0"},
+   {"code": "ENE-402", "title": "Project and Report-II", "credits": "0+3"},
+   {"code": "ENE-XYZ", "title": "Elective-III", "credits": "2+1"},
+   {"code": "ENE-XYZ", "title": "Elective-IV", "credits": "3+0"},
+   {"code": "GE 101", "title": "Civic and Community Engagement", "credits": "2+0"}
+  ]}
+ ]},
+ {"slug": "bsc-industrial-engineering", "name": "BSc Industrial Engineering", "level": "Bachelor", "offeredBy": "Department of Industrial Engineering (Peshawar)", "catalogueYear": null, "totalCredits": 136, "note": "The scheme prints no course codes. Its printed totals for semesters 5 and 6 (17 and 16) are each one credit off from the courses listed; the year and degree totals match.", "source": "https://www.uetpeshawar.edu.pk/wp-content/uploads/2025/03/SCHEME-OF-STUDIES-IED-UET-Peshawar.pdf", "checked": "2026-12-30", "semesters": [
+  {"semester": 1, "courses": [
+   {"code": null, "title": "English I (Functional English)", "credits": "3+0"},
+   {"code": null, "title": "Basic Industrial Electronics", "credits": "2+1"},
+   {"code": null, "title": "Pakistan Studies", "credits": "2+0"},
+   {"code": null, "title": "Engineering Drawing and Graphics", "credits": "0+1"},
+   {"code": null, "title": "Introduction to Computing", "credits": "2+1"},
+   {"code": null, "title": "Engineering Mechanics", "credits": "2+1"},
+   {"code": null, "title": "Calculus", "credits": "3+0"}
+  ]},
+  {"semester": 2, "courses": [
+   {"code": null, "title": "English II (Communication Skills)", "credits": "3+0"},
+   {"code": null, "title": "Differential Equations", "credits": "3+0"},
+   {"code": null, "title": "Workshop Practice", "credits": "0+2"},
+   {"code": null, "title": "Machine Design & CAD", "credits": "2+1"},
+   {"code": null, "title": "Islamic Studies / Ethics", "credits": "2+0"},
+   {"code": null, "title": "Applied Linear Algebra", "credits": "3+0"}
+  ]},
+  {"semester": 3, "courses": [
+   {"code": null, "title": "Intro to Engineering Management", "credits": "3+0"},
+   {"code": null, "title": "Probability & Statistics", "credits": "3+0"},
+   {"code": null, "title": "Manufacturing Processes", "credits": "3+1"},
+   {"code": null, "title": "Intro to Thermofluids", "credits": "3+1"},
+   {"code": null, "title": "Materials Engineering", "credits": "3+1"}
+  ]},
+  {"semester": 4, "courses": [
+   {"code": null, "title": "Engineering Economics", "credits": "3+0"},
+   {"code": null, "title": "Mechanics of Materials", "credits": "3+1"},
+   {"code": null, "title": "Metrology & Statistical Quality Control", "credits": "3+1"},
+   {"code": null, "title": "Production Systems Design", "credits": "3+1"},
+   {"code": null, "title": "English III (Technical Report Writing & Presentation)", "credits": "3+0"}
+  ]},
+  {"semester": 5, "courses": [
+   {"code": null, "title": "Operations of Manufacturing Systems", "credits": "3+1"},
+   {"code": null, "title": "Numerical Analysis and Computer Applications", "credits": "2+1"},
+   {"code": null, "title": "Logic & Critical Thinking", "credits": "3+0"},
+   {"code": null, "title": "Production Planning & Control", "credits": "2+1"},
+   {"code": null, "title": "Work Study & Methods Engineering", "credits": "2+1"}
+  ]},
+  {"semester": 6, "courses": [
+   {"code": null, "title": "Computer Simulations", "credits": "2+1"},
+   {"code": null, "title": "Human Factors Engineering", "credits": "2+1"},
+   {"code": null, "title": "Project Management", "credits": "3+1"},
+   {"code": null, "title": "Operations Research", "credits": "3+1"},
+   {"code": null, "title": "Computer Aided Manufacturing", "credits": "2+1"}
+  ]},
+  {"semester": 7, "courses": [
+   {"code": null, "title": "Design of Experiments", "credits": "3+0"},
+   {"code": null, "title": "Industrial Facilities Design", "credits": "2+1"},
+   {"code": null, "title": "Instrumentation & Control", "credits": "3+1"},
+   {"code": null, "title": "Elective I", "credits": "3+0"},
+   {"code": null, "title": "Project Phase I", "credits": "0+3"}
+  ]},
+  {"semester": 8, "courses": [
+   {"code": null, "title": "Environment, Maintenance and Safety", "credits": "3+0"},
+   {"code": null, "title": "Elective II", "credits": "3+1"},
+   {"code": null, "title": "Elective III", "credits": "3+0"},
+   {"code": null, "title": "Elective IV", "credits": "3+1"},
+   {"code": null, "title": "Project Phase II", "credits": "0+3"}
+  ]}
+ ]},
+ {"slug": "bsc-chemical-engineering", "name": "BSc Chemical Engineering", "level": "Bachelor", "offeredBy": "Department of Chemical Engineering, Peshawar Campus", "catalogueYear": null, "totalCredits": null, "note": null, "source": "https://www.uetpeshawar.edu.pk/faculty-of-mechanical-chemical-industrial-engineering/", "checked": "2026-12-30", "semesters": []},
+ {"slug": "bsc-artificial-intelligence", "name": "BSc Artificial Intelligence", "level": "Bachelor", "offeredBy": "Peshawar and Bannu campuses", "catalogueYear": null, "totalCredits": null, "note": null, "source": "https://www.uetpeshawar.edu.pk/faculty-of-electrical-computer-engineering-2/", "checked": "2026-12-30", "semesters": []},
+ {"slug": "bsc-software-engineering", "name": "BSc Software Engineering", "level": "Bachelor", "offeredBy": "Peshawar and Abbottabad campuses", "catalogueYear": null, "totalCredits": null, "note": null, "source": "https://www.uetpeshawar.edu.pk/faculty-of-electrical-computer-engineering-2/", "checked": "2026-12-30", "semesters": []},
+ {"slug": "bsc-cyber-security", "name": "BSc Cyber Security", "level": "Bachelor", "offeredBy": "Peshawar Campus", "catalogueYear": null, "totalCredits": null, "note": null, "source": "https://www.uetpeshawar.edu.pk/faculty-of-electrical-computer-engineering-2/", "checked": "2026-12-30", "semesters": []},
+ {"slug": "bachelor-of-architecture-b-arch", "name": "Bachelor of Architecture (B.Arch)", "level": "Bachelor", "offeredBy": "Department of Architecture, Peshawar and Abbottabad campuses", "catalogueYear": null, "totalCredits": null, "note": null, "source": "https://www.uetpeshawar.edu.pk/faculty-of-architecture-allied-sciences-humanities/", "checked": "2026-12-30", "semesters": []},
+ {"slug": "msc-electrical-engineering", "name": "MSc Electrical Engineering", "level": "Master", "offeredBy": "Department of Electrical Engineering, Peshawar Campus", "catalogueYear": null, "totalCredits": null, "note": null, "source": "https://www.uetpeshawar.edu.pk/faculty-of-electrical-computer-engineering-2/", "checked": "2026-12-30", "semesters": []},
+ {"slug": "phd-electrical-engineering", "name": "PhD Electrical Engineering", "level": "Doctorate", "offeredBy": "Department of Electrical Engineering, Peshawar Campus", "catalogueYear": null, "totalCredits": null, "note": null, "source": "https://www.uetpeshawar.edu.pk/faculty-of-electrical-computer-engineering-2/", "checked": "2026-12-30", "semesters": []},
+ {"slug": "msc-computer-science", "name": "MSc Computer Science", "level": "Master", "offeredBy": "Department of Computer Science, Peshawar Campus", "catalogueYear": null, "totalCredits": null, "note": null, "source": "https://www.uetpeshawar.edu.pk/faculty-of-electrical-computer-engineering-2/", "checked": "2026-12-30", "semesters": []},
+ {"slug": "phd-computer-science", "name": "PhD Computer Science", "level": "Doctorate", "offeredBy": "Department of Computer Science, Peshawar Campus", "catalogueYear": null, "totalCredits": null, "note": null, "source": "https://www.uetpeshawar.edu.pk/faculty-of-electrical-computer-engineering-2/", "checked": "2026-12-30", "semesters": []},
+ {"slug": "msc-computer-systems-engineering", "name": "MSc Computer Systems Engineering", "level": "Master", "offeredBy": "Department of Computer Systems Engineering, Peshawar Campus", "catalogueYear": null, "totalCredits": null, "note": null, "source": "https://www.uetpeshawar.edu.pk/faculty-of-electrical-computer-engineering-2/", "checked": "2026-12-30", "semesters": []},
+ {"slug": "phd-computer-systems-engineering", "name": "PhD Computer Systems Engineering", "level": "Doctorate", "offeredBy": "Department of Computer Systems Engineering, Peshawar Campus", "catalogueYear": null, "totalCredits": null, "note": null, "source": "https://www.uetpeshawar.edu.pk/faculty-of-electrical-computer-engineering-2/", "checked": "2026-12-30", "semesters": []},
+ {"slug": "msc-artificial-intelligence", "name": "MSc Artificial Intelligence", "level": "Master", "offeredBy": "Peshawar Campus", "catalogueYear": null, "totalCredits": null, "note": null, "source": "https://www.uetpeshawar.edu.pk/faculty-of-electrical-computer-engineering-2/", "checked": "2026-12-30", "semesters": []},
+ {"slug": "phd-artificial-intelligence", "name": "PhD Artificial Intelligence", "level": "Doctorate", "offeredBy": "Peshawar Campus", "catalogueYear": null, "totalCredits": null, "note": null, "source": "https://www.uetpeshawar.edu.pk/faculty-of-electrical-computer-engineering-2/", "checked": "2026-12-30", "semesters": []},
+ {"slug": "msc-civil-engineering", "name": "MSc Civil Engineering", "level": "Master", "offeredBy": "Department of Civil Engineering, Peshawar Campus", "catalogueYear": null, "totalCredits": null, "note": null, "source": "https://www.uetpeshawar.edu.pk/faculty-of-civil-agricultural-mining-engineering/", "checked": "2026-12-30", "semesters": []},
+ {"slug": "phd-civil-engineering", "name": "PhD Civil Engineering", "level": "Doctorate", "offeredBy": "Department of Civil Engineering, Peshawar Campus", "catalogueYear": null, "totalCredits": null, "note": null, "source": "https://www.uetpeshawar.edu.pk/faculty-of-civil-agricultural-mining-engineering/", "checked": "2026-12-30", "semesters": []},
+ {"slug": "msc-mining-engineering", "name": "MSc Mining Engineering", "level": "Master", "offeredBy": "Department of Mining Engineering, Peshawar Campus", "catalogueYear": null, "totalCredits": null, "note": null, "source": "https://www.uetpeshawar.edu.pk/faculty-of-civil-agricultural-mining-engineering/", "checked": "2026-12-30", "semesters": []},
+ {"slug": "phd-mining-engineering", "name": "PhD Mining Engineering", "level": "Doctorate", "offeredBy": "Department of Mining Engineering, Peshawar Campus", "catalogueYear": null, "totalCredits": null, "note": null, "source": "https://www.uetpeshawar.edu.pk/faculty-of-civil-agricultural-mining-engineering/", "checked": "2026-12-30", "semesters": []},
+ {"slug": "msc-agricultural-engineering", "name": "MSc Agricultural Engineering", "level": "Master", "offeredBy": "Department of Agricultural Engineering, Peshawar Campus", "catalogueYear": null, "totalCredits": null, "note": null, "source": "https://www.uetpeshawar.edu.pk/faculty-of-civil-agricultural-mining-engineering/", "checked": "2026-12-30", "semesters": []},
+ {"slug": "phd-agricultural-engineering", "name": "PhD Agricultural Engineering", "level": "Doctorate", "offeredBy": "Department of Agricultural Engineering, Peshawar Campus", "catalogueYear": null, "totalCredits": null, "note": null, "source": "https://www.uetpeshawar.edu.pk/faculty-of-civil-agricultural-mining-engineering/", "checked": "2026-12-30", "semesters": []},
+ {"slug": "msc-mechanical-engineering", "name": "MSc Mechanical Engineering", "level": "Master", "offeredBy": "Department of Mechanical Engineering, Peshawar Campus", "catalogueYear": null, "totalCredits": null, "note": null, "source": "https://www.uetpeshawar.edu.pk/faculty-of-mechanical-chemical-industrial-engineering/", "checked": "2026-12-30", "semesters": []},
+ {"slug": "phd-mechanical-engineering", "name": "PhD Mechanical Engineering", "level": "Doctorate", "offeredBy": "Department of Mechanical Engineering, Peshawar Campus", "catalogueYear": null, "totalCredits": null, "note": null, "source": "https://www.uetpeshawar.edu.pk/faculty-of-mechanical-chemical-industrial-engineering/", "checked": "2026-12-30", "semesters": []},
+ {"slug": "msc-industrial-engineering", "name": "MSc Industrial Engineering", "level": "Master", "offeredBy": "Department of Industrial Engineering, Peshawar Campus", "catalogueYear": null, "totalCredits": null, "note": null, "source": "https://www.uetpeshawar.edu.pk/faculty-of-mechanical-chemical-industrial-engineering/", "checked": "2026-12-30", "semesters": []},
+ {"slug": "phd-industrial-engineering", "name": "PhD Industrial Engineering", "level": "Doctorate", "offeredBy": "Department of Industrial Engineering, Peshawar Campus", "catalogueYear": null, "totalCredits": null, "note": null, "source": "https://www.uetpeshawar.edu.pk/faculty-of-mechanical-chemical-industrial-engineering/", "checked": "2026-12-30", "semesters": []},
+ {"slug": "msc-mechatronics-engineering", "name": "MSc Mechatronics Engineering", "level": "Master", "offeredBy": "Department of Mechatronics Engineering, Peshawar Campus", "catalogueYear": null, "totalCredits": null, "note": null, "source": "https://www.uetpeshawar.edu.pk/faculty-of-mechanical-chemical-industrial-engineering/", "checked": "2026-12-30", "semesters": []},
+ {"slug": "phd-mechatronics-engineering", "name": "PhD Mechatronics Engineering", "level": "Doctorate", "offeredBy": "Department of Mechatronics Engineering, Peshawar Campus", "catalogueYear": null, "totalCredits": null, "note": null, "source": "https://www.uetpeshawar.edu.pk/faculty-of-mechanical-chemical-industrial-engineering/", "checked": "2026-12-30", "semesters": []},
+ {"slug": "msc-chemical-engineering", "name": "MSc Chemical Engineering", "level": "Master", "offeredBy": "Department of Chemical Engineering, Peshawar Campus", "catalogueYear": null, "totalCredits": null, "note": null, "source": "https://www.uetpeshawar.edu.pk/faculty-of-mechanical-chemical-industrial-engineering/", "checked": "2026-12-30", "semesters": []},
+ {"slug": "phd-chemical-engineering", "name": "PhD Chemical Engineering", "level": "Doctorate", "offeredBy": "Department of Chemical Engineering, Peshawar Campus", "catalogueYear": null, "totalCredits": null, "note": null, "source": "https://www.uetpeshawar.edu.pk/faculty-of-mechanical-chemical-industrial-engineering/", "checked": "2026-12-30", "semesters": []},
+ {"slug": "msc-urban-infrastructure-engineering", "name": "MSc Urban Infrastructure Engineering", "level": "Master", "offeredBy": "National Institute of Urban Infrastructure Planning (NIUIP)", "catalogueYear": null, "totalCredits": null, "note": null, "source": "https://www.uetpeshawar.edu.pk/faculty-of-civil-agricultural-mining-engineering/", "checked": "2026-12-30", "semesters": []},
+ {"slug": "phd-urban-infrastructure-engineering", "name": "PhD Urban Infrastructure Engineering", "level": "Doctorate", "offeredBy": "National Institute of Urban Infrastructure Planning (NIUIP)", "catalogueYear": null, "totalCredits": null, "note": null, "source": "https://www.uetpeshawar.edu.pk/faculty-of-civil-agricultural-mining-engineering/", "checked": "2026-12-30", "semesters": []},
+ {"slug": "msc-urban-infrastructure-planning-and-management", "name": "MSc Urban Infrastructure Planning & Management", "level": "Master", "offeredBy": "National Institute of Urban Infrastructure Planning (NIUIP)", "catalogueYear": null, "totalCredits": null, "note": null, "source": "https://www.uetpeshawar.edu.pk/faculty-of-civil-agricultural-mining-engineering/", "checked": "2026-12-30", "semesters": []},
+ {"slug": "phd-urban-infrastructure-planning-and-management", "name": "PhD Urban Infrastructure Planning & Management", "level": "Doctorate", "offeredBy": "National Institute of Urban Infrastructure Planning (NIUIP)", "catalogueYear": null, "totalCredits": null, "note": null, "source": "https://www.uetpeshawar.edu.pk/faculty-of-civil-agricultural-mining-engineering/", "checked": "2026-12-30", "semesters": []},
+ {"slug": "masters-in-renewable-energy-engineering", "name": "Master's in Renewable Energy Engineering", "level": "Master", "offeredBy": "US-Pakistan Center for Advanced Studies in Energy (USPCASE)", "catalogueYear": null, "totalCredits": null, "note": null, "source": "https://www.uetpeshawar.edu.pk/faculty-of-mechanical-chemical-industrial-engineering/", "checked": "2026-12-30", "semesters": []},
+ {"slug": "masters-in-electrical-energy-systems-engineering", "name": "Master's in Electrical Energy Systems Engineering", "level": "Master", "offeredBy": "US-Pakistan Center for Advanced Studies in Energy (USPCASE)", "catalogueYear": null, "totalCredits": null, "note": null, "source": "https://www.uetpeshawar.edu.pk/faculty-of-mechanical-chemical-industrial-engineering/", "checked": "2026-12-30", "semesters": []},
+ {"slug": "masters-in-energy-management-and-sustainability", "name": "Master's in Energy Management & Sustainability", "level": "Master", "offeredBy": "US-Pakistan Center for Advanced Studies in Energy (USPCASE)", "catalogueYear": null, "totalCredits": null, "note": null, "source": "https://www.uetpeshawar.edu.pk/faculty-of-mechanical-chemical-industrial-engineering/", "checked": "2026-12-30", "semesters": []},
+ {"slug": "masters-in-thermal-system-engineering", "name": "Master's in Thermal System Engineering", "level": "Master", "offeredBy": "US-Pakistan Center for Advanced Studies in Energy (USPCASE)", "catalogueYear": null, "totalCredits": null, "note": null, "source": "https://www.uetpeshawar.edu.pk/faculty-of-mechanical-chemical-industrial-engineering/", "checked": "2026-12-30", "semesters": []},
+ {"slug": "phd-renewable-energy-engineering", "name": "PhD Renewable Energy Engineering", "level": "Doctorate", "offeredBy": "US-Pakistan Center for Advanced Studies in Energy (USPCASE)", "catalogueYear": null, "totalCredits": null, "note": null, "source": "https://www.uetpeshawar.edu.pk/faculty-of-mechanical-chemical-industrial-engineering/", "checked": "2026-12-30", "semesters": []},
+ {"slug": "phd-electrical-energy-systems-engineering", "name": "PhD Electrical Energy Systems Engineering", "level": "Doctorate", "offeredBy": "US-Pakistan Center for Advanced Studies in Energy (USPCASE)", "catalogueYear": null, "totalCredits": null, "note": null, "source": "https://www.uetpeshawar.edu.pk/faculty-of-mechanical-chemical-industrial-engineering/", "checked": "2026-12-30", "semesters": []},
+ {"slug": "ms-architecture", "name": "MS Architecture", "level": "Master", "offeredBy": "Abbottabad Campus", "catalogueYear": null, "totalCredits": null, "note": null, "source": "https://www.uetpeshawar.edu.pk/wp-content/uploads/2025/09/UG-Prospectus-2025-26-Revised-04-09-2025.pdf", "checked": "2026-12-30", "semesters": []},
+ {"slug": "ms-electronic-engineering", "name": "MS Electronic Engineering", "level": "Master", "offeredBy": "Abbottabad Campus", "catalogueYear": null, "totalCredits": null, "note": null, "source": "https://www.uetpeshawar.edu.pk/wp-content/uploads/2025/09/UG-Prospectus-2025-26-Revised-04-09-2025.pdf", "checked": "2026-12-30", "semesters": []}
+]}

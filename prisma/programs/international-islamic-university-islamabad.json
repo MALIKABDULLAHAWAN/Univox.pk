@@ -1,0 +1,202 @@
+{
+ "university": "international-islamic-university-islamabad",
+ "programs": [
+  {
+   "slug": "bs-computer-science",
+   "name": "BS Computer Science",
+   "level": "Bachelor",
+   "offeredBy": null,
+   "catalogueYear": "Fall 2024 onwards",
+   "totalCredits": 133,
+   "note": "Lab credits are included in each course. Pre-medical students also take two non-credit Mathematics courses in semesters 1 and 2. A non-credit internship falls in the summer after semester 6.",
+   "source": "https://www.iiu.edu.pk/wp-content/uploads/2025/07/Scheme-of-Study-BSCS-2024-18072025.pdf",
+   "checked": "2026-12-24",
+   "semesters": [
+    {
+     "semester": 1,
+     "courses": [
+      {"code": "GEC 102", "title": "Functional English", "credits": "3(3-0)"},
+      {"code": "GEC 113", "title": "Discrete Structure (QR-I)", "credits": "3(3-0)"},
+      {"code": "GEC 114", "title": "Application of Information & Communication Technologies", "credits": "3(2-3)"},
+      {"code": "GEC 215", "title": "Calculus & Analytical Geometry (QR-II)", "credits": "3(3-0)"},
+      {"code": "PHY 251", "title": "Applied Physics (Basic Electronics)", "credits": "3(2-3)"}
+     ]
+    },
+    {
+     "semester": 2,
+     "courses": [
+      {"code": "CS 111", "title": "Programming Fundamentals", "credits": "4(3-3)"},
+      {"code": "CS 141", "title": "Digital Logic Design", "credits": "3(2-3)"},
+      {"code": "URC 201", "title": "Functional Arabic", "credits": "3(3-0)"},
+      {"code": "GEC 205", "title": "Expository Writing", "credits": "3(3-0)"},
+      {"code": "MAT 122", "title": "Multivariable Calculus", "credits": "3(3-0)"},
+      {"code": "GEC 103", "title": "Islamic Studies", "credits": "2(2-0)"}
+     ]
+    },
+    {
+     "semester": 3,
+     "courses": [
+      {"code": "CS 212", "title": "Object Oriented Programming", "credits": "4(3-3)"},
+      {"code": "URC 302", "title": "Understanding Quran", "credits": "3(3-0)"},
+      {"code": "GEC 112", "title": "Introduction to Social Sciences (Intro to Management)", "credits": "2(2-0)"},
+      {"code": "MAT 221", "title": "Linear Algebra", "credits": "3(3-0)"},
+      {"code": "SE 111", "title": "Software Engineering", "credits": "3(3-0)"}
+     ]
+    },
+    {
+     "semester": 4,
+     "courses": [
+      {"code": "CS 221", "title": "Data Structures", "credits": "4(3-3)"},
+      {"code": "CS 251", "title": "Computer Networks", "credits": "3(2-3)"},
+      {"code": "CS 231", "title": "Database Systems", "credits": "4(3-3)"},
+      {"code": "SE 232", "title": "Object Oriented Analysis & Design", "credits": "3(2-3)"},
+      {"code": "ASE 211", "title": "Probability & Statistics", "credits": "3(3-0)"}
+     ]
+    },
+    {
+     "semester": 5,
+     "courses": [
+      {"code": "CS 313", "title": "Advance Programming", "credits": "3(2-3)"},
+      {"code": "CS 322", "title": "Analysis of Algorithms", "credits": "3(3-0)"},
+      {"code": "CS 342", "title": "Operating Systems", "credits": "3(2-3)"},
+      {"code": "CS 352", "title": "Information Security", "credits": "3(2-3)"},
+      {"code": "CS 332", "title": "Advance Database Management Systems", "credits": "3(2-3)"},
+      {"code": "CS 344", "title": "Computer Architecture", "credits": "3(2-3)"}
+     ]
+    },
+    {
+     "semester": 6,
+     "courses": [
+      {"code": "AI 201", "title": "Artificial Intelligence", "credits": "3(2-3)"},
+      {"code": "CS 323", "title": "Theory of Automata", "credits": "3(3-0)"},
+      {"code": "GEC 306", "title": "Technical & Business Writing", "credits": "3(3-0)"},
+      {"code": "SE 481", "title": "Mobile Application Development", "credits": "3(2-3)"},
+      {"code": "IT 321", "title": "Web Technologies", "credits": "3(2-3)"},
+      {"code": "IT 331", "title": "Parallel & Distributed Computing", "credits": "3(2-3)"}
+     ]
+    },
+    {
+     "semester": 7,
+     "courses": [
+      {"code": "CS 443", "title": "Computer Organization & Assembly Language", "credits": "3(2-3)"},
+      {"code": "CS 424", "title": "Compiler Construction", "credits": "3(2-3)"},
+      {"code": "IT 433", "title": "Cloud Computing", "credits": "3(2-3)"},
+      {"code": "SE 371", "title": "HCI & Computer Graphics", "credits": "3(2-3)"},
+      {"code": "SE 362", "title": "Software Verification & Validation", "credits": "3(2-3)"},
+      {"code": "CS 483", "title": "Final Year Project-I", "credits": "2(0-6)"}
+     ]
+    },
+    {
+     "semester": 8,
+     "courses": [
+      {"code": "IT 412", "title": "Cyber Security", "credits": "3(2-3)"},
+      {"code": "GEC 101", "title": "Introduction to Arts & Humanities (Professional Practices)", "credits": "2(2-0)"},
+      {"code": "GEC 206", "title": "Ideology and Constitution of Pakistan", "credits": "2(2-0)"},
+      {"code": "GEC 207", "title": "Civics and Community Engagement", "credits": "2(2-0)"},
+      {"code": "GEC 216", "title": "Entrepreneurship", "credits": "2(2-0)"},
+      {"code": "CS 484", "title": "Final Year Project-II", "credits": "4(0-12)"}
+     ]
+    }
+   ]
+  },
+  {
+   "slug": "bs-software-engineering",
+   "name": "BS Software Engineering",
+   "level": "Bachelor",
+   "offeredBy": "Department of Software Engineering, Faculty of Computing & Information Technology",
+   "catalogueYear": "Fall 2024 onwards",
+   "totalCredits": 136,
+   "note": "Lab credits are included in each course. The plan also lists two non-credit pre-calculus courses in semesters 1 and 2. A non-credit internship falls in the summer after semester 6.",
+   "source": "https://www.iiu.edu.pk/wp-content/uploads/2025/07/BS-Software-Engineering-approved-Scheme-of-Studies-Fall%202024-18072024.pdf",
+   "checked": "2026-12-24",
+   "semesters": [
+    {
+     "semester": 1,
+     "courses": [
+      {"code": "GEC114", "title": "Application of Information & Communication Technologies", "credits": "3 (2-3)"},
+      {"code": "CS111", "title": "Programming Fundamentals", "credits": "4 (3-3)"},
+      {"code": "GEC113", "title": "Quantitative Reasoning I (Discrete Structures)", "credits": "3"},
+      {"code": "GEC215", "title": "Quantitative Reasoning II (Calculus and Analytical Geometry/Calculus-I)", "credits": "3"},
+      {"code": "GEC102", "title": "Functional English", "credits": "3"},
+      {"code": "GEC112", "title": "Intro to Social Sciences (Intro to Management)", "credits": "2"}
+     ]
+    },
+    {
+     "semester": 2,
+     "courses": [
+      {"code": "CS212", "title": "Object Oriented Programming", "credits": "4 (3-3)"},
+      {"code": "CS141", "title": "Digital Logic Design", "credits": "3 (2-3)"},
+      {"code": "MAT223", "title": "Multivariable Calculus (Calculus III)", "credits": "3"},
+      {"code": "GEC101", "title": "Introduction to Arts & Humanities (Professional Practices)", "credits": "2"},
+      {"code": "SE111", "title": "Software Engineering", "credits": "3"},
+      {"code": "GEC103", "title": "Islamic Studies", "credits": "2"}
+     ]
+    },
+    {
+     "semester": 3,
+     "courses": [
+      {"code": "GEC205", "title": "Expository Writing", "credits": "3"},
+      {"code": "PHY251", "title": "Basic Electronics (Natural Sciences: Applied Physics)", "credits": "3 (2-3)"},
+      {"code": "CS251", "title": "Computer Networks", "credits": "3 (2-3)"},
+      {"code": "CS221", "title": "Data Structures", "credits": "4 (3-3)"},
+      {"code": "GEC207", "title": "Civics and Community Engagement", "credits": "2"},
+      {"code": "SEA211", "title": "Probability & Statistics", "credits": "3"}
+     ]
+    },
+    {
+     "semester": 4,
+     "courses": [
+      {"code": "AI201", "title": "Artificial Intelligence", "credits": "3 (2-3)"},
+      {"code": "CS231", "title": "Database Systems", "credits": "4 (3-3)"},
+      {"code": "GEC216", "title": "Entrepreneurship", "credits": "2"},
+      {"code": "GEC206", "title": "Ideology and Constitution of Pakistan", "credits": "2"},
+      {"code": "SE241", "title": "Software Requirement Engineering", "credits": "3 (2-3)"},
+      {"code": "URC201", "title": "Functional Arabic", "credits": "3"}
+     ]
+    },
+    {
+     "semester": 5,
+     "courses": [
+      {"code": "SE385", "title": "Domain Elective 2 / Web Frameworks", "credits": "3 (2-3)"},
+      {"code": "CS342", "title": "Operating Systems", "credits": "3 (2-3)"},
+      {"code": "CS343", "title": "Computer Organization & Assembly Language", "credits": "3 (2-3)"},
+      {"code": "URC302", "title": "Understanding Quran", "credits": "3 (3-0)"},
+      {"code": "CS352", "title": "Information Security", "credits": "3 (2-3)"},
+      {"code": "CS322", "title": "Analysis of Algorithms", "credits": "3 (3-0)"}
+     ]
+    },
+    {
+     "semester": 6,
+     "courses": [
+      {"code": "IT331", "title": "Parallel & Distributed Computing", "credits": "3 (2-3)"},
+      {"code": "SE332", "title": "Domain Elective 3 / Object Oriented Analysis & Design", "credits": "3 (2-3)"},
+      {"code": "SE333", "title": "Software Design & Architecture", "credits": "3 (2-3)"},
+      {"code": "SE371", "title": "Domain Elective 4 / User Experience Design", "credits": "3 (2-3)"},
+      {"code": "GEC306", "title": "Technical & Business Writing", "credits": "3 (3-0)"},
+      {"code": "CS313", "title": "Domain Elective 1 / Advanced Programming", "credits": "3 (2-3)"}
+     ]
+    },
+    {
+     "semester": 7,
+     "courses": [
+      {"code": "SE483", "title": "Final Year Project – I", "credits": "2 (0-6)"},
+      {"code": "SE451", "title": "Software Construction & Development", "credits": "3 (2-3)"},
+      {"code": "SE421", "title": "Software Project Management", "credits": "3 (2-3)"},
+      {"code": null, "title": "Domain Elective 5", "credits": "3"},
+      {"code": null, "title": "Domain Elective 6", "credits": "3"},
+      {"code": "SEA412", "title": "Linear Algebra", "credits": "3 (3-0)"}
+     ]
+    },
+    {
+     "semester": 8,
+     "courses": [
+      {"code": "SE484", "title": "Final Year Project – II", "credits": "4 (0-12)"},
+      {"code": null, "title": "Domain Elective 7", "credits": "3"},
+      {"code": "SE461", "title": "Software Quality Engineering", "credits": "3 (2-3)"},
+      {"code": "PSY106", "title": "Introduction to Psychology", "credits": "3 (3-0)"}
+     ]
+    }
+   ]
+  }
+ ]
+}

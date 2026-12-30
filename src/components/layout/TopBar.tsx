@@ -2,19 +2,31 @@
 
 import { useEffect, useState } from 'react';
 import Link from 'next/link';
+import { useRouter } from 'next/navigation';
 import { Search } from 'lucide-react';
 import { signOut } from 'next-auth/react';
+import { apiRequest } from '@/components/api-client';
 import ThemeToggle from '@/components/layout/ThemeToggle';
+import { readShortlist, writeShortlist } from '@/lib/shortlist';
 
 export default function TopBar() {
   const [signedIn, setSignedIn] = useState<boolean | null>(null);
+  const router = useRouter();
 
   useEffect(() => {
     fetch('/api/auth/session')
       .then((r) => r.json())
-      .then((s) => setSignedIn(Boolean(s?.user)))
-      .catch(() => setSignedIn(false));
-  }, []);
+      .then(async (s) => {
+        setSignedIn(Boolean(s?.user));
+        // Whatever was saved on this device before signing in joins the account.
+        const slugs = s?.user ? readShortlist() : [];
+        if (!slugs.length) return;
+        await apiRequest('/api/saved/merge', 'POST', { slugs });
+        writeShortlist([]);
+        router.refresh();
+      })
+      .catch(() => setSignedIn((known) => known ?? false));
+  }, [router]);
 
   return (
     <header className="sticky top-0 z-40 flex h-16 items-center justify-between gap-2 border-b border-border bg-surface px-4 lg:px-8">

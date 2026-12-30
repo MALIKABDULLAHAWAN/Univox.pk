@@ -1,0 +1,103 @@
+{
+ "university": "ned-university-of-engineering-and-technology",
+ "programs": [
+  {
+   "slug": "be-electrical-engineering",
+   "name": "BE Electrical",
+   "level": "Bachelor",
+   "offeredBy": null,
+   "catalogueYear": "Batch 2025 onwards",
+   "totalCredits": null,
+   "note": "Also listed without credit: Essentials of Chemistry (semester 1, for students with a computer science background), Community Service (semester 4), Foreign Language-I (semester 5) and Foreign Language-II (semester 7).",
+   "source": "https://eed.neduet.edu.pk/sites/default/files/UG%20Course%20Details/Scheme%20of%20studies%20for%20BE%20(Electrical)%20for%20Batch%202025%20onwards%20New.pdf",
+   "checked": "2026-12-24",
+   "semesters": [
+    {
+     "semester": 1,
+     "courses": [
+      {"code": "EE-125", "title": "Basic Electrical Engineering", "credits": "3+1"},
+      {"code": "EA-128", "title": "Functional English", "credits": "3+0"},
+      {"code": "MT-116", "title": "Calculus & Analytical Geometry", "credits": "3+0"},
+      {"code": "EF-101", "title": "IT Fundamentals & Applications", "credits": "2+1"},
+      {"code": "ES-206 / ES-209", "title": "Islamic Studies / Ethical Behavior", "credits": "2+0"},
+      {"code": "ES-105 / ES-127", "title": "Pak. Studies / Pak. Studies (For Foreigners)", "credits": "2+0"}
+     ]
+    },
+    {
+     "semester": 2,
+     "courses": [
+      {"code": "EE-127", "title": "Circuit Analysis", "credits": "3+1"},
+      {"code": "MT-221", "title": "Linear Algebra & Ordinary Differential Equations", "credits": "3+0"},
+      {"code": "EE-164", "title": "Computer Programming", "credits": "2+1"},
+      {"code": "ES-108", "title": "Ideology and Constitution of Pakistan", "credits": "2+0"},
+      {"code": "PH-129", "title": "Applied Physics", "credits": "3+0"}
+     ]
+    },
+    {
+     "semester": 3,
+     "courses": [
+      {"code": "EL-240", "title": "Electronic Devices and Circuits", "credits": "3+1"},
+      {"code": "EE-264", "title": "Data Structures and Algorithms", "credits": "2+1"},
+      {"code": "MT-226", "title": "Multi Variable Calculus", "credits": "3+0"},
+      {"code": "EA-244", "title": "Academic Reading and Writing", "credits": "3+0"},
+      {"code": "EE-111", "title": "Engineering Drawing & Workshop Practice", "credits": "0+2"},
+      {"code": "EF-201", "title": "Civics and Community Engagement", "credits": "2+0"}
+     ]
+    },
+    {
+     "semester": 4,
+     "courses": [
+      {"code": "EE-282", "title": "Electromagnetic Fields", "credits": "3+0"},
+      {"code": "EE-233", "title": "Signals and Systems", "credits": "3+0"},
+      {"code": "CS-220", "title": "Digital Logic Design", "credits": "3+1"},
+      {"code": "CE-109", "title": "Engineering Surveying-I", "credits": "2+1"},
+      {"code": "ME-116", "title": "Basic Mechanical Engineering", "credits": "3+0"},
+      {"code": "EE-348", "title": "Electrical Machines I", "credits": "2+0"}
+     ]
+    },
+    {
+     "semester": 5,
+     "courses": [
+      {"code": "EE-396", "title": "Digital Signal Processing", "credits": "3+1"},
+      {"code": "MT-442", "title": "Numerical Methods", "credits": "3+0"},
+      {"code": "EE-224", "title": "Instrumentation and Measurement", "credits": "2+1"},
+      {"code": "MG-485", "title": "Entrepreneurship", "credits": "2+0"},
+      {"code": "MT-331", "title": "Probability and Statistics", "credits": "3+0"},
+      {"code": "EE-347", "title": "Electrical Machines II", "credits": "2+1"}
+     ]
+    },
+    {
+     "semester": 6,
+     "courses": [
+      {"code": "EE-362", "title": "Power System Analysis", "credits": "3+1"},
+      {"code": "EE-355", "title": "Embedded Systems", "credits": "2+1"},
+      {"code": "EE-314", "title": "Power Electronics", "credits": "3+1"},
+      {"code": "EE-359", "title": "Electrical Power Distribution and Utilization", "credits": "3+1"},
+      {"code": "EE-265", "title": "Artificial Intelligence", "credits": "2+1"}
+     ]
+    },
+    {
+     "semester": 7,
+     "courses": [
+      {"code": "EE-457", "title": "Electrical Power System Protection", "credits": "3+1"},
+      {"code": "EE-401", "title": "Electrical Engineering Design Project", "credits": "0+3"},
+      {"code": "EE-352", "title": "Electrical Power Transmission", "credits": "3+0"},
+      {"code": "EE-375", "title": "Feedback Control Systems", "credits": "3+1"},
+      {"code": "TC-306", "title": "Communication Systems", "credits": "3+0"}
+     ]
+    },
+    {
+     "semester": 8,
+     "courses": [
+      {"code": "MG-482", "title": "Organizational Behavior", "credits": "3+0"},
+      {"code": "CS-439", "title": "Computer Communication Networks", "credits": "2+0"},
+      {"code": "EE-401", "title": "Electrical Engineering Design Project", "credits": "0+3"},
+      {"code": "EE-414", "title": "Power Generation", "credits": "3+0"},
+      {"code": "EF-305", "title": "Engineering Economics and Management", "credits": "3+0"},
+      {"code": "EF-309", "title": "Occupational Safety and Health", "credits": "1+0"}
+     ]
+    }
+   ]
+  }
+ ]
+}

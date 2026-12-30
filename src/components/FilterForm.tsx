@@ -70,7 +70,7 @@ export default function FilterForm({ action, filters, cities, provinces, program
         </label>
         <div className="flex items-center gap-4 sm:col-span-2 lg:col-span-3">
           <Button type="submit">Show results</Button>
-          <Link href={action} className="inline-flex min-h-11 items-center text-sm font-bold text-primary">Clear all</Link>
+          <Link href={action} prefetch={false} className="inline-flex min-h-11 items-center text-sm font-bold text-primary">Clear all</Link>
         </div>
       </form>
     </details>

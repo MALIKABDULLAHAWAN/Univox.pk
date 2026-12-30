@@ -5,12 +5,15 @@ import { deleteImage } from '@/lib/storage';
 
 /**
  * Removes personal details. Reviews stay, under their pseudonym, with nothing
- * left that names their author.
+ * left that names their author. Ones by an author no one had verified yet go,
+ * because nobody can check them any more.
  */
 export const DELETE = route(async () => {
   const { id } = await requireUser();
   const proofs = await prisma.affiliation.findMany({ where: { userId: id, proofFile: { not: null } } });
+  const verified = await prisma.affiliation.findMany({ where: { userId: id, status: 'VERIFIED' }, select: { universityId: true } });
   await prisma.$transaction([
+    prisma.review.deleteMany({ where: { userId: id, status: 'PENDING', universityId: { notIn: verified.map((a) => a.universityId) } } }),
     prisma.account.deleteMany({ where: { userId: id } }),
     prisma.session.deleteMany({ where: { userId: id } }),
     prisma.affiliation.deleteMany({ where: { userId: id } }),

@@ -1,0 +1,1895 @@
+{"university": "uet-lahore", "programs": [
+ {"slug": "bs-computer-science", "name": "BS Computer Science", "level": "Bachelor", "offeredBy": "Department of Computer Science", "catalogueYear": "Session 2024 onwards", "totalCredits": 137, "note": "Domain electives follow the chosen specialization (Artificial Intelligence, Cyber Security, Data Science, or Multimedia and Gaming).", "source": "https://nwl.uet.edu.pk/wp-content/uploads/2024/10/BSCS-Curriculum-for-Session-2023-and-2024-and-onwards.pdf", "checked": "2026-12-24", "semesters": [
+  {"semester": 1, "courses": [
+   {"code": "CSC102", "title": "Programming Fundamentals", "credits": "3+1"},
+   {"code": "CSC100", "title": "Application of Information and Communication Technologies", "credits": "2+1"},
+   {"code": "CSC101", "title": "Discrete Mathematics", "credits": "3+0"},
+   {"code": "MA123", "title": "Calculus", "credits": "3+0"},
+   {"code": "PHY111", "title": "Applied Physics", "credits": "2+1"}
+  ]},
+  {"semester": 2, "courses": [
+   {"code": "CSC103", "title": "Object Oriented Programming", "credits": "3+1"},
+   {"code": "CSC104", "title": "Database Systems", "credits": "3+1"},
+   {"code": "CSC105", "title": "Digital Logic Design", "credits": "2+1"},
+   {"code": "MA104", "title": "Calculus II", "credits": "3+0"},
+   {"code": "MA205", "title": "Applied Statistics and Probability", "credits": "3+0"},
+   {"code": "HU111L", "title": "Communication Skills (Lab)", "credits": "0+1"},
+   {"code": "QT101", "title": "Translation of the Holy Quran-I", "credits": "1+0"}
+  ]},
+  {"semester": 3, "courses": [
+   {"code": "CSC200", "title": "Data Structures and Algorithms", "credits": "3+1"},
+   {"code": "MA234", "title": "Linear Algebra", "credits": "3+0"},
+   {"code": "HU102", "title": "Functional English", "credits": "3+0"},
+   {"code": "CSC203", "title": "Computer Networks", "credits": "2+1"},
+   {"code": "CSC204", "title": "Software Engineering", "credits": "3+0"},
+   {"code": "IS102", "title": "Islamic Studies / Ethics", "credits": "3+0"}
+  ]},
+  {"semester": 4, "courses": [
+   {"code": "CSC205", "title": "Computer Organization and Assembly Language", "credits": "2+1"},
+   {"code": "CSC201", "title": "Information Security", "credits": "2+1"},
+   {"code": "CSC202", "title": "Artificial Intelligence", "credits": "2+1"},
+   {"code": "CSC206", "title": "Theory of Automata", "credits": "3+0"},
+   {"code": "CSC208", "title": "Design and Analysis of Algorithms", "credits": "3+0"},
+   {"code": "CSC207", "title": "Advanced Database Management Systems", "credits": "2+1"},
+   {"code": "QT201", "title": "Translation of the Holy Quran-II", "credits": "1+0"}
+  ]},
+  {"semester": 5, "courses": [
+   {"code": "CSC300", "title": "Operating Systems", "credits": "2+1"},
+   {"code": "CSC301", "title": "Introduction to Human Computer Interaction", "credits": "3+0"},
+   {"code": "CSC302", "title": "Computer Architecture", "credits": "3+0"},
+   {"code": "CSCXXX", "title": "Domain Elective 1", "credits": "3+0"},
+   {"code": "CSCXXX", "title": "Domain Elective 2", "credits": "3+0"},
+   {"code": "HUXXX", "title": "Social Science Elective", "credits": "2+0"}
+  ]},
+  {"semester": 6, "courses": [
+   {"code": "CSC303", "title": "Compiler Construction", "credits": "2+1"},
+   {"code": "CSC304", "title": "Parallel and Distributed Computing", "credits": "2+1"},
+   {"code": "CSCXXX", "title": "Domain Elective 3", "credits": "3+0"},
+   {"code": "CSCXXX", "title": "Domain Elective 4", "credits": "3+0"},
+   {"code": "XXXXX", "title": "Elective Supporting Course", "credits": "3+0"},
+   {"code": "HU222", "title": "Expository Writing", "credits": "3+0"},
+   {"code": "QT301", "title": "Translation of the Holy Quran-III", "credits": "1+0"}
+  ]},
+  {"semester": 7, "courses": [
+   {"code": "CSC401", "title": "Final Year Project - I", "credits": "0+2"},
+   {"code": "CSCXXX", "title": "Domain Elective 5", "credits": "3+0"},
+   {"code": "CSCXXX", "title": "Domain Elective 6", "credits": "3+0"},
+   {"code": "HU212", "title": "Civics and Community Engagement", "credits": "2+0"},
+   {"code": "HU200", "title": "Technical Report Writing", "credits": "3+0"},
+   {"code": "MGT349", "title": "Entrepreneurship", "credits": "2+0"}
+  ]},
+  {"semester": 8, "courses": [
+   {"code": "CSC402", "title": "Final Year Project - II", "credits": "0+4"},
+   {"code": "CSCXXX", "title": "Domain Elective 7", "credits": "3+0"},
+   {"code": "IS202", "title": "Ideology and Constitution of Pakistan", "credits": "3+0"},
+   {"code": "CSC403", "title": "Professional Practices in Software Development", "credits": "2+0"},
+   {"code": "QT401", "title": "Translation of the Holy Quran-IV", "credits": "1+0"},
+   {"code": "HUXXX", "title": "International Language", "credits": "0+0"}
+  ]}
+ ]},
+ {"slug": "bsc-electrical-engineering", "name": "B.Sc. Electrical Engineering", "level": "Bachelor", "offeredBy": null, "catalogueYear": "Session 2024 and onwards", "totalCredits": 134, "note": "The document is headed \"Proposed\". Where several titles share a row, they are alternatives. Core Depth Electives come from the Power, Electronics and Communication, and Computer lists. Artificial Intelligence can be replaced by Thermodynamics at some sub-campuses and affiliated colleges.", "source": "https://nwl.uet.edu.pk/wp-content/uploads/2024/11/EE-Curriculum-2024.pdf", "checked": "2026-12-24", "semesters": [
+  {"semester": 1, "courses": [
+   {"code": "PHY-123", "title": "Mechanics and Wave Motion", "credits": "3+1"},
+   {"code": "EE-100", "title": "Electric Circuits", "credits": "3+1"},
+   {"code": "ME-100L", "title": "Workshop Practice", "credits": "0+1"},
+   {"code": "IS-102", "title": "Islamic Studies / Ethics-I (for non-Muslims)", "credits": "3+0"},
+   {"code": "MA-113", "title": "Calculus and Analytic Geometry", "credits": "3+0"},
+   {"code": "CS-103", "title": "Introduction of Computer Programming for Data Science", "credits": "2+1"}
+  ]},
+  {"semester": 2, "courses": [
+   {"code": "PHY-132", "title": "Electricity and Magnetism", "credits": "3+1"},
+   {"code": "MA-228", "title": "Differential Equations", "credits": "3+0"},
+   {"code": "EE-110", "title": "Circuit Analysis and Design", "credits": "3+1"},
+   {"code": "EE-133", "title": "Programming Fundamentals", "credits": "3+1"},
+   {"code": "HU-111", "title": "Communication Skills", "credits": "1+0"},
+   {"code": "QT-101", "title": "Translation of the Holy Quran - I", "credits": "1+0"}
+  ]},
+  {"semester": 3, "courses": [
+   {"code": "EE-250", "title": "Electric Machinery Fundamentals", "credits": "3+1"},
+   {"code": "EE-216", "title": "Electronic Devices and Circuits", "credits": "3+1"},
+   {"code": "HU-212", "title": "Civics and Community Engagement", "credits": "2+0"},
+   {"code": "MA-234", "title": "Linear Algebra", "credits": "3+0"},
+   {"code": "EE-234", "title": "Data Structures and Algorithms", "credits": "2+1"},
+   {"code": "MA-240", "title": "Numerical Analysis", "credits": "2+0"}
+  ]},
+  {"semester": 4, "courses": [
+   {"code": "EE-272", "title": "Digital Systems", "credits": "3+1"},
+   {"code": "EE-220", "title": "Signals and Systems", "credits": "3+0"},
+   {"code": "EE-302", "title": "Applied Probability", "credits": "3+0"},
+   {"code": "HU-221", "title": "Technical Writing and Presentation Skills", "credits": "3+0"},
+   {"code": "HU-213/214/215", "title": "Anthropology / Psychology / Social Work", "credits": "2+0"},
+   {"code": "QT-201", "title": "Translation of the Holy Quran - II", "credits": "1+0"},
+   {"code": "EE-202L", "title": "Occupational Health and Safety", "credits": "0+1"}
+  ]},
+  {"semester": 5, "courses": [
+   {"code": "EE-339/356/384", "title": "Analysis and Design of Algorithms / Power Transmission, Distribution and Utilization / Digital Signal Processing", "credits": "3+1"},
+   {"code": "EE-383", "title": "Electromagnetics and its Applications", "credits": "3+0"},
+   {"code": "MGT-211", "title": "Principles of Management", "credits": "3+0"},
+   {"code": "EE-373", "title": "Microprocessor Systems", "credits": "3+1"},
+   {"code": "CMPE-341", "title": "Artificial Intelligence", "credits": "3+1"}
+  ]},
+  {"semester": 6, "courses": [
+   {"code": "EE-338/312/313", "title": "Introduction to Machine Learning / Power Electronics / Integrated Electronics", "credits": "3+1"},
+   {"code": "EE-351/375/386", "title": "Power System Analysis and Design / Computer Architecture / Microwave and Antenna Engineering", "credits": "3+1"},
+   {"code": "EE-322", "title": "Analog and Digital Communications", "credits": "3+1"},
+   {"code": "EE-340", "title": "Control Systems", "credits": "3+1"},
+   {"code": "EE-300L", "title": "Embedded Systems Laboratory", "credits": "0+1"},
+   {"code": "QT-301", "title": "Translation of the Holy Quran - III", "credits": "1+0"}
+  ]},
+  {"semester": 7, "courses": [
+   {"code": "EE-xyz", "title": "Core Depth Elective 2", "credits": "3+1"},
+   {"code": "EE-xyz", "title": "Core Depth Elective 3", "credits": "3+1"},
+   {"code": "IS-202", "title": "Ideology and Constitution of Pakistan / Ethics-II (for non-Pakistanis)", "credits": "3+0"},
+   {"code": "EE-499a", "title": "Project (Phase-I)", "credits": "0+3"},
+   {"code": "EE-399", "title": "Internship", "credits": "0+0"}
+  ]},
+  {"semester": 8, "courses": [
+   {"code": "EE-xyz", "title": "Core Depth Elective 4", "credits": "3+1"},
+   {"code": "EE-xyz", "title": "Core Depth Elective 5", "credits": "3+0"},
+   {"code": "MGT-413", "title": "Entrepreneurship", "credits": "3+0"},
+   {"code": "EE-499b", "title": "Project (Phase-II)", "credits": "0+3"},
+   {"code": "QT-401", "title": "Translation of the Holy Quran - IV", "credits": "1+0"}
+  ]}
+ ]},
+ {"slug": "bsc-mechanical-engineering", "name": "BSc Mechanical Engineering", "level": "Bachelor", "offeredBy": "Department of Mechanical Engineering", "catalogueYear": "Course scheme 2024", "totalCredits": null, "note": "This is the 2024 course scheme posted by the Narowal campus; the course list on the main campus department page is slightly different.", "source": "https://nwl.uet.edu.pk/wp-content/uploads/2024/11/Latest-Course-Scheme-2024.pdf", "checked": "2026-12-30", "semesters": [
+  {"semester": 1, "courses": [
+   {"code": "HU-111L", "title": "Communication Skills", "credits": "0+1"},
+   {"code": "MA-113", "title": "Calculus and Analytic Geometry", "credits": "3+0"},
+   {"code": "PHY-119", "title": "Engineering Physics", "credits": "2+0"},
+   {"code": null, "title": "Application of Information & Communication Technologies", "credits": "2+1"},
+   {"code": "ME-111", "title": "Thermodynamics-I", "credits": "3+1"},
+   {"code": "ME-121(22)", "title": "Engineering Graphics and Drawing", "credits": "1+1"},
+   {"code": "ME-123(22)", "title": "Engineering Mechanics-I", "credits": "2+0"},
+   {"code": "QT-101", "title": "Translation of Holy Quran-I", "credits": "1+0"},
+   {"code": "ME-122(22)L", "title": "Engineering Mechanics (Lab)", "credits": "0+1"}
+  ]},
+  {"semester": 2, "courses": [
+   {"code": "IS-1XX", "title": "Islamic Studies", "credits": "3+0"},
+   {"code": "ME-131(22)", "title": "Materials and Manufacturing-I", "credits": "3+1"},
+   {"code": "ME-124(22)", "title": "Engineering Mechanics-II", "credits": "2+0"},
+   {"code": "HU-221L", "title": "Technical Writing & Presentation Skills", "credits": "0+1"},
+   {"code": "MA-225", "title": "Differential Equations and Transforms", "credits": "3+0"},
+   {"code": null, "title": "Basic Electrical Machines", "credits": "1+0"},
+   {"code": null, "title": "Civics & Community Engagement", "credits": "2+0"},
+   {"code": "ME-100L", "title": "Workshop Practice", "credits": "0+1"}
+  ]},
+  {"semester": 3, "courses": [
+   {"code": "IS-2XX", "title": "Ideology & Constitution of Pakistan", "credits": "3+0"},
+   {"code": "ME-231(22)", "title": "Materials and Manufacturing-II", "credits": "2+1"},
+   {"code": "ME-251L", "title": "Computer Aided Drawing", "credits": "0+1"},
+   {"code": "ME-221", "title": "Mechanics of Materials-I", "credits": "3+1"},
+   {"code": "ME-211(22)", "title": "Fluid Mechanics-I", "credits": "3+1"},
+   {"code": "HU-003", "title": "International Language", "credits": "0+0"},
+   {"code": "CS-103", "title": "Introduction to Computer Programming for Data Science", "credits": "2+1"}
+  ]},
+  {"semester": 4, "courses": [
+   {"code": "ME-272", "title": "Engineering Project Management", "credits": "2+0"},
+   {"code": "ME-212", "title": "Thermodynamics-II", "credits": "3+1"},
+   {"code": "ME-213(22)", "title": "Fluid Mechanics-II", "credits": "3+1"},
+   {"code": "ME-222", "title": "Mechanics of Materials-II", "credits": "3+1"},
+   {"code": "MA-241", "title": "Applied Engineering Statistics", "credits": "2+0"},
+   {"code": "ME-273L", "title": "Engineering Entrepreneurship", "credits": "0+1"},
+   {"code": "QT-201", "title": "Translation of Holy Quran-II", "credits": "1+0"}
+  ]},
+  {"semester": 5, "courses": [
+   {"code": "ME-321(22)", "title": "Mechanics of Machines", "credits": "3+1"},
+   {"code": "ME-312(22)", "title": "Heat and Mass Transfer", "credits": "2+1"},
+   {"code": "ME-341(22)", "title": "Instrumentation and Control", "credits": "2+0"},
+   {"code": "ME-322(22)", "title": "Machine Design-I", "credits": "3+0"},
+   {"code": "ME-351L", "title": "Computer Aided Design-I", "credits": "0+1"},
+   {"code": "ME-381aL", "title": "Health Safety & Industrial Environment", "credits": "0+1"},
+   {"code": "ME-399L", "title": "Semester Design Project", "credits": "0+1"},
+   {"code": "QT-301", "title": "Translation of Holy Quran-III", "credits": "1+0"}
+  ]},
+  {"semester": 6, "courses": [
+   {"code": "ME-342", "title": "Robotics and Automation", "credits": "2+1"},
+   {"code": "ME-382", "title": "Engineering Data Analytics & AI", "credits": "2+1"},
+   {"code": "ME-323(22)", "title": "Machine Design-II", "credits": "2+0"},
+   {"code": "ME-352L", "title": "Computer Aided Design-II", "credits": "0+1"},
+   {"code": "ME-332", "title": "Metrology and Quality Assurance", "credits": "2+0"},
+   {"code": "ME-361(22)", "title": "Energy Resources and Utilization", "credits": "2+0"},
+   {"code": "ME-353a", "title": "Numerical Analysis for Mechanical Engineers", "credits": "2+1"},
+   {"code": "ME-371a", "title": "Professional Ethics in Engineering Practices", "credits": "1+0"}
+  ]},
+  {"semester": 7, "courses": [
+   {"code": "ME-415(22)", "title": "Power Plants Engineering", "credits": "2+0"},
+   {"code": "ME-478", "title": "Engineering Economics", "credits": "2+0"},
+   {"code": "ME-453a", "title": "Computational Engineering", "credits": "2+1"},
+   {"code": "ME-411", "title": "IC Engine", "credits": "2+1"},
+   {"code": "ME-496L", "title": "FYDP-I", "credits": "0+3"},
+   {"code": "ME-4xx", "title": "Elective-I", "credits": "2+0"},
+   {"code": "QT-401", "title": "Translation of Holy Quran-IV", "credits": "1+0"},
+   {"code": "ME-471", "title": "Production and Operations Management", "credits": "2+0"}
+  ]},
+  {"semester": 8, "courses": [
+   {"code": "ME-461", "title": "Energy Conservation & Management", "credits": "2+0"},
+   {"code": "ME-464L", "title": "Energy & Power Systems", "credits": "0+1"},
+   {"code": "ME-412(22)", "title": "Refrigeration and Air Conditioning", "credits": "2+1"},
+   {"code": "ME-421(22)", "title": "Mechanical Vibrations", "credits": "3+1"},
+   {"code": "ME-472", "title": "Supply Chain Management", "credits": "2+0"},
+   {"code": "ME-497L", "title": "FYDP-II", "credits": "0+3"},
+   {"code": "ME-4xx", "title": "Elective-II", "credits": "2+0"}
+  ]}
+ ]},
+ {"slug": "bsc-petroleum-and-gas-engineering", "name": "BSc Petroleum and Gas Engineering", "level": "Bachelor", "offeredBy": "Department of Petroleum and Gas Engineering", "catalogueYear": "2024 onwards", "totalCredits": 136, "note": "Non-Muslim students take alternate courses in place of the Translation of Holy Quran courses.", "source": "https://pge.uet.edu.pk/wp-content/uploads/2025/05/Curriculum-2024-and-onwards.pdf", "checked": "2026-12-30", "semesters": [
+  {"semester": 1, "courses": [
+   {"code": "Pet. E-101", "title": "Fundamentals of Petroleum Engineering", "credits": "3+0"},
+   {"code": "CSC-100", "title": "Applications of Information and Communication Technologies", "credits": "2+1"},
+   {"code": "HU-111L", "title": "Communication Skills", "credits": "0+1"},
+   {"code": "IS-102", "title": "Islamic Studies/Ethics (for non-Muslim students)", "credits": "3+0"},
+   {"code": "MA-123", "title": "Calculus", "credits": "3+0"},
+   {"code": "ME-120L", "title": "Engineering Drawing & Graphics", "credits": "0+1"},
+   {"code": "Min E-101", "title": "Applied Geology", "credits": "2+1"},
+   {"code": "QT-101", "title": "Translation of Holy Quran-I", "credits": "1+0"}
+  ]},
+  {"semester": 2, "courses": [
+   {"code": "Pet. E-102", "title": "Petroleum Geology & Geophysics", "credits": "3+0"},
+   {"code": "Pet. E-103L", "title": "Occupational Health and Safety", "credits": "0+1"},
+   {"code": "CS-103", "title": "Introduction to Computer Programming for Data Science", "credits": "2+1"},
+   {"code": "CY-171", "title": "Petroleum Chemistry", "credits": "2+1"},
+   {"code": "MA-129", "title": "Vector and Complex Analysis", "credits": "3+0"},
+   {"code": "ME-100L", "title": "Workshop Practice", "credits": "0+1"},
+   {"code": "Phy-115", "title": "Applied Physics", "credits": "2+1"}
+  ]},
+  {"semester": 3, "courses": [
+   {"code": "Pet. E-203", "title": "Petrophysics", "credits": "2+1"},
+   {"code": "Pet. E-204", "title": "Drilling Engineering-I", "credits": "3+1"},
+   {"code": "CE-216", "title": "Strength of Materials", "credits": "2+1"},
+   {"code": "EE-201", "title": "Electrical Engineering and Electronics", "credits": "2+1"},
+   {"code": "HU-003", "title": "International Language", "credits": "0+0"},
+   {"code": "HU-212", "title": "Civics and Community Engagement", "credits": "2+0"},
+   {"code": "MA-225", "title": "Differential Equations and Transforms", "credits": "3+0"}
+  ]},
+  {"semester": 4, "courses": [
+   {"code": "Pet. E-201", "title": "Reservoir Geomechanics", "credits": "2+0"},
+   {"code": "CE-233", "title": "Fluid Mechanics", "credits": "2+1"},
+   {"code": "Ch. E-253", "title": "Applied Thermodynamics", "credits": "2+1"},
+   {"code": "HU-200", "title": "Technical Report Writing", "credits": "3+0"},
+   {"code": "IS-202", "title": "Ideology and Constitution of Pakistan", "credits": "3+0"},
+   {"code": "MA-240", "title": "Numerical Analysis", "credits": "2+1"},
+   {"code": "QT-201", "title": "Translation of Holy Quran-II", "credits": "1+0"}
+  ]},
+  {"semester": 5, "courses": [
+   {"code": "Pet. E-311", "title": "Well Logging and Interpretation", "credits": "3+1"},
+   {"code": "Pet. E-314", "title": "Reservoir Engineering", "credits": "3+1"},
+   {"code": "Pet. E-319", "title": "Well Test and Analysis", "credits": "2+1"},
+   {"code": "Pet. E-321", "title": "Natural Gas Processing and Transportation", "credits": "3+1"},
+   {"code": "MGT-320", "title": "Project Management in Engineering", "credits": "2+0"},
+   {"code": "QT-301", "title": "Translation of Holy Quran-III", "credits": "1+0"}
+  ]},
+  {"semester": 6, "courses": [
+   {"code": "Pet. E-315", "title": "Petroleum Production Engineering-I", "credits": "3+1"},
+   {"code": "Pet. E-318", "title": "Properties of Reservoir Fluids", "credits": "3+1"},
+   {"code": "Pet. E-323", "title": "Field Operations in Petroleum Engineering", "credits": "3+0"},
+   {"code": null, "title": "Social Science Elective", "credits": "2+0"},
+   {"code": "MGT-349", "title": "Entrepreneurship", "credits": "2+0"},
+   {"code": null, "title": "Elective-I", "credits": "3"}
+  ]},
+  {"semester": 7, "courses": [
+   {"code": "Pet. E-422", "title": "Principles of Reservoir Simulation", "credits": "2+1"},
+   {"code": "Pet. E-425", "title": "Petroleum Production Engineering-II", "credits": "3+1"},
+   {"code": "Pet. E-461", "title": "Internship", "credits": "0+0"},
+   {"code": "CMPE-442", "title": "Machine Learning", "credits": "3+0"},
+   {"code": "Pet. E-498", "title": "Final Year Design Project (Phase-I)", "credits": "0+3"}
+  ]},
+  {"semester": 8, "courses": [
+   {"code": "Pet. E-411", "title": "Drilling Engineering-II", "credits": "3+1"},
+   {"code": "Pet. E-427", "title": "Reservoir Management", "credits": "3+1"},
+   {"code": "Pet. E-429", "title": "Principles of Enhanced Oil Recovery", "credits": "3+1"},
+   {"code": "QT-401", "title": "Translation of Holy Quran-IV", "credits": "1+0"},
+   {"code": "Pet. E-499", "title": "Final Year Project (Phase-II)", "credits": "0+3"}
+  ]}
+ ]},
+ {"slug": "bsc-metallurgical-and-materials-engineering", "name": "BSc Metallurgical and Materials Engineering", "level": "Bachelor", "offeredBy": "Department of Metallurgical and Materials Engineering", "catalogueYear": "Session 2025 onwards", "totalCredits": null, "note": null, "source": "https://mme.uet.edu.pk/undergraduate-programs/", "checked": "2026-12-30", "semesters": [
+  {"semester": 1, "courses": [
+   {"code": "PHY114 & PHY114L", "title": "Applied Physics", "credits": "2+1"},
+   {"code": "EE197 & EE197L", "title": "Basic Electrical and Electronics Engineering", "credits": "2+1"},
+   {"code": "IS104", "title": "Islamic Studies / Ethics", "credits": "2+0"},
+   {"code": "MME101 & MME101L", "title": "Introduction to Metallurgy and Materials", "credits": "3+1"},
+   {"code": "MME107 & MME107L", "title": "Applications of ICT", "credits": "2+1"},
+   {"code": "MA111", "title": "Applied Mathematics-I", "credits": "3+0"},
+   {"code": "HU003", "title": "International Language", "credits": "0+0"}
+  ]},
+  {"semester": 2, "courses": [
+   {"code": "IS111", "title": "Pakistan Studies", "credits": "2+0"},
+   {"code": "HU111", "title": "Communication Skills", "credits": "3+0"},
+   {"code": "ME125L", "title": "Engineering Drawing", "credits": "0+1"},
+   {"code": "CY151 & CY151L", "title": "Material Chemistry-I", "credits": "2+1"},
+   {"code": "ME100L", "title": "Workshop Practice", "credits": "0+1"},
+   {"code": "MA112", "title": "Applied Mathematics-II", "credits": "3+0"},
+   {"code": "IS109/212L", "title": "Fehm-e-Quran-I / Social Ethics-I", "credits": "0+1"},
+   {"code": "CS103 & CS103L", "title": "Introduction to Computer Programming for Data Science", "credits": "2+1"},
+   {"code": "MME105L", "title": "Occupational Health and Safety", "credits": "0+1"}
+  ]},
+  {"semester": 3, "courses": [
+   {"code": "MME206", "title": "Mechanics of Materials", "credits": "2+0"},
+   {"code": "MA240 & MA240L", "title": "Numerical Analysis", "credits": "2+1"},
+   {"code": "IS203", "title": "Ideology and Constitution of Pakistan", "credits": "2+0"},
+   {"code": "MME202", "title": "Applied Thermodynamics", "credits": "3+0"},
+   {"code": "HU200", "title": "Technical Report Writing", "credits": "3+0"},
+   {"code": "MGTXXX", "title": "Social Science Electives", "credits": "2+0"},
+   {"code": "MME208 & MME208L", "title": "Polymeric Materials", "credits": "2+1"}
+  ]},
+  {"semester": 4, "courses": [
+   {"code": "MME213", "title": "Extractive Metallurgy", "credits": "2+0"},
+   {"code": "MME217a & MME217aL", "title": "Physical Metallurgy", "credits": "3+1"},
+   {"code": "MME219 & MME219L", "title": "Inspection and Testing of Materials", "credits": "3+1"},
+   {"code": "MA242", "title": "Engineering Statistics", "credits": "3+0"},
+   {"code": "HU212", "title": "Civics and Community Engagement", "credits": "2+0"},
+   {"code": "IS209/213L", "title": "Fehm-e-Quran-II / Social Ethics-II", "credits": "0+1"},
+   {"code": "MME209", "title": "Electrical and Magnetic Materials", "credits": "2+0"}
+  ]},
+  {"semester": 5, "courses": [
+   {"code": "MME312a & MME312aL", "title": "Ceramic Materials", "credits": "3+1"},
+   {"code": "MME329", "title": "Mechanical Behavior of Engineering Materials", "credits": "3+0"},
+   {"code": "MME313 & MME313L", "title": "Foundry Engineering", "credits": "3+1"},
+   {"code": "MME317", "title": "Entrepreneurship", "credits": "2+0"},
+   {"code": "MME305 & MME305L", "title": "Welding and Joining of Materials", "credits": "3+1"}
+  ]},
+  {"semester": 6, "courses": [
+   {"code": "MME310a", "title": "Characterization of Engineering Materials", "credits": "3+0"},
+   {"code": "MME327a & MME327aL", "title": "Heat Treatment and Phase Transformation", "credits": "2+1"},
+   {"code": "MME309a & MME309aL", "title": "Computational Methods in Materials Engineering", "credits": "1+2"},
+   {"code": "MME316 & MME316L", "title": "Corrosion and Corrosion Control", "credits": "3+1"},
+   {"code": "MME323", "title": "Iron and Steel Making Processes", "credits": "3+0"},
+   {"code": "MME306a", "title": "Industrial and Financial Management", "credits": "2+0"}
+  ]},
+  {"semester": 7, "courses": [
+   {"code": "MME423a", "title": "Solidification of Metals and Alloys", "credits": "2+0"},
+   {"code": "MME422b", "title": "Advanced Ceramics", "credits": "3+0"},
+   {"code": "MME429", "title": "Metal Working and Removal Processes", "credits": "3+0"},
+   {"code": null, "title": "MME Elective 01", "credits": "2+0"},
+   {"code": null, "title": "MME Elective 02", "credits": "2+0"},
+   {"code": "MME417", "title": "Internship", "credits": "0+0"},
+   {"code": "MME424", "title": "Final Year Project-I", "credits": "0+3"}
+  ]},
+  {"semester": 8, "courses": [
+   {"code": "MME403a", "title": "Composite Materials", "credits": "2+0"},
+   {"code": null, "title": "MME Elective 03", "credits": "2+0"},
+   {"code": null, "title": "MME Elective 04", "credits": "2+0"},
+   {"code": null, "title": "MME Elective 05", "credits": "2+0"},
+   {"code": null, "title": "MME Elective 06", "credits": "2+0"},
+   {"code": null, "title": "MME Elective 07", "credits": "2+0"},
+   {"code": "MME425", "title": "Final Year Project-II", "credits": "0+3"}
+  ]}
+ ]},
+ {"slug": "bsc-materials-science", "name": "BSc Materials Science", "level": "Bachelor", "offeredBy": "Department of Metallurgical and Materials Engineering", "catalogueYear": "Session 2025 onwards", "totalCredits": null, "note": null, "source": "https://mme.uet.edu.pk/undergraduate-programs/", "checked": "2026-12-30", "semesters": [
+  {"semester": 1, "courses": [
+   {"code": "PHY114 & PHY114L", "title": "Applied Physics", "credits": "2+1"},
+   {"code": "IS104", "title": "Islamic Studies / Ethics", "credits": "2+0"},
+   {"code": "HU102", "title": "Functional English", "credits": "3+0"},
+   {"code": "MAT111", "title": "Introduction to Materials Science", "credits": "3+0"},
+   {"code": "MME107 & MME107L", "title": "Applications of ICT", "credits": "2+1"},
+   {"code": "MA154", "title": "Quantitative Reasoning-I", "credits": "3+0"},
+   {"code": "IS109/212L", "title": "Fehm-e-Quran-I / Social Ethics-I", "credits": "0+1"}
+  ]},
+  {"semester": 2, "courses": [
+   {"code": "IS111", "title": "Pakistan Studies", "credits": "2+0"},
+   {"code": "CY151 & CY151L", "title": "Material Chemistry-I", "credits": "2+1"},
+   {"code": "MAT112 & MAT112L", "title": "Physics of Materials", "credits": "3+1"},
+   {"code": "HU111", "title": "Communication Skills", "credits": "3+0"},
+   {"code": "MA259", "title": "Quantitative Reasoning-II", "credits": "3+0"},
+   {"code": "CS103 & CS103L", "title": "Introduction to Computer Programming for Data Science", "credits": "2+1"},
+   {"code": "HU003", "title": "International Language", "credits": "0+0"}
+  ]},
+  {"semester": 3, "courses": [
+   {"code": "IS203", "title": "Ideology and Constitution of Pakistan", "credits": "2+0"},
+   {"code": "MAT216", "title": "Materials Thermodynamics", "credits": "3+0"},
+   {"code": "HU212", "title": "Civics and Community Engagement", "credits": "2+0"},
+   {"code": "MAT211 & MAT211L", "title": "Occupational Safety Management", "credits": "2+1"},
+   {"code": "MAT212 & MAT212L", "title": "Polymer Science", "credits": "3+1"},
+   {"code": "HUxxx/MGTxxx", "title": "Humanities Elective-I", "credits": "2+0"}
+  ]},
+  {"semester": 4, "courses": [
+   {"code": "MAT213 & MAT213L", "title": "Solid State Phase Transformations", "credits": "3+1"},
+   {"code": "MAT214 & MAT214L", "title": "Computational Materials Science", "credits": "1+2"},
+   {"code": "MAT215", "title": "Mechanical Properties of Materials", "credits": "3+0"},
+   {"code": "HUxxx/MGTxxx", "title": "Humanities Elective-II", "credits": "2+0"},
+   {"code": "IS209/213L", "title": "Fehm-e-Quran-II / Social Ethics-II", "credits": "0+1"},
+   {"code": "MME209 & MME209L", "title": "Electrical and Magnetic Materials", "credits": "2+1"}
+  ]},
+  {"semester": 5, "courses": [
+   {"code": "MAT311 & MAT311L", "title": "Ceramics and Glasses", "credits": "3+1"},
+   {"code": "MAT312", "title": "Materials Characterization", "credits": "3+0"},
+   {"code": "MAT313", "title": "Theory of Solidification", "credits": "3+0"},
+   {"code": "MME317", "title": "Entrepreneurship", "credits": "2+0"},
+   {"code": "MAT314 & MAT314L", "title": "Corrosion Science", "credits": "3+1"}
+  ]},
+  {"semester": 6, "courses": [
+   {"code": "MAT315", "title": "Science of Nanomaterials", "credits": "3+0"},
+   {"code": "MAT316", "title": "Surface Chemistry", "credits": "3+0"},
+   {"code": "MAT310", "title": "Machine Learning in Materials Science", "credits": "2+1"},
+   {"code": "MAT317", "title": "Financial Management", "credits": "3+0"},
+   {"code": "MAT318", "title": "Chemistry of Metal Extraction", "credits": "3+0"}
+  ]},
+  {"semester": 7, "courses": [
+   {"code": "MAT411", "title": "Materials for Energy Conversion", "credits": "3+0"},
+   {"code": "MAT421", "title": "Advanced Ceramics", "credits": "3+0"},
+   {"code": null, "title": "MAT Elective-1", "credits": "2+0"},
+   {"code": null, "title": "MAT Elective-2", "credits": "2+0"},
+   {"code": null, "title": "MAT Elective-3", "credits": "2+0"},
+   {"code": "MAT415", "title": "Internship", "credits": "0+3"},
+   {"code": "MAT403", "title": "Composite Materials", "credits": "3+0"}
+  ]},
+  {"semester": 8, "courses": [
+   {"code": null, "title": "MAT Elective-4", "credits": "2+0"},
+   {"code": null, "title": "MAT Elective-5", "credits": "2+0"},
+   {"code": null, "title": "MAT Elective-6", "credits": "2+0"},
+   {"code": null, "title": "MAT Elective-7", "credits": "2+0"},
+   {"code": null, "title": "MAT Elective-8", "credits": "2+0"},
+   {"code": null, "title": "MAT Elective-9", "credits": "2+0"},
+   {"code": "MAT410", "title": "Capstone Project", "credits": "0+3"}
+  ]}
+ ]},
+ {"slug": "bsc-mechatronics-and-control-engineering", "name": "BSc Mechatronics and Control Engineering", "level": "Bachelor", "offeredBy": "Department of Mechatronics and Control Engineering, Faisalabad Campus", "catalogueYear": "Session 2025", "totalCredits": 134, "note": "This is the Session 2025 semester plan published by the Faisalabad campus; the main campus page last showed its 2024 plan.", "source": "https://mmmfsd.uet.edu.pk/wp-content/uploads/2026/04/BSc-MCE-Curriculum-Session-2025.pdf", "checked": "2026-12-30", "semesters": [
+  {"semester": 1, "courses": [
+   {"code": "MCT-121 & MCT-121L", "title": "Electric Circuits", "credits": "3+1"},
+   {"code": "MCT-111 & MCT-111L", "title": "Engineering Graphics and Drawing", "credits": "1+2"},
+   {"code": "ME-100L", "title": "Workshop Practice", "credits": "0+1"},
+   {"code": "MA-113", "title": "Calculus and Analytic Geometry", "credits": "3+0"},
+   {"code": "MCT-107 & MCT-107L", "title": "Application of Information and Communication Technologies", "credits": "1+2"},
+   {"code": "IS-104", "title": "Islamic Studies", "credits": "2+0"}
+  ]},
+  {"semester": 2, "courses": [
+   {"code": "MCT-113 & MCT-113L", "title": "Manufacturing Processes", "credits": "3+1"},
+   {"code": "MCT-117 & MCT-117L", "title": "Engineering Mechanics", "credits": "3+1"},
+   {"code": "MCT-122 & MCT-122L", "title": "Electronic Devices and Circuits", "credits": "3+1"},
+   {"code": "HU-111", "title": "Communication Skills", "credits": "3+0"},
+   {"code": "MA-225", "title": "Differential Equations and Transforms", "credits": "3+0"}
+  ]},
+  {"semester": 3, "courses": [
+   {"code": "MCT-213 & MCT-213L", "title": "Mechanisms", "credits": "2+1"},
+   {"code": "MCT-241 & MCT-241L", "title": "Digital Logic Design", "credits": "3+1"},
+   {"code": "MCT-245 & MCT-245L", "title": "Advanced Computing", "credits": "1+2"},
+   {"code": "EE-204 & EE-204L", "title": "Electrical Machinery", "credits": "2+1"},
+   {"code": "MA-129", "title": "Vector and Complex Analysis", "credits": "3+0"},
+   {"code": "IS-111", "title": "Pakistan Studies", "credits": "2+0"}
+  ]},
+  {"semester": 4, "courses": [
+   {"code": "MCT-216 & MCT-216L", "title": "Machine Design and Elements", "credits": "3+1"},
+   {"code": "MCT-244 & MCT-244L", "title": "Signal Processing", "credits": "2+1"},
+   {"code": "MCT-236 & MCT-236L", "title": "Embedded Systems-I", "credits": "3+1"},
+   {"code": "MA-234", "title": "Linear Algebra", "credits": "3+0"},
+   {"code": "IS-203", "title": "Ideology and Constitution of Pakistan", "credits": "2+0"},
+   {"code": "IS-109", "title": "Fehm-e-Quran-I / Social Ethics-I (for non-Muslims)", "credits": "0+1"}
+  ]},
+  {"semester": 5, "courses": [
+   {"code": "MCT-361 & MCT-361L", "title": "Hydraulics and Pneumatics", "credits": "2+1"},
+   {"code": "MCT-331 & MCT-331L", "title": "Modeling and Simulation", "credits": "3+1"},
+   {"code": "MCT-339 & MCT-339L", "title": "Embedded Systems-II", "credits": "3+1"},
+   {"code": "MCT-335 & MCT-335L", "title": "Instrumentation and Measurements", "credits": "2+1"},
+   {"code": "MA-343", "title": "Applied Probability and Statistics", "credits": "3+0"},
+   {"code": "MGT-318", "title": "Entrepreneurship and Management", "credits": "2+0"}
+  ]},
+  {"semester": 6, "courses": [
+   {"code": "MCT-xxx", "title": "Elective I", "credits": "2+1"},
+   {"code": "MCT-333 & MCT-333L", "title": "Control Systems-I", "credits": "3+1"},
+   {"code": "MCT-352 & MCT-352L", "title": "Robotics", "credits": "3+1"},
+   {"code": "MCT-343 & MCT-343L", "title": "Data Sciences and Analytics", "credits": "3+1"},
+   {"code": "MCT-307", "title": "Product Design", "credits": "2+0"},
+   {"code": "MCT-309", "title": "Internship", "credits": "0+0"},
+   {"code": "IS-209", "title": "Fehm-e-Quran-II / Social Ethics-II (for non-Muslims)", "credits": "0+1"}
+  ]},
+  {"semester": 7, "courses": [
+   {"code": "MCT-xxx", "title": "Elective II", "credits": "2+1"},
+   {"code": "MCT-434 & MCT-434L", "title": "Industrial Automation", "credits": "2+1"},
+   {"code": "MCT-435", "title": "Control Systems-II", "credits": "3+0"},
+   {"code": "MGT-xxx", "title": "Social Science Elective", "credits": "2+0"},
+   {"code": "HU-221", "title": "Technical Writing & Presentation Skills", "credits": "3+0"},
+   {"code": "MCT-498", "title": "Final Project-I", "credits": "0+3"}
+  ]},
+  {"semester": 8, "courses": [
+   {"code": "MCT-xxx", "title": "Elective III", "credits": "3+0"},
+   {"code": "MGT-320", "title": "Project Management in Engineering", "credits": "2+0"},
+   {"code": "MGT-110", "title": "Social Responsibility", "credits": "2+0"},
+   {"code": "MCT-400L", "title": "Occupational Health and Safety", "credits": "0+1"},
+   {"code": "MCT-499", "title": "Final Project-II", "credits": "0+3"}
+  ]}
+ ]},
+ {"slug": "bsc-industrial-and-manufacturing-engineering", "name": "BSc Industrial and Manufacturing Engineering", "level": "Bachelor", "offeredBy": "Department of Industrial and Manufacturing Engineering", "catalogueYear": "Session 2024 and onwards", "totalCredits": null, "note": "An internship (IME-301L, no credits) is taken in the summer before the 7th semester.", "source": "https://ime.uet.edu.pk/wp-content/uploads/2024/11/Revised-Curriculum-for-Intake-Session-2024-and-onwards.pdf", "checked": "2026-12-30", "semesters": [
+  {"semester": 1, "courses": [
+   {"code": "HU-111L", "title": "Communication Skills", "credits": "0+1"},
+   {"code": "MA-113", "title": "Calculus and Analytic Geometry", "credits": "3+0"},
+   {"code": "CSC-106 & CSC-106L", "title": "Applications of ICT", "credits": "2+1"},
+   {"code": "IS-102", "title": "Islamic Studies/Ethics", "credits": "3+0"},
+   {"code": "IME-131 & IME-131L", "title": "Engineering Mechanics", "credits": "2+1"},
+   {"code": "HU-XXX", "title": "Arts and Humanities Elective", "credits": "2+0"},
+   {"code": "IME-161 & IME-161L", "title": "Engineering Drawing and Graphics", "credits": "1+1"}
+  ]},
+  {"semester": 2, "courses": [
+   {"code": "MA-116", "title": "Linear Algebra and Differential Equations", "credits": "3+0"},
+   {"code": "IS-202", "title": "Ideology and Constitution of Pakistan", "credits": "3+0"},
+   {"code": "QT-101/SC-101", "title": "Translation of Holy Quran-I / Social Ethics", "credits": "1+0"},
+   {"code": "CS-103 & CS-103L", "title": "Introduction to Computer Programming for Data Science", "credits": "2+1"},
+   {"code": "IME-141 & IME-141L", "title": "Introduction to ThermoFluids", "credits": "3+1"},
+   {"code": "IME-111 & IME-111L", "title": "Industrial Materials", "credits": "2+1"},
+   {"code": "ME-100L", "title": "Workshop Practice", "credits": "0+1"}
+  ]},
+  {"semester": 3, "courses": [
+   {"code": "MA-244 & MA-244L", "title": "Probability & Statistics", "credits": "2+1"},
+   {"code": "HU-200", "title": "Technical Report Writing", "credits": "3+0"},
+   {"code": "IME-231 & IME-231L", "title": "Mechanics of Materials", "credits": "2+1"},
+   {"code": "IME-221 & IME-221L", "title": "Manufacturing Processes-I", "credits": "3+1"},
+   {"code": "IME-251", "title": "Occupational Health, Safety and Environment", "credits": "2+0"},
+   {"code": "EE-215 & EE-215L", "title": "Basic Industrial Electronics", "credits": "2+1"}
+  ]},
+  {"semester": 4, "courses": [
+   {"code": "QT-201/SC-201", "title": "Translation of Holy Quran-II / Social Ethics", "credits": "1+0"},
+   {"code": "MA-259", "title": "Quantitative Reasoning-II", "credits": "3+0"},
+   {"code": "HU-212", "title": "Civics and Community Engagement", "credits": "2+0"},
+   {"code": "IME-261 & IME-261L", "title": "Machine Design and CAD", "credits": "2+1"},
+   {"code": "IME-232 & IME-232L", "title": "Mechanics of Machines", "credits": "2+1"},
+   {"code": "IME-252", "title": "Environment and Sustainability", "credits": "2+0"},
+   {"code": "MA-346", "title": "Numerical Methods", "credits": "3+0"}
+  ]},
+  {"semester": 5, "courses": [
+   {"code": "MGT-320", "title": "Project Management in Engineering", "credits": "2+0"},
+   {"code": "QT-301/SC-301", "title": "Translation of Holy Quran-III / Social Ethics", "credits": "1+0"},
+   {"code": null, "title": "Social Science Elective", "credits": "2+0"},
+   {"code": null, "title": "Management Science Elective", "credits": "2+0"},
+   {"code": "IME-351 & IME-351L", "title": "Human Factors Engineering", "credits": "3+1"},
+   {"code": "IME-352", "title": "Production Planning & Control", "credits": "3+0"},
+   {"code": "IME-321 & IME-321L", "title": "Manufacturing Processes-II", "credits": "3+1"}
+  ]},
+  {"semester": 6, "courses": [
+   {"code": "IME-356", "title": "Entrepreneurship", "credits": "2+0"},
+   {"code": "IME-373 & IME-373L", "title": "Optimization Techniques for Engineers", "credits": "2+1"},
+   {"code": "IME-357 & IME-357L", "title": "Industrial Repair and Maintenance", "credits": "2+1"},
+   {"code": "IME-361 & IME-361L", "title": "Instrumentation and Control", "credits": "2+1"},
+   {"code": "IME-362 & IME-362L", "title": "CAD/CAM", "credits": "3+1"},
+   {"code": "IME-358", "title": "Operations and Supply Chain Management", "credits": "3+0"}
+  ]},
+  {"semester": 7, "courses": [
+   {"code": "QT-401/SC-401", "title": "Translation of Holy Quran-IV / Social Ethics", "credits": "1+0"},
+   {"code": "IME-481 & IME-481L", "title": "Metrology & Quality Control", "credits": "3+1"},
+   {"code": "IME-491 & IME-491L", "title": "Computer Simulations of Manufacturing Systems", "credits": "2+1"},
+   {"code": "IME-XXX", "title": "Elective-I", "credits": "3+0"},
+   {"code": "MCT-434 & MCT-434L", "title": "Industrial Automation", "credits": "2+1"},
+   {"code": "IME-401L", "title": "Final Year Project-I", "credits": "0+3"}
+  ]},
+  {"semester": 8, "courses": [
+   {"code": "IME-XXX", "title": "Elective-II", "credits": "3+1"},
+   {"code": "IME-XXX", "title": "Elective-III", "credits": "3+1"},
+   {"code": "IME-XXX", "title": "Elective-IV", "credits": "3"},
+   {"code": "IME-XXX", "title": "Elective-V", "credits": "3"},
+   {"code": "IME-402L", "title": "Final Year Project-II", "credits": "0+3"},
+   {"code": "HU-003", "title": "International Language", "credits": "0+0"}
+  ]}
+ ]},
+ {"slug": "bsc-civil-engineering", "name": "BSc Civil Engineering", "level": "Bachelor", "offeredBy": "Department of Civil Engineering", "catalogueYear": "Session 2024 and onwards", "totalCredits": 140, "note": "The Survey Camp and the 6-8 week internship carry no credits but must be passed to graduate.", "source": "https://civil.uet.edu.pk/undergraduate-programs/", "checked": "2026-12-30", "semesters": [
+  {"semester": 1, "courses": [
+   {"code": "CE-104A", "title": "Civil Engineering Materials", "credits": "2+0"},
+   {"code": "CE-105A", "title": "Engineering Drawing", "credits": "1+2"},
+   {"code": "CE-102A", "title": "Engineering Mechanics", "credits": "2+1"},
+   {"code": "MA-111", "title": "Applied Mathematics-I", "credits": "3+0"},
+   {"code": "PHY-124", "title": "Applied Physics and Electro-mechanical Fundamentals", "credits": "2+1"},
+   {"code": "MinE-170A", "title": "Geology for Engineers", "credits": "2+0"},
+   {"code": "QT-101", "title": "Translation of the Holy Quran-I", "credits": "1+0"}
+  ]},
+  {"semester": 2, "courses": [
+   {"code": "CE-101A", "title": "Engineering Surveying", "credits": "2+1"},
+   {"code": "CE-150A", "title": "Computer Programming and Application of ICT", "credits": "2+1"},
+   {"code": "CE-111A", "title": "Mechanics of Solids-I", "credits": "2+1"},
+   {"code": "HU-111L", "title": "Communication Skills", "credits": "0+1"},
+   {"code": "IS-102", "title": "Islamic Studies/Ethics", "credits": "3+0"},
+   {"code": "MA-112", "title": "Applied Mathematics-II", "credits": "3+0"},
+   {"code": "ME-100L", "title": "Workshop Practice", "credits": "0+1"}
+  ]},
+  {"semester": 3, "courses": [
+   {"code": "CE-201A", "title": "Surveying and Geo-Informatics", "credits": "3+1"},
+   {"code": "CE-231A", "title": "Fluid Mechanics", "credits": "3+1"},
+   {"code": "MA-346", "title": "Numerical Methods", "credits": "3+0"},
+   {"code": "IS-202", "title": "Ideology and Constitution of Pakistan & Islamic Studies", "credits": "3+0"},
+   {"code": "CE-208A", "title": "Quantity Surveying and Project Planning", "credits": "1+1"},
+   {"code": "CE-209A", "title": "Professional Ethics and Community Engagement", "credits": "2+0"}
+  ]},
+  {"semester": 4, "courses": [
+   {"code": "CE-205A", "title": "Computer Graphics and Building Information Modeling (BIM)", "credits": "0+2"},
+   {"code": "CE-207A", "title": "Economics for Engineers", "credits": "2+0"},
+   {"code": "CE-211A", "title": "Structural Analysis-I", "credits": "3+0"},
+   {"code": "CE-221A", "title": "Soil Mechanics", "credits": "2+1"},
+   {"code": "ATP-201", "title": "Introduction to Architecture and Town Planning", "credits": "2+0"},
+   {"code": "QT-201", "title": "Translation of the Holy Quran-II", "credits": "1+0"},
+   {"code": "CE-236A", "title": "Engineering Hydrology", "credits": "2+1"},
+   {"code": "CE-200A", "title": "Occupational Health & Safety", "credits": "0+1"},
+   {"code": "CE-100A", "title": "Survey Camp (non-credit)", "credits": "0"}
+  ]},
+  {"semester": 5, "courses": [
+   {"code": "CE-301A", "title": "Construction Project Management", "credits": "2+0"},
+   {"code": "CE-311A", "title": "Structural Analysis-II", "credits": "2+0"},
+   {"code": "CE-313A", "title": "Steel Structures", "credits": "3+1"},
+   {"code": "CE-321A", "title": "Geotechnical Engineering", "credits": "3+1"},
+   {"code": "CE-302A", "title": "Construction Engineering", "credits": "2+0"},
+   {"code": "HU-300", "title": "Technical Report Writing", "credits": "3+0"},
+   {"code": "QT-301", "title": "Translation of the Holy Quran-III", "credits": "1+0"}
+  ]},
+  {"semester": 6, "courses": [
+   {"code": "CE-312A", "title": "Mechanics of Solids-II", "credits": "3+1"},
+   {"code": "CE-314A", "title": "Reinforced Concrete Design-I", "credits": "3+1"},
+   {"code": "CE-331A", "title": "Advanced Fluid Mechanics", "credits": "3+1"},
+   {"code": "MA-356", "title": "Probability and Statistics in Engineering", "credits": "2+0"},
+   {"code": "Mgt-319", "title": "Entrepreneurship for Engineers", "credits": "2+0"},
+   {"code": "CE-323A", "title": "Foundation Engineering", "credits": "2+0"},
+   {"code": "CE-300A", "title": "Internship, 6-8 weeks (non-credit)", "credits": "0"}
+  ]},
+  {"semester": 7, "courses": [
+   {"code": "CE-401A", "title": "Structural Engineering", "credits": "3+0"},
+   {"code": "CE-411A", "title": "Reinforced Concrete Design-II", "credits": "3+1"},
+   {"code": "CE-421A", "title": "Transportation Engineering", "credits": "3+1"},
+   {"code": "CE-434A", "title": "Hydraulic Engineering", "credits": "3+1"},
+   {"code": "CE-499A", "title": "FYDP-I", "credits": "0+3"}
+  ]},
+  {"semester": 8, "courses": [
+   {"code": "CE-431A", "title": "Irrigation Engineering", "credits": "3+1"},
+   {"code": "CE-412A", "title": "Computer Aided Design of Structures", "credits": "1+2"},
+   {"code": "CE-423A", "title": "Pavement Analysis and Design", "credits": "2+0"},
+   {"code": "ENE-440", "title": "Environmental Engineering", "credits": "3+1"},
+   {"code": "QT-401", "title": "Translation of the Holy Quran-IV", "credits": "1+0"},
+   {"code": "CE-499A", "title": "FYDP-II", "credits": "0+3"}
+  ]}
+ ]},
+ {"slug": "bbit", "name": "Bachelor of Business and Information Technology (BBIT)", "level": "Bachelor", "offeredBy": "Institute of Business and Management", "catalogueYear": null, "totalCredits": null, "note": "The page gives 135-139 credits for the whole program, depending on how many free elective credits you take.", "source": "https://ibm.uet.edu.pk/bbit/", "checked": "2026-12-30", "semesters": [
+  {"semester": 1, "courses": [
+   {"code": "HU 102", "title": "Functional English", "credits": "3+0"},
+   {"code": "MA 154 / MA 151", "title": "Quantitative Reasoning-I or Business Mathematics", "credits": "3+0"},
+   {"code": "CSC 100 / BIT 101", "title": "Applications of Information and Communication Technologies or Digital Toolbox for Business", "credits": "3"},
+   {"code": "BUS 101", "title": "Microeconomics", "credits": "3+0"},
+   {"code": "BUS 162", "title": "Business and Society", "credits": "3+0"},
+   {"code": "BUS 161", "title": "Academic and Professional Development-I", "credits": "1+0"},
+   {"code": "QT 101", "title": "Translation of Holy Quran-I", "credits": "1+0"}
+  ]},
+  {"semester": 2, "courses": [
+   {"code": "HU 211", "title": "Business Communication", "credits": "3+0"},
+   {"code": "MA 259 / MA 257", "title": "Quantitative Reasoning-II or Business Statistics", "credits": "3+0"},
+   {"code": "BIT 172 / CS 103", "title": "Introduction to Programming or Introduction of Computer Programming for Data Science", "credits": "2+1"},
+   {"code": "BUS 102", "title": "Macroeconomics", "credits": "3+0"},
+   {"code": "BUS 131", "title": "Principles of Management", "credits": "3+0"},
+   {"code": "IS 102", "title": "Islamic Studies / Ethics", "credits": "3+0"}
+  ]},
+  {"semester": 3, "courses": [
+   {"code": "HU 200", "title": "Technical Report Writing", "credits": "3+0"},
+   {"code": "BIT 271", "title": "Object Oriented Programming", "credits": "2+1"},
+   {"code": "BIT 275", "title": "Data Communication and Computer Networking", "credits": "3+0"},
+   {"code": "BUS 111", "title": "Principles of Accounting", "credits": "3+0"},
+   {"code": "BUS 231", "title": "Human Resource Management", "credits": "3+0"},
+   {"code": "BUS 261", "title": "Academic and Professional Development-II", "credits": "1+0"},
+   {"code": "QT 201", "title": "Translation of Holy Quran-II", "credits": "1+0"}
+  ]},
+  {"semester": 4, "courses": [
+   {"code": "BIT 272", "title": "Database Systems", "credits": "2+1"},
+   {"code": "BIT 277", "title": "Data Structures and Algorithms", "credits": "3+0"},
+   {"code": "BUS 262", "title": "World Today", "credits": "3+0"},
+   {"code": "BUS 211", "title": "Managerial Accounting", "credits": "3+0"},
+   {"code": "BUS 232", "title": "Organizational Behavior", "credits": "3+0"},
+   {"code": "IS 202", "title": "Ideology and Constitution of Pakistan", "credits": "3+0"}
+  ]},
+  {"semester": 5, "courses": [
+   {"code": "BUS 362", "title": "Research Methods for Social Sciences", "credits": "3+0"},
+   {"code": "BIT 366", "title": "Web Development", "credits": "3+0"},
+   {"code": "BIT 361", "title": "Software Engineering", "credits": "3+0"},
+   {"code": "BUS 321", "title": "Business Finance", "credits": "2+1"},
+   {"code": "BUS 241", "title": "Principles of Marketing", "credits": "3+0"},
+   {"code": "BUS 361", "title": "Academic & Professional Development-III", "credits": "1+0"},
+   {"code": "QT 301", "title": "Translation of Holy Quran-III", "credits": "1+0"}
+  ]},
+  {"semester": 6, "courses": [
+   {"code": "BIT 302", "title": "Enterprise Systems", "credits": "3+0"},
+   {"code": "BIT 303", "title": "E-Commerce", "credits": "3+0"},
+   {"code": "BUS 322", "title": "Financial Management", "credits": "3+0"},
+   {"code": "BUS 342", "title": "Marketing Management", "credits": "3+0"},
+   {"code": "BUS 352", "title": "Supply Chain Management", "credits": "3+0"},
+   {"code": "BUS 263", "title": "Law and Society", "credits": "3+0"}
+  ]},
+  {"semester": 7, "courses": [
+   {"code": null, "title": "Elective-I", "credits": "3+0"},
+   {"code": null, "title": "Elective-II", "credits": "3+0"},
+   {"code": "BUS 471", "title": "Entrepreneurship", "credits": "3+0"},
+   {"code": null, "title": "Free Elective-I", "credits": null},
+   {"code": "BUS 461", "title": "Academic & Professional Development-IV", "credits": "1+0"},
+   {"code": "QT 401", "title": "Translation of Holy Quran-IV", "credits": "1+0"},
+   {"code": "BIT 498", "title": "Experiential Learning-I (Internship)", "credits": "3+0"}
+  ]},
+  {"semester": 8, "courses": [
+   {"code": "BUS 431", "title": "Strategic Management", "credits": "3+0"},
+   {"code": "HU 400", "title": "International Language", "credits": "3+0"},
+   {"code": null, "title": "Elective-III", "credits": "3+0"},
+   {"code": null, "title": "Free Elective-II", "credits": null},
+   {"code": "BIT 499", "title": "Experiential Learning-II (Project)", "credits": "3+0"}
+  ]}
+ ]},
+ {"slug": "bba", "name": "Bachelor of Business Administration (BBA)", "level": "Bachelor", "offeredBy": "Institute of Business and Management", "catalogueYear": null, "totalCredits": null, "note": "The page gives 126-132 credits for the whole program, depending on how many free elective credits you take.", "source": "https://ibm.uet.edu.pk/bba/", "checked": "2026-12-30", "semesters": [
+  {"semester": 1, "courses": [
+   {"code": "HU 102", "title": "Functional English", "credits": "3+0"},
+   {"code": "CSC 100 / BIT 101", "title": "Applications of Information and Communication Technologies or Digital Toolbox for Business", "credits": "3"},
+   {"code": "BUS 101", "title": "Microeconomics", "credits": "3+0"},
+   {"code": "BUS 111", "title": "Principles of Accounting", "credits": "3+0"},
+   {"code": "BUS 162", "title": "Business and Society", "credits": "3+0"},
+   {"code": "BUS 161", "title": "Academic and Professional Development-I", "credits": "1+0"}
+  ]},
+  {"semester": 2, "courses": [
+   {"code": "HU 211", "title": "Business Communication", "credits": "3+0"},
+   {"code": "BUS 102", "title": "Macroeconomics", "credits": "3+0"},
+   {"code": "BUS 112", "title": "Financial Accounting", "credits": "3+0"},
+   {"code": "BUS 131", "title": "Principles of Management", "credits": "3+0"},
+   {"code": "IS 102", "title": "Islamic Studies / Ethics", "credits": "3+0"},
+   {"code": "QT 101", "title": "Translation of Holy Quran-I", "credits": "1+0"}
+  ]},
+  {"semester": 3, "courses": [
+   {"code": "HU 200", "title": "Technical Report Writing", "credits": "3+0"},
+   {"code": "MA 154 / MA 151", "title": "Quantitative Reasoning-I or Business Mathematics", "credits": "3+0"},
+   {"code": "BUS 262", "title": "World Today", "credits": "3+0"},
+   {"code": "BUS 231", "title": "Human Resource Management", "credits": "3+0"},
+   {"code": "IS 202", "title": "Ideology and Constitution of Pakistan", "credits": "3+0"},
+   {"code": "BUS 261", "title": "Academic and Professional Development-II", "credits": "1+0"}
+  ]},
+  {"semester": 4, "courses": [
+   {"code": "MA 259 / MA 257", "title": "Quantitative Reasoning-II or Business Statistics", "credits": "3+0"},
+   {"code": "BUS 212", "title": "Cost Accounting", "credits": "3+0"},
+   {"code": "BUS 232", "title": "Organizational Behavior", "credits": "3+0"},
+   {"code": "BUS 241", "title": "Principles of Marketing", "credits": "3+0"},
+   {"code": "BUS 263", "title": "Law and Society", "credits": "3+0"},
+   {"code": "QT 201", "title": "Translation of Holy Quran-II", "credits": "1+0"}
+  ]},
+  {"semester": 5, "courses": [
+   {"code": "BUS 321", "title": "Business Finance", "credits": "3+0"},
+   {"code": "BUS 342", "title": "Marketing Management", "credits": "3+0"},
+   {"code": "BUS 351", "title": "Production and Operations Management", "credits": "3+0"},
+   {"code": "BUS 362", "title": "Research Methods for Social Sciences", "credits": "3+0"},
+   {"code": null, "title": "Free Elective-I", "credits": null},
+   {"code": "BUS 361", "title": "Academic and Professional Development-III", "credits": "1+0"}
+  ]},
+  {"semester": 6, "courses": [
+   {"code": "BIT 301", "title": "Management Information Systems", "credits": "3+0"},
+   {"code": "BUS 322", "title": "Financial Management", "credits": "3+0"},
+   {"code": "BUS 343", "title": "Digital Marketing", "credits": "3+0"},
+   {"code": "BUS 352", "title": "Supply Chain Management", "credits": "3+0"},
+   {"code": null, "title": "Free Elective-II", "credits": null},
+   {"code": "QT 301", "title": "Translation of Holy Quran-III", "credits": "1+0"}
+  ]},
+  {"semester": 7, "courses": [
+   {"code": "BUS 411", "title": "Taxation Management", "credits": "3+0"},
+   {"code": "BUS 471", "title": "Entrepreneurship", "credits": "3+0"},
+   {"code": null, "title": "Elective-I", "credits": "3+0"},
+   {"code": null, "title": "Elective-II", "credits": "3+0"},
+   {"code": "BUS 498", "title": "Experiential Learning-I (Internship)", "credits": "3+0"},
+   {"code": "BUS 461", "title": "Academic and Professional Development-IV", "credits": "1+0"}
+  ]},
+  {"semester": 8, "courses": [
+   {"code": "HU 400", "title": "International Language", "credits": "3+0"},
+   {"code": "BUS 431", "title": "Strategic Management", "credits": "3+0"},
+   {"code": null, "title": "Elective-III", "credits": "3+0"},
+   {"code": null, "title": "Elective-IV", "credits": "3+0"},
+   {"code": "BUS 499", "title": "Experiential Learning-II (Project)", "credits": "3+0"},
+   {"code": "QT 401", "title": "Translation of Holy Quran-IV", "credits": "1+0"}
+  ]}
+ ]},
+ {"slug": "b-arch", "name": "Bachelor of Architecture (B.Arch)", "level": "Bachelor", "offeredBy": "Department of Architecture", "catalogueYear": null, "totalCredits": null, "note": "Five-year degree. The credit figures printed for the last semester are unclear on the page, so they are left out here.", "source": "https://architecture.uet.edu.pk/programs/undergraduate-programs/", "checked": "2026-12-30", "semesters": [
+  {"semester": 1, "courses": [
+   {"code": "Arch:100", "title": "Foundation Studio-I", "credits": "0+6"},
+   {"code": "Arch:121L", "title": "Visual Communication-I", "credits": "0+3"},
+   {"code": "Arch:180", "title": "Introduction to World Art", "credits": "2+0"},
+   {"code": "MA-234 / MA-114", "title": "Quantitative Reasoning 1 / Applied Mathematics", "credits": "3+0"},
+   {"code": "HU-102", "title": "Functional English", "credits": "3+0"},
+   {"code": "QT-101", "title": "Translation of the Holy Quran", "credits": "1+0"}
+  ]},
+  {"semester": 2, "courses": [
+   {"code": "Arch:110", "title": "Foundation Studio-II", "credits": "0+6"},
+   {"code": "Arch:122", "title": "History of Architecture-I", "credits": "2+0"},
+   {"code": "Arch:120", "title": "Materials and Construction-I", "credits": "1+1"},
+   {"code": "Arch:124L", "title": "Visual Communication-II", "credits": "0+3"},
+   {"code": "PHY-102", "title": "Physics for Architectural Engineers", "credits": "2+1"},
+   {"code": "IS-102", "title": "Islamic Studies", "credits": "3+0"}
+  ]},
+  {"semester": 3, "courses": [
+   {"code": "Arch:200", "title": "Architectural Design Studio-I", "credits": "0+6"},
+   {"code": "Arch:220", "title": "Structural Systems-I", "credits": "1+1"},
+   {"code": "Arch:221", "title": "Environmental Control Systems", "credits": "2+0"},
+   {"code": "Arch:222L", "title": "Computer Applications in Architecture-I", "credits": "0+3"},
+   {"code": "Arch:223", "title": "Materials and Construction-II", "credits": "1+1"},
+   {"code": "MA-259 / MA-141", "title": "Quantitative Reasoning 2 / Applied Statistics", "credits": "3+0"},
+   {"code": "CS103 / CE-150A", "title": "Introduction to Computer Programming for Data Science / Computer Programming and Applications of ICT", "credits": "2+1"},
+   {"code": "QT-201", "title": "Translation of the Holy Quran", "credits": "1+0"}
+  ]},
+  {"semester": 4, "courses": [
+   {"code": "Arch:210", "title": "Architectural Design Studio-II", "credits": "0+6"},
+   {"code": "Arch:224", "title": "History of Architecture-II", "credits": "2+0"},
+   {"code": "Arch:225", "title": "Structural Systems-II", "credits": "1+1"},
+   {"code": "Arch:226L", "title": "Computer Applications in Architecture-II", "credits": "0+3"},
+   {"code": "IS-202", "title": "Ideology and Constitution of Pakistan", "credits": "3+0"}
+  ]},
+  {"semester": 5, "courses": [
+   {"code": "Arch:300", "title": "Architectural Design Studio-III", "credits": "0+6"},
+   {"code": "Arch:320", "title": "Energy Efficient Architecture", "credits": "2+0"},
+   {"code": "Arch:321", "title": "Building Services", "credits": "2+1"},
+   {"code": "Arch:xxx", "title": "Elective-I", "credits": "0+3"},
+   {"code": null, "title": "Interdisciplinary Elective-I", "credits": "2+1"},
+   {"code": "QT-301", "title": "Translation of the Holy Quran", "credits": "1+0"}
+  ]},
+  {"semester": 6, "courses": [
+   {"code": "Arch:310", "title": "Architectural Design Studio-IV", "credits": "0+6"},
+   {"code": "Arch:322L", "title": "Construction Drawings", "credits": "0+2"},
+   {"code": "Arch:323", "title": "Interior Design", "credits": "2+1"},
+   {"code": "Arch:xxx", "title": "Elective-II", "credits": "0+3"},
+   {"code": "HU-221", "title": "Technical Writing and Presentation Skills", "credits": "3+0"},
+   {"code": "Arch:324L", "title": "Internship", "credits": "3"}
+  ]},
+  {"semester": 7, "courses": [
+   {"code": "Arch:400", "title": "Architectural Design Studio-V", "credits": "0+6"},
+   {"code": "Arch:420", "title": "Architectural Theory and Criticism", "credits": "3+0"},
+   {"code": "Arch:421", "title": "Urban Design", "credits": "2+0"},
+   {"code": "Arch:xxx", "title": "Elective-III", "credits": "3+0"},
+   {"code": null, "title": "Interdisciplinary Elective-II", "credits": "2+1"},
+   {"code": "QT-401", "title": "Translation of the Holy Quran", "credits": "1+0"}
+  ]},
+  {"semester": 8, "courses": [
+   {"code": "Arch:410", "title": "Architectural Design Studio-VI", "credits": "0+6"},
+   {"code": "Arch:422", "title": "Urban Design Studio", "credits": "0+2"},
+   {"code": "Arch:xxx", "title": "Elective-IV", "credits": "3+0"},
+   {"code": null, "title": "Interdisciplinary Elective-III", "credits": "3+0"},
+   {"code": "Arch:423", "title": "Conservation of Historic Buildings", "credits": "2+0"}
+  ]},
+  {"semester": 9, "courses": [
+   {"code": "Arch:500", "title": "Thesis Design-I", "credits": "0+4"},
+   {"code": "Arch:520", "title": "Architectural Research Methods & Report Writing", "credits": "2+0"},
+   {"code": "Arch:521", "title": "Landscape Architecture", "credits": "2+1"},
+   {"code": "Arch:xxx", "title": "Elective-V", "credits": "0+3"},
+   {"code": null, "title": "Interdisciplinary Elective-IV", "credits": "3+0"},
+   {"code": "MGT-318", "title": "Entrepreneurship and Management", "credits": "2+0"}
+  ]},
+  {"semester": 10, "courses": [
+   {"code": "Arch:599A", "title": "Thesis Design-II", "credits": null},
+   {"code": "Arch:xxx", "title": "Elective-VI", "credits": null},
+   {"code": "Arch:523", "title": "Architectural Practice and Management", "credits": null},
+   {"code": "MGT-110 / HU-212", "title": "Social Responsibility / Civics and Community Engagement", "credits": null}
+  ]}
+ ]},
+ {"slug": "bsc-mining-engineering", "name": "BSc Mining Engineering", "level": "Bachelor", "offeredBy": "Department of Mining Engineering", "catalogueYear": "2024 onward sessions", "totalCredits": null, "note": null, "source": "https://mining.uet.edu.pk/wp-content/uploads/2024/10/2024-onward-sessions.pdf", "checked": "2026-12-30", "semesters": [
+  {"semester": 1, "courses": [
+   {"code": "MA-113", "title": "Calculus & Analytic Geometry", "credits": "3+0"},
+   {"code": "ME-122L", "title": "Engineering Drawing", "credits": "0+2"},
+   {"code": "MinE-100", "title": "Geology", "credits": "3+1"},
+   {"code": "CSC-100", "title": "Applications of Information and Communications Technologies", "credits": "2+1"},
+   {"code": "ME-100L", "title": "Workshop Practice", "credits": "0+1"},
+   {"code": "IS-102", "title": "Islamic Studies", "credits": "3+0"},
+   {"code": "HU-111L", "title": "Communication Skills", "credits": "0+1"}
+  ]},
+  {"semester": 2, "courses": [
+   {"code": "CS-103", "title": "Introduction of Computer Programming for Data Sciences", "credits": "2+1"},
+   {"code": "EE-197", "title": "Basic Electrical and Electronics Engineering", "credits": "2+1"},
+   {"code": "CY-144", "title": "Physical and Industrial Chemistry", "credits": "2+1"},
+   {"code": null, "title": "Social Science Elective", "credits": "2+0"},
+   {"code": "MinE-122", "title": "Stratigraphy and Structural Geology", "credits": "2+1"},
+   {"code": "MinE-121", "title": "Mining Engineering Fundamentals", "credits": "3+0"},
+   {"code": "QT-101", "title": "Translation of the Holy Quran-I", "credits": "1+0"}
+  ]},
+  {"semester": 3, "courses": [
+   {"code": "MA-228", "title": "Differential Equations", "credits": "3+0"},
+   {"code": "MA-235", "title": "Engineering Mechanics", "credits": "2+1"},
+   {"code": "CE-231", "title": "Fluid Mechanics-I", "credits": "3+1"},
+   {"code": "ME-201", "title": "Applied Thermodynamics", "credits": "2+1"},
+   {"code": "IS-202", "title": "Ideology and Constitution of Pakistan", "credits": "3+0"},
+   {"code": "HU-212", "title": "Civics and Community Engagement", "credits": "2+0"}
+  ]},
+  {"semester": 4, "courses": [
+   {"code": "MA-234", "title": "Linear Algebra", "credits": "3+0"},
+   {"code": "MA-242", "title": "Engineering Statistics", "credits": "3+0"},
+   {"code": "ME-202", "title": "Mechanics of Materials", "credits": "2+0"},
+   {"code": "HU-200", "title": "Technical Report Writing", "credits": "3+0"},
+   {"code": "MinE-241", "title": "Surveying", "credits": "3+2"},
+   {"code": "QT-201", "title": "Translation of the Holy Quran-II", "credits": "1+0"}
+  ]},
+  {"semester": 5, "courses": [
+   {"code": "MinE-350", "title": "Rock Mechanics", "credits": "3+1"},
+   {"code": "MinE-354", "title": "Mineral Exploration and Reserve Estimation", "credits": "3+1"},
+   {"code": "MA-346", "title": "Numerical Methods", "credits": "3+0"},
+   {"code": "MinE-353", "title": "Mine Ventilation", "credits": "3+1"},
+   {"code": "Geo-E-353", "title": "Introduction to GIS and Remote Sensing", "credits": "2+1"}
+  ]},
+  {"semester": 6, "courses": [
+   {"code": "MinE-352", "title": "Mine Power, Drainage and Material Handling", "credits": "3+1"},
+   {"code": "MGT-320", "title": "Project Management in Engineering", "credits": "2+0"},
+   {"code": "MinE-365", "title": "Underground Mine Design", "credits": "3+0"},
+   {"code": "MinE-366", "title": "Surface Mine Design", "credits": "3+0"},
+   {"code": "MinE-364", "title": "Drilling and Blasting", "credits": "3+1"},
+   {"code": "QT-301", "title": "Translation of the Holy Quran-III", "credits": "1+0"},
+   {"code": "MinE-367L", "title": "Mine Design Lab", "credits": "0+1"}
+  ]},
+  {"semester": 7, "courses": [
+   {"code": null, "title": "Technical Elective-Breadth", "credits": "3+0"},
+   {"code": "MinE-471", "title": "Tunneling and Excavation Engineering", "credits": "3+1"},
+   {"code": "MinE-474", "title": "Environmental Management in Mining", "credits": "2+0"},
+   {"code": "MinE-472", "title": "Mineral Processing", "credits": "3+1"},
+   {"code": "MinE-479", "title": "Final Year Design Project-I", "credits": "0+3"}
+  ]},
+  {"semester": 8, "courses": [
+   {"code": "MinE-484", "title": "Mine Hazards, Safety and Health Management", "credits": "3+0"},
+   {"code": "MinE-487L", "title": "Occupational Health and Safety", "credits": "0+1"},
+   {"code": null, "title": "Technical Elective-Depth", "credits": "3+0"},
+   {"code": "MinE-489", "title": "Final Year Design Project-II", "credits": "0+3"},
+   {"code": "QT-401", "title": "Translation of the Holy Quran-IV", "credits": "1+0"},
+   {"code": "CSC-250", "title": "Applications of Artificial Intelligence", "credits": "2+1"}
+  ]}
+ ]},
+ {"slug": "bs-physics", "name": "BS Physics", "level": "Bachelor", "offeredBy": "Department of Physics", "catalogueYear": "2024 onward", "totalCredits": 137, "note": "Pick one optional course from Advanced Electronics, Atmospheric Science and Meteorology, Physics at Nanoscale or Quantum Plasmas.", "source": "https://physics.uet.edu.pk/undergraduate-programs/", "checked": "2026-12-30", "semesters": [
+  {"semester": 1, "courses": [
+   {"code": "PHYS-101 & 101L", "title": "Mechanics & Lab", "credits": "3+1"},
+   {"code": "IS-102", "title": "Islamic Studies/Ethics (for non-Muslims)", "credits": "3+0"},
+   {"code": "MATH-101", "title": "Calculus-I", "credits": "3+0"},
+   {"code": "CS-103 & 103L", "title": "Introduction to Computer Programming for Data Science & Lab", "credits": "2+1"},
+   {"code": "CY-151 & 151L", "title": "Introduction to Physical Chemistry & Lab", "credits": "2+1"}
+  ]},
+  {"semester": 2, "courses": [
+   {"code": "HU-200", "title": "Technical Report Writing", "credits": "3+0"},
+   {"code": "MATH-104", "title": "Calculus-II", "credits": "3+0"},
+   {"code": "PHYS-102 & 102L", "title": "Electricity and Magnetism & Lab", "credits": "3+1"},
+   {"code": "CY-111 & 111L", "title": "Introduction to Analytical Chemistry & Lab", "credits": "2+1"},
+   {"code": "QT-101", "title": "Quran Translation", "credits": "1+0"},
+   {"code": "MATH-105", "title": "Statistics", "credits": "3+0"}
+  ]},
+  {"semester": 3, "courses": [
+   {"code": "PHYS-201 & 201L", "title": "Waves and Oscillations & Lab", "credits": "3+1"},
+   {"code": "PHYS-202", "title": "Heat and Thermodynamics", "credits": "3+0"},
+   {"code": "PHYS-203", "title": "Solid State Physics-I", "credits": "3+0"},
+   {"code": "MATH-204", "title": "Linear Algebra", "credits": "3+0"},
+   {"code": "HU-204", "title": "Foreign Language (Any)", "credits": "3+0"},
+   {"code": "IS-202", "title": "Ideology and Constitution of Pakistan", "credits": "3+0"}
+  ]},
+  {"semester": 4, "courses": [
+   {"code": "HU-111L", "title": "Communication Skills", "credits": "0+1"},
+   {"code": "PHYS-204 & 204L", "title": "Electronics-I & Lab", "credits": "3+1"},
+   {"code": "MATH-205", "title": "Ordinary Differential Equations", "credits": "3+0"},
+   {"code": "PHYS-206", "title": "Classical Mechanics", "credits": "3+0"},
+   {"code": "MGT-107", "title": "Business and Society", "credits": "2+0"},
+   {"code": "QT-201", "title": "Quran Translation", "credits": "1+0"},
+   {"code": "CSC-100 & 100L", "title": "Applications of Information and Communication Technologies", "credits": "2+1"}
+  ]},
+  {"semester": 5, "courses": [
+   {"code": "PHYS-311 & 311L", "title": "Concept of Modern Physics", "credits": "3+1"},
+   {"code": "PHYS-312", "title": "Mathematical Methods of Physics-I", "credits": "3+0"},
+   {"code": "PHYS-313", "title": "Nuclear Physics-I", "credits": "3+0"},
+   {"code": "PHYS-314", "title": "Electrodynamics-I", "credits": "3+0"},
+   {"code": "PHYS-315", "title": "Quantum Mechanics-I", "credits": "3+0"},
+   {"code": "PHYS-316", "title": "Internship", "credits": "3+0"}
+  ]},
+  {"semester": 6, "courses": [
+   {"code": "PHYS-321", "title": "Mathematical Methods of Physics-II", "credits": "3+0"},
+   {"code": "PHYS-322", "title": "Nuclear Physics-II", "credits": "3+0"},
+   {"code": "PHYS-323", "title": "Electrodynamics-II", "credits": "3+0"},
+   {"code": "PHYS-324", "title": "Quantum Mechanics-II", "credits": "3+0"},
+   {"code": "PHYS-325", "title": "Electronics-II", "credits": "3+0"},
+   {"code": "QT-301", "title": "Quran Translation", "credits": "1+0"},
+   {"code": "HU-212", "title": "Civics and Community Engagement", "credits": "2+0"}
+  ]},
+  {"semester": 7, "courses": [
+   {"code": "PHYS-442 & 442L", "title": "Laser Physics & Lab", "credits": "3+1"},
+   {"code": "PHYS-443", "title": "Thermal and Statistical Physics", "credits": "3+0"},
+   {"code": "PHYS-444", "title": "Computational Physics", "credits": "3+0"},
+   {"code": "PHYS-445", "title": "Semiconductor Optoelectronics", "credits": "3+0"},
+   {"code": "PHYS-491 to PHYS-494", "title": "Optional Course (any one)", "credits": "3+0"}
+  ]},
+  {"semester": 8, "courses": [
+   {"code": "PHYS-446", "title": "Solid State Physics-II", "credits": "3+0"},
+   {"code": "PHYS-447", "title": "Health and Medical Physics", "credits": "3+0"},
+   {"code": "PHYS-448", "title": "Plasma Physics", "credits": "3+0"},
+   {"code": "QT-401", "title": "Quran Translation", "credits": "1+0"},
+   {"code": "MGT-349", "title": "Entrepreneurship", "credits": "2+0"},
+   {"code": "PHYS-499", "title": "Capstone Project", "credits": "3+0"}
+  ]}
+ ]},
+ {"slug": "bs-mathematics", "name": "BS Mathematics", "level": "Bachelor", "offeredBy": "Department of Mathematics", "catalogueYear": null, "totalCredits": null, "note": "Year 4 here is the Pure Mathematics option; the Applied and Computational options have some different courses. A 6-8 week internship is compulsory.", "source": "https://mathematics.uet.edu.pk/wp-content/uploads/2024/10/24_UG_Mathematics_F.pdf", "checked": "2026-12-30", "semesters": [
+  {"semester": 1, "courses": [
+   {"code": "MATH-101", "title": "Calculus-I", "credits": "3+0"},
+   {"code": "MATH-102", "title": "Elements of Set Theory and Mathematical Logic", "credits": "3+0"},
+   {"code": "CSC-100 & 100L", "title": "Applications of Information and Communication Technologies", "credits": "2+1"},
+   {"code": "HU-214 / MGT-105", "title": "Psychology / Introduction to Economics", "credits": "2+0"},
+   {"code": "HU-111L", "title": "Communication Skills", "credits": "0+1"},
+   {"code": "IS-102", "title": "Islamic Studies / Ethics for Non-Muslims", "credits": "3+0"},
+   {"code": "PHYS-101 & 101L", "title": "Mechanics", "credits": "3+1"},
+   {"code": "QT-101", "title": "Translation of the Holy Quran-I", "credits": "1+0"}
+  ]},
+  {"semester": 2, "courses": [
+   {"code": "MATH-104", "title": "Calculus-II", "credits": "3+0"},
+   {"code": "MATH-105", "title": "Statistics", "credits": "3+0"},
+   {"code": "CS-103 & 103L", "title": "Introduction of Computer Programming for Data Science", "credits": "2+1"},
+   {"code": "HU-200", "title": "Technical Report Writing", "credits": "3+0"},
+   {"code": "IS-202", "title": "Ideology and Constitution of Pakistan", "credits": "3+0"}
+  ]},
+  {"semester": 3, "courses": [
+   {"code": "MATH-201", "title": "Calculus-III", "credits": "3+0"},
+   {"code": "MATH-203", "title": "Scientific Programming", "credits": "2+1"},
+   {"code": "MATH-204", "title": "Linear Algebra", "credits": "3+0"},
+   {"code": "PHYS-201 & 201L", "title": "Waves and Oscillations", "credits": "3+1"},
+   {"code": "HU-212", "title": "Civics and Community Engagement", "credits": "2+0"},
+   {"code": "HU-204", "title": "Any Foreign Language", "credits": "1+0"}
+  ]},
+  {"semester": 4, "courses": [
+   {"code": "MATH-205", "title": "Ordinary Differential Equations", "credits": "3+0"},
+   {"code": "MATH-206", "title": "Discrete Mathematics", "credits": "3+0"},
+   {"code": "MATH-211", "title": "Operation Research-I", "credits": "3+0"},
+   {"code": "CSC-250 & 250L", "title": "Applications of Artificial Intelligence", "credits": "2+1"},
+   {"code": "PHYS-202", "title": "Heat and Thermodynamics", "credits": "3+0"},
+   {"code": "QT-201", "title": "Translation of the Holy Quran-II", "credits": "1+0"}
+  ]},
+  {"semester": 5, "courses": [
+   {"code": "MATH-301", "title": "Real Analysis-I", "credits": "3+0"},
+   {"code": "MATH-302", "title": "Vector and Tensor Analysis", "credits": "3+0"},
+   {"code": "MATH-303", "title": "Probability", "credits": "3+0"},
+   {"code": "MATH-304", "title": "Topology", "credits": "3+0"},
+   {"code": "MATH-312", "title": "Operation Research-II", "credits": "3+0"},
+   {"code": "MATH-305", "title": "Modern Algebra-I", "credits": "3+0"}
+  ]},
+  {"semester": 6, "courses": [
+   {"code": "MATH-307", "title": "Classical Mechanics", "credits": "3+0"},
+   {"code": "MATH-308", "title": "Partial Differential Equations", "credits": "3+0"},
+   {"code": "MATH-309", "title": "Complex Analysis", "credits": "3+0"},
+   {"code": "MATH-310", "title": "Differential Geometry", "credits": "3+0"},
+   {"code": "MATH-311", "title": "Real Analysis-II", "credits": "3+0"},
+   {"code": "QT-301", "title": "Translation of the Holy Quran-III", "credits": "1+0"},
+   {"code": "MGT-349", "title": "Entrepreneurship", "credits": "2+0"},
+   {"code": "MATH-312", "title": "Internship", "credits": "0+0"}
+  ]},
+  {"semester": 7, "courses": [
+   {"code": "MATH-400", "title": "Number Theory", "credits": "3"},
+   {"code": "MATH-401", "title": "Numerical Analysis", "credits": "3"},
+   {"code": "MATH-403", "title": "Mathematical Physics", "credits": "3"},
+   {"code": null, "title": "Elective-1", "credits": "3"},
+   {"code": null, "title": "Elective-2", "credits": "3"}
+  ]},
+  {"semester": 8, "courses": [
+   {"code": "MATH-405", "title": "Integral Equations", "credits": "3"},
+   {"code": "MATH-441", "title": "Functional Analysis", "credits": "3"},
+   {"code": null, "title": "Elective-3", "credits": "3"},
+   {"code": null, "title": "Elective-4", "credits": "3"},
+   {"code": "MATH-460", "title": "Project", "credits": "3"},
+   {"code": "QT-401", "title": "Translation of the Holy Quran-IV", "credits": "1"}
+  ]}
+ ]},
+ {"slug": "bsc-food-science-and-technology", "name": "BSc (Hons) Food Science and Technology", "level": "Bachelor", "offeredBy": "Department of Food Engineering and Biotechnology, New Campus (KSK)", "catalogueYear": null, "totalCredits": 137, "note": null, "source": "https://febnc.uet.edu.pk/courses-of-study/", "checked": "2026-12-30", "semesters": [
+  {"semester": 1, "courses": [
+   {"code": "FST-101", "title": "Introduction to Food Science and Technology", "credits": "3+0"},
+   {"code": "CY-221 & CY-221L", "title": "Inorganic and Organic Chemistry", "credits": "2+1"},
+   {"code": "MA-110", "title": "Basic Mathematics", "credits": "3+0"},
+   {"code": "FST-203(24) & FST-203(24)L", "title": "Basic Biology", "credits": "2+1"},
+   {"code": "IS-102 / HU-101", "title": "Islamic Studies / Ethics (for non-Muslim students)", "credits": "3+0"},
+   {"code": "ES-105", "title": "Psychology & Ethics", "credits": "2+0"},
+   {"code": "QT-101 / SE-101", "title": "Translation of Holy Quran-I or Social Ethics-I", "credits": "1+0"}
+  ]},
+  {"semester": 2, "courses": [
+   {"code": "FST-103", "title": "Principles of Human Nutrition", "credits": "3+0"},
+   {"code": "HU-111L", "title": "Communication Skills", "credits": "0+1"},
+   {"code": "FST-104 & FST-104L", "title": "Food Chemistry", "credits": "2+1"},
+   {"code": "CSC-100 & CSC-100L", "title": "Application of Information and Communication Technologies", "credits": "2+1"},
+   {"code": "MA-118", "title": "Applied Mathematics and Statistics", "credits": "3+0"},
+   {"code": "PHY-113 & PHY-113L", "title": "Applied Physics", "credits": "2+1"},
+   {"code": "QT-201 / SE-201", "title": "Translation of Holy Quran-II or Social Ethics-II", "credits": "1+0"}
+  ]},
+  {"semester": 3, "courses": [
+   {"code": "FST-201", "title": "Occupational Safety, Health & Environment", "credits": "2+0"},
+   {"code": "FST-202 & FST-202L", "title": "Sustainable Agriculture", "credits": "2+1"},
+   {"code": "FST-204 & FST-204L", "title": "Food Microbiology", "credits": "2+1"},
+   {"code": "FST-205 & FST-205L", "title": "Fluid Mechanics", "credits": "2+1"},
+   {"code": "MGT-318", "title": "Entrepreneurship and Management", "credits": "2+0"},
+   {"code": "IS-202", "title": "Ideology and Constitution of Pakistan", "credits": "3+0"},
+   {"code": "QT-301 / SE-301", "title": "Translation of Holy Quran-III or Social Ethics-III", "credits": "1+0"}
+  ]},
+  {"semester": 4, "courses": [
+   {"code": "FST-206(24) & FST-206(24)L", "title": "Food Biochemistry", "credits": "2+1"},
+   {"code": "HU-212", "title": "Civics and Community Engagement", "credits": "2+0"},
+   {"code": "FST-208 & FST-208L", "title": "Food Processing & Preservation", "credits": "2+1"},
+   {"code": "FST-209(24) & FST-209(24)L", "title": "Food Biotechnology-I", "credits": "2+1"},
+   {"code": "FST-210 & FST-210L", "title": "Unit Operations in Food Processing", "credits": "2+1"},
+   {"code": "HU-300", "title": "Technical Report Writing", "credits": "3+0"},
+   {"code": "QT-401 / SE-401", "title": "Translation of Holy Quran-IV or Social Ethics-IV", "credits": "1+0"}
+  ]},
+  {"semester": 5, "courses": [
+   {"code": "FST-207", "title": "Plant Pathology", "credits": "2+0"},
+   {"code": "FST-301", "title": "Food Plant Layout", "credits": "2+0"},
+   {"code": "FST-302 & FST-302L", "title": "Food Technologies-I", "credits": "3+1"},
+   {"code": "FST-303 & FST-303L", "title": "Food Processing-I", "credits": "2+1"},
+   {"code": "FST-304", "title": "Sustainable Food Production", "credits": "2+0"},
+   {"code": "FST-305", "title": "Fruit and Vegetable Processing", "credits": "2+0"},
+   {"code": "FST-306(24) & FST-306(24)L", "title": "Food Biotechnology-II", "credits": "2+1"}
+  ]},
+  {"semester": 6, "courses": [
+   {"code": "FST-307 & FST-307L", "title": "Food Analysis", "credits": "2+1"},
+   {"code": "FST-308", "title": "Food Toxicology and Safety", "credits": "2+0"},
+   {"code": "FST-309", "title": "Community Nutrition and Dietetics", "credits": "2+0"},
+   {"code": "FST-310", "title": "Post-harvest Technologies", "credits": "2+0"},
+   {"code": "FST-311 & FST-311L", "title": "Food Technologies-II", "credits": "3+1"},
+   {"code": "FST-312 & FST-312L", "title": "Food Processing-II", "credits": "2+1"},
+   {"code": "FST-313", "title": "Internship (Community/Research Project)", "credits": "0+0"}
+  ]},
+  {"semester": 7, "courses": [
+   {"code": "FST-401 & FST-401L", "title": "Food Technologies-III", "credits": "3+1"},
+   {"code": "FST-402", "title": "Food Product Development", "credits": "3+0"},
+   {"code": "FST-403 & FST-403L", "title": "Food Extrusion Technology", "credits": "2+1"},
+   {"code": "FST-404", "title": "Food Preservation and Packaging", "credits": "2+0"},
+   {"code": "FST-405 & FST-405L", "title": "Research Projects and Scientific Writing", "credits": "1+1"},
+   {"code": "HU-003", "title": "International Language", "credits": "0+0"},
+   {"code": "FST-406", "title": "Final Year Project-I", "credits": "0+3"}
+  ]},
+  {"semester": 8, "courses": [
+   {"code": "FST-407 & FST-407L", "title": "Sensory Evaluation of Foods", "credits": "2+1"},
+   {"code": "FST-408", "title": "Food Laws and Regulations", "credits": "2+0"},
+   {"code": "FST-409 & FST-409L", "title": "Marine Food Processing Technology", "credits": "2+1"},
+   {"code": "FST-410 & FST-410L", "title": "Milk and Meat Hygiene and Public Health", "credits": "2+1"},
+   {"code": "FST-411", "title": "Food Quality Management", "credits": "2+0"},
+   {"code": "FST-412", "title": "Final Year Project-II", "credits": "0+3"}
+  ]}
+ ]},
+ {"slug": "bsc-transportation-engineering", "name": "BSc Transportation Engineering", "level": "Bachelor", "offeredBy": "Department of Transportation Engineering and Management", "catalogueYear": "Session 2024 onwards", "totalCredits": null, "note": "The department's course outline does not print credit hours, so none are shown.", "source": "https://tem.uet.edu.pk/wp-content/uploads/2024/10/file.pdf", "checked": "2026-12-30", "semesters": [
+  {"semester": 1, "courses": [
+   {"code": "MA-113", "title": "Calculus and Analytic Geometry", "credits": null},
+   {"code": "CY-101", "title": "Applied Chemistry", "credits": null},
+   {"code": "HU-102", "title": "Functional English", "credits": null},
+   {"code": "CS-103 & CS-103L", "title": "Introduction to Computer Programming for Data Science", "credits": null},
+   {"code": "TE-102 & TE-102L", "title": "Surveying-I", "credits": null},
+   {"code": "PHY-122", "title": "Basic Mechanics", "credits": null}
+  ]},
+  {"semester": 2, "courses": [
+   {"code": "HU-111L", "title": "Communication Skills", "credits": null},
+   {"code": "TE-106 & TE-106L", "title": "Construction and Pavement Materials", "credits": null},
+   {"code": "TE-103L", "title": "Engineering Drawings and Graphics", "credits": null},
+   {"code": "Geo-E-110 & Geo-E-110L", "title": "Physical Geology", "credits": null},
+   {"code": "IS-102", "title": "Islamic Studies / Ethics", "credits": null},
+   {"code": "TE-105 & TE-105L", "title": "Information and Communication Technology in Transport", "credits": null},
+   {"code": "ME-100L", "title": "Workshop Practice", "credits": null},
+   {"code": "QT-101", "title": "Translation of the Holy Quran-I", "credits": null}
+  ]},
+  {"semester": 3, "courses": [
+   {"code": "IS-202", "title": "Ideology and Constitution of Pakistan", "credits": null},
+   {"code": "TE-212 & TE-212L", "title": "Mechanics of Solids", "credits": null},
+   {"code": "TE-213 & TE-213L", "title": "Surveying-II", "credits": null},
+   {"code": "MA-228", "title": "Differential Equation", "credits": null},
+   {"code": "EE-299 & EE-299L", "title": "Electrical Systems for Transport Infrastructure", "credits": null},
+   {"code": "QT-201", "title": "Translation of the Holy Quran-II", "credits": null},
+   {"code": "HU-212", "title": "Civics and Community Engagement", "credits": null}
+  ]},
+  {"semester": 4, "courses": [
+   {"code": "TE-203 & TE-203L", "title": "Geotechnical Engineering-I", "credits": null},
+   {"code": "MA-346", "title": "Numerical Method", "credits": null},
+   {"code": "HU-200", "title": "Technical Report Writing", "credits": null},
+   {"code": "Mgt-105", "title": "Introduction to Economics", "credits": null},
+   {"code": "TE-206 & TE-206L", "title": "Traffic Engineering-I", "credits": null},
+   {"code": "TE-208 & TE-208L", "title": "Automotive Engineering", "credits": null}
+  ]},
+  {"semester": 5, "courses": [
+   {"code": "MA-343", "title": "Applied Probability and Statistics", "credits": null},
+   {"code": "EnE-307 & EnE-307L", "title": "Environmental Engineering", "credits": null},
+   {"code": "TE-314", "title": "Railway Engineering-I", "credits": null},
+   {"code": "TE-315 & TE-315L", "title": "Pavement Analysis and Design", "credits": null},
+   {"code": "TE-318", "title": "Waterway Transportation", "credits": null},
+   {"code": "TE-324 & TE-324L", "title": "Structural Analysis", "credits": null},
+   {"code": "QT-301", "title": "Translation of the Holy Quran-III", "credits": null}
+  ]},
+  {"semester": 6, "courses": [
+   {"code": "Mgt-316-A", "title": "Professional Ethics and Engineering Entrepreneurship", "credits": null},
+   {"code": "TE-316 & TE-316L", "title": "Geometric Design for Transportation Facilities", "credits": null},
+   {"code": "TE-327", "title": "Transportation Planning", "credits": null},
+   {"code": "TE-329", "title": "Pipeway Engineering", "credits": null},
+   {"code": "TE-312 & TE-312L", "title": "Traffic Engineering-II", "credits": null},
+   {"code": "TE-311 & TE-311L", "title": "Geotechnical Engineering-II", "credits": null}
+  ]},
+  {"semester": 7, "courses": [
+   {"code": "TE-401", "title": "Bridge and Tunnel for Transportation Engineering", "credits": null},
+   {"code": "TE-423", "title": "Airport Engineering", "credits": null},
+   {"code": "TE-424 & TE-424L", "title": "Pavement Drainage System and Design", "credits": null},
+   {"code": "TE-433 & TE-433L", "title": "Plain and Reinforced Concrete", "credits": null},
+   {"code": "TE-425", "title": "Ports and Harbour Management", "credits": null},
+   {"code": "QT-401", "title": "Translation of the Holy Quran", "credits": null}
+  ]},
+  {"semester": 8, "courses": [
+   {"code": "TE-427", "title": "Project Management", "credits": null},
+   {"code": "TE-438 & TE-438L", "title": "Pavement Evaluation and Rehabilitation", "credits": null},
+   {"code": "TE-439", "title": "Sea Freight and Logistics", "credits": null},
+   {"code": "TE-429", "title": "Railway Engineering-II", "credits": null},
+   {"code": "TE-449 & TE-449L", "title": "Transportation Informatics", "credits": null},
+   {"code": "TE-428L", "title": "Occupational Health and Safety", "credits": null}
+  ]}
+ ]},
+ {"slug": "bachelor-of-business-analytics", "name": "Bachelor of Business Analytics (BSBA)", "level": "Bachelor", "offeredBy": "Institute of Business and Management", "catalogueYear": null, "totalCredits": 132, "note": "The page states 17 credits for semester 2 and 132 in total, but the courses it lists for semester 2 add up to 18.", "source": "https://ibm.uet.edu.pk/bsba/", "checked": "2026-12-30", "semesters": [
+  {"semester": 1, "courses": [
+   {"code": "HU 102", "title": "Functional English", "credits": "3+0"},
+   {"code": "MA 154", "title": "Quantitative Reasoning-I", "credits": "3+0"},
+   {"code": "CSC 100", "title": "Applications of Information and Communication Technologies", "credits": "2+1"},
+   {"code": "BUS 101", "title": "Microeconomics", "credits": "3+0"},
+   {"code": "BUS 162", "title": "Business and Society", "credits": "3+0"},
+   {"code": "BUS 161", "title": "Academic and Professional Development-I", "credits": "1+0"},
+   {"code": "QT 101", "title": "Translation of Holy Quran-I", "credits": "1+0"}
+  ]},
+  {"semester": 2, "courses": [
+   {"code": "HU 211", "title": "Business Communication", "credits": "3+0"},
+   {"code": "BUS 102", "title": "Macroeconomics", "credits": "3+0"},
+   {"code": "MA 259", "title": "Quantitative Reasoning-II", "credits": "3+0"},
+   {"code": "BUS 131", "title": "Principles of Management", "credits": "3+0"},
+   {"code": "IS 102", "title": "Islamic Studies / Ethics", "credits": "3+0"},
+   {"code": "BIT 172", "title": "Introduction to Programming", "credits": "2+1"}
+  ]},
+  {"semester": 3, "courses": [
+   {"code": "HU 200", "title": "Technical Report Writing", "credits": "3+0"},
+   {"code": "MA 234", "title": "Linear Algebra", "credits": "3+0"},
+   {"code": "BIT 272", "title": "Database Systems", "credits": "2+1"},
+   {"code": "BUS 111", "title": "Principles of Accounting", "credits": "3+0"},
+   {"code": "BUS 231", "title": "Human Resource Management", "credits": "3+0"},
+   {"code": "BUS 261", "title": "Academic and Professional Development-II", "credits": "1+0"},
+   {"code": "QT 201", "title": "Translation of Holy Quran-II", "credits": "1+0"}
+  ]},
+  {"semester": 4, "courses": [
+   {"code": "BA 201", "title": "Quantitative Reasoning-II", "credits": "3+0"},
+   {"code": "BUS 362", "title": "Research Methods for Social Sciences", "credits": "3+0"},
+   {"code": "BUS 262", "title": "World Today", "credits": "3+0"},
+   {"code": "BUS 211", "title": "Managerial Accounting", "credits": "3+0"},
+   {"code": null, "title": "Natural Science Elective", "credits": "3+0"},
+   {"code": "IS 202", "title": "Ideology and Constitution of Pakistan", "credits": "2+0"}
+  ]},
+  {"semester": 5, "courses": [
+   {"code": "BA 301", "title": "Advanced Business Analytics", "credits": "3+0"},
+   {"code": "BIT 302", "title": "Enterprise Systems", "credits": "3+0"},
+   {"code": "BUS 263", "title": "Law and Society", "credits": "3+0"},
+   {"code": "BUS 321", "title": "Business Finance", "credits": "3+0"},
+   {"code": "BUS 241", "title": "Principles of Marketing", "credits": "3+0"},
+   {"code": "BUS 361", "title": "Academic and Professional Development-III", "credits": "1+0"},
+   {"code": "QT 301", "title": "Translation of Holy Quran-III", "credits": "1+0"}
+  ]},
+  {"semester": 6, "courses": [
+   {"code": "BA 302", "title": "Machine Learning for Business Analytics", "credits": "3+0"},
+   {"code": "BIT 489", "title": "Business Intelligence", "credits": "3+0"},
+   {"code": "BIT 303", "title": "E-Commerce", "credits": "3+0"},
+   {"code": "BUS 322", "title": "Financial Management", "credits": "3+0"},
+   {"code": "BUS 342", "title": "Marketing Management", "credits": "3+0"},
+   {"code": "BUS 352", "title": "Supply Chain Management", "credits": "3+0"}
+  ]},
+  {"semester": 7, "courses": [
+   {"code": null, "title": "Elective-I", "credits": "3+0"},
+   {"code": null, "title": "Elective-II", "credits": "3+0"},
+   {"code": "BUS 471", "title": "Entrepreneurship", "credits": "3+0"},
+   {"code": "BA 401", "title": "Decision Modeling and Analysis", "credits": "3+0"},
+   {"code": "BUS 461", "title": "Academic & Professional Development-IV", "credits": "1+0"},
+   {"code": "QT 401", "title": "Translation of Holy Quran-IV", "credits": "1+0"},
+   {"code": "BUS 498", "title": "Experiential Learning-I (Internship)", "credits": "3+0"}
+  ]},
+  {"semester": 8, "courses": [
+   {"code": "BUS 431", "title": "Strategic Management", "credits": "3+0"},
+   {"code": "HU 400", "title": "International Language", "credits": "3+0"},
+   {"code": null, "title": "Elective-III", "credits": "3+0"},
+   {"code": "BUS 499", "title": "Experiential Learning-II (Project)", "credits": "3+0"}
+  ]}
+ ]},
+ {"slug": "bs-chemistry", "name": "BS Chemistry", "level": "Bachelor", "offeredBy": "Department of Natural Sciences and Humanities, New Campus (KSK)", "catalogueYear": "Session 2023", "totalCredits": null, "note": "The document states 139 credits in total, but the courses it lists add up to 140.", "source": "https://nshnc.uet.edu.pk/wp-content/uploads/2024/11/BS-Chemistry-Scheme-of-Studies-for-Session-2023.pdf", "checked": "2026-12-30", "semesters": [
+  {"semester": 1, "courses": [
+   {"code": "HU-111", "title": "Communication Skills", "credits": "1"},
+   {"code": "IS-101", "title": "Islamic Studies/Pak Studies-I", "credits": "3"},
+   {"code": "Math-101", "title": "Calculus-I", "credits": "3"},
+   {"code": "CS-101", "title": "Computing Fundamentals", "credits": "2+1"},
+   {"code": "Phys-101", "title": "Mechanics", "credits": "3"},
+   {"code": "Phys-101L", "title": "Mechanics Lab", "credits": "0+1"},
+   {"code": "CY-151", "title": "Introduction to Physical Chemistry", "credits": "2"},
+   {"code": "CY-121", "title": "Introduction to Inorganic Chemistry", "credits": "2"},
+   {"code": "QT-101", "title": "Translation of the Holy Quran-I", "credits": "1"}
+  ]},
+  {"semester": 2, "courses": [
+   {"code": "HU-221", "title": "Technical Writing and Presentation Skills", "credits": "3"},
+   {"code": "IS-201", "title": "Islamic Studies/Pak Studies-II", "credits": "3"},
+   {"code": "Math-105", "title": "Statistics", "credits": "3"},
+   {"code": "CY-141", "title": "Biochemistry and Biotechnology", "credits": "3"},
+   {"code": "MGT-100", "title": "Introduction to Business", "credits": "3"},
+   {"code": "CY-111", "title": "Introduction to Analytical Chemistry", "credits": "2"},
+   {"code": "CY-111L", "title": "Introduction to Analytical Chemistry Lab", "credits": "0+1"}
+  ]},
+  {"semester": 3, "courses": [
+   {"code": "Math-203 & 203L", "title": "Scientific Programming", "credits": "2+1"},
+   {"code": "CY-252", "title": "Physical Chemistry-I", "credits": "2+1"},
+   {"code": "CY-222", "title": "Inorganic Chemistry-I", "credits": "2+1"},
+   {"code": "CY-261", "title": "Organic Chemistry-I", "credits": "2+1"},
+   {"code": "CY-201", "title": "Environmental Sciences", "credits": "3"},
+   {"code": "CY-212", "title": "Analytical Chemistry-I", "credits": "2+1"},
+   {"code": "QT-201", "title": "Translation of the Holy Quran-II", "credits": "1"}
+  ]},
+  {"semester": 4, "courses": [
+   {"code": "CY-253", "title": "Physical Chemistry-II", "credits": "2+1"},
+   {"code": "CY-213", "title": "Analytical Chemistry-II", "credits": "2+1"},
+   {"code": "CY-223", "title": "Inorganic Chemistry-II", "credits": "2+1"},
+   {"code": "CY-262", "title": "Organic Chemistry-II", "credits": "2+1"},
+   {"code": "CY-204", "title": "Energy Resources of Pakistan and its Management", "credits": "2"},
+   {"code": "Math-205", "title": "Ordinary Differential Equations", "credits": "3"}
+  ]},
+  {"semester": 5, "courses": [
+   {"code": "CY-314", "title": "Analytical Chemistry-III", "credits": "3+1"},
+   {"code": "CY-324", "title": "Inorganic Chemistry-III", "credits": "3+1"},
+   {"code": "CY-363", "title": "Organic Chemistry-III", "credits": "3+1"},
+   {"code": "CY-354", "title": "Physical Chemistry-III", "credits": "3+1"},
+   {"code": "HU-204", "title": "Foreign Languages (Any)", "credits": "1"},
+   {"code": "QT-301", "title": "Translation of the Holy Quran-III", "credits": "1"}
+  ]},
+  {"semester": 6, "courses": [
+   {"code": "CY-315 / CY-331", "title": "Analytical Chemistry-IV / Applied Chemistry", "credits": "3+1"},
+   {"code": "CY-325", "title": "Inorganic Chemistry-IV", "credits": "3+1"},
+   {"code": "CY-364", "title": "Organic Chemistry-IV", "credits": "3+1"},
+   {"code": "CY-355", "title": "Physical Chemistry-IV", "credits": "3+1"},
+   {"code": "CY-301", "title": "Work Place Hazardous Materials Information", "credits": "2"}
+  ]},
+  {"semester": 7, "courses": [
+   {"code": null, "title": "Advanced Paper-I", "credits": "3"},
+   {"code": null, "title": "Advanced Paper-II", "credits": "3"},
+   {"code": null, "title": "Experimental Methods", "credits": "3"},
+   {"code": "CY-491", "title": "Scientific Report Writing", "credits": "3"},
+   {"code": "CY-492", "title": "Research Project / Internship and Report Writing / Additional Paper", "credits": "3"},
+   {"code": "QT-401", "title": "Translation of the Holy Quran-IV", "credits": "1"}
+  ]},
+  {"semester": 8, "courses": [
+   {"code": null, "title": "Advanced Paper-IV", "credits": "3"},
+   {"code": null, "title": "Advanced Paper-V", "credits": "3"},
+   {"code": null, "title": "Experimental Methods", "credits": "3"},
+   {"code": null, "title": "Elective Course (other than the field of specialization)", "credits": "3"},
+   {"code": "CY-492", "title": "Research Project / Social Services and Report Writing / Additional Paper", "credits": "3"}
+  ]}
+ ]},
+ {"slug": "bsc-biomedical-engineering", "name": "BSc Biomedical Engineering", "level": "Bachelor", "offeredBy": "Department of Biomedical Engineering, New Campus (KSK)", "catalogueYear": "Session 2024 (revised March 2024)", "totalCredits": 138, "note": "A summer internship (BME-400, no credits) is also listed after semester 5.", "source": "https://bmec.uet.edu.pk/new-academics/", "checked": "2026-12-30", "semesters": [
+  {"semester": 1, "courses": [
+   {"code": "PHY-111", "title": "Applied Physics", "credits": "2+1"},
+   {"code": "CS-101", "title": "Computing Fundamentals", "credits": "2+1"},
+   {"code": "EE-100", "title": "Electric Circuits", "credits": "3+1"},
+   {"code": "BME-104 / MA-110", "title": "Basic Biology / Basic Mathematics", "credits": "3"},
+   {"code": null, "title": "International Language", "credits": "0+0"},
+   {"code": "BME-101", "title": "Introduction of Biomedical Engineering", "credits": "1+0"},
+   {"code": "IS-102", "title": "Islamic Studies", "credits": "3+0"}
+  ]},
+  {"semester": 2, "courses": [
+   {"code": "BME-105", "title": "Human Physiology & Anatomy 1", "credits": "2+1"},
+   {"code": "MA-113", "title": "Calculus & Analytical Geometry", "credits": "3+0"},
+   {"code": "QT-101", "title": "Translation of the Holy Quran-I", "credits": "1+0"},
+   {"code": "EE-110", "title": "Circuit Analysis & Design", "credits": "3+1"},
+   {"code": "CS-103", "title": "Introduction to Computer Programming for Data Science", "credits": "2+1"},
+   {"code": "HU-212", "title": "Civic and Community Engagement", "credits": "2+0"},
+   {"code": "HU-111L", "title": "Communication Skills", "credits": "0+1"}
+  ]},
+  {"semester": 3, "courses": [
+   {"code": "MA-116", "title": "Linear Algebra & Differential Equations", "credits": "3+0"},
+   {"code": "BME-205", "title": "Human Physiology & Anatomy 2", "credits": "2+1"},
+   {"code": "BME-214", "title": "Biochemistry", "credits": "2+1"},
+   {"code": "EE-212", "title": "Semiconductor Devices", "credits": "3+1"},
+   {"code": "QT-201", "title": "Translation of the Holy Quran-II", "credits": "1+0"},
+   {"code": "ME-100L", "title": "Workshop Practice", "credits": "0+1"},
+   {"code": "IS-202", "title": "Ideology & Constitution of Pakistan and Islamic Studies", "credits": "3+0"}
+  ]},
+  {"semester": 4, "courses": [
+   {"code": "BME-213", "title": "Biomedical Electronics", "credits": "2+1"},
+   {"code": "CMPE-222", "title": "Digital Logic Design", "credits": "3+1"},
+   {"code": "MA-221", "title": "Complex Variable & Transform", "credits": "3+0"},
+   {"code": "BME-243", "title": "Cellular & Molecular Biology", "credits": "3+1"},
+   {"code": "BME-251", "title": "Biomaterials & Design", "credits": "3+1"}
+  ]},
+  {"semester": 5, "courses": [
+   {"code": "BME-301", "title": "Biomedical Instrumentation", "credits": "3+1"},
+   {"code": "EE-320", "title": "Applied Probability & Statistics", "credits": "3+0"},
+   {"code": "BME-212", "title": "Biomechanics", "credits": "2+1"},
+   {"code": "EE-273", "title": "Microprocessor Systems", "credits": "3+1"},
+   {"code": "EE-220", "title": "Signals & Systems", "credits": "3+0"}
+  ]},
+  {"semester": 6, "courses": [
+   {"code": "BME-302", "title": "Clinical Lab Instrumentation", "credits": "3+1"},
+   {"code": "BME-311", "title": "Biomedical Signal Processing", "credits": "2+1"},
+   {"code": "EE-340", "title": "Control Systems", "credits": "3+1"},
+   {"code": "BME-244", "title": "Biomedical Modeling & Simulation", "credits": "2+1"},
+   {"code": "BME-417", "title": "Medical Imaging Techniques", "credits": "2+1"},
+   {"code": "QT-301", "title": "Translation of the Holy Quran-III", "credits": "1+0"}
+  ]},
+  {"semester": 7, "courses": [
+   {"code": "MGT-XXX", "title": "Management Elective 1", "credits": "2+0"},
+   {"code": "BME-420", "title": "Medical Image Processing", "credits": "2+1"},
+   {"code": "BME-XXX", "title": "Technical Elective 1", "credits": "3+0"},
+   {"code": "BME-XXX", "title": "Technical Elective 2", "credits": "3+0"},
+   {"code": "HU-221", "title": "Technical Writing & Presentation Skills", "credits": "3+0"},
+   {"code": "BME-442a", "title": "Capstone Project-I", "credits": "0+3"}
+  ]},
+  {"semester": 8, "courses": [
+   {"code": "BME-XXX", "title": "Technical Elective 3", "credits": "3+0"},
+   {"code": "ES-105", "title": "Psychology and Ethics", "credits": "2+0"},
+   {"code": "BME-XXX", "title": "Technical Elective 4", "credits": "3+0"},
+   {"code": "MGT-318", "title": "Entrepreneurship", "credits": "2+0"},
+   {"code": "BME-442b", "title": "Capstone Project-II", "credits": "0+3"},
+   {"code": "QT-401", "title": "Translation of the Holy Quran-IV", "credits": "1+0"},
+   {"code": "BME-441", "title": "Biosafety in Healthcare Environment", "credits": "2+0"}
+  ]}
+ ]},
+ {"slug": "bsc-cyber-security", "name": "BSc Cyber Security", "level": "Bachelor", "offeredBy": "Department of Computer Science, Faisalabad Campus", "catalogueYear": "Session 2025 onwards", "totalCredits": 137, "note": "A no-credit internship is done in the summer after semester 6.", "source": "https://csfsd.uet.edu.pk/wp-content/uploads/2026/08/2025-10-09-CYS-UG-Curriculum-2025.pdf", "checked": "2026-12-30", "semesters": [
+  {"semester": 1, "courses": [
+   {"code": "CMPE-112", "title": "Fundamentals of Programming & Data Science", "credits": "4 (3-1)"},
+   {"code": "CMPE-111", "title": "Applications of Information and Communication Technologies", "credits": "3 (2-1)"},
+   {"code": "CMPE-251", "title": "Discrete Mathematical Structures", "credits": "3 (3-0)"},
+   {"code": "MA-123", "title": "Calculus", "credits": "3 (3-0)"},
+   {"code": "PHY-111", "title": "Applied Physics", "credits": "3 (2-1)"}
+  ]},
+  {"semester": 2, "courses": [
+   {"code": "CMPE-213", "title": "Object Oriented Programming", "credits": "4 (3-1)"},
+   {"code": "CMPE-231", "title": "Database Systems", "credits": "4 (3-1)"},
+   {"code": "CYS-121", "title": "Digital Logic Design", "credits": "3 (2-1)"},
+   {"code": "MA-224", "title": "Multivariate Calculus", "credits": "3 (3-0)"},
+   {"code": "CMPE-252", "title": "Probability and Random Variables", "credits": "3 (3-0)"}
+  ]},
+  {"semester": 3, "courses": [
+   {"code": "CYS-222", "title": "Computer Organization & Assembly Language", "credits": "3 (2-1)"},
+   {"code": "MA-234", "title": "Linear Algebra", "credits": "3 (3-0)"},
+   {"code": "HU-102", "title": "Functional English", "credits": "3 (3-0)"},
+   {"code": "CYS-232", "title": "Computer Networks", "credits": "3 (2-1)"},
+   {"code": "CYS-211", "title": "Software Engineering", "credits": "3 (3-0)"},
+   {"code": "CYS-261", "title": "Introduction to Cyber Security", "credits": "3 (2-1)"}
+  ]},
+  {"semester": 4, "courses": [
+   {"code": "CMPE-214", "title": "Data Structure and Algorithm", "credits": "4 (3-1)"},
+   {"code": "CYS-262", "title": "Information Security", "credits": "3 (2-1)"},
+   {"code": "CYS-241", "title": "Artificial Intelligence", "credits": "3 (2-1)"},
+   {"code": "CYS-263", "title": "Information Assurance", "credits": "3 (2-1)"},
+   {"code": "CYS-212", "title": "Design and Analysis of Algorithm", "credits": "3 (3-0)"},
+   {"code": "IS-104", "title": "Islamic Studies", "credits": "2 (2-0)"}
+  ]},
+  {"semester": 5, "courses": [
+   {"code": "CYS-333", "title": "Operating System", "credits": "3 (2-1)"},
+   {"code": "CYS-364", "title": "Network Security", "credits": "3 (2-1)"},
+   {"code": "CYS-365", "title": "Secure System Design and Development", "credits": "3 (2-1)"},
+   {"code": "CYS-xxx", "title": "Domain Elective 1", "credits": "3 (3-0)"},
+   {"code": "CYS-xxx", "title": "Domain Elective 2", "credits": "3 (3-0)"},
+   {"code": "HU-240", "title": "Social Science (e.g. Psychology)", "credits": "2 (2-0)"},
+   {"code": "IS-109L/IS-212L", "title": "Fehm-e-Quran-I / Social Ethics-I", "credits": "1 (0-1)"}
+  ]},
+  {"semester": 6, "courses": [
+   {"code": "CYS-366", "title": "Digital Forensic", "credits": "3 (2-1)"},
+   {"code": "CYS-367", "title": "Parallel and Distributed Computing", "credits": "3 (2-1)"},
+   {"code": "CYS-xxx", "title": "Domain Elective 3", "credits": "3 (3-0)"},
+   {"code": "CYS-xxx", "title": "Domain Elective 4", "credits": "3 (3-0)"},
+   {"code": "MGT-412", "title": "Elective Supporting Course (e.g. Introduction to Marketing / Financial Accounting)", "credits": "3 (3-0)"},
+   {"code": "HU-222", "title": "Expository Writing", "credits": "3 (3-0)"}
+  ]},
+  {"semester": 7, "courses": [
+   {"code": "CYS-491", "title": "Final Year Project-I", "credits": "2 (0-2)"},
+   {"code": "CYS-xxx", "title": "Domain Elective 5", "credits": "3 (3-0)"},
+   {"code": "CYS-xxx", "title": "Domain Elective 6", "credits": "3 (3-0)"},
+   {"code": "HU-212", "title": "Civic and Community Engagement", "credits": "2 (2-0)"},
+   {"code": "HU-200", "title": "Technical Report Writing", "credits": "3 (3-0)"},
+   {"code": "IS-111", "title": "Pakistan Studies", "credits": "2 (2-0)"},
+   {"code": "MGT-414", "title": "Entrepreneurship and Business Management", "credits": "2 (2-0)"},
+   {"code": "IS-209L/IS-213L", "title": "Fehm-e-Quran-II / Social Ethics-II", "credits": "1 (0-1)"}
+  ]},
+  {"semester": 8, "courses": [
+   {"code": "CYS-492", "title": "Final Year Project-II", "credits": "4 (0-4)"},
+   {"code": "CYS-xxx", "title": "Domain Elective 7", "credits": "3 (3-0)"},
+   {"code": "IS-202", "title": "Ideology and Constitution of Pakistan", "credits": "2 (2-0)"},
+   {"code": "CYS-413", "title": "Professional Practice in Software Development", "credits": "2 (2-0)"},
+   {"code": "HU-111", "title": "Communication Skills", "credits": "3 (3-0)"},
+   {"code": "HU-xxx", "title": "International Language", "credits": "0 (0-0)"}
+  ]}
+ ]},
+ {"slug": "bsc-data-science", "name": "BSc Data Science", "level": "Bachelor", "offeredBy": "Department of Computer Science, Faisalabad Campus", "catalogueYear": null, "totalCredits": null, "note": null, "source": "https://csfsd.uet.edu.pk/wp-content/uploads/2026/08/Curriculum-BSDS.pdf", "checked": "2026-12-30", "semesters": [
+  {"semester": 1, "courses": [
+   {"code": "CSC102", "title": "Programming Fundamentals", "credits": "4 (3-1)"},
+   {"code": "CSC100", "title": "Application of Information and Communication Technologies", "credits": "3 (2-1)"},
+   {"code": "CSC101", "title": "Discrete Mathematics", "credits": "3 (3-0)"},
+   {"code": "MA123", "title": "Calculus-I", "credits": "3 (3-0)"},
+   {"code": "PHY111", "title": "Applied Physics", "credits": "3 (2-1)"}
+  ]},
+  {"semester": 2, "courses": [
+   {"code": "CSC103", "title": "Object Oriented Programming", "credits": "4 (3-1)"},
+   {"code": "CSC104", "title": "Database Systems", "credits": "4 (3-1)"},
+   {"code": "CSC105", "title": "Digital Logic Design", "credits": "3 (2-1)"},
+   {"code": "MA104", "title": "Calculus-II", "credits": "3 (3-0)"},
+   {"code": "HU-102", "title": "Functional English", "credits": "3 (3-0)"}
+  ]},
+  {"semester": 3, "courses": [
+   {"code": "CSC200", "title": "Data Structures and Algorithms", "credits": "4 (3-1)"},
+   {"code": "MA234", "title": "Linear Algebra", "credits": "3 (3-0)"},
+   {"code": "CSC203", "title": "Computer Networks", "credits": "3 (2-1)"},
+   {"code": "CSC204", "title": "Software Engineering", "credits": "3 (3-0)"},
+   {"code": "DS270", "title": "Introduction to Data Science", "credits": "3 (2-1)"}
+  ]},
+  {"semester": 4, "courses": [
+   {"code": "CSC205", "title": "Computer Organization & Assembly Language", "credits": "3 (2-1)"},
+   {"code": "CSC201", "title": "Information Security", "credits": "3 (2-1)"},
+   {"code": "HU-111L", "title": "Communication Skills", "credits": "3 (3-0)"},
+   {"code": "CSC202", "title": "Artificial Intelligence", "credits": "3 (2-1)"},
+   {"code": "DS271", "title": "Statistics for Data Science", "credits": "3 (2-1)"},
+   {"code": "CSC208", "title": "Design and Analysis of Algorithms", "credits": "3 (3-0)"}
+  ]},
+  {"semester": 5, "courses": [
+   {"code": "CSC300", "title": "Operating Systems", "credits": "3 (2-1)"},
+   {"code": "DS370", "title": "Data Mining", "credits": "3 (2-1)"},
+   {"code": "DS371", "title": "Data Visualization", "credits": "3 (2-1)"},
+   {"code": "MA-205", "title": "Applied Statistics and Probability", "credits": "3 (3-0)"},
+   {"code": "DSXXX", "title": "Domain Elective 1", "credits": "3 (3-0)"},
+   {"code": "HU-XXX", "title": "Social Science (e.g. Psychology)", "credits": "2 (2-0)"},
+   {"code": "IS109/IS212L", "title": "Fehm ul Quran-I (Social Ethics-I)", "credits": "1 (0-1)"}
+  ]},
+  {"semester": 6, "courses": [
+   {"code": "DS372", "title": "Data Warehousing & Business Intelligence", "credits": "3 (2-1)"},
+   {"code": "DS373", "title": "Parallel and Distributed Computing", "credits": "3 (2-1)"},
+   {"code": "DSXXX", "title": "Domain Elective 2", "credits": "3 (3-0)"},
+   {"code": "DSXXX", "title": "Domain Elective 3", "credits": "3 (3-0)"},
+   {"code": "MGTXXX", "title": "Elective Supporting Course (e.g. Introduction to Marketing / Financial Accounting)", "credits": "3 (3-0)"},
+   {"code": "HU222", "title": "Expository Writing", "credits": "3 (3-0)"}
+  ]},
+  {"semester": 7, "courses": [
+   {"code": "CSC401", "title": "Final Year Project-I", "credits": "2 (0-2)"},
+   {"code": "DSXXX", "title": "Domain Elective 4", "credits": "3 (3-0)"},
+   {"code": "DSXXX", "title": "Domain Elective 5", "credits": "3 (3-0)"},
+   {"code": "HU212", "title": "Civics and Community Engagement", "credits": "2 (2-0)"},
+   {"code": "HU200", "title": "Technical Report Writing", "credits": "3 (3-0)"},
+   {"code": "MGT-349", "title": "Entrepreneurship", "credits": "2 (2-0)"},
+   {"code": "IS111", "title": "Pakistan Studies", "credits": "2 (2-0)"},
+   {"code": "IS209/IS213L", "title": "Fehm ul Quran-II (Social Ethics-II)", "credits": "1 (0-1)"}
+  ]},
+  {"semester": 8, "courses": [
+   {"code": "CSC402", "title": "Final Year Project-II", "credits": "4 (0-4)"},
+   {"code": "DSXXX", "title": "Domain Elective 6", "credits": "3 (3-0)"},
+   {"code": "DSXXX", "title": "Domain Elective 7", "credits": "3 (3-0)"},
+   {"code": "IS203", "title": "Ideology and Constitution of Pakistan", "credits": "2 (2-0)"},
+   {"code": "CSC403", "title": "Professional Practices in Software Development", "credits": "2 (2-0)"},
+   {"code": "IS104", "title": "Islamic Studies/Ethics", "credits": "2 (2-0)"},
+   {"code": "HUXXX", "title": "International Language", "credits": "0 (0-0)"}
+  ]}
+ ]},
+ {"slug": "bsc-textile-engineering", "name": "BSc Textile Engineering", "level": "Bachelor", "offeredBy": "Department of Textile Engineering, Faisalabad Campus", "catalogueYear": "Session 2024 and onward", "totalCredits": 136, "note": null, "source": "https://textilefsd.uet.edu.pk/wp-content/uploads/2024/06/2024-Course-of-Textile-Engineering.pdf", "checked": "2026-12-30", "semesters": [
+  {"semester": 1, "courses": [
+   {"code": "TEX-101", "title": "Textile Engineering Fundamentals", "credits": "2+1"},
+   {"code": "CY-105", "title": "Applied Chemistry-I", "credits": "2+1"},
+   {"code": "ME-102", "title": "Mechanical Engineering Fundamentals", "credits": "3+0"},
+   {"code": "CS-106", "title": "Applications of Information and Communication Technologies (ICT)", "credits": "2+1"},
+   {"code": "MA-105", "title": "Applied Mathematics-I", "credits": "3+0"},
+   {"code": "IS-102", "title": "Islamic Studies", "credits": "3+0"}
+  ]},
+  {"semester": 2, "courses": [
+   {"code": "TEX-102", "title": "Textile Raw Materials and Science", "credits": "2+1"},
+   {"code": "EE-199", "title": "Basic Electrical and Electronics Engineering", "credits": "3+1"},
+   {"code": "MA-106", "title": "Applied Mathematics", "credits": "3+0"},
+   {"code": "QT-101", "title": "Translation of the Holy Quran-I", "credits": "1+0"},
+   {"code": "MGT-105", "title": "Introduction to Economics", "credits": "2+0"},
+   {"code": "MGT-110", "title": "Social Responsibility", "credits": "2+0"},
+   {"code": "CS-103", "title": "Introduction to Computer Programming for Data Science", "credits": "2+1"}
+  ]},
+  {"semester": 3, "courses": [
+   {"code": "TEX-202", "title": "Yarn Preparatory Processes", "credits": "2+1"},
+   {"code": "TEX-203", "title": "Weaving Preparatory Processes", "credits": "2+1"},
+   {"code": "TEX-204", "title": "Pre-treatment of Textiles", "credits": "2+1"},
+   {"code": "HU-200", "title": "Technical Report Writing", "credits": "3+0"},
+   {"code": "MA-205", "title": "Applied Statistics and Probability", "credits": "3+0"},
+   {"code": "HU-202", "title": "Ideology and Constitution of Pakistan", "credits": "3+0"}
+  ]},
+  {"semester": 4, "courses": [
+   {"code": "TEX-205", "title": "Yarn Production Engineering", "credits": "3+1"},
+   {"code": "TEX-206", "title": "Dyestuff and Color Science", "credits": "3+1"},
+   {"code": "TEX-207", "title": "Clothing Anthropometry and Pattern Construction", "credits": "2+1"},
+   {"code": "QT-201", "title": "Translation of the Holy Quran-II", "credits": "1+0"},
+   {"code": "MA-234", "title": "Linear Algebra", "credits": "3+0"},
+   {"code": "HU-222", "title": "Expository Writing", "credits": "2+0"},
+   {"code": "ME-100L", "title": "Workshop Practice", "credits": "0+1"}
+  ]},
+  {"semester": 5, "courses": [
+   {"code": "TEX-301", "title": "Textile Testing and Quality Control", "credits": "2+1"},
+   {"code": "TEX-302", "title": "Weaving Mechanisms and Advancements", "credits": "3+1"},
+   {"code": "TEX-303", "title": "Textile Dyeing and Printing", "credits": "3+1"},
+   {"code": "TEX-304", "title": "Sewn Product Engineering", "credits": "3+1"},
+   {"code": "TEX-305", "title": "Technical Textiles and Nonwovens", "credits": "3+0"}
+  ]},
+  {"semester": 6, "courses": [
+   {"code": "TEX-306", "title": "Advance Spinning Techniques", "credits": "3+0"},
+   {"code": "TEX-307", "title": "Knitting Operations", "credits": "3+1"},
+   {"code": "TEX-308", "title": "Textile Finishing", "credits": "3+1"},
+   {"code": "MGT-318", "title": "Entrepreneurship and Management", "credits": "2+0"},
+   {"code": "QT-301", "title": "Translation of the Holy Quran-III", "credits": "1+0"},
+   {"code": "MGT-203", "title": "Principles of Marketing", "credits": "2+0"}
+  ]},
+  {"semester": 7, "courses": [
+   {"code": "TEX-403", "title": "Senior Design Project-I", "credits": "3+0"},
+   {"code": "TEX-406", "title": "Clothing Quality Control", "credits": "3+1"},
+   {"code": "TEX-402", "title": "Fabric Structure and Design", "credits": "3+1"},
+   {"code": "TEX-409", "title": "Textile Calculations", "credits": "2+0"},
+   {"code": "TEX-401", "title": "Specialty Yarns", "credits": "2+0"}
+  ]},
+  {"semester": 8, "courses": [
+   {"code": "TEX-404", "title": "Senior Design Project-II", "credits": "3+0"},
+   {"code": "TEX-405", "title": "Industrial Engineering in the Clothing Industry", "credits": "3+1"},
+   {"code": "MGT-415", "title": "Environment, Health and Safety", "credits": "3+0"},
+   {"code": "TEX-412", "title": "Denim Manufacturing and Processing", "credits": "2+0"},
+   {"code": "TEX-408", "title": "Recent Trends in Textiles", "credits": "2+0"},
+   {"code": "QT-401", "title": "Translation of the Holy Quran-IV", "credits": "1+0"}
+  ]}
+ ]},
+ {"slug": "bsc-environmental-engineering", "name": "BSc Environmental Engineering", "level": "Bachelor", "offeredBy": "Institute of Environmental Engineering and Research", "catalogueYear": "Session 2025 onwards", "totalCredits": 137, "note": "The last-semester review course is optional and carries no credits.", "source": "https://ieer.uet.edu.pk/wp-content/uploads/2025/09/Scheme-of-Studies-for-Session-2025-to-onward-BSc-Env.-Engg.-Revised.pdf", "checked": "2026-12-30", "semesters": [
+  {"semester": 1, "courses": [
+   {"code": "HU-111", "title": "Communication Skills", "credits": "3"},
+   {"code": "IS-104", "title": "Islamic Studies/Ethics (for non-Muslims)", "credits": "2"},
+   {"code": "CE-101 & CE-101L", "title": "Elementary Surveying", "credits": "3+1"},
+   {"code": "EnE-101", "title": "Introduction to Environmental Engineering", "credits": "2"},
+   {"code": "PHY-112 & PHY-112L", "title": "Applied Physics", "credits": "2+1"},
+   {"code": "MA-115", "title": "Engineering Mathematics", "credits": "3"},
+   {"code": "IS-109L/IS-212L", "title": "Fehm-ul-Quran / Social Ethics-I", "credits": "1"}
+  ]},
+  {"semester": 2, "courses": [
+   {"code": "CSC-100 & CSC-100L", "title": "Application of Information and Communication Technologies", "credits": "2+1"},
+   {"code": "EnE-103", "title": "Environmental Laws and Policies", "credits": "2"},
+   {"code": "EnE-104 & EnE-104L", "title": "Environmental Chemistry", "credits": "2+1"},
+   {"code": "EnE-105", "title": "Ecological Management", "credits": "2"},
+   {"code": "ME-100L", "title": "Workshop Practice", "credits": "1"},
+   {"code": "MA-116", "title": "Linear Algebra and Differential Equations", "credits": "3"},
+   {"code": "IS-111", "title": "Pakistan Studies", "credits": "2"},
+   {"code": "HU-212", "title": "Civics and Community Engagement", "credits": "2"}
+  ]},
+  {"semester": 3, "courses": [
+   {"code": "EnE-201 & EnE-201L", "title": "Environmental Microbiology", "credits": "2+1"},
+   {"code": "CE-232 & CE-232L", "title": "Fluid Mechanics", "credits": "3+1"},
+   {"code": "CE-235 & CE-235L", "title": "Soil Mechanics", "credits": "3+1"},
+   {"code": "MA-242", "title": "Engineering Statistics", "credits": "3"},
+   {"code": "IS-209L/IS-213L", "title": "Fehm-ul-Quran / Social Ethics-II", "credits": "1"},
+   {"code": "HU-200", "title": "Technical Report Writing", "credits": "3"}
+  ]},
+  {"semester": 4, "courses": [
+   {"code": "EnE-225L", "title": "Occupational Health and Safety", "credits": "1"},
+   {"code": "IS-203", "title": "Ideology and Constitution of Pakistan", "credits": "2"},
+   {"code": "CRP-220 & CRP-220L", "title": "GIS and Remote Sensing", "credits": "2+1"},
+   {"code": "ME-238 & ME-238L", "title": "Thermodynamics", "credits": "2+1"},
+   {"code": "CE-240 & CE-240L", "title": "Engineering Drawings and CAD", "credits": "1+2"},
+   {"code": "CE-210", "title": "Structural Systems", "credits": "3"},
+   {"code": "CS-103 & CS-103L", "title": "Introduction of Computer Programming for Data Science", "credits": "2+1"}
+  ]},
+  {"semester": 5, "courses": [
+   {"code": "CRP-301", "title": "Sustainable Urban Planning", "credits": "2"},
+   {"code": "EnE-331 & EnE-331L", "title": "Water Supply and Wastewater Engineering", "credits": "3+1"},
+   {"code": "MGT-105", "title": "Introduction to Economics", "credits": "2"},
+   {"code": "EnE-323 & EnE-323L", "title": "Solid Waste Management", "credits": "3+1"},
+   {"code": "EnE-325 & EnE-325L", "title": "Environmental Engineering Lab Techniques", "credits": "1+1"},
+   {"code": "CE-333 & CE-333L", "title": "Engineering Hydrology", "credits": "2+1"}
+  ]},
+  {"semester": 6, "courses": [
+   {"code": "EnE-326", "title": "Environmental Impact Assessment and Management", "credits": "3"},
+   {"code": "EnE-337 & EnE-337L", "title": "Principles and Design of Water Treatment", "credits": "3+1"},
+   {"code": "ChE-320", "title": "Cleaner Production Techniques", "credits": "2"},
+   {"code": "CE-345", "title": "Water Resources and Irrigation Engineering", "credits": "3"},
+   {"code": "CE-346", "title": "Project Management and Construction Supervision", "credits": "3"},
+   {"code": "MA-346", "title": "Numerical Methods", "credits": "3"}
+  ]},
+  {"semester": 7, "courses": [
+   {"code": "EnE-435 & EnE-435L", "title": "Air and Noise Pollution Control", "credits": "3+1"},
+   {"code": "EnE-436 & EnE-436L", "title": "Principles and Design of Wastewater Treatment", "credits": "3+1"},
+   {"code": "EnE-432 & EnE-432L", "title": "Environmental Modeling", "credits": "2+1"},
+   {"code": "EnE-499A", "title": "Final Year Design Project-I", "credits": "3"},
+   {"code": "HU-003", "title": "International Language", "credits": "0"}
+  ]},
+  {"semester": 8, "courses": [
+   {"code": "ME-481", "title": "Energy Resources and Management", "credits": "2"},
+   {"code": "EnE-404 & EnE-404L", "title": "Ethics and Interpersonal Skills", "credits": "1+1"},
+   {"code": "EnE-426", "title": "Wastewater Disposal and Reuse", "credits": "2"},
+   {"code": "EnE-433", "title": "Industrial and Hazardous Waste Management", "credits": "3"},
+   {"code": "MGT-349", "title": "Entrepreneurship", "credits": "2"},
+   {"code": "EnE-427", "title": "Climate Change: Adaptation, Mitigation and Sustainable Development", "credits": "2"},
+   {"code": "EnE-499B", "title": "Final Year Design Project-II", "credits": "3"},
+   {"code": "EnE-428", "title": "Review of Environmental Engineering (Optional)", "credits": "0"}
+  ]}
+ ]},
+ {"slug": "bs-environmental-science", "name": "BS Environmental Science", "level": "Bachelor", "offeredBy": "Institute of Environmental Engineering and Research", "catalogueYear": "Session 2025 onwards", "totalCredits": 131, "note": null, "source": "https://ieer.uet.edu.pk/wp-content/uploads/2025/09/Scheme-of-Studies-for-Session-2025-Onwards-BS-Env.-Science-Revised.pdf", "checked": "2026-12-30", "semesters": [
+  {"semester": 1, "courses": [
+   {"code": "ES-101", "title": "Introduction to Environmental Science", "credits": "3+0"},
+   {"code": "CY-142 & CY-142L", "title": "Physical and Analytical Chemistry", "credits": "2+1"},
+   {"code": "MA-110", "title": "Basic Mathematics", "credits": "3+0"},
+   {"code": "HU-111L", "title": "Communication Skills", "credits": "0+1"},
+   {"code": "ES-109", "title": "Basics of Environmental Pollution", "credits": "2+0"},
+   {"code": "CSC-100 & CSC-100L", "title": "Applications of ICT", "credits": "2+1"},
+   {"code": "MGT-102", "title": "Sociology", "credits": "3+0"}
+  ]},
+  {"semester": 2, "courses": [
+   {"code": "ES-103 & ES-103L", "title": "Introduction to Earth Sciences", "credits": "2+1"},
+   {"code": "MA-123", "title": "Calculus", "credits": "3+0"},
+   {"code": "IS-102", "title": "Islamic Studies/Ethics", "credits": "3+0"},
+   {"code": "PHY-113 & PHY-113L", "title": "Applied Physics", "credits": "2+1"},
+   {"code": "ES-102 & ES-102L", "title": "Environmental Biochemistry", "credits": "2+1"},
+   {"code": "IS-109L/IS-212L", "title": "Fehm-e-Quran / Social Ethics-I", "credits": "0+1"}
+  ]},
+  {"semester": 3, "courses": [
+   {"code": "IS-202", "title": "Ideology and Constitution of Pakistan", "credits": "3+0"},
+   {"code": "PHY-211", "title": "Environmental Physics", "credits": "3+0"},
+   {"code": "ES-202", "title": "Economic Aspects of Environmental Protection", "credits": "3+0"},
+   {"code": "CY-221 & CY-221L", "title": "Inorganic and Organic Chemistry", "credits": "2+1"},
+   {"code": "MA-154", "title": "Quantitative Reasoning-I", "credits": "3+0"},
+   {"code": "ES-214", "title": "Psychology & Ethics", "credits": "2+0"},
+   {"code": "IS-209L/IS-213L", "title": "Fehm-e-Quran / Social Ethics-II", "credits": "0+1"}
+  ]},
+  {"semester": 4, "courses": [
+   {"code": "ES-204", "title": "Ecology & Environment", "credits": "3+0"},
+   {"code": "ES-205 & ES-205L", "title": "Microbiology and Environment", "credits": "2+1"},
+   {"code": "ES-206 & ES-206L", "title": "Environmental Chemistry", "credits": "2+1"},
+   {"code": "HU-212", "title": "Civic and Community Engagement", "credits": "2+0"},
+   {"code": "HU-200", "title": "Technical Report Writing", "credits": "3+0"},
+   {"code": "MA-259", "title": "Quantitative Reasoning-II", "credits": "3+0"}
+  ]},
+  {"semester": 5, "courses": [
+   {"code": "ES-301 & ES-301L", "title": "Environmental Toxicology", "credits": "2+1"},
+   {"code": "ES-302", "title": "Environmental Profile of Pakistan", "credits": "2+0"},
+   {"code": "ES-304 & ES-304L", "title": "Analytical Techniques in Environmental Sciences", "credits": "2+1"},
+   {"code": "ES-305", "title": "Project Planning & Management", "credits": "3+0"},
+   {"code": "ES-306", "title": "Hydrology & Water Pollution", "credits": "2+0"},
+   {"code": "ES-307 & ES-307L", "title": "Energy & Environment", "credits": "2+1"}
+  ]},
+  {"semester": 6, "courses": [
+   {"code": "CRP-302 & CRP-302L", "title": "GIS and Remote Sensing", "credits": "2+1"},
+   {"code": "ES-309 & ES-309L", "title": "Environmental Management Systems", "credits": "2+1"},
+   {"code": "ES-310 & ES-310L", "title": "Biodiversity & Conservation", "credits": "2+1"},
+   {"code": "ES-311", "title": "Solid Waste Management", "credits": "2+0"},
+   {"code": "ES-399", "title": "Internship", "credits": "0+0"},
+   {"code": "ES-312 & ES-312L", "title": "Occupational Safety, Health & Environment", "credits": "2+1"},
+   {"code": "MGT-349", "title": "Entrepreneurship", "credits": "2+0"}
+  ]},
+  {"semester": 7, "courses": [
+   {"code": "ES-401", "title": "Air Pollution", "credits": "2+0"},
+   {"code": "ES-402 & ES-402L", "title": "Environmental Impact Assessment", "credits": "2+1"},
+   {"code": "ES-403", "title": "Research Methods in Environmental Sciences", "credits": "3+0"},
+   {"code": "ES-404 & ES-404L", "title": "Environmental Sampling & Monitoring", "credits": "2+1"},
+   {"code": "ES-414", "title": "Environmental Nanotechnology", "credits": "2+0"},
+   {"code": "ES-496A", "title": "Final Year Project-I", "credits": "0+3"}
+  ]},
+  {"semester": 8, "courses": [
+   {"code": "ES-405", "title": "Environmental Governance", "credits": "2+0"},
+   {"code": "ES-406", "title": "Climate Change", "credits": "3+0"},
+   {"code": "ES-408", "title": "Pollution Control Technologies", "credits": "2+0"},
+   {"code": "ES-409", "title": "Natural Resource Management", "credits": "2+0"},
+   {"code": "ES-413", "title": "Urban Environmental Management", "credits": "2+0"},
+   {"code": "ES-496B", "title": "Final Year Project", "credits": "0+3"},
+   {"code": "HU-003", "title": "International Language", "credits": "0+0"}
+  ]}
+ ]},
+ {"slug": "bsc-city-and-regional-planning", "name": "BSc City and Regional Planning", "level": "Bachelor", "offeredBy": "Department of City and Regional Planning", "catalogueYear": "Session 2025 onward", "totalCredits": 144, "note": null, "source": "https://crp.uet.edu.pk/wp-content/uploads/2026/07/Approved-Scheme-of-Study-of-B.Sc_.-City-and-Regional-Planning.pdf", "checked": "2026-12-30", "semesters": [
+  {"semester": 1, "courses": [
+   {"code": "CRP-101", "title": "Introduction to City and Regional Planning", "credits": "2+0"},
+   {"code": "CRP-102", "title": "Technical Drawing", "credits": "0+2"},
+   {"code": "HU-111", "title": "Communication Skills", "credits": "3+0"},
+   {"code": "CRP-103", "title": "Computer Aided Design and Modeling", "credits": "0+2"},
+   {"code": "CE-101L", "title": "Elementary Surveying", "credits": "3+1"},
+   {"code": "MA-114", "title": "Applied Mathematics", "credits": "3+0"},
+   {"code": "MGT-105", "title": "Introduction to Economics", "credits": "2+0"},
+   {"code": "HU-003", "title": "International Language", "credits": "0+0"}
+  ]},
+  {"semester": 2, "courses": [
+   {"code": "CRP-104L", "title": "Mapping and Remote Sensing", "credits": "1+2"},
+   {"code": "CRP-105", "title": "History of Urban Planning", "credits": "2+0"},
+   {"code": "CRP-106L", "title": "Transportation Engineering", "credits": "2+1"},
+   {"code": "IS-104", "title": "Islamic Studies/Ethics", "credits": "2+0"},
+   {"code": "MA-153", "title": "Statistics for Data Science-I", "credits": "3+0"},
+   {"code": "CY-131/PHY-102", "title": "Environmental Chemistry-I / Physics for Architectural Engineers", "credits": "2+1"},
+   {"code": "IS-109L", "title": "Fehm-e-Quran-I / Social Ethics-I", "credits": "0+2"}
+  ]},
+  {"semester": 3, "courses": [
+   {"code": "CRP-201L-A", "title": "Environmental Planning and Management", "credits": "2+1"},
+   {"code": "Arch-240L", "title": "Architectural Design", "credits": "1+2"},
+   {"code": "CRP-203", "title": "Applied Geography", "credits": "2+0"},
+   {"code": "CRP-204", "title": "Information Technology and Database Management", "credits": "0+3"},
+   {"code": "HU-221", "title": "Technical Writing and Presentation Skills", "credits": "3+0"},
+   {"code": "MA-258", "title": "Statistics for Data Science-II", "credits": "3+0"},
+   {"code": "PID-207", "title": "Workshop Practice (Model Making)", "credits": "0+1"}
+  ]},
+  {"semester": 4, "courses": [
+   {"code": "CRP-206", "title": "Sociology", "credits": "2+0"},
+   {"code": "CRP-207L-A", "title": "Housing and Built Environment", "credits": "2+1"},
+   {"code": "CRP-208L", "title": "Transportation Planning", "credits": "2+1"},
+   {"code": "CRP-209L", "title": "Introduction to GIS", "credits": "1+1"},
+   {"code": "HU-201", "title": "Functional English", "credits": "3+0"},
+   {"code": "CRP-210L", "title": "Planning Surveys", "credits": "1+2"},
+   {"code": "IS-209L", "title": "Fehm-e-Quran-II / Social Ethics-II", "credits": "0+2"}
+  ]},
+  {"semester": 5, "courses": [
+   {"code": "EnE-308L", "title": "Environmental Engineering", "credits": "3+1"},
+   {"code": "CRP-304-A", "title": "Planning Law", "credits": "2+0"},
+   {"code": "CRP-313L-A", "title": "Urban Design", "credits": "2+1"},
+   {"code": "CRP-311L-A", "title": "Landscape Design", "credits": "1+1"},
+   {"code": "CRP-307L", "title": "GIS Analysis and Applications", "credits": "1+1"},
+   {"code": "CRP-308", "title": "Climate Change Adaptation & Disaster Management", "credits": "2+0"},
+   {"code": "CRP-315", "title": "Smart Cities", "credits": "2+1"}
+  ]},
+  {"semester": 6, "courses": [
+   {"code": "CRP-309L", "title": "Research Methods", "credits": "2+1"},
+   {"code": "CRP-310L", "title": "Industrial Estate Planning and Design", "credits": "1+1"},
+   {"code": "CE-301L", "title": "Building Construction and Technology", "credits": "2+1"},
+   {"code": "CRP-305L-A", "title": "Urban Renewal", "credits": "2+1"},
+   {"code": "CRP-306L-A", "title": "Planning of New Cities", "credits": "2+1"},
+   {"code": "CRP-316", "title": "Community Health and Safety", "credits": "0+2"},
+   {"code": "CRP-314", "title": "Active Citizenship and Development Planning", "credits": "2+0"}
+  ]},
+  {"semester": 7, "courses": [
+   {"code": "CRP-401L-A", "title": "Master Planning-I", "credits": "1+2"},
+   {"code": "MGT-457L", "title": "Finance Planning and Management", "credits": "2+1"},
+   {"code": "CRP-403L", "title": "Project Planning and Management", "credits": "1+1"},
+   {"code": "IS-203", "title": "Ideology & Constitution of Pakistan", "credits": "2+0"},
+   {"code": "CRP-405L-A", "title": "Rural Development Planning", "credits": "2+1"},
+   {"code": "CRP-409L-A", "title": "Estate Management", "credits": "1+1"},
+   {"code": "CRP-498", "title": "Project-I", "credits": "0+3"}
+  ]},
+  {"semester": 8, "courses": [
+   {"code": "CRP-499", "title": "Project-II", "credits": "0+3"},
+   {"code": "CRP-408L-A", "title": "Master Planning-II", "credits": "1+2"},
+   {"code": "CRP-404L-A", "title": "Professional Planning Practice", "credits": "1+1"},
+   {"code": "CRP-410L", "title": "Land Use and Building Control", "credits": "2+1"},
+   {"code": "MGT-318", "title": "Entrepreneurship and Management", "credits": "2+0"},
+   {"code": "IS-111", "title": "Pakistan Studies", "credits": "2+0"},
+   {"code": "CRP-411L", "title": "Regional Planning", "credits": "2+1"}
+  ]}
+ ]},
+ {"slug": "bsc-architectural-engineering", "name": "BSc Architectural Engineering", "level": "Bachelor", "offeredBy": "Main Campus, Lahore", "catalogueYear": null, "totalCredits": null, "note": null, "source": "https://admission.uet.edu.pk/uploads/downloads/a6637046-bef1-4625-978d-88b857ffb6c6.pdf", "checked": "2026-12-30", "semesters": []},
+ {"slug": "bsc-artificial-intelligence", "name": "BSc Artificial Intelligence", "level": "Bachelor", "offeredBy": "Main Campus, Lahore; New Campus, Kala Shah Kaku", "catalogueYear": null, "totalCredits": null, "note": null, "source": "https://admission.uet.edu.pk/uploads/downloads/a6637046-bef1-4625-978d-88b857ffb6c6.pdf", "checked": "2026-12-30", "semesters": []},
+ {"slug": "bsc-automotive-engineering", "name": "BSc Automotive Engineering", "level": "Bachelor", "offeredBy": "Main Campus, Lahore", "catalogueYear": null, "totalCredits": null, "note": null, "source": "https://admission.uet.edu.pk/uploads/downloads/a6637046-bef1-4625-978d-88b857ffb6c6.pdf", "checked": "2026-12-30", "semesters": []},
+ {"slug": "bsc-chemical-engineering", "name": "BSc Chemical Engineering", "level": "Bachelor", "offeredBy": "Main Campus, Lahore; New Campus, Kala Shah Kaku; Faisalabad Campus", "catalogueYear": null, "totalCredits": null, "note": null, "source": "https://admission.uet.edu.pk/uploads/downloads/a6637046-bef1-4625-978d-88b857ffb6c6.pdf", "checked": "2026-12-30", "semesters": []},
+ {"slug": "bsc-computer-engineering", "name": "BSc Computer Engineering", "level": "Bachelor", "offeredBy": "Main Campus, Lahore; New Campus, Kala Shah Kaku; Faisalabad Campus; Rachna College of Engineering and Technology, Gujranwala; Narowal Campus", "catalogueYear": null, "totalCredits": null, "note": null, "source": "https://admission.uet.edu.pk/uploads/downloads/a6637046-bef1-4625-978d-88b857ffb6c6.pdf", "checked": "2026-12-30", "semesters": []},
+ {"slug": "bsc-geological-engineering", "name": "BSc Geological Engineering", "level": "Bachelor", "offeredBy": "Main Campus, Lahore", "catalogueYear": null, "totalCredits": null, "note": null, "source": "https://admission.uet.edu.pk/uploads/downloads/a6637046-bef1-4625-978d-88b857ffb6c6.pdf", "checked": "2026-12-30", "semesters": []},
+ {"slug": "bsc-interior-design", "name": "BSc Interior Design", "level": "Bachelor", "offeredBy": "Main Campus, Lahore", "catalogueYear": null, "totalCredits": null, "note": null, "source": "https://admission.uet.edu.pk/uploads/downloads/a6637046-bef1-4625-978d-88b857ffb6c6.pdf", "checked": "2026-12-30", "semesters": []},
+ {"slug": "bsc-polymer-engineering", "name": "BSc Polymer Engineering", "level": "Bachelor", "offeredBy": "Main Campus, Lahore", "catalogueYear": null, "totalCredits": null, "note": null, "source": "https://admission.uet.edu.pk/uploads/downloads/a6637046-bef1-4625-978d-88b857ffb6c6.pdf", "checked": "2026-12-30", "semesters": []},
+ {"slug": "bsc-robotics-and-intelligent-systems", "name": "BSc Robotics and Intelligent Systems", "level": "Bachelor", "offeredBy": "Main Campus, Lahore", "catalogueYear": null, "totalCredits": null, "note": null, "source": "https://admission.uet.edu.pk/uploads/downloads/a6637046-bef1-4625-978d-88b857ffb6c6.pdf", "checked": "2026-12-30", "semesters": []},
+ {"slug": "bsc-software-engineering", "name": "BSc Software Engineering", "level": "Bachelor", "offeredBy": "Main Campus, Lahore; New Campus, Kala Shah Kaku", "catalogueYear": null, "totalCredits": null, "note": null, "source": "https://admission.uet.edu.pk/uploads/downloads/a6637046-bef1-4625-978d-88b857ffb6c6.pdf", "checked": "2026-12-30", "semesters": []},
+ {"slug": "bachelor-of-business-data-analytics", "name": "Bachelor of Business Data Analytics", "level": "Bachelor", "offeredBy": "Main Campus, Lahore", "catalogueYear": null, "totalCredits": null, "note": null, "source": "https://admission.uet.edu.pk/uploads/downloads/a6637046-bef1-4625-978d-88b857ffb6c6.pdf", "checked": "2026-12-30", "semesters": []},
+ {"slug": "bachelor-of-logistics-and-supply-chain-management", "name": "Bachelor of Logistics and Supply Chain Management", "level": "Bachelor", "offeredBy": "Main Campus, Lahore", "catalogueYear": null, "totalCredits": null, "note": null, "source": "https://admission.uet.edu.pk/uploads/downloads/a6637046-bef1-4625-978d-88b857ffb6c6.pdf", "checked": "2026-12-30", "semesters": []},
+ {"slug": "bachelor-of-product-and-industrial-design", "name": "Bachelor of Product and Industrial Design", "level": "Bachelor", "offeredBy": "Main Campus, Lahore", "catalogueYear": null, "totalCredits": null, "note": null, "source": "https://admission.uet.edu.pk/uploads/downloads/a6637046-bef1-4625-978d-88b857ffb6c6.pdf", "checked": "2026-12-30", "semesters": []},
+ {"slug": "bachelor-of-remote-sensing-and-gis", "name": "Bachelor of Remote Sensing and GIS", "level": "Bachelor", "offeredBy": "Main Campus, Lahore", "catalogueYear": null, "totalCredits": null, "note": null, "source": "https://admission.uet.edu.pk/uploads/downloads/a6637046-bef1-4625-978d-88b857ffb6c6.pdf", "checked": "2026-12-30", "semesters": []},
+ {"slug": "bs-industrial-chemistry", "name": "BS Industrial Chemistry", "level": "Bachelor", "offeredBy": "Main Campus, Lahore; Faisalabad Campus", "catalogueYear": null, "totalCredits": null, "note": null, "source": "https://admission.uet.edu.pk/uploads/downloads/a6637046-bef1-4625-978d-88b857ffb6c6.pdf", "checked": "2026-12-30", "semesters": []},
+ {"slug": "bs-islamic-studies-computer-technology", "name": "BS Islamic Studies (Computer Technology)", "level": "Bachelor", "offeredBy": "Main Campus, Lahore", "catalogueYear": null, "totalCredits": null, "note": null, "source": "https://admission.uet.edu.pk/uploads/downloads/a6637046-bef1-4625-978d-88b857ffb6c6.pdf", "checked": "2026-12-30", "semesters": []},
+ {"slug": "bs-english-language-and-literature", "name": "BS English Language and Literature", "level": "Bachelor", "offeredBy": "Main Campus, Lahore", "catalogueYear": null, "totalCredits": null, "note": null, "source": "https://admission.uet.edu.pk/uploads/downloads/a6637046-bef1-4625-978d-88b857ffb6c6.pdf", "checked": "2026-12-30", "semesters": []},
+ {"slug": "bsc-energy-systems-management", "name": "BSc Energy Systems Management", "level": "Bachelor", "offeredBy": "New Campus, Kala Shah Kaku", "catalogueYear": null, "totalCredits": null, "note": null, "source": "https://admission.uet.edu.pk/uploads/downloads/a6637046-bef1-4625-978d-88b857ffb6c6.pdf", "checked": "2026-12-30", "semesters": []},
+ {"slug": "bsc-food-science-and-biotechnology", "name": "BSc Food Science and Biotechnology", "level": "Bachelor", "offeredBy": "New Campus, Kala Shah Kaku", "catalogueYear": null, "totalCredits": null, "note": null, "source": "https://admission.uet.edu.pk/uploads/downloads/a6637046-bef1-4625-978d-88b857ffb6c6.pdf", "checked": "2026-12-30", "semesters": []},
+ {"slug": "bachelor-of-financial-technologies-fintech", "name": "Bachelor of Financial Technologies (FinTech)", "level": "Bachelor", "offeredBy": "New Campus, Kala Shah Kaku", "catalogueYear": null, "totalCredits": null, "note": null, "source": "https://admission.uet.edu.pk/uploads/downloads/a6637046-bef1-4625-978d-88b857ffb6c6.pdf", "checked": "2026-12-30", "semesters": []},
+ {"slug": "msc-building-and-architectural-engineering", "name": "MSc Building and Architectural Engineering", "level": "Master", "offeredBy": "Department of Architectural Engineering and Design", "catalogueYear": null, "totalCredits": null, "note": null, "source": "https://www.uet.edu.pk/api/program/postgraduate", "checked": "2026-12-30", "semesters": []},
+ {"slug": "msc-integrated-building-design", "name": "MSc Integrated Building Design", "level": "Master", "offeredBy": "Department of Architectural Engineering and Design", "catalogueYear": null, "totalCredits": null, "note": null, "source": "https://www.uet.edu.pk/api/program/postgraduate", "checked": "2026-12-30", "semesters": []},
+ {"slug": "master-of-architecture", "name": "Master of Architecture", "level": "Master", "offeredBy": "Department of Architecture", "catalogueYear": null, "totalCredits": null, "note": null, "source": "https://www.uet.edu.pk/api/program/postgraduate", "checked": "2026-12-30", "semesters": []},
+ {"slug": "msc-water-resources-engineering", "name": "MSc Water Resources Engineering", "level": "Master", "offeredBy": null, "catalogueYear": null, "totalCredits": null, "note": null, "source": "https://www.uet.edu.pk/api/program/postgraduate", "checked": "2026-12-30", "semesters": []},
+ {"slug": "mphil-water-resources-management", "name": "MPhil Water Resources Management", "level": "Master", "offeredBy": null, "catalogueYear": null, "totalCredits": null, "note": null, "source": "https://www.uet.edu.pk/api/program/postgraduate", "checked": "2026-12-30", "semesters": []},
+ {"slug": "msc-mphil-engineering-hydrology", "name": "MSc/MPhil Engineering Hydrology", "level": "Master", "offeredBy": null, "catalogueYear": null, "totalCredits": null, "note": null, "source": "https://www.uet.edu.pk/api/program/postgraduate", "checked": "2026-12-30", "semesters": []},
+ {"slug": "msc-hydropower-engineering", "name": "MSc Hydropower Engineering", "level": "Master", "offeredBy": null, "catalogueYear": null, "totalCredits": null, "note": null, "source": "https://www.uet.edu.pk/api/program/postgraduate", "checked": "2026-12-30", "semesters": []},
+ {"slug": "msc-chemical-engineering", "name": "MSc Chemical Engineering", "level": "Master", "offeredBy": "Department of Chemical Engineering", "catalogueYear": null, "totalCredits": null, "note": null, "source": "https://www.uet.edu.pk/api/program/postgraduate", "checked": "2026-12-30", "semesters": []},
+ {"slug": "mphil-applied-chemistry", "name": "MPhil Applied Chemistry", "level": "Master", "offeredBy": null, "catalogueYear": null, "totalCredits": null, "note": null, "source": "https://www.uet.edu.pk/api/program/postgraduate", "checked": "2026-12-30", "semesters": []},
+ {"slug": "msc-geotechnical-engineering", "name": "MSc Geotechnical Engineering", "level": "Master", "offeredBy": "Department of Civil Engineering", "catalogueYear": null, "totalCredits": null, "note": null, "source": "https://www.uet.edu.pk/api/program/postgraduate", "checked": "2026-12-30", "semesters": []},
+ {"slug": "msc-hydraulics-engineering", "name": "MSc Hydraulics Engineering", "level": "Master", "offeredBy": "Department of Civil Engineering", "catalogueYear": null, "totalCredits": null, "note": null, "source": "https://www.uet.edu.pk/api/program/postgraduate", "checked": "2026-12-30", "semesters": []},
+ {"slug": "msc-structural-engineering", "name": "MSc Structural Engineering", "level": "Master", "offeredBy": "Department of Civil Engineering", "catalogueYear": null, "totalCredits": null, "note": null, "source": "https://www.uet.edu.pk/api/program/postgraduate", "checked": "2026-12-30", "semesters": []},
+ {"slug": "msc-disaster-management", "name": "MSc Disaster Management", "level": "Master", "offeredBy": "Department of City and Regional Planning", "catalogueYear": null, "totalCredits": null, "note": null, "source": "https://www.uet.edu.pk/api/program/postgraduate", "checked": "2026-12-30", "semesters": []},
+ {"slug": "msc-city-and-regional-planning", "name": "MSc City and Regional Planning", "level": "Master", "offeredBy": "Department of City and Regional Planning", "catalogueYear": null, "totalCredits": null, "note": null, "source": "https://www.uet.edu.pk/api/program/postgraduate", "checked": "2026-12-30", "semesters": []},
+ {"slug": "msc-community-development-and-environmental-management", "name": "MSc Community Development and Environmental Management", "level": "Master", "offeredBy": "Department of City and Regional Planning", "catalogueYear": null, "totalCredits": null, "note": null, "source": "https://www.uet.edu.pk/api/program/postgraduate", "checked": "2026-12-30", "semesters": []},
+ {"slug": "ms-computer-science", "name": "MS Computer Science", "level": "Master", "offeredBy": "Department of Computer Science", "catalogueYear": null, "totalCredits": null, "note": null, "source": "https://www.uet.edu.pk/api/program/postgraduate", "checked": "2026-12-30", "semesters": []},
+ {"slug": "msc-telecommunication-and-networks", "name": "MSc Telecommunication and Networks", "level": "Master", "offeredBy": "Department of Electrical Engineering", "catalogueYear": null, "totalCredits": null, "note": null, "source": "https://www.uet.edu.pk/api/program/postgraduate", "checked": "2026-12-30", "semesters": []},
+ {"slug": "msc-electrical-engineering", "name": "MSc Electrical Engineering", "level": "Master", "offeredBy": "Department of Electrical Engineering", "catalogueYear": null, "totalCredits": null, "note": null, "source": "https://www.uet.edu.pk/api/program/postgraduate", "checked": "2026-12-30", "semesters": []},
+ {"slug": "msc-geological-engineering", "name": "MSc Geological Engineering", "level": "Master", "offeredBy": "Department of Geological Engineering", "catalogueYear": null, "totalCredits": null, "note": null, "source": "https://www.uet.edu.pk/api/program/postgraduate", "checked": "2026-12-30", "semesters": []},
+ {"slug": "mba-60-credit-hours", "name": "MBA (60 Credit Hours)", "level": "Master", "offeredBy": "Institute of Business and Management", "catalogueYear": null, "totalCredits": null, "note": null, "source": "https://www.uet.edu.pk/api/program/postgraduate", "checked": "2026-12-30", "semesters": []},
+ {"slug": "executive-mba", "name": "Executive MBA", "level": "Master", "offeredBy": "Institute of Business and Management", "catalogueYear": null, "totalCredits": null, "note": null, "source": "https://www.uet.edu.pk/api/program/postgraduate", "checked": "2026-12-30", "semesters": []},
+ {"slug": "ms-management", "name": "MS Management", "level": "Master", "offeredBy": "Institute of Business and Management", "catalogueYear": null, "totalCredits": null, "note": null, "source": "https://www.uet.edu.pk/api/program/postgraduate", "checked": "2026-12-30", "semesters": []},
+ {"slug": "msc-environmental-engineering", "name": "MSc Environmental Engineering", "level": "Master", "offeredBy": "Institute of Environmental Engineering and Research", "catalogueYear": null, "totalCredits": null, "note": null, "source": "https://www.uet.edu.pk/api/program/postgraduate", "checked": "2026-12-30", "semesters": []},
+ {"slug": "msc-engineering-management", "name": "MSc Engineering Management", "level": "Master", "offeredBy": "Department of Industrial and Manufacturing Engineering", "catalogueYear": null, "totalCredits": null, "note": null, "source": "https://www.uet.edu.pk/api/program/postgraduate", "checked": "2026-12-30", "semesters": []},
+ {"slug": "msc-manufacturing-engineering", "name": "MSc Manufacturing Engineering", "level": "Master", "offeredBy": "Department of Industrial and Manufacturing Engineering", "catalogueYear": null, "totalCredits": null, "note": null, "source": "https://www.uet.edu.pk/api/program/postgraduate", "checked": "2026-12-30", "semesters": []},
+ {"slug": "mphil-applied-mathematics", "name": "MPhil Applied Mathematics", "level": "Master", "offeredBy": "Department of Mathematics", "catalogueYear": null, "totalCredits": null, "note": null, "source": "https://www.uet.edu.pk/api/program/postgraduate", "checked": "2026-12-30", "semesters": []},
+ {"slug": "msc-automotive-engineering", "name": "MSc Automotive Engineering", "level": "Master", "offeredBy": "Department of Mechanical Engineering", "catalogueYear": null, "totalCredits": null, "note": null, "source": "https://www.uet.edu.pk/api/program/postgraduate", "checked": "2026-12-30", "semesters": []},
+ {"slug": "msc-thermal-power-engineering", "name": "MSc Thermal Power Engineering", "level": "Master", "offeredBy": "Department of Mechanical Engineering", "catalogueYear": null, "totalCredits": null, "note": null, "source": "https://www.uet.edu.pk/api/program/postgraduate", "checked": "2026-12-30", "semesters": []},
+ {"slug": "msc-mechanical-design-engineering", "name": "MSc Mechanical Design Engineering", "level": "Master", "offeredBy": "Department of Mechanical Engineering", "catalogueYear": null, "totalCredits": null, "note": null, "source": "https://www.uet.edu.pk/api/program/postgraduate", "checked": "2026-12-30", "semesters": []},
+ {"slug": "msc-mechatronics-and-control-engineering", "name": "MSc Mechatronics and Control Engineering", "level": "Master", "offeredBy": null, "catalogueYear": null, "totalCredits": null, "note": null, "source": "https://www.uet.edu.pk/api/program/postgraduate", "checked": "2026-12-30", "semesters": []},
+ {"slug": "msc-mining-engineering", "name": "MSc Mining Engineering", "level": "Master", "offeredBy": "Department of Mining Engineering", "catalogueYear": null, "totalCredits": null, "note": null, "source": "https://www.uet.edu.pk/api/program/postgraduate", "checked": "2026-12-30", "semesters": []},
+ {"slug": "msc-metallurgical-and-materials-engineering", "name": "MSc Metallurgical and Materials Engineering", "level": "Master", "offeredBy": "Department of Metallurgical and Materials Engineering", "catalogueYear": null, "totalCredits": null, "note": null, "source": "https://www.uet.edu.pk/api/program/postgraduate", "checked": "2026-12-30", "semesters": []},
+ {"slug": "msc-petroleum-and-gas-engineering", "name": "MSc Petroleum and Gas Engineering", "level": "Master", "offeredBy": "Department of Petroleum and Gas Engineering", "catalogueYear": null, "totalCredits": null, "note": null, "source": "https://www.uet.edu.pk/api/program/postgraduate", "checked": "2026-12-30", "semesters": []},
+ {"slug": "mphil-applied-physics", "name": "MPhil Applied Physics", "level": "Master", "offeredBy": "Department of Physics", "catalogueYear": null, "totalCredits": null, "note": null, "source": "https://www.uet.edu.pk/api/program/postgraduate", "checked": "2026-12-30", "semesters": []},
+ {"slug": "msc-polymer-and-process-engineering", "name": "MSc Polymer and Process Engineering", "level": "Master", "offeredBy": "Department of Polymer and Process Engineering", "catalogueYear": null, "totalCredits": null, "note": null, "source": "https://www.uet.edu.pk/api/program/postgraduate", "checked": "2026-12-30", "semesters": []},
+ {"slug": "msc-transportation-engineering", "name": "MSc Transportation Engineering", "level": "Master", "offeredBy": "Department of Transportation Engineering and Management", "catalogueYear": null, "totalCredits": null, "note": null, "source": "https://www.uet.edu.pk/api/program/postgraduate", "checked": "2026-12-30", "semesters": []},
+ {"slug": "msc-thermo-fluid-engineering", "name": "MSc Thermo-Fluid Engineering", "level": "Master", "offeredBy": "New Campus, Kala Shah Kaku", "catalogueYear": null, "totalCredits": null, "note": null, "source": "https://www.uet.edu.pk/api/program/postgraduate", "checked": "2026-12-30", "semesters": []},
+ {"slug": "msc-computer-engineering", "name": "MSc Computer Engineering", "level": "Master", "offeredBy": "Department of Computer Engineering", "catalogueYear": null, "totalCredits": null, "note": null, "source": "https://www.uet.edu.pk/api/program/postgraduate", "checked": "2026-12-30", "semesters": []},
+ {"slug": "phd-building-and-architectural-engineering", "name": "PhD Building and Architectural Engineering", "level": "Doctorate", "offeredBy": "Department of Architectural Engineering and Design", "catalogueYear": null, "totalCredits": null, "note": null, "source": "https://www.uet.edu.pk/api/program/postgraduate", "checked": "2026-12-30", "semesters": []},
+ {"slug": "phd-architecture", "name": "PhD Architecture", "level": "Doctorate", "offeredBy": null, "catalogueYear": null, "totalCredits": null, "note": null, "source": "https://www.uet.edu.pk/api/program/postgraduate", "checked": "2026-12-30", "semesters": []},
+ {"slug": "phd-engineering-hydrology", "name": "PhD Engineering Hydrology", "level": "Doctorate", "offeredBy": null, "catalogueYear": null, "totalCredits": null, "note": null, "source": "https://www.uet.edu.pk/api/program/postgraduate", "checked": "2026-12-30", "semesters": []},
+ {"slug": "phd-water-resources-management", "name": "PhD Water Resources Management", "level": "Doctorate", "offeredBy": null, "catalogueYear": null, "totalCredits": null, "note": null, "source": "https://www.uet.edu.pk/api/program/postgraduate", "checked": "2026-12-30", "semesters": []},
+ {"slug": "phd-water-resources-engineering", "name": "PhD Water Resources Engineering", "level": "Doctorate", "offeredBy": null, "catalogueYear": null, "totalCredits": null, "note": null, "source": "https://www.uet.edu.pk/api/program/postgraduate", "checked": "2026-12-30", "semesters": []},
+ {"slug": "phd-chemical-engineering", "name": "PhD Chemical Engineering", "level": "Doctorate", "offeredBy": "Department of Chemical Engineering", "catalogueYear": null, "totalCredits": null, "note": null, "source": "https://www.uet.edu.pk/api/program/postgraduate", "checked": "2026-12-30", "semesters": []},
+ {"slug": "phd-chemistry", "name": "PhD Chemistry", "level": "Doctorate", "offeredBy": null, "catalogueYear": null, "totalCredits": null, "note": null, "source": "https://www.uet.edu.pk/api/program/postgraduate", "checked": "2026-12-30", "semesters": []},
+ {"slug": "phd-civil-engineering", "name": "PhD Civil Engineering", "level": "Doctorate", "offeredBy": "Department of Civil Engineering", "catalogueYear": null, "totalCredits": null, "note": null, "source": "https://www.uet.edu.pk/api/program/postgraduate", "checked": "2026-12-30", "semesters": []},
+ {"slug": "phd-city-and-regional-planning", "name": "PhD City and Regional Planning", "level": "Doctorate", "offeredBy": "Department of City and Regional Planning", "catalogueYear": null, "totalCredits": null, "note": null, "source": "https://www.uet.edu.pk/api/program/postgraduate", "checked": "2026-12-30", "semesters": []},
+ {"slug": "phd-computer-science", "name": "PhD Computer Science", "level": "Doctorate", "offeredBy": "Department of Computer Science", "catalogueYear": null, "totalCredits": null, "note": null, "source": "https://www.uet.edu.pk/api/program/postgraduate", "checked": "2026-12-30", "semesters": []},
+ {"slug": "phd-electrical-engineering", "name": "PhD Electrical Engineering", "level": "Doctorate", "offeredBy": "Department of Electrical Engineering", "catalogueYear": null, "totalCredits": null, "note": null, "source": "https://www.uet.edu.pk/api/program/postgraduate", "checked": "2026-12-30", "semesters": []},
+ {"slug": "phd-geological-engineering", "name": "PhD Geological Engineering", "level": "Doctorate", "offeredBy": "Department of Geological Engineering", "catalogueYear": null, "totalCredits": null, "note": null, "source": "https://www.uet.edu.pk/api/program/postgraduate", "checked": "2026-12-30", "semesters": []},
+ {"slug": "phd-environmental-engineering", "name": "PhD Environmental Engineering", "level": "Doctorate", "offeredBy": "Institute of Environmental Engineering and Research", "catalogueYear": null, "totalCredits": null, "note": null, "source": "https://www.uet.edu.pk/api/program/postgraduate", "checked": "2026-12-30", "semesters": []},
+ {"slug": "phd-manufacturing-engineering", "name": "PhD Manufacturing Engineering", "level": "Doctorate", "offeredBy": "Department of Industrial and Manufacturing Engineering", "catalogueYear": null, "totalCredits": null, "note": null, "source": "https://www.uet.edu.pk/api/program/postgraduate", "checked": "2026-12-30", "semesters": []},
+ {"slug": "phd-engineering-management", "name": "PhD Engineering Management", "level": "Doctorate", "offeredBy": "Department of Industrial and Manufacturing Engineering", "catalogueYear": null, "totalCredits": null, "note": null, "source": "https://www.uet.edu.pk/api/program/postgraduate", "checked": "2026-12-30", "semesters": []},
+ {"slug": "phd-islamic-studies", "name": "PhD Islamic Studies", "level": "Doctorate", "offeredBy": null, "catalogueYear": null, "totalCredits": null, "note": null, "source": "https://www.uet.edu.pk/api/program/postgraduate", "checked": "2026-12-30", "semesters": []},
+ {"slug": "phd-mathematics", "name": "PhD Mathematics", "level": "Doctorate", "offeredBy": "Department of Mathematics", "catalogueYear": null, "totalCredits": null, "note": null, "source": "https://www.uet.edu.pk/api/program/postgraduate", "checked": "2026-12-30", "semesters": []},
+ {"slug": "phd-mechanical-engineering", "name": "PhD Mechanical Engineering", "level": "Doctorate", "offeredBy": "Department of Mechanical Engineering", "catalogueYear": null, "totalCredits": null, "note": null, "source": "https://www.uet.edu.pk/api/program/postgraduate", "checked": "2026-12-30", "semesters": []},
+ {"slug": "phd-mechatronics-and-control-engineering", "name": "PhD Mechatronics and Control Engineering", "level": "Doctorate", "offeredBy": null, "catalogueYear": null, "totalCredits": null, "note": null, "source": "https://www.uet.edu.pk/api/program/postgraduate", "checked": "2026-12-30", "semesters": []},
+ {"slug": "phd-mining-engineering", "name": "PhD Mining Engineering", "level": "Doctorate", "offeredBy": "Department of Mining Engineering", "catalogueYear": null, "totalCredits": null, "note": null, "source": "https://www.uet.edu.pk/api/program/postgraduate", "checked": "2026-12-30", "semesters": []},
+ {"slug": "phd-metallurgical-and-materials-engineering", "name": "PhD Metallurgical and Materials Engineering", "level": "Doctorate", "offeredBy": "Department of Metallurgical and Materials Engineering", "catalogueYear": null, "totalCredits": null, "note": null, "source": "https://www.uet.edu.pk/api/program/postgraduate", "checked": "2026-12-30", "semesters": []},
+ {"slug": "phd-petroleum-and-gas-engineering", "name": "PhD Petroleum and Gas Engineering", "level": "Doctorate", "offeredBy": "Department of Petroleum and Gas Engineering", "catalogueYear": null, "totalCredits": null, "note": null, "source": "https://www.uet.edu.pk/api/program/postgraduate", "checked": "2026-12-30", "semesters": []},
+ {"slug": "phd-physics", "name": "PhD Physics", "level": "Doctorate", "offeredBy": "Department of Physics", "catalogueYear": null, "totalCredits": null, "note": null, "source": "https://www.uet.edu.pk/api/program/postgraduate", "checked": "2026-12-30", "semesters": []},
+ {"slug": "phd-polymer-engineering", "name": "PhD Polymer Engineering", "level": "Doctorate", "offeredBy": "Department of Polymer and Process Engineering", "catalogueYear": null, "totalCredits": null, "note": null, "source": "https://www.uet.edu.pk/api/program/postgraduate", "checked": "2026-12-30", "semesters": []},
+ {"slug": "phd-transportation-engineering", "name": "PhD Transportation Engineering", "level": "Doctorate", "offeredBy": "Department of Transportation Engineering and Management", "catalogueYear": null, "totalCredits": null, "note": null, "source": "https://www.uet.edu.pk/api/program/postgraduate", "checked": "2026-12-30", "semesters": []},
+ {"slug": "phd-computer-engineering", "name": "PhD Computer Engineering", "level": "Doctorate", "offeredBy": "Department of Computer Engineering", "catalogueYear": null, "totalCredits": null, "note": null, "source": "https://www.uet.edu.pk/api/program/postgraduate", "checked": "2026-12-30", "semesters": []}
+]}
