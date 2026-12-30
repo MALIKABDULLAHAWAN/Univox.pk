@@ -1,3 +1,4 @@
+import { isDemo } from '@/lib/preview/demo';
 import { z } from 'zod';
 import { ApiError, isDuplicate, readJson, requireReviewer, requireUser, route } from '@/lib/api';
 import { getPublishedReviews } from '@/lib/data';
@@ -25,6 +26,7 @@ const reviewSchema = z.object({
 });
 
 export const POST = route(async (request) => {
+  if (isDemo()) return Response.json({ id: 'preview', status: 'PENDING' }, { status: 201 });
   const user = await requireUser();
   const input = await readJson(request, reviewSchema);
   const { verified } = await requireReviewer(user.id, input.universityId);
