@@ -7,7 +7,7 @@ import UncheckedNote from '@/components/UncheckedNote';
 import WhatsAppLink from '@/components/WhatsAppLink';
 import { formatPkr, getUniversitySummaries, type UniversitySummary } from '@/lib/data';
 import { citiesOf, filterUniversities, parseFilters } from '@/lib/filters';
-import { compactPkr, shortName } from '@/lib/labels';
+import { shortName } from '@/lib/labels';
 import { getSaved } from '@/lib/saved';
 
 export const dynamic = 'force-dynamic';
@@ -38,7 +38,9 @@ export default async function ComparePage(props: Search) {
   const saved = await getSaved();
   const picked = new Set(chosen.map((u) => u.slug));
   const room = chosen.length < MAX;
-  const offers = room ? all.filter((u) => saved.slugs.has(u.slug) && !picked.has(u.slug)).slice(0, 8) : [];
+  const fromSaved = room ? all.filter((u) => saved.slugs.has(u.slug) && !picked.has(u.slug)).slice(0, 8) : [];
+  // An empty page is easier to start from a name than from nothing.
+  const offers = fromSaved.length || chosen.length ? fromSaved : filterUniversities(all, parseFilters({})).slice(0, 8);
   // Reached only when the search form is submitted, for example with no JavaScript.
   const found = room && q ? filterUniversities(all, parseFilters({ q })).filter((u) => !picked.has(u.slug)).slice(0, 6) : [];
 
@@ -51,9 +53,9 @@ export default async function ComparePage(props: Search) {
   const shared = [...new Set(chosen.flatMap((u) => u.programs))].filter((p) => several && chosen.filter((u) => u.programs.includes(p)).length > 1).slice(0, 4);
 
   const rows: [string, (u: UniversitySummary) => React.ReactNode][] = [
-    ['Lowest yearly fee', (u) => (u.minFee === null ? none : (
+    ['Lowest yearly fee, PKR', (u) => (u.minFee === null ? none : (
       <>
-        <span className="font-display text-lg font-extrabold">{compactPkr(u.minFee)}</span>
+        <span className="font-display text-lg font-extrabold">{u.minFee.toLocaleString('en-US')}</span>
         {several && u.minFee === lowestFee && best('Lowest')}
         {!u.feesChecked && <span className="block text-xs text-text-muted">not checked yet</span>}
       </>
@@ -95,7 +97,7 @@ export default async function ComparePage(props: Search) {
           {q && !found.length && <p className="text-sm text-text-muted">No university matches “{q}”.</p>}
           {offers.length > 0 && (
             <div>
-              <h2 className="mb-2 text-sm font-bold">From your saved list</h2>
+              <h2 className="mb-2 text-sm font-bold">{fromSaved.length ? 'From your saved list' : 'Or start with one of these'}</h2>
               <div className="scroll-row">
                 {offers.map((u) => <Link key={u.slug} href={link([...chosen, u])} prefetch={false} className="pill"><Plus className="h-4 w-4 text-primary" aria-hidden /> {shortName(u.name)}</Link>)}
               </div>
