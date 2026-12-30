@@ -55,7 +55,7 @@ export const authOptions: NextAuthOptions = {
         // proved who does, so drop the old password and anything it claimed.
         await prisma.$transaction([
           prisma.affiliation.deleteMany({ where: { userId: existing.id } }),
-          prisma.user.update({ where: { id: existing.id }, data: { password: null, emailVerified: new Date() } }),
+          prisma.user.update({ where: { id: existing.id }, data: { password: null, departmentId: null, emailVerified: new Date() } }),
         ]);
       }
       return true;

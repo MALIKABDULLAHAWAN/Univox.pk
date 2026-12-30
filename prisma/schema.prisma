@@ -21,7 +21,12 @@ model User {
   role          Role      @default(STUDENT)
   credibility   Int       @default(0)
   deletedAt     DateTime?
+  /// The one department a student writes in. Locked once chosen; an admin can reset it.
+  departmentId  String?
 
+  department    Department?        @relation(fields: [departmentId], references: [id], onDelete: SetNull)
+  contributions Contribution[]
+  votes         ContributionVote[]
   accounts      Account[]
   sessions      Session[]
   reviews       Review[]
@@ -145,10 +150,12 @@ model Department {
   /// The university's own page that names it.
   sourceUrl    String?
 
-  university  University   @relation(fields: [universityId], references: [id], onDelete: Cascade)
-  courses     Course[]
-  instructors Instructor[]
-  reviews     Review[]
+  university    University     @relation(fields: [universityId], references: [id], onDelete: Cascade)
+  courses       Course[]
+  instructors   Instructor[]
+  reviews       Review[]
+  students      User[]
+  contributions Contribution[]
 
   @@unique([universityId, slug])
 }
@@ -159,10 +166,15 @@ model Course {
   code         String
   title        String
   slug         String
+  /// Set on courses students added.
+  semester     Int?
+  credits      String?
+  sourceUrl    String?
 
-  department Department @relation(fields: [departmentId], references: [id], onDelete: Cascade)
-  offerings  Offering[]
-  reviews    Review[]
+  department    Department     @relation(fields: [departmentId], references: [id], onDelete: Cascade)
+  offerings     Offering[]
+  reviews       Review[]
+  contributions Contribution[]
 
   @@unique([departmentId, slug])
 }
@@ -191,6 +203,69 @@ model Offering {
   reviews    Review[]
 
   @@unique([courseId, instructorId, term])
+}
+
+// --- Added by students ---
+
+/// A course or a note a student adds to their department. It goes live once
+/// enough classmates agree and none disagrees, or when an admin approves it.
+model Contribution {
+  id           String             @id @default(cuid())
+  departmentId String
+  userId       String
+  kind         ContributionKind
+  status       ContributionStatus @default(PENDING)
+  title        String
+  code         String?
+  semester     Int?
+  credits      String?
+  details      String?            @db.Text
+  sourceUrl    String?
+  /// The course this became, or the one it corrects.
+  courseId     String?
+  /// The note this corrects.
+  replacesId   String?
+  /// Corrects something already live, which shows as disputed meanwhile.
+  isFix        Boolean            @default(false)
+  /// The text filter wants an admin to look, so votes alone cannot publish it.
+  needsAdmin   Boolean            @default(false)
+  /// What the admin said when deciding.
+  adminNote    String?
+  createdAt    DateTime           @default(now())
+  decidedAt    DateTime?
+
+  department Department         @relation(fields: [departmentId], references: [id], onDelete: Cascade)
+  user       User               @relation(fields: [userId], references: [id], onDelete: Cascade)
+  course     Course?            @relation(fields: [courseId], references: [id], onDelete: SetNull)
+  votes      ContributionVote[]
+
+  @@index([departmentId, status])
+  @@index([userId, status])
+}
+
+model ContributionVote {
+  contributionId String
+  userId         String
+  agree          Boolean
+  /// Required when disagreeing.
+  reason         String?  @db.Text
+  createdAt      DateTime @default(now())
+
+  contribution Contribution @relation(fields: [contributionId], references: [id], onDelete: Cascade)
+  user         User         @relation(fields: [userId], references: [id], onDelete: Cascade)
+
+  @@id([contributionId, userId])
+}
+
+enum ContributionKind {
+  COURSE
+  INFO
+}
+
+enum ContributionStatus {
+  PENDING
+  LIVE
+  REJECTED
 }
 
 // --- Reviews & Moderation ---

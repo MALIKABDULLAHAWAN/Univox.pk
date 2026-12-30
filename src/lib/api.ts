@@ -1,4 +1,5 @@
 import { NextRequest, NextResponse } from 'next/server';
+import { canWriteIn } from '@/lib/contribution-rules';
 import { allowRequest } from '@/lib/limiter';
 import { getCurrentUser, isAdmin } from '@/lib/session';
 
@@ -90,6 +91,15 @@ export async function requireReviewer(userId: string, universityId: string) {
   if (affiliation?.status === 'VERIFIED') return { verified: true };
   if (affiliation?.status === 'PENDING' && affiliation.method === 'MODERATOR') return { verified: false };
   throw new ApiError(403, 'Show that you study at this university first');
+}
+
+/** Reviews and votes about a department come only from its own students. University-wide ones are open. */
+export function requireOwnDepartment(user: { departmentId: string | null }, departmentId: string | null) {
+  if (canWriteIn(user.departmentId, departmentId)) return;
+  throw new ApiError(
+    403,
+    user.departmentId ? 'You can only write about your own department' : 'Choose your department in Settings first'
+  );
 }
 
 export function isDuplicate(error: unknown) {

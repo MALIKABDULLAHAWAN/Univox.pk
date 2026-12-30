@@ -30,6 +30,8 @@ type Props = {
   programs: string[];
   initialDepartment: string;
   initialCourse: string;
+  /** Says which departments this student may review. */
+  departmentNote: string;
   /** The student card is still waiting to be checked. */
   waiting: boolean;
 };
@@ -53,7 +55,7 @@ function Stars({ label, value, onChange, large }: { label: string; value: number
   );
 }
 
-export default function ReviewForm({ universityId, inviteHref, departments, programs, initialDepartment, initialCourse, waiting }: Props) {
+export default function ReviewForm({ universityId, inviteHref, departments, programs, initialDepartment, initialCourse, departmentNote, waiting }: Props) {
   const draftKey = `univox-draft-${universityId}`;
   const [data, setData] = useState({
     departmentId: initialDepartment,
@@ -95,7 +97,9 @@ export default function ReviewForm({ universityId, inviteHref, departments, prog
     if (loaded && !done) localStorage.setItem(draftKey, JSON.stringify(data));
   }, [data, loaded, done, draftKey]);
 
-  const courses = departments.find((d) => d.id === data.departmentId)?.courses ?? [];
+  // A link or an old draft may name a department they cannot write about.
+  const own = departments.find((d) => d.id === data.departmentId);
+  const courses = own?.courses ?? [];
   const missing = MIN_LENGTH - data.comment.trim().length;
   const rate = (key: string) => (value: number) => setData((d) => ({ ...d, ratings: { ...d.ratings, [key]: value } }));
 
@@ -121,8 +125,8 @@ export default function ReviewForm({ universityId, inviteHref, departments, prog
     try {
       const { reviewId, status, reasons } = await apiRequest('/api/reviews', 'POST', {
         universityId,
-        departmentId: data.departmentId || undefined,
-        courseId: data.courseId || undefined,
+        departmentId: own?.id,
+        courseId: courses.find((c) => c.id === data.courseId)?.id,
         program: data.program,
         enrollmentYear: Number(data.enrollmentYear),
         ratings: data.ratings,
@@ -225,10 +229,11 @@ export default function ReviewForm({ universityId, inviteHref, departments, prog
               <span className="-ml-2"><Stars label={label} value={data.ratings[key] ?? 0} onChange={rate(key)} /></span>
             </div>
           ))}
+          {departmentNote && <p className="text-sm text-text-muted">{departmentNote}</p>}
           {departments.length > 0 && (
             <label className="block text-sm font-medium">
               Department
-              <select value={data.departmentId} onChange={(e) => setData({ ...data, departmentId: e.target.value, courseId: '' })} className={select}>
+              <select value={own?.id ?? ''} onChange={(e) => setData({ ...data, departmentId: e.target.value, courseId: '' })} className={select}>
                 <option value="">The university as a whole</option>
                 {departments.map((d) => <option key={d.id} value={d.id}>{d.name}</option>)}
               </select>

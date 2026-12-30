@@ -6,7 +6,7 @@ export const dynamic = 'force-dynamic';
 
 export default async function AdminPage() {
   await requireAdminPage();
-  const [held, reported, takedowns, cards, published, students, accounts] = await Promise.all([
+  const [held, reported, takedowns, cards, published, students, accounts, added] = await Promise.all([
     prisma.review.count({ where: { status: 'PENDING' } }),
     prisma.review.count({ where: { flags: { some: { status: 'OPEN' } } } }),
     prisma.takedownRequest.count({ where: { resolvedAt: null } }),
@@ -14,6 +14,7 @@ export default async function AdminPage() {
     prisma.review.count({ where: { status: 'PUBLISHED' } }),
     prisma.affiliation.count({ where: { status: 'VERIFIED' } }),
     prisma.user.count({ where: { deletedAt: null } }),
+    prisma.contribution.count({ where: { status: 'PENDING' } }),
   ]);
 
   const waiting = [
@@ -21,6 +22,7 @@ export default async function AdminPage() {
     { label: 'Reported reviews', count: reported, href: '/admin/reviews?view=reported', note: 'Three reports hide a review until you decide.' },
     { label: 'Held reviews', count: held, href: '/admin/reviews?view=held', note: 'Stopped by the filter, or written while a card waits.' },
     { label: 'Card checks', count: cards, href: '/admin/cards', note: 'Students who sent a card or fee voucher.' },
+    { label: 'Added by students', count: added, href: '/admin/courses', note: 'Courses and notes waiting for votes. You can decide any of them.' },
   ];
 
   return (

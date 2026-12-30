@@ -19,7 +19,19 @@ To get a moderator account, sign up in the app, set `SEED_ADMIN_EMAIL` to that
 address and run `npm run db:seed` again.
 
 `npm test` checks the ranking, review, verification, upload and filter rules.
-`npm run typecheck` checks t## Put it online for free (Vercel and Supabase)
+`npm run typecheck` checks t## Departments and what students add
+
+A student chooses one department in Settings, once; an admin can clear it. They
+can read every department, and add, review, confirm or vote only in their own.
+University-wide reviews are open to all its students.
+
+A verified student can add a course or a note to their department. It goes live
+when five classmates agree and none disagrees. A disagreement, a note the text
+filter holds, or two weeks without a result sends it to the admin, who can also
+decide anything sooner. A correction of something live marks it disputed until
+decided. The rules are in `src/lib/contribution-rules.ts`.
+
+## Put it online for free (Vercel and Supabase)
 
 Vercel's free Hobby plan is for personal, non-commercial use only. Adding ads,
 fees or paid listings means moving to a paid plan.
