@@ -102,7 +102,10 @@ export default function ReviewForm({ universityId, inviteHref, departments, prog
   const courses = own?.courses ?? [];
   const chosen = courses.find((c) => c.id === data.courseId || (data.courseId && c.plan === data.courseId));
   const missing = MIN_LENGTH - data.comment.trim().length;
-  const rate = (key: string) => (value: number) => setData((d) => ({ ...d, ratings: { ...d.ratings, [key]: value } }));
+  const rate = (key: string) => (value: number) => {
+    if (key === 'overall') setError('');
+    setData((d) => ({ ...d, ratings: { ...d.ratings, [key]: value } }));
+  };
 
   const prompt = (word: string) => {
     setData((d) => ({ ...d, comment: `${d.comment}${d.comment && !d.comment.endsWith('\n') ? '\n' : ''}${word}: ` }));
@@ -112,7 +115,7 @@ export default function ReviewForm({ universityId, inviteHref, departments, prog
   const submit = async (e: React.FormEvent) => {
     e.preventDefault();
     if (!data.ratings.overall) {
-      setError('Tap the stars at the top to give an overall rating.');
+      setError('Tap the stars to give an overall rating.');
       stars.current?.scrollIntoView({ block: 'center' });
       return;
     }
@@ -194,6 +197,8 @@ export default function ReviewForm({ universityId, inviteHref, departments, prog
         <div className="-ml-2 mt-1">
           <Stars label="Overall" large value={data.ratings.overall ?? 0} onChange={rate('overall')} />
         </div>
+        {/* Beside the stars, because the page scrolls here and the foot of the form is out of sight. */}
+        {error && !data.ratings.overall && <p role="alert" className="text-sm font-semibold text-danger">{error}</p>}
       </div>
 
       <div className="space-y-2">
@@ -265,7 +270,7 @@ export default function ReviewForm({ universityId, inviteHref, departments, prog
         <input type="checkbox" checked={data.isAnonymous} onChange={(e) => setData({ ...data, isAnonymous: e.target.checked })} className="mt-0.5 h-5 w-5 shrink-0 accent-primary" />
         <span><strong>Hide my name.</strong> Others see “Student” and a code instead.</span>
       </label>
-      {error && <p role="alert" className="text-sm font-semibold text-danger">{error}</p>}
+      {error && Boolean(data.ratings.overall) && <p role="alert" className="text-sm font-semibold text-danger">{error}</p>}
       <Button type="submit" size="large" className="w-full" disabled={busy}>{busy ? 'Sending...' : 'Send review'}</Button>
     </form>
   );

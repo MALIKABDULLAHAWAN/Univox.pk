@@ -15,13 +15,17 @@ export default function TopBar() {
   const router = useRouter();
   const pathname = usePathname();
 
-  // Counted again on every page, so a vote or a new item shows.
+  // Counted again on every page and after a vote, so the number never lags.
   useEffect(() => {
     if (!signedIn) return;
-    fetch('/api/notifications')
-      .then((r) => (r.ok ? r.json() : null))
-      .then((b) => b && setBell(b))
-      .catch(() => {});
+    const count = () =>
+      fetch('/api/notifications')
+        .then((r) => (r.ok ? r.json() : null))
+        .then((b) => b && setBell(b))
+        .catch(() => {});
+    count();
+    window.addEventListener('univox:notifications', count);
+    return () => window.removeEventListener('univox:notifications', count);
   }, [signedIn, pathname]);
 
   useEffect(() => {

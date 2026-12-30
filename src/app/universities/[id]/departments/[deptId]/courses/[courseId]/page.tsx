@@ -52,7 +52,7 @@ export default async function CoursePage(props: { params: Promise<{ id: string; 
         <div>
           <h1 className="text-2xl font-display font-bold">{course.code ? `${course.code}: ` : ''}{course.title}</h1>
           <p className="text-sm text-text-muted">
-            {[semester, course.credits && `${course.credits} credit hours`, `${reviews.length} verified reviews`].filter(Boolean).join(' · ')}
+            {[semester, course.credits && `${course.credits} credit hours`, `${reviews.length} verified ${reviews.length === 1 ? 'review' : 'reviews'}`].filter(Boolean).join(' · ')}
           </p>
           {course.programs.length > 0 && <p className="text-sm text-text-muted">{course.programs.join(', ')}</p>}
           {course.sourceUrl && <a href={course.sourceUrl} target="_blank" rel="noreferrer nofollow ugc" className="text-sm font-bold text-primary">Official outline</a>}
