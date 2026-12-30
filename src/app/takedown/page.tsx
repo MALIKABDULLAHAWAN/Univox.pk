@@ -95,7 +95,7 @@ export default function TakedownPage() {
 
         <TextInput
           label="URL of Contested Review or Listing"
-          placeholder="https://univox.pk/universities/1..."
+          placeholder="Paste the link to the page"
           type="url"
           value={formData.reviewUrl}
           onChange={(e) => setFormData({ ...formData, reviewUrl: e.target.value })}

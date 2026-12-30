@@ -89,7 +89,7 @@ export default async function UniversityPage(props: { params: Promise<{ id: stri
   ].filter(Boolean).join(' and ').replace('and S', 'and s');
   const facts: [string, string | null][] = [
     ['Type', university.sector],
-    ['Main campus', `${university.city}, ${university.province}`],
+    ['Main campus', university.city === university.province ? university.city : `${university.city}, ${university.province}`],
     ['Also in', university.campusCities.join(', ')],
   ];
   // A score that does not exist yet is left out, not shown as a dash.
