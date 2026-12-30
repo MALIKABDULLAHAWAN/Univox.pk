@@ -1,12 +1,14 @@
 import Link from 'next/link';
 import { notFound } from 'next/navigation';
 import { AddContribution } from '@/components/ContributionActions';
+import Breadcrumb from '@/components/Breadcrumb';
 import Criteria from '@/components/Criteria';
 import ReviewList from '@/components/ReviewList';
 import Button from '@/components/ui/Button';
 import { getMembership } from '@/lib/contribution-store';
 import { getPublishedReviews } from '@/lib/data';
 import { departmentCourses } from '@/lib/department-courses';
+import { shortName } from '@/lib/labels';
 import { prisma } from '@/lib/prisma';
 import { getCurrentUser } from '@/lib/session';
 
@@ -42,15 +44,17 @@ export default async function CoursePage(props: { params: Promise<{ id: string; 
 
   return (
     <div className="max-w-[960px] mx-auto px-4 lg:px-8 py-8 space-y-6">
-      <nav aria-label="Breadcrumb" className="text-xs text-text-muted flex gap-2 flex-wrap">
-        <Link href={base}>{department.university.name}</Link> <span>/</span>
-        <Link href={departmentHref}>{department.name}</Link> <span>/</span>
-        <Link href={`${departmentHref}?semester=${course.semesters[0] ?? 'other'}`}>{course.semesters.length ? `Semester ${course.semesters[0]}` : 'Electives'}</Link> <span>/</span>
-        <span className="text-text">{course.code || course.title}</span>
-      </nav>
-      <header className="card p-6 flex flex-wrap items-center justify-between gap-4">
+      <Breadcrumb
+        trail={[
+          { href: base, label: shortName(department.university.name), full: department.university.name },
+          { href: departmentHref, label: department.name },
+          { href: `${departmentHref}?semester=${course.semesters[0] ?? 'other'}`, label: course.semesters.length ? `Semester ${course.semesters[0]}` : 'Electives' },
+        ]}
+        here={course.code || course.title}
+      />
+      <header className="card p-5 flex flex-wrap items-center justify-between gap-4">
         <div>
-          <h1 className="text-2xl font-display font-bold">{course.code ? `${course.code}: ` : ''}{course.title}</h1>
+          <h1 className="text-2xl font-display font-extrabold">{course.code ? `${course.code}: ` : ''}{course.title}</h1>
           <p className="text-sm text-text-muted">
             {[semester, course.credits && `${course.credits} credit hours`, `${reviews.length} verified ${reviews.length === 1 ? 'review' : 'reviews'}`].filter(Boolean).join(' · ')}
           </p>
@@ -61,7 +65,7 @@ export default async function CoursePage(props: { params: Promise<{ id: string; 
         {elsewhere ? (
           <p className="text-sm text-text-muted">Only students of this department can review it.</p>
         ) : (
-          <Button href={reviewHref}>Review this course</Button>
+          <Button variant="accent" href={reviewHref}>Review this course</Button>
         )}
       </header>
       {member && !disputed && (
@@ -73,10 +77,12 @@ export default async function CoursePage(props: { params: Promise<{ id: string; 
           label="Something wrong? Suggest a correction"
         />
       )}
-      <section className="card p-6">
-        <h2 className="font-display text-xl font-medium mb-4">Ratings out of 5</h2>
-        <Criteria reviews={reviews} />
-      </section>
+      {reviews.length > 0 && (
+        <section className="card p-5">
+          <h2 className="font-display text-xl font-extrabold mb-4">Ratings out of 5</h2>
+          <Criteria reviews={reviews} />
+        </section>
+      )}
       <ReviewList reviews={reviews} writeHref={elsewhere ? null : reviewHref} />
     </div>
   );

@@ -69,8 +69,8 @@ export default function AuthForm({ mode, callbackUrl, google, initialError }: { 
         </Button>
       )}
       <p className="text-center text-xs text-text-muted">
-        By continuing you agree to our <Link href="/terms" className="text-primary">Terms</Link> and{' '}
-        <Link href="/privacy" className="text-primary">Privacy Policy</Link>.
+        By continuing you agree to our <Link href="/terms" className="text-primary underline">Terms</Link> and{' '}
+        <Link href="/privacy" className="text-primary underline">Privacy Policy</Link>.
       </p>
     </div>
   );

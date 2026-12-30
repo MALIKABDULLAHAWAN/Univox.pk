@@ -12,7 +12,7 @@ export default function RankingMethodologyPage() {
         Back to Rankings
       </Link>
 
-      <h1 className="text-4xl font-display font-bold mb-4">How UniVox PK Calculates Scores</h1>
+      <h1 className="text-3xl font-display font-extrabold mb-4">How UniVox PK Calculates Scores</h1>
       <p className="text-lg text-text-muted mb-8 leading-relaxed">
         Most university rankings look only at research citations or elite reputation. UniVox PK uses a transparent, mathematical formula combining what university really costs with verified feedback from current students.
       </p>
@@ -22,7 +22,7 @@ export default function RankingMethodologyPage() {
         <section className="card p-6 lg:p-8 shadow-sm space-y-4">
           <div className="flex items-center gap-3 text-primary">
             <Calculator className="w-6 h-6" />
-            <h2 className="text-2xl font-display font-bold">The Composite Score Formula</h2>
+            <h2 className="text-xl font-display font-extrabold">The Composite Score Formula</h2>
           </div>
           
           <div className="p-4 bg-surface-muted rounded-2xl text-center font-mono text-lg sm:text-xl font-bold text-primary">
@@ -59,7 +59,7 @@ export default function RankingMethodologyPage() {
 
         {/* Bayesian Formula */}
         <section className="space-y-4">
-          <h2 className="text-2xl font-display font-bold flex items-center gap-2">
+          <h2 className="text-xl font-display font-extrabold flex items-center gap-2">
             <Scale className="w-6 h-6 text-primary" />
             Bayesian Review Averaging
           </h2>
@@ -79,7 +79,7 @@ export default function RankingMethodologyPage() {
 
         {/* Price bands */}
         <section className="space-y-4">
-          <h2 className="text-2xl font-display font-bold">Price labels</h2>
+          <h2 className="text-xl font-display font-extrabold">Price labels</h2>
           <p className="text-sm text-text leading-relaxed">
             The label on a university goes by the average of its listed yearly fees. The score above compares fees program by program; the label does not.
           </p>

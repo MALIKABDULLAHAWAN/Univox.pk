@@ -2,7 +2,7 @@ import { cn } from '@/lib/utils';
 import Link from 'next/link';
 
 type ButtonProps = {
-  variant?: 'primary' | 'secondary' | 'ghost';
+  variant?: 'primary' | 'accent' | 'secondary' | 'ghost';
   size?: 'large' | 'default' | 'compact';
   className?: string;
   children: React.ReactNode;
@@ -11,6 +11,7 @@ type ButtonProps = {
 
 const variantStyles = {
   primary: 'bg-primary text-on-primary hover:bg-primary/90',
+  accent: 'bg-accent text-on-accent hover:bg-accent/90',
   secondary: 'border border-border bg-surface text-text hover:bg-surface-muted',
   ghost: 'text-primary hover:bg-primary-soft',
 };

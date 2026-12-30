@@ -17,7 +17,7 @@ export function formatFeeRange(amounts: number[]) {
   if (!amounts.length) return 'Fee not listed';
   const min = Math.min(...amounts);
   const max = Math.max(...amounts);
-  return min === max ? `${formatPkr(min)} / year` : `${formatPkr(min)} to ${formatPkr(max)} / year`;
+  return min === max ? `${formatPkr(min)} / year` : `${formatPkr(min)} to ${max.toLocaleString('en-US')} / year`;
 }
 
 const cached = { tags: [PUBLIC_DATA], revalidate: PUBLIC_DATA_SECONDS };

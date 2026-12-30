@@ -2,6 +2,7 @@ import Link from 'next/link';
 import { notFound } from 'next/navigation';
 import { AddContribution, VoteButtons } from '@/components/ContributionActions';
 import ContributionCard from '@/components/ContributionCard';
+import Breadcrumb from '@/components/Breadcrumb';
 import Criteria from '@/components/Criteria';
 import ReviewList from '@/components/ReviewList';
 import Button from '@/components/ui/Button';
@@ -9,12 +10,13 @@ import { getMembership } from '@/lib/contribution-store';
 import { getPublishedReviews } from '@/lib/data';
 import { departmentCourses } from '@/lib/department-courses';
 import { offersProgram } from '@/lib/plan-courses';
+import { shortName } from '@/lib/labels';
 import { prisma } from '@/lib/prisma';
 import { getCurrentUser } from '@/lib/session';
 
 export const dynamic = 'force-dynamic';
 
-const card = 'card p-6';
+const card = 'card p-5';
 
 export default async function DepartmentPage(props: { params: Promise<{ id: string; deptId: string }>; searchParams: Promise<{ semester?: string }> }) {
   const params = await props.params;
@@ -59,26 +61,29 @@ export default async function DepartmentPage(props: { params: Promise<{ id: stri
 
   return (
     <div className="max-w-[960px] mx-auto px-4 lg:px-8 py-8 space-y-6">
-      <nav aria-label="Breadcrumb" className="text-xs text-text-muted flex gap-2 flex-wrap">
-        <Link href="/universities">Universities</Link> <span>/</span>
-        <Link href={base}>{department.university.name}</Link> <span>/</span>
-        <span className="text-text">{department.name}</span>
-      </nav>
+      <Breadcrumb
+        trail={[
+          { href: '/universities', label: 'Universities' },
+          { href: base, label: shortName(department.university.name), full: department.university.name },
+        ]}
+        here={department.name}
+      />
       <header className={`${card} flex flex-wrap items-center justify-between gap-4`}>
         <div>
-          <h1 className="text-2xl font-display font-bold">{department.name}</h1>
+          <h1 className="text-2xl font-display font-extrabold">{department.name}</h1>
           {department.school && <p className="text-sm font-semibold">{department.school}</p>}
           <p className="text-sm text-text-muted">{reviews.length} verified {reviews.length === 1 ? 'review' : 'reviews'}</p>
         </div>
         {elsewhere ? (
           <p className="text-sm text-text-muted">You can read this department. Only its students can add or review here.</p>
         ) : (
-          <Button href={`/review/new?university=${params.id}&department=${department.id}`}>Write a Review</Button>
+          <Button variant="accent" href={`/review/new?university=${params.id}&department=${department.id}`}>Write a review</Button>
         )}
       </header>
       <section id="courses" className="scroll-mt-20 space-y-3">
-        <h2 className="font-display text-xl font-medium">Courses by semester</h2>
-        <nav aria-label="Semesters" className="flex flex-wrap gap-2">
+        <h2 className="font-display text-xl font-extrabold">Courses by semester</h2>
+        <p className="text-sm font-bold text-text-muted" aria-hidden>Semester</p>
+        <nav aria-label="Semesters" className="grid grid-cols-5 gap-2 sm:flex sm:flex-wrap">
           {[...semesters, null].map((n) => (
             <Link
               key={n ?? 'other'}
@@ -86,9 +91,10 @@ export default async function DepartmentPage(props: { params: Promise<{ id: stri
               scroll={false}
               prefetch={false}
               aria-current={semester === n ? 'page' : undefined}
-              className={`inline-flex min-h-11 items-center rounded-full px-4 text-sm font-bold ${semester === n ? 'bg-primary text-on-primary' : 'bg-surface-muted'}`}
+              aria-label={n === null ? undefined : `Semester ${n}`}
+              className={`inline-flex min-h-11 min-w-11 items-center justify-center rounded-full px-3 text-sm font-bold ${n === null ? 'col-span-2' : ''} ${semester === n ? 'bg-primary text-on-primary' : 'bg-surface-muted'}`}
             >
-              {n === null ? 'Electives and other' : `Semester ${n}`}
+              {n === null ? 'Electives' : n}
             </Link>
           ))}
         </nav>
@@ -102,15 +108,20 @@ export default async function DepartmentPage(props: { params: Promise<{ id: stri
         {shown.map((c) =>
           c.slot ? (
             <div key={c.ref} className="rounded-3xl border border-dashed border-border p-4 text-sm text-text-muted">
-              {c.title}: the study plan leaves this open. Look under <Link href="?semester=other" scroll={false} className="font-bold text-primary">Electives and other</Link>.
+              {c.title}: the study plan leaves this open. Look under <Link href="?semester=other" scroll={false} className="font-bold text-primary underline">Electives</Link>.
             </div>
           ) : (
             <Link key={c.ref} href={`${base}/departments/${department.slug}/courses/${c.slug}`} prefetch={false} className="card block p-4 hover:border-primary">
               <h3 className="font-semibold leading-snug">{c.title}</h3>
               <p className="text-xs text-text-muted">
-                {[c.code, c.credits && `${c.credits} cr`, `${reviewed.get(c.id ?? '') ?? 0} ${reviewed.get(c.id ?? '') === 1 ? 'review' : 'reviews'}`].filter(Boolean).join(' · ')}
+                {[
+                  c.code,
+                  c.credits && `${c.credits} credit ${c.credits === '1' ? 'hour' : 'hours'}`,
+                  reviewed.get(c.id ?? '') ? `${reviewed.get(c.id ?? '')} ${reviewed.get(c.id ?? '') === 1 ? 'review' : 'reviews'}` : 'No reviews yet',
+                ].filter(Boolean).join(' · ')}
               </p>
-              {c.programs.length > 0 && <p className="text-xs text-text-muted">{c.programs.join(', ')}</p>}
+              {/* A long list of programs buries the title, so past two it is a count. */}
+              {c.programs.length > 0 && <p className="text-xs text-text-muted">{c.programs.length > 2 ? `In ${c.programs.length} programs` : c.programs.join(', ')}</p>}
               {c.id && disputed.has(c.id) && <p className="text-xs font-bold text-danger">Disputed: a correction is being voted on</p>}
             </Link>
           )
@@ -118,7 +129,7 @@ export default async function DepartmentPage(props: { params: Promise<{ id: stri
       </section>
       {member && (
         <section className="space-y-3">
-          <h2 className="font-display text-xl font-medium">Add to your department</h2>
+          <h2 className="font-display text-xl font-extrabold">Add to your department</h2>
           <div className="flex flex-wrap items-start gap-3">
             <AddContribution key={semester ?? 'other'} departmentId={department.id} kind="COURSE" current={{ semester }} label="Add an elective or a missing course" />
             <AddContribution departmentId={department.id} kind="INFO" label="Add other information" />
@@ -127,7 +138,7 @@ export default async function DepartmentPage(props: { params: Promise<{ id: stri
       )}
       {open.length > 0 && (
         <section className="space-y-3">
-          <h2 className="font-display text-xl font-medium">Waiting for classmates</h2>
+          <h2 className="font-display text-xl font-extrabold">Waiting for classmates</h2>
           {open.map((item) => (
             <ContributionCard key={item.id} item={item} note={item.userId === user!.id ? 'Yours' : undefined}>
               {item.userId !== user!.id && <VoteButtons id={item.id} mine={item.votes.find((v) => v.userId === user!.id)?.agree} />}
@@ -137,7 +148,7 @@ export default async function DepartmentPage(props: { params: Promise<{ id: stri
       )}
       {department.instructors.length > 0 && (
         <section className={card}>
-          <h2 className="font-display text-xl font-medium mb-2">Instructors</h2>
+          <h2 className="font-display text-xl font-extrabold mb-2">Instructors</h2>
           <ul className="divide-y divide-border">
             {department.instructors.map((i) => (
               <li key={i.id} className="py-2">
@@ -150,7 +161,7 @@ export default async function DepartmentPage(props: { params: Promise<{ id: stri
       )}
       {programs.length > 0 && (
         <section className={card}>
-          <h2 className="font-display text-xl font-medium mb-2">Programs</h2>
+          <h2 className="font-display text-xl font-extrabold mb-2">Programs</h2>
           <ul className="divide-y divide-border">
             {programs.map((p) => (
               <li key={p.id}>
@@ -163,13 +174,15 @@ export default async function DepartmentPage(props: { params: Promise<{ id: stri
           </ul>
         </section>
       )}
-      <section className={card}>
-        <h2 className="font-display text-xl font-medium mb-4">Ratings out of 5</h2>
-        <Criteria reviews={reviews} />
-      </section>
+      {reviews.length > 0 && (
+        <section className={card}>
+          <h2 className="font-display text-xl font-extrabold mb-4">Ratings out of 5</h2>
+          <Criteria reviews={reviews} />
+        </section>
+      )}
       {notes.length > 0 && (
         <section className="space-y-3">
-          <h2 className="font-display text-xl font-medium">From students here</h2>
+          <h2 className="font-display text-xl font-extrabold">From students here</h2>
           {notes.map((n) => (
             <article key={n.id} className={`${card} space-y-2`}>
               <h3 className="font-semibold break-words">{n.title}</h3>
@@ -182,7 +195,7 @@ export default async function DepartmentPage(props: { params: Promise<{ id: stri
         </section>
       )}
       <section>
-        <h2 className="font-display text-xl font-medium mb-3">Department reviews</h2>
+        <h2 className="font-display text-xl font-extrabold mb-3">Department reviews</h2>
         <ReviewList reviews={reviews} writeHref={elsewhere ? null : `/review/new?university=${params.id}&department=${department.id}`} />
       </section>
     </div>

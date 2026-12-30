@@ -35,25 +35,31 @@ export default async function Home() {
         {feed.slice(0, 20).map((u) => (
           <Link key={u.id} href={`/universities/${u.slug}`} prefetch={false} className="flex w-[72px] shrink-0 flex-col items-center gap-1.5">
             <Avatar name={u.name} slug={u.slug} size="md" />
-            <span className="w-full truncate text-center text-xs font-semibold">{shortName(u.name)}</span>
+            <span className="line-clamp-2 w-full break-words text-center text-xs font-semibold leading-tight">{shortName(u.name)}</span>
           </Link>
         ))}
       </nav>
 
-      <nav aria-label="Province" className="scroll-row">
-        {provinces.map((province) => (
-          <Link key={province} href={`/universities?province=${encodeURIComponent(province)}`} prefetch={false} className="pill">{province}</Link>
-        ))}
-      </nav>
+      <div className="space-y-2">
+        <h2 className="text-sm font-bold text-text-muted">By province</h2>
+        <nav aria-label="Province" className="scroll-row">
+          {provinces.map((province) => (
+            <Link key={province} href={`/universities?province=${encodeURIComponent(province)}`} prefetch={false} className="pill">{province}</Link>
+          ))}
+        </nav>
+      </div>
 
-      <nav aria-label="Filter" className="scroll-row">
-        {(Object.keys(TIER_LABELS) as (keyof typeof TIER_LABELS)[]).map((tier) => (
-          <Link key={tier} href={`/universities?tier=${tier}`} prefetch={false} className="pill">{TIER_LABELS[tier]}</Link>
-        ))}
-        {programs.map(([name]) => (
-          <Link key={name} href={`/universities?program=${encodeURIComponent(name)}`} prefetch={false} className="pill">{name}</Link>
-        ))}
-      </nav>
+      <div className="space-y-2">
+        <h2 className="text-sm font-bold text-text-muted">By yearly fee or program</h2>
+        <nav aria-label="Yearly fee or program" className="scroll-row">
+          {(Object.keys(TIER_LABELS) as (keyof typeof TIER_LABELS)[]).map((tier) => (
+            <Link key={tier} href={`/universities?tier=${tier}`} prefetch={false} className="pill">{TIER_LABELS[tier]}</Link>
+          ))}
+          {programs.map(([name]) => (
+            <Link key={name} href={`/universities?program=${encodeURIComponent(name)}`} prefetch={false} className="pill">{name}</Link>
+          ))}
+        </nav>
+      </div>
 
       <UncheckedNote />
 
@@ -77,7 +83,7 @@ export default async function Home() {
       <section className="space-y-3">
         <div className="flex items-baseline justify-between gap-3">
           <h2 className="font-display text-xl font-extrabold">{all.length} universities</h2>
-          <Link href="/universities" className="text-sm font-bold text-primary">Filter and sort</Link>
+          <Link href="/universities" className="inline-flex min-h-11 items-center text-sm font-bold text-primary">Filter and sort</Link>
         </div>
         <div className="mx-auto grid max-w-xl gap-4 md:max-w-none md:grid-cols-2 lg:grid-cols-3">
           {feed.slice(0, FEATURED).map((u) => (

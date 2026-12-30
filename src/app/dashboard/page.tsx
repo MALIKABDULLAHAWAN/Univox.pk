@@ -9,15 +9,15 @@ import { isAdmin, requirePageUser } from '@/lib/session';
 
 export const dynamic = 'force-dynamic';
 
-const card = 'card p-6 space-y-3';
+const card = 'card p-5 space-y-3';
 const STATUS = { PENDING: 'Held for a check', PUBLISHED: 'Published', REJECTED: 'Removed', FLAGGED: 'Hidden after reports' };
 const VERIFICATION = { VERIFIED: 'Verified', PENDING: 'Waiting', REJECTED: 'Not approved' };
 
 function Section({ title, about, children }: { title: string; about?: string; children: React.ReactNode }) {
   return (
-    <section className="card space-y-4 p-6">
+    <section className="card space-y-4 p-5">
       <div>
-        <h2 className="text-xl font-display font-bold">{title}</h2>
+        <h2 className="text-xl font-display font-extrabold">{title}</h2>
         {about && <p className="mt-1 text-sm text-text-muted">{about}</p>}
       </div>
       {children}
@@ -72,7 +72,7 @@ export default async function DashboardPage(props: { searchParams: Promise<{ tab
 
   return (
     <div className="max-w-[720px] mx-auto px-4 lg:px-8 py-8 space-y-6">
-      <header className="card space-y-5 p-6">
+      <header className="card space-y-5 p-5">
         <div className="flex items-center gap-4">
           <span aria-hidden className="grid h-16 w-16 shrink-0 place-items-center rounded-3xl bg-primary font-display text-2xl font-extrabold text-on-primary">
             {(user.name || user.email || '?').trim().charAt(0).toUpperCase()}
@@ -88,9 +88,9 @@ export default async function DashboardPage(props: { searchParams: Promise<{ tab
         {!admin && (
           <dl className="grid grid-cols-3 gap-2 text-center">
             {stats.map(([label, value]) => (
-              <div key={label} className="rounded-2xl bg-surface-muted py-3">
-                <dd className="font-display text-2xl font-extrabold">{value}</dd>
+              <div key={label} className="flex flex-col-reverse rounded-2xl bg-surface-muted py-3">
                 <dt className="text-xs text-text-muted">{label}</dt>
+                <dd className="font-display text-2xl font-extrabold">{value}</dd>
               </div>
             ))}
           </dl>
@@ -114,7 +114,7 @@ export default async function DashboardPage(props: { searchParams: Promise<{ tab
           {!reviews.length && (
             <div className={card}>
               <p className="text-sm text-text-muted">You have not written any reviews yet.</p>
-              <Button href="/review/new">{verified.length ? 'Write a review' : 'Verify and write a review'}</Button>
+              <Button variant="accent" href="/review/new">{verified.length ? 'Write a review' : 'Verify and write a review'}</Button>
             </div>
           )}
           {reviews.map((r) => (
