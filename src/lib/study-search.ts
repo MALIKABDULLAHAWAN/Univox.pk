@@ -1,4 +1,5 @@
 /** Finds degree programs and the courses inside them, for the search box and the results page. */
+import type { Prisma } from '@prisma/client';
 import { prisma } from '@/lib/prisma';
 import { MIN_STUDY_QUERY, studyWords } from '@/lib/study-words';
 
@@ -15,31 +16,27 @@ export async function searchStudy(q: string, take: number): Promise<StudyMatches
   if (q.trim().length < MIN_STUDY_QUERY || !words.length) return NONE;
   const has = (word: string) => ({ contains: word, mode: 'insensitive' as const });
 
-  // Each word may name the subject or the university, but one has to name the subject.
-  const [programs, courses] = await Promise.all([
-    prisma.program.findMany({
-      where: {
-        AND: [
-          ...words.map((w) => ({ OR: [{ name: has(w) }, { university: { name: has(w) } }] })),
-          { OR: words.map((w) => ({ name: has(w) })) },
-        ],
-      },
-      select: { name: true, slug: true, university },
-      orderBy: { name: 'asc' },
-      take,
-    }),
+  const inName = (w: string) => ({ name: has(w) });
+  const inCourse = (w: string) => ({ OR: [{ title: has(w) }, { code: has(w) }] });
+  const findPrograms = (where: Prisma.ProgramWhereInput) =>
+    prisma.program.findMany({ where, select: { name: true, slug: true, university }, orderBy: { name: 'asc' }, take });
+  const findCourses = (where: Prisma.ProgramCourseWhereInput) =>
     prisma.programCourse.findMany({
-      where: {
-        AND: [
-          ...words.map((w) => ({ OR: [{ title: has(w) }, { code: has(w) }, { program: { university: { name: has(w) } } }] })),
-          { OR: words.flatMap((w) => [{ title: has(w) }, { code: has(w) }]) },
-        ],
-      },
+      where,
       select: { title: true, code: true, semester: true, program: { select: { name: true, slug: true, university } } },
       orderBy: [{ title: 'asc' }, { programId: 'asc' }],
       take: 60,
-    }),
-  ]);
+    });
+
+  let [programs, courses] = await Promise.all([findPrograms({ AND: words.map(inName) }), findCourses({ AND: words.map(inCourse) })]);
+  // "data structures nust": nothing is called that, so let some of the words name the university.
+  if (!programs.length && !courses.length && words.length > 1) {
+    const at = (w: string) => ({ university: inName(w) });
+    [programs, courses] = await Promise.all([
+      findPrograms({ AND: [...words.map((w) => ({ OR: [inName(w), at(w)] })), { OR: words.map(inName) }] }),
+      findCourses({ AND: [...words.map((w) => ({ OR: [inCourse(w), { program: at(w) }] })), { OR: words.map(inCourse) }] }),
+    ]);
+  }
 
   const typed = q.trim().toLowerCase();
   // "Data Structures" before "Advanced Data Structures", and before its lab.

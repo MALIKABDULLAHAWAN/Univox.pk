@@ -4,6 +4,7 @@ import { useEffect, useRef, useState } from 'react';
 import Link from 'next/link';
 import { BookOpen, GraduationCap, Search as SearchIcon } from 'lucide-react';
 import Avatar from '@/components/Avatar';
+import { shortName } from '@/lib/labels';
 import { findUniversities, type SearchEntry } from '@/lib/search-entry';
 import type { StudyMatches } from '@/lib/study-search';
 import { MIN_STUDY_QUERY } from '@/lib/study-words';
@@ -121,7 +122,7 @@ export default function SearchBox({ action, label, placeholder, defaultValue = '
               <GraduationCap className="mx-3 h-5 w-5 shrink-0 text-primary" aria-hidden />
               <span className="min-w-0">
                 <span className="line-clamp-2 text-sm font-bold leading-tight">{p.name}</span>
-                <span className="block truncate text-xs text-text-muted">{p.university}</span>
+                <span className="block truncate text-xs text-text-muted">{shortName(p.university)}</span>
               </span>
             </Link>
           ))}
@@ -131,7 +132,7 @@ export default function SearchBox({ action, label, placeholder, defaultValue = '
               <BookOpen className="mx-3 h-5 w-5 shrink-0 text-primary" aria-hidden />
               <span className="min-w-0">
                 <span className="line-clamp-2 text-sm font-bold leading-tight">{c.title}</span>
-                <span className="block truncate text-xs text-text-muted">Semester {c.semester} · {c.university}</span>
+                <span className="block truncate text-xs text-text-muted">{shortName(c.university)} · Semester {c.semester}</span>
               </span>
             </Link>
           ))}
