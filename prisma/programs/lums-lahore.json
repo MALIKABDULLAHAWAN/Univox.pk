@@ -1,0 +1,839 @@
+{"university": "lums-lahore", "programs": [
+ {"slug": "bsc-accounting-and-finance", "name": "BSc (Honours) Accounting and Finance", "level": "Bachelor", "offeredBy": "Suleman Dawood School of Business", "catalogueYear": "2026-2027 handbook", "totalCredits": null, "note": "This is the handbook's sample four-year plan. The degree needs 130 to 132 credits, including a 4-credit internship (ACF 494) in the summer after semester 4, not shown in the semesters here.", "source": "https://sdsbadvising.lums.edu.pk/sites/default/files/2026-09/Student%20Handbook%20-%20Undergraduate%20Programme%202026-2027.pdf", "checked": "2026-12-30", "semesters": [
+  {"semester": 1, "courses": [
+   {"code": "SS 100", "title": "Writing & Communication", "credits": "4"},
+   {"code": "MATH 101", "title": "Calculus I", "credits": "3"},
+   {"code": "MECO 111", "title": "Principles of Microeconomics", "credits": "3"},
+   {"code": "ACCT 100", "title": "Principles of Financial Accounting", "credits": "3"},
+   {"code": "MGMT 142", "title": "Principles of Management", "credits": "3"}
+  ]},
+  {"semester": 2, "courses": [
+   {"code": "SS 101", "title": "Islamic Studies", "credits": "2"},
+   {"code": "SS 102", "title": "Pakistan Studies", "credits": "2"},
+   {"code": "MECO 121", "title": "Principles of Macroeconomics", "credits": "3"},
+   {"code": "DISC 112", "title": "Computer & Problem Solving", "credits": "4"},
+   {"code": "FINN 100", "title": "Principles of Finance", "credits": "3"},
+   {"code": null, "title": "University Free Elective 1", "credits": "3"}
+  ]},
+  {"semester": 3, "courses": [
+   {"code": "DISC 203", "title": "Probability & Statistics", "credits": "3"},
+   {"code": "ACCT 130", "title": "Principles of Management Accounting", "credits": "3"},
+   {"code": "ACCT 220", "title": "Corporate Financial Reporting I", "credits": "3"},
+   {"code": "FINN 200", "title": "Intermediate Finance", "credits": "3"},
+   {"code": "MGMT 212", "title": "Business Communication", "credits": "3"},
+   {"code": null, "title": "University Free Elective 2", "credits": "3"}
+  ]},
+  {"semester": 4, "courses": [
+   {"code": "MGMT 252", "title": "Logic & Critical Thinking", "credits": "3"},
+   {"code": "ACCT 250", "title": "Auditing", "credits": "3"},
+   {"code": "ACCT 320", "title": "Corporate Financial Reporting II", "credits": "3"},
+   {"code": "DISC 212", "title": "Introduction to Management Science", "credits": "3"},
+   {"code": null, "title": "University Free Elective 3", "credits": "3"},
+   {"code": null, "title": "University Free Elective 4", "credits": "3"}
+  ]},
+  {"semester": 5, "courses": [
+   {"code": "MKTG 201", "title": "Principles of Marketing", "credits": "3"},
+   {"code": "ORSC 201", "title": "Organizational Behaviour", "credits": "3"},
+   {"code": null, "title": "ACF Major Elective 1 (ACCT/FINN)", "credits": "3"},
+   {"code": null, "title": "University Free Elective 5", "credits": "3"},
+   {"code": null, "title": "University Free Elective 6", "credits": "3"}
+  ]},
+  {"semester": 6, "courses": [
+   {"code": null, "title": "ECON/LAW/MGS In-Group Course", "credits": "4"},
+   {"code": null, "title": "ECON/LAW/MGS In-Group Course", "credits": "4"},
+   {"code": "FINN 400", "title": "Applied Corporate Finance", "credits": "3"},
+   {"code": null, "title": "ACF Major Elective 2 (ACCT/FINN)", "credits": "3"},
+   {"code": null, "title": "ACF Major Elective 3 (ACCT/FINN)", "credits": "3"}
+  ]},
+  {"semester": 7, "courses": [
+   {"code": "MGMT 260", "title": "Business Law", "credits": "3"},
+   {"code": "MGMT 400", "title": "Strategic Business Management", "credits": "3"},
+   {"code": "ACCT 370", "title": "Applied Taxation", "credits": "3"},
+   {"code": null, "title": "ACF Major Elective 4 (ACCT/FINN)", "credits": "3"},
+   {"code": null, "title": "University Free Elective 7", "credits": "3"}
+  ]},
+  {"semester": 8, "courses": [
+   {"code": "MGMT 242", "title": "Business Ethics & CSR", "credits": "3"},
+   {"code": null, "title": "University Free Elective 8", "credits": "3"},
+   {"code": null, "title": "University Free Elective 9", "credits": "3"},
+   {"code": null, "title": "University Free Elective 10", "credits": "3"}
+  ]}
+ ]},
+ {"slug": "bsc-management-science", "name": "BSc (Honours) Management Science", "level": "Bachelor", "offeredBy": "Suleman Dawood School of Business", "catalogueYear": "2026-2027 handbook", "totalCredits": null, "note": "This is the handbook's sample four-year plan. The degree needs 130 to 132 credits.", "source": "https://sdsbadvising.lums.edu.pk/sites/default/files/2026-09/Student%20Handbook%20-%20Undergraduate%20Programme%202026-2027.pdf", "checked": "2026-12-30", "semesters": [
+  {"semester": 1, "courses": [
+   {"code": "SS 100", "title": "Writing & Communication", "credits": "4"},
+   {"code": "MATH 101", "title": "Calculus I", "credits": "3"},
+   {"code": "MECO 111", "title": "Principles of Microeconomics", "credits": "3"},
+   {"code": "ACCT 100", "title": "Principles of Financial Accounting", "credits": "3"},
+   {"code": "MGMT 142", "title": "Principles of Management", "credits": "3"}
+  ]},
+  {"semester": 2, "courses": [
+   {"code": "SS 101", "title": "Islamic Studies", "credits": "2"},
+   {"code": "SS 102", "title": "Pakistan Studies", "credits": "2"},
+   {"code": "MECO 121", "title": "Principles of Macroeconomics", "credits": "3"},
+   {"code": "DISC 112", "title": "Computer & Problem Solving", "credits": "4"},
+   {"code": "FINN 100", "title": "Principles of Finance", "credits": "3"},
+   {"code": null, "title": "University Free Elective 1", "credits": "3"}
+  ]},
+  {"semester": 3, "courses": [
+   {"code": "DISC 203", "title": "Probability & Statistics", "credits": "3"},
+   {"code": "ACCT 130", "title": "Principles of Management Accounting", "credits": "3"},
+   {"code": "DISC 212", "title": "Introduction to Management Science", "credits": "3"},
+   {"code": "MKTG 201", "title": "Principles of Marketing", "credits": "3"},
+   {"code": "ORSC 201", "title": "Organizational Behaviour", "credits": "3"}
+  ]},
+  {"semester": 4, "courses": [
+   {"code": "MGMT 252", "title": "Logic & Critical Thinking", "credits": "3"},
+   {"code": "DISC 231", "title": "Operations Management", "credits": "3"},
+   {"code": "MGMT 212", "title": "Business Communication", "credits": "3"},
+   {"code": null, "title": "University Free Elective 2", "credits": "3"},
+   {"code": null, "title": "University Free Elective 3", "credits": "3"},
+   {"code": null, "title": "University Free Elective 4", "credits": "3"}
+  ]},
+  {"semester": 5, "courses": [
+   {"code": null, "title": "ECON/LAW Elective (In-Group)", "credits": "4"},
+   {"code": "DISC 320", "title": "Qualitative & Quantitative Methods in Business", "credits": "3"},
+   {"code": "DISC 321", "title": "Decision Analysis", "credits": "4"},
+   {"code": null, "title": "University Free Elective 5", "credits": "3"},
+   {"code": null, "title": "University Free Elective 6", "credits": "3"}
+  ]},
+  {"semester": 6, "courses": [
+   {"code": null, "title": "ECON/LAW Elective (In-Group)", "credits": "4"},
+   {"code": "DISC 323", "title": "Decision Behaviour", "credits": "3"},
+   {"code": "DISC 322", "title": "Optimization Methods in Management Science", "credits": "3"},
+   {"code": null, "title": "MGS Major Elective 1", "credits": "3"},
+   {"code": null, "title": "University Free Elective 7", "credits": "3"}
+  ]},
+  {"semester": 7, "courses": [
+   {"code": "MGMT 260", "title": "Business Law", "credits": "3"},
+   {"code": "MGMT 400", "title": "Strategic Business Management", "credits": "3"},
+   {"code": "DISC 420", "title": "Business Analytics", "credits": "3"},
+   {"code": null, "title": "MGS Major Elective 2", "credits": "3"},
+   {"code": null, "title": "University Free Elective 8", "credits": "3"},
+   {"code": null, "title": "University Free Elective 9", "credits": "3"}
+  ]},
+  {"semester": 8, "courses": [
+   {"code": "MGMT 242", "title": "Business Ethics & CSR", "credits": "3"},
+   {"code": null, "title": "MGS Major Elective 3", "credits": "3"},
+   {"code": null, "title": "MGS Major Elective 4", "credits": "3"},
+   {"code": null, "title": "MGS Major Elective 5", "credits": "3"},
+   {"code": null, "title": "University Free Elective 10", "credits": "3"}
+  ]}
+ ]},
+ {"slug": "bsc-psychology", "name": "BSc (Honours) Psychology", "level": "Bachelor", "offeredBy": "Mushtaq Ahmad Gurmani School of Humanities and Social Sciences", "catalogueYear": "2026-2027 handbook", "totalCredits": 130, "note": "This is the handbook's sample four-year timeline for the Psychology-Humanities programme. Outgroup courses and free electives carry 3 or 4 credits, so semester totals vary.", "source": "https://sdsbadvising.lums.edu.pk/sites/default/files/2026-09/Student%20Handbook%20-%20Undergraduate%20Programme%202026-2027.pdf", "checked": "2026-12-30", "semesters": [
+  {"semester": 1, "courses": [
+   {"code": "PSY 100", "title": "Introduction to Psychology and Human Behavior", "credits": "4"},
+   {"code": "MATH 101", "title": "Calculus I", "credits": "3"},
+   {"code": null, "title": "MGSHSS Core 2", "credits": "4"},
+   {"code": null, "title": "MGSHSS Core 3", "credits": "4"},
+   {"code": "HSS 101", "title": "First Year Faculty Mentorship Tutorials", "credits": "0.5"}
+  ]},
+  {"semester": 2, "courses": [
+   {"code": "PSY 201", "title": "Cognition", "credits": "4"},
+   {"code": null, "title": "Major Psychology Elective 1", "credits": "4"},
+   {"code": "HSS 101", "title": "First Year Faculty Mentorship Tutorials", "credits": "0.5"},
+   {"code": "SS 100", "title": "Writing and Communication", "credits": "4"}
+  ]},
+  {"semester": 3, "courses": [
+   {"code": "PSY 220", "title": "Psychopathology", "credits": "4"},
+   {"code": null, "title": "Major Psychology Elective 2", "credits": "4"},
+   {"code": null, "title": "Other Major Elective 1", "credits": "4"},
+   {"code": "SS 101/SS 102", "title": "Islamic Studies/Pakistan Studies", "credits": "2"},
+   {"code": null, "title": "New University Core", "credits": "3"}
+  ]},
+  {"semester": 4, "courses": [
+   {"code": "PSY 303", "title": "Quantitative Research Methods", "credits": "4"},
+   {"code": null, "title": "Major Psychology Elective 3", "credits": "4"},
+   {"code": null, "title": "Other Major Elective 2", "credits": "4"},
+   {"code": "SS 102/SS 101", "title": "Pakistan Studies/Islamic Studies", "credits": "2"},
+   {"code": null, "title": "MGSHSS Core 4", "credits": "4"}
+  ]},
+  {"semester": 5, "courses": [
+   {"code": null, "title": "Major Psychology Elective 4", "credits": "4"},
+   {"code": null, "title": "Other Major Elective 3", "credits": "4"},
+   {"code": null, "title": "Other Major Elective 5", "credits": "4"},
+   {"code": null, "title": "Outgroup 1", "credits": "3 or 4"}
+  ]},
+  {"semester": 6, "courses": [
+   {"code": "PSY 3XX", "title": "Major Psychology Elective 5", "credits": "4"},
+   {"code": "PSY 3XX", "title": "Other Major Elective 4", "credits": "4"},
+   {"code": null, "title": "Other Major Elective 6", "credits": "4"},
+   {"code": null, "title": "MGSHSS Core 5", "credits": "4"},
+   {"code": null, "title": "Outgroup 2", "credits": "3 or 4"}
+  ]},
+  {"semester": 7, "courses": [
+   {"code": null, "title": "MGSHSS Core 6", "credits": "4"},
+   {"code": null, "title": "Other Major Elective 7", "credits": "4"},
+   {"code": null, "title": "Free Elective", "credits": "3 or 4"},
+   {"code": null, "title": "Free Elective", "credits": "3 or 4"}
+  ]},
+  {"semester": 8, "courses": [
+   {"code": null, "title": "Outgroup 3", "credits": "3 or 4"},
+   {"code": null, "title": "Free Elective", "credits": "3 or 4"},
+   {"code": null, "title": "Free Elective", "credits": "3 or 4"},
+   {"code": null, "title": "Free Elective", "credits": "3 or 4"}
+  ]}
+ ]},
+ {"slug": "bsc-economics-data-and-computer-science", "name": "BSc (Honours) Economics, Data and Computer Science (Joint Major)", "level": "Bachelor", "offeredBy": "Mushtaq Ahmad Gurmani School of Humanities and Social Sciences", "catalogueYear": "2026-2027 handbook", "totalCredits": null, "note": "This is the handbook's sample four-year timeline. Outgroup courses and electives carry 3 or 4 credits, so semester totals vary.", "source": "https://sdsbadvising.lums.edu.pk/sites/default/files/2026-09/Student%20Handbook%20-%20Undergraduate%20Programme%202026-2027.pdf", "checked": "2026-12-30", "semesters": [
+  {"semester": 1, "courses": [
+   {"code": "ECON 111/ECON 121", "title": "Principles of Microeconomics/Principles of Macroeconomics", "credits": "4"},
+   {"code": "MATH 101", "title": "Calculus I", "credits": "3"},
+   {"code": null, "title": "MGSHSS Core 3", "credits": "4"},
+   {"code": null, "title": "New University Core", "credits": "4"}
+  ]},
+  {"semester": 2, "courses": [
+   {"code": "ECON 111/ECON 121", "title": "Principles of Microeconomics/Principles of Macroeconomics", "credits": "4"},
+   {"code": "MATH 120", "title": "Linear Algebra", "credits": "3"},
+   {"code": "CS 100/CS 1001", "title": "Computational Problem Solving/Computational Problem Solving with Python", "credits": "3"},
+   {"code": "SS 100", "title": "Writing and Communication", "credits": "4"}
+  ]},
+  {"semester": 3, "courses": [
+   {"code": "ECON 211/ECON 221", "title": "Intermediate Microeconomics/Intermediate Macroeconomics", "credits": "4"},
+   {"code": "CS 210/MATH 252", "title": "Discrete Mathematics", "credits": "4"},
+   {"code": "CS 2XX", "title": "Introduction to Computational Social Science", "credits": "3"},
+   {"code": "CS 200/CS 2001", "title": "Introduction to Programming/Introduction to Programming with Python", "credits": "4"},
+   {"code": "SS 101", "title": "Islamic Studies", "credits": "2"}
+  ]},
+  {"semester": 4, "courses": [
+   {"code": "ECON 211/ECON 221", "title": "Intermediate Microeconomics/Intermediate Macroeconomics", "credits": "4"},
+   {"code": "ECON 230", "title": "Statistics and Data Analysis", "credits": "4"},
+   {"code": "ECON 2301", "title": "Data Analytics Lab I", "credits": "2"},
+   {"code": "CS 202/CS 2002", "title": "Data Structures/Data Structures with Python", "credits": "3"},
+   {"code": "SS 102", "title": "Pakistan Studies", "credits": "2"},
+   {"code": null, "title": "MGSHSS Core 4", "credits": "4"}
+  ]},
+  {"semester": 5, "courses": [
+   {"code": "ECON 330", "title": "Econometrics", "credits": "4"},
+   {"code": "ECON 3301", "title": "Data Analytics Lab II", "credits": "2"},
+   {"code": "CS 331", "title": "Foundations of AI and Machine Learning", "credits": "3"},
+   {"code": "CS 310", "title": "Algorithms", "credits": "3"},
+   {"code": null, "title": "Free Elective", "credits": "3 or 4"}
+  ]},
+  {"semester": 6, "courses": [
+   {"code": "CS 334", "title": "Principles and Techniques of Data Science", "credits": "3"},
+   {"code": null, "title": "MGSHSS Core 5", "credits": "4"},
+   {"code": null, "title": "Outgroup 1", "credits": "3 or 4"},
+   {"code": null, "title": "Outgroup 2", "credits": "3 or 4"}
+  ]},
+  {"semester": 7, "courses": [
+   {"code": null, "title": "MGSHSS Core 6", "credits": "4"},
+   {"code": null, "title": "ECON/CS Elective 1", "credits": "3 or 4"},
+   {"code": null, "title": "Free Elective", "credits": "3 or 4"}
+  ]},
+  {"semester": 8, "courses": [
+   {"code": null, "title": "ECON/CS Elective 2", "credits": "3 or 4"},
+   {"code": null, "title": "Outgroup 3", "credits": "3 or 4"},
+   {"code": null, "title": "Free Elective", "credits": "3 or 4"}
+  ]}
+ ]},
+ {"slug": "bs-biology", "name": "BS Biology", "level": "Bachelor", "offeredBy": "Department of Life Sciences, Syed Babar Ali School of Science and Engineering", "catalogueYear": "2026-2027 handbook", "totalCredits": 131, "note": "This is the handbook's sample four-year plan. University distribution courses and free electives carry 3 or 4 credits, so some semester totals vary.", "source": "https://sdsbadvising.lums.edu.pk/sites/default/files/2026-09/Student%20Handbook%20-%20Undergraduate%20Programme%202026-2027.pdf", "checked": "2026-12-30", "semesters": [
+  {"semester": 1, "courses": [
+   {"code": "CHEM 101", "title": "Principles of Chemistry", "credits": "3"},
+   {"code": "PHY 101", "title": "Mechanics", "credits": "4"},
+   {"code": "MATH 101/MATH 101H", "title": "Calculus I", "credits": "3"},
+   {"code": "CS 100", "title": "Computational Problem Solving", "credits": "3"},
+   {"code": "ENGG 100", "title": "Measurement and Design Lab", "credits": "2"},
+   {"code": "SS 101", "title": "Islamic Studies", "credits": "2"},
+   {"code": "SSE 101", "title": "Freshmen Tutorials", "credits": "0.5"}
+  ]},
+  {"semester": 2, "courses": [
+   {"code": "BIO 100", "title": "Biology Laboratory", "credits": "1"},
+   {"code": "BIO 101", "title": "Introductory Biology", "credits": "3"},
+   {"code": "CHEM 100", "title": "Experimental Chemistry", "credits": "1"},
+   {"code": "PHY 104", "title": "Modern Physics", "credits": "4"},
+   {"code": "MATH 120/MATH 120H/MATH 121", "title": "Linear Algebra with Differential Equations/Linear Algebra I (Honours)", "credits": "3"},
+   {"code": "SS 100", "title": "Writing & Communication", "credits": "4"},
+   {"code": "SSE 101", "title": "Freshmen Tutorials", "credits": "0.5"}
+  ]},
+  {"semester": 3, "courses": [
+   {"code": "BIO 216", "title": "Molecular Biology", "credits": "3"},
+   {"code": "BIO 221", "title": "Genetics", "credits": "4"},
+   {"code": "CHEM 231", "title": "Fundamentals of Organic Chemistry", "credits": "3"},
+   {"code": "SS 102", "title": "Pakistan Studies", "credits": "2"},
+   {"code": null, "title": "University Distribution", "credits": "3 or 4"}
+  ]},
+  {"semester": 4, "courses": [
+   {"code": "BIO 212", "title": "Biochemistry", "credits": "3"},
+   {"code": "BIO 231", "title": "Computational Biology I", "credits": "3"},
+   {"code": "CHEM 230", "title": "Organic Chemistry Lab I", "credits": "2"},
+   {"code": "MATH 230/MATH 230H", "title": "Probability", "credits": "3"},
+   {"code": null, "title": "SBASSE Elective", "credits": "3"},
+   {"code": null, "title": "University Distribution", "credits": "4"}
+  ]},
+  {"semester": 5, "courses": [
+   {"code": "BIO 300/500", "title": "Methods in Molecular Biology Laboratory", "credits": "4"},
+   {"code": "BIO 313", "title": "Cell Biology", "credits": "3"},
+   {"code": "BIO 331", "title": "Computational Biology II", "credits": "3"},
+   {"code": null, "title": "University Distribution", "credits": "3 or 4"},
+   {"code": null, "title": "Free Elective", "credits": "3 or 4"}
+  ]},
+  {"semester": 6, "courses": [
+   {"code": "BIO 415/515", "title": "Developmental Biology/Mechanisms of Development", "credits": "3"},
+   {"code": "BIO 314", "title": "Virology and Microbiology", "credits": "3"},
+   {"code": "CHEM 311", "title": "Chemical Thermodynamics", "credits": "3"},
+   {"code": "BIO XXX", "title": "Major Elective", "credits": "3"},
+   {"code": null, "title": "Free Elective", "credits": "3 or 4"}
+  ]},
+  {"semester": 7, "courses": [
+   {"code": "BIO 403", "title": "Critical Thinking, Scientific Writing and Ethics", "credits": "3"},
+   {"code": "BIO 491A", "title": "Senior Project A", "credits": "4"},
+   {"code": "BIO XXX", "title": "Major Elective", "credits": "3"},
+   {"code": null, "title": "Free Elective", "credits": "3 or 4"},
+   {"code": null, "title": "Free Elective", "credits": "3 or 4"}
+  ]},
+  {"semester": 8, "courses": [
+   {"code": "BIO 491B", "title": "Senior Project B", "credits": "4"},
+   {"code": "BIO XXX", "title": "Major Elective", "credits": "3"},
+   {"code": null, "title": "Free Elective", "credits": "3 or 4"},
+   {"code": null, "title": "Free Elective", "credits": "3 or 4"}
+  ]}
+ ]},
+ {"slug": "bs-chemistry", "name": "BS Chemistry", "level": "Bachelor", "offeredBy": "Department of Chemistry and Chemical Engineering, Syed Babar Ali School of Science and Engineering", "catalogueYear": "2026-2027 handbook", "totalCredits": 130, "note": "This is the handbook's sample four-year plan. University distribution courses and free electives carry 3 or 4 credits, so some semester totals vary; for semester 7 it prints 16 to 18 credits, but its courses add up to 13 or 14.", "source": "https://sdsbadvising.lums.edu.pk/sites/default/files/2026-09/Student%20Handbook%20-%20Undergraduate%20Programme%202026-2027.pdf", "checked": "2026-12-30", "semesters": [
+  {"semester": 1, "courses": [
+   {"code": "CHEM 101", "title": "Principles of Chemistry", "credits": "3"},
+   {"code": "PHY 101", "title": "Mechanics", "credits": "4"},
+   {"code": "MATH 101/MATH 101H", "title": "Calculus I", "credits": "3"},
+   {"code": "CS 100", "title": "Computational Problem Solving", "credits": "3"},
+   {"code": "ENGG 100", "title": "Measurement and Design Lab", "credits": "2"},
+   {"code": "SS 101", "title": "Islamic Studies", "credits": "2"},
+   {"code": "SSE 101", "title": "Freshmen Tutorials", "credits": "0.5"}
+  ]},
+  {"semester": 2, "courses": [
+   {"code": "BIO 100", "title": "Biology Laboratory", "credits": "1"},
+   {"code": "BIO 101", "title": "Introductory Biology", "credits": "3"},
+   {"code": "CHEM 100", "title": "Experimental Chemistry", "credits": "1"},
+   {"code": "PHY 104", "title": "Modern Physics", "credits": "4"},
+   {"code": "MATH 120/MATH 120H/MATH 121", "title": "Linear Algebra with Differential Equations/Linear Algebra I (Honours)", "credits": "3"},
+   {"code": "SS 100", "title": "Writing & Communication", "credits": "4"},
+   {"code": "SSE 101", "title": "Freshmen Tutorials", "credits": "0.5"}
+  ]},
+  {"semester": 3, "courses": [
+   {"code": "CHEM 231", "title": "Fundamental of Organic Chemistry", "credits": "3"},
+   {"code": "CHEM 221", "title": "Molecular Symmetry I", "credits": "3"},
+   {"code": null, "title": "SBASSE Elective", "credits": "3"},
+   {"code": null, "title": "University Distribution", "credits": "3 or 4"},
+   {"code": "SS 102", "title": "Pakistan Studies", "credits": "2"}
+  ]},
+  {"semester": 4, "courses": [
+   {"code": "CHEM 233", "title": "Molecular Spectroscopy", "credits": "3"},
+   {"code": "CHEM 251", "title": "Biochemistry", "credits": "3"},
+   {"code": "CHEM 230", "title": "Organic Chemistry Lab I", "credits": "2"},
+   {"code": "MATH 230/MATH 230H", "title": "Probability", "credits": "3"},
+   {"code": null, "title": "University Distribution", "credits": "3 or 4"},
+   {"code": null, "title": "Free Elective", "credits": "3"}
+  ]},
+  {"semester": 5, "courses": [
+   {"code": "CHEM 314", "title": "Quantum Chemistry", "credits": "3"},
+   {"code": "CHEM 324", "title": "Inorganic Chemistry I", "credits": "3"},
+   {"code": "CHEM 332", "title": "Chemistry of Organic Functional Groups", "credits": "3"},
+   {"code": "CHEM 342", "title": "Analytical Chemistry I", "credits": "3"},
+   {"code": null, "title": "University Distribution", "credits": "3 or 4"}
+  ]},
+  {"semester": 6, "courses": [
+   {"code": "CHEM 313", "title": "Special Topics in Physical Chemistry", "credits": "3"},
+   {"code": "CHEM 320", "title": "Inorganic Chemistry Lab", "credits": "2"},
+   {"code": "CHEM 311", "title": "Chemical Thermodynamics", "credits": "3"},
+   {"code": "CHEM 334", "title": "Advanced Organic Chemistry", "credits": "3"},
+   {"code": "CHEM XXX", "title": "Major Elective", "credits": "3"},
+   {"code": null, "title": "Free Elective", "credits": "3 or 4"}
+  ]},
+  {"semester": 7, "courses": [
+   {"code": "CHEM 430", "title": "Organic Chemistry Lab II", "credits": "2"},
+   {"code": "CHEM 491A", "title": "Senior Project A", "credits": "3"},
+   {"code": "CHEM XXX", "title": "Major Elective", "credits": "3"},
+   {"code": "CHEM 410", "title": "Physical Chemistry Lab", "credits": "2"},
+   {"code": null, "title": "Free Elective", "credits": "3 or 4"}
+  ]},
+  {"semester": 8, "courses": [
+   {"code": "CHEM 491B", "title": "Senior Project B", "credits": "3"},
+   {"code": "CHEM XXX", "title": "Major Elective", "credits": "3"},
+   {"code": "CHEM XXX", "title": "Major Elective", "credits": "3"},
+   {"code": null, "title": "Free Elective", "credits": "3 or 4"},
+   {"code": null, "title": "Free Elective", "credits": "3 or 4"}
+  ]}
+ ]},
+ {"slug": "bs-chemical-engineering", "name": "BS Chemical Engineering", "level": "Bachelor", "offeredBy": "Department of Chemistry and Chemical Engineering, Syed Babar Ali School of Science and Engineering", "catalogueYear": "2026-2027 handbook", "totalCredits": null, "note": "This is the handbook's sample four-year plan. The degree needs 132 to 135 credits, depending on the university distribution courses, which carry 3 or 4 credits each.", "source": "https://sdsbadvising.lums.edu.pk/sites/default/files/2026-09/Student%20Handbook%20-%20Undergraduate%20Programme%202026-2027.pdf", "checked": "2026-12-30", "semesters": [
+  {"semester": 1, "courses": [
+   {"code": "CHEM 101", "title": "Principles of Chemistry", "credits": "3"},
+   {"code": "PHY 101", "title": "Mechanics", "credits": "4"},
+   {"code": "MATH 101/MATH 101H", "title": "Calculus I", "credits": "3"},
+   {"code": "CS 100", "title": "Computational Problem Solving", "credits": "3"},
+   {"code": "ENGG 100", "title": "Measurement and Design Lab", "credits": "2"},
+   {"code": "SS 101", "title": "Islamic Studies", "credits": "2"},
+   {"code": "SSE 101", "title": "Freshmen Tutorials", "credits": "0.5"}
+  ]},
+  {"semester": 2, "courses": [
+   {"code": "BIO 100", "title": "Biology Laboratory", "credits": "1"},
+   {"code": "BIO 101", "title": "Introductory Biology", "credits": "3"},
+   {"code": "CHEM 100", "title": "Experimental Chemistry", "credits": "1"},
+   {"code": "PHY 104", "title": "Modern Physics", "credits": "4"},
+   {"code": "MATH 120/MATH 120H/MATH 121", "title": "Linear Algebra with Differential Equations/Linear Algebra I (Honours)", "credits": "3"},
+   {"code": "SS 100", "title": "Writing & Communication", "credits": "4"},
+   {"code": "SSE 101", "title": "Freshmen Tutorials", "credits": "0.5"}
+  ]},
+  {"semester": 3, "courses": [
+   {"code": "CHEM 231", "title": "Fundamentals of Organic Chemistry", "credits": "3"},
+   {"code": "CHE 280", "title": "Math Methods in Chemical Engineering I", "credits": "3"},
+   {"code": "MATH 102", "title": "SBASSE Elective (Calculus II)", "credits": "3"},
+   {"code": "CHE 260", "title": "Principles of Chemical Engineering", "credits": "3"},
+   {"code": "CHE 210", "title": "Physical Chemistry", "credits": "3"},
+   {"code": "SS 102", "title": "Pakistan Studies", "credits": "2"}
+  ]},
+  {"semester": 4, "courses": [
+   {"code": "CHE 230", "title": "Chemical Engineering Thermodynamics", "credits": "3"},
+   {"code": "CHE 273", "title": "Fluid Mechanics", "credits": "3"},
+   {"code": "MATH 230/MATH 230H", "title": "Probability", "credits": "3"},
+   {"code": "CHE 330", "title": "Math Methods in Chemical Engineering II", "credits": "3"},
+   {"code": "CHE 200A", "title": "Chemical Engineering Lab I", "credits": "1"},
+   {"code": "CHE 262", "title": "Particle Science and Engineering", "credits": "3"}
+  ]},
+  {"semester": 5, "courses": [
+   {"code": "CHE 352", "title": "Heat and Mass Transfer", "credits": "3"},
+   {"code": "PHY 204", "title": "Electricity and Magnetism", "credits": "3"},
+   {"code": "CHE 320", "title": "Separation Processes", "credits": "3"},
+   {"code": "CHE 3XX", "title": "Major Elective I", "credits": "3"},
+   {"code": "CHE 300A", "title": "Chemical Engineering Lab II", "credits": "1"},
+   {"code": null, "title": "University Distribution", "credits": "3 or 4"}
+  ]},
+  {"semester": 6, "courses": [
+   {"code": "CHE 390", "title": "Transport Phenomena", "credits": "3"},
+   {"code": "CHE 360", "title": "Chemical Kinetics and Reaction Engineering", "credits": "3"},
+   {"code": "CHE 315", "title": "Chemical Process Simulation", "credits": "3"},
+   {"code": "CHE 430", "title": "Chemical Process Control", "credits": "3"},
+   {"code": "CHE 3XX", "title": "Major Elective II", "credits": "3"},
+   {"code": "CHE 300B", "title": "Chemical Engineering Lab III", "credits": "1"},
+   {"code": "CHE 300C", "title": "Chemical Engineering Lab IV", "credits": "1"}
+  ]},
+  {"semester": 7, "courses": [
+   {"code": "CHE 440", "title": "Chemical Process Design I", "credits": "3"},
+   {"code": "CHE 422", "title": "Chemical Process Safety", "credits": "3"},
+   {"code": "CHE 4XX", "title": "Major Elective III", "credits": "3"},
+   {"code": "CHE 401A", "title": "Chemical Engineering Lab V", "credits": "1"},
+   {"code": "CHE 401B", "title": "Chemical Engineering Lab VI", "credits": "1"},
+   {"code": "CHE 491A", "title": "Senior Project A", "credits": "3"},
+   {"code": null, "title": "University Distribution", "credits": "3 or 4"}
+  ]},
+  {"semester": 8, "courses": [
+   {"code": "CHE 480", "title": "Chemical Process Design II", "credits": "3"},
+   {"code": "CHE 4XX", "title": "Major Elective IV", "credits": "3"},
+   {"code": null, "title": "Free Elective", "credits": "3"},
+   {"code": null, "title": "Free Elective", "credits": "3"},
+   {"code": null, "title": "University Distribution", "credits": "3 or 4"}
+  ]}
+ ]},
+ {"slug": "bs-computer-science", "name": "BS Computer Science", "level": "Bachelor", "offeredBy": "Department of Computer Science, Syed Babar Ali School of Science and Engineering", "catalogueYear": "2026-2027 handbook", "totalCredits": 130, "note": "This is the handbook's sample four-year plan. University distribution courses and free electives carry 3 or 4 credits, so some semester totals vary.", "source": "https://sdsbadvising.lums.edu.pk/sites/default/files/2026-09/Student%20Handbook%20-%20Undergraduate%20Programme%202026-2027.pdf", "checked": "2026-12-30", "semesters": [
+  {"semester": 1, "courses": [
+   {"code": "CHEM 101", "title": "Principles of Chemistry", "credits": "3"},
+   {"code": "PHY 101", "title": "Mechanics", "credits": "4"},
+   {"code": "MATH 101/MATH 101H", "title": "Calculus I", "credits": "3"},
+   {"code": "CS 100", "title": "Computational Problem Solving", "credits": "3"},
+   {"code": "ENGG 100", "title": "Measurement and Design Lab", "credits": "2"},
+   {"code": "SS 101", "title": "Islamic Studies", "credits": "2"},
+   {"code": "SSE 101", "title": "Freshmen Tutorials", "credits": "0.5"}
+  ]},
+  {"semester": 2, "courses": [
+   {"code": "BIO 100", "title": "Biology Laboratory", "credits": "1"},
+   {"code": "BIO 101", "title": "Introductory Biology", "credits": "3"},
+   {"code": "CHEM 100", "title": "Experimental Chemistry", "credits": "1"},
+   {"code": "PHY 104", "title": "Modern Physics", "credits": "4"},
+   {"code": "MATH 120/MATH 120H/MATH 121", "title": "Linear Algebra with Differential Equations/Linear Algebra I (Honours)", "credits": "3"},
+   {"code": "CS 200", "title": "Introduction to Programming", "credits": "4"},
+   {"code": "SSE 101", "title": "Freshmen Tutorials", "credits": "0.5"}
+  ]},
+  {"semester": 3, "courses": [
+   {"code": "CS 331", "title": "Foundations of AI and Machine Learning", "credits": "3"},
+   {"code": "CS 210", "title": "Discrete Mathematics", "credits": "4"},
+   {"code": "CS 220", "title": "Digital Logic Circuits", "credits": "3"},
+   {"code": "CS 220L", "title": "Digital Logic Circuits Lab", "credits": "1"},
+   {"code": "CS 202", "title": "Data Structures", "credits": "3"},
+   {"code": "MATH 102", "title": "Calculus II (SBASSE Elective)", "credits": "3"},
+   {"code": "SS 102", "title": "Pakistan Studies", "credits": "2"}
+  ]},
+  {"semester": 4, "courses": [
+   {"code": "CS 310", "title": "Algorithms", "credits": "3"},
+   {"code": "CS 300", "title": "Advanced Programming", "credits": "3"},
+   {"code": "MATH 230/MATH 230H", "title": "Probability", "credits": "3"},
+   {"code": "CS 382", "title": "Network Centric Computing", "credits": "3"},
+   {"code": "CS 320", "title": "Computer Organization and Assembly Language", "credits": "2"},
+   {"code": "CS 320L", "title": "Computer Organization and Assembly Language Lab", "credits": "1"},
+   {"code": "SS 100", "title": "Writing & Communication", "credits": "4"}
+  ]},
+  {"semester": 5, "courses": [
+   {"code": "CS 370", "title": "Operating Systems", "credits": "3"},
+   {"code": "CS 340", "title": "Database", "credits": "3"},
+   {"code": "CS XXX", "title": "Major Elective (300+ level)", "credits": "3"},
+   {"code": "CS XXX", "title": "Major Elective (300+ level)", "credits": "3"},
+   {"code": null, "title": "University Distribution", "credits": "3 or 4"}
+  ]},
+  {"semester": 6, "courses": [
+   {"code": "CS 360", "title": "Software Engineering", "credits": "3"},
+   {"code": "CS XXX", "title": "Major Elective (300+ level)", "credits": "3"},
+   {"code": "CS XXX", "title": "Major Elective (300+ level)", "credits": "3"},
+   {"code": null, "title": "University Distribution", "credits": "3"},
+   {"code": null, "title": "University Distribution", "credits": "3 or 4"}
+  ]},
+  {"semester": 7, "courses": [
+   {"code": "CS 491A", "title": "Senior Project A", "credits": "3"},
+   {"code": "CS XXX", "title": "Major Elective (300+ level)", "credits": "3"},
+   {"code": null, "title": "Free Elective", "credits": "3"},
+   {"code": null, "title": "Free Elective", "credits": "3 or 4"},
+   {"code": null, "title": "Free Elective", "credits": "3"}
+  ]},
+  {"semester": 8, "courses": [
+   {"code": "CS 491B", "title": "Senior Project B", "credits": "3"},
+   {"code": null, "title": "Free Elective", "credits": "3"},
+   {"code": null, "title": "Free Elective", "credits": "3 or 4"},
+   {"code": null, "title": "Free Elective", "credits": "3"},
+   {"code": null, "title": "Free Elective", "credits": "3"}
+  ]}
+ ]},
+ {"slug": "bs-electrical-engineering", "name": "BS Electrical Engineering", "level": "Bachelor", "offeredBy": "Department of Electrical Engineering, Syed Babar Ali School of Science and Engineering", "catalogueYear": "2026-2027 handbook", "totalCredits": null, "note": "This is the handbook's sample four-year plan. The degree needs 132 to 135 credits, depending on the university distribution courses, which carry 3 or 4 credits each.", "source": "https://sdsbadvising.lums.edu.pk/sites/default/files/2026-09/Student%20Handbook%20-%20Undergraduate%20Programme%202026-2027.pdf", "checked": "2026-12-30", "semesters": [
+  {"semester": 1, "courses": [
+   {"code": "CHEM 101", "title": "Principles of Chemistry", "credits": "3"},
+   {"code": "PHY 101", "title": "Mechanics", "credits": "4"},
+   {"code": "MATH 101/MATH 101H", "title": "Calculus I", "credits": "3"},
+   {"code": "CS 100", "title": "Computational Problem Solving", "credits": "3"},
+   {"code": "ENGG 100", "title": "Measurement and Design Lab", "credits": "2"},
+   {"code": "SS 101", "title": "Islamic Studies", "credits": "2"},
+   {"code": "SSE 101", "title": "Freshmen Tutorials", "credits": "0.5"}
+  ]},
+  {"semester": 2, "courses": [
+   {"code": "BIO 100", "title": "Biology Laboratory", "credits": "1"},
+   {"code": "BIO 101", "title": "Introductory Biology", "credits": "3"},
+   {"code": "CHEM 100", "title": "Experimental Chemistry", "credits": "1"},
+   {"code": "PHY 104", "title": "Modern Physics", "credits": "4"},
+   {"code": "MATH 120/MATH 120H/MATH 121", "title": "Linear Algebra with Differential Equations/Linear Algebra I (Honours)", "credits": "3"},
+   {"code": "SS 100", "title": "Writing & Communication", "credits": "4"},
+   {"code": "SSE 101", "title": "Freshmen Tutorials", "credits": "0.5"}
+  ]},
+  {"semester": 3, "courses": [
+   {"code": "MATH 102", "title": "Calculus II (SBASSE Elective)", "credits": "3"},
+   {"code": "EE 220", "title": "Digital Logic Circuits", "credits": "3"},
+   {"code": "EE 220L", "title": "Digital Logic Circuits Lab", "credits": "1"},
+   {"code": "EE 240", "title": "Circuits I", "credits": "3"},
+   {"code": "EE 203", "title": "Engineering Models", "credits": "3"},
+   {"code": "EE 201", "title": "Introduction to Programming", "credits": "4"},
+   {"code": "SS 102", "title": "Pakistan Studies", "credits": "2"}
+  ]},
+  {"semester": 4, "courses": [
+   {"code": "EE 242", "title": "Circuits II", "credits": "3"},
+   {"code": "EE 324", "title": "Microcontroller and Interfacing", "credits": "2"},
+   {"code": "EE 324L", "title": "Microcontroller and Interfacing Lab", "credits": "1"},
+   {"code": "EE 241L", "title": "Introductory Circuits Lab", "credits": "2"},
+   {"code": "EE 202", "title": "Data Structures", "credits": "3"},
+   {"code": "MATH 230/MATH 230H", "title": "Probability", "credits": "3"},
+   {"code": "EE 310", "title": "Signals and Systems", "credits": "3"}
+  ]},
+  {"semester": 5, "courses": [
+   {"code": "EE 361", "title": "Feedback Control Systems", "credits": "3"},
+   {"code": "EE 361L", "title": "Feedback Control Systems Lab", "credits": "1"},
+   {"code": "EE 330", "title": "Electromagnetic Fields and Waves", "credits": "3"},
+   {"code": "EE 340", "title": "Devices and Electronics", "credits": "3"},
+   {"code": "EE 340L", "title": "Devices and Electronics Lab", "credits": "1"},
+   {"code": "EE XXX", "title": "Major Elective", "credits": "3"},
+   {"code": null, "title": "University Distribution", "credits": "3 or 4"}
+  ]},
+  {"semester": 6, "courses": [
+   {"code": "EE 356", "title": "Electrical Machines and Power Systems", "credits": "3"},
+   {"code": "EE 356L", "title": "Electrical Machines and Power Systems Lab", "credits": "1"},
+   {"code": "EE 380", "title": "Communication Systems", "credits": "3"},
+   {"code": "EE 380L", "title": "Communication Systems Lab", "credits": "1"},
+   {"code": "EE XXX", "title": "Major Elective", "credits": "3"},
+   {"code": null, "title": "Free Elective", "credits": "3"},
+   {"code": null, "title": "Free Elective", "credits": "3"}
+  ]},
+  {"semester": 7, "courses": [
+   {"code": "EE 491A", "title": "Senior Project A", "credits": "3"},
+   {"code": "EE XXX", "title": "Major Elective", "credits": "4"},
+   {"code": null, "title": "Free Elective", "credits": "3"},
+   {"code": null, "title": "University Distribution", "credits": "3 or 4"},
+   {"code": null, "title": "Free Elective", "credits": "3"}
+  ]},
+  {"semester": 8, "courses": [
+   {"code": "EE 491B", "title": "Senior Project B", "credits": "3"},
+   {"code": "EE XXX", "title": "Major Elective", "credits": "3"},
+   {"code": "EE XXX", "title": "Major Elective", "credits": "3"},
+   {"code": null, "title": "University Distribution", "credits": "3 or 4"}
+  ]}
+ ]},
+ {"slug": "bs-mathematics", "name": "BS Mathematics", "level": "Bachelor", "offeredBy": "Department of Mathematics, Syed Babar Ali School of Science and Engineering", "catalogueYear": "2026-2027 handbook", "totalCredits": 130, "note": "This is the handbook's sample four-year plan. Some electives and distribution courses carry 3 or 4 credits, so totals vary; for semester 8 it prints 15 to 18 credits, but its courses add up to 18 to 21.", "source": "https://sdsbadvising.lums.edu.pk/sites/default/files/2026-09/Student%20Handbook%20-%20Undergraduate%20Programme%202026-2027.pdf", "checked": "2026-12-30", "semesters": [
+  {"semester": 1, "courses": [
+   {"code": "CHEM 101", "title": "Principles of Chemistry", "credits": "3"},
+   {"code": "PHY 101", "title": "Mechanics", "credits": "4"},
+   {"code": "MATH 101/MATH 101H", "title": "Calculus I", "credits": "3"},
+   {"code": "CS 100", "title": "Computational Problem Solving", "credits": "3"},
+   {"code": "ENGG 100", "title": "Measurement and Design Lab", "credits": "2"},
+   {"code": "SS 101", "title": "Islamic Studies", "credits": "2"},
+   {"code": "SSE 101", "title": "Freshmen Tutorials", "credits": "0.5"}
+  ]},
+  {"semester": 2, "courses": [
+   {"code": "BIO 100", "title": "Biology Laboratory", "credits": "1"},
+   {"code": "BIO 101", "title": "Introductory Biology", "credits": "3"},
+   {"code": "CHEM 100", "title": "Experimental Chemistry", "credits": "1"},
+   {"code": "PHY 104", "title": "Modern Physics", "credits": "4"},
+   {"code": "MATH 120/MATH 120H", "title": "Linear Algebra with Differential Equations/Linear Algebra I (Honours)", "credits": "3"},
+   {"code": "SS 100", "title": "Writing & Communication", "credits": "4"},
+   {"code": "SSE 101", "title": "Freshmen Tutorials", "credits": "0.5"}
+  ]},
+  {"semester": 3, "courses": [
+   {"code": "MATH 210", "title": "Introduction to Differential Equations", "credits": "3"},
+   {"code": "MATH 204", "title": "Introduction to Formal Mathematics", "credits": "3"},
+   {"code": "MATH 102", "title": "Calculus II", "credits": "3"},
+   {"code": "SS 102", "title": "Pakistan Studies", "credits": "2"},
+   {"code": "MATH 222", "title": "Linear Algebra II", "credits": "3"}
+  ]},
+  {"semester": 4, "courses": [
+   {"code": "MATH 230/MATH 230H", "title": "Probability", "credits": "3"},
+   {"code": "MATH XXX", "title": "SBASSE Elective", "credits": "3"},
+   {"code": "MATH 205", "title": "Introduction to Analysis I", "credits": "3"},
+   {"code": null, "title": "Free Elective", "credits": "3"},
+   {"code": null, "title": "University Distribution", "credits": "3 or 4"}
+  ]},
+  {"semester": 5, "courses": [
+   {"code": "MATH 309", "title": "Introduction to Analysis II", "credits": "3"},
+   {"code": "MATH 300", "title": "Complex Variables", "credits": "3"},
+   {"code": null, "title": "Free Elective", "credits": "3"},
+   {"code": null, "title": "Free Elective", "credits": "3"},
+   {"code": "MATH XXX", "title": "Major Elective", "credits": "3"}
+  ]},
+  {"semester": 6, "courses": [
+   {"code": "MATH 320", "title": "Algebra I", "credits": "3"},
+   {"code": "MATH 3010", "title": "Advanced Calculus", "credits": "3"},
+   {"code": "MATH 310", "title": "Ordinary Differential Equations", "credits": "3"},
+   {"code": "MATH XXX", "title": "Major Elective", "credits": "3 or 4"},
+   {"code": null, "title": "University Distribution", "credits": "3 or 4"}
+  ]},
+  {"semester": 7, "courses": [
+   {"code": "MATH XXX", "title": "Major Elective", "credits": "3"},
+   {"code": "MATH 491A", "title": "SPROJ A (Senior Project)", "credits": "3"},
+   {"code": null, "title": "Free Elective", "credits": "3"},
+   {"code": null, "title": "Free Elective", "credits": "3 or 4"},
+   {"code": null, "title": "Free Elective", "credits": "3 or 4"}
+  ]},
+  {"semester": 8, "courses": [
+   {"code": "MATH XXX", "title": "Major Elective", "credits": "3 or 4"},
+   {"code": "MATH XXX", "title": "Major Elective", "credits": "3 or 4"},
+   {"code": "MATH 491B", "title": "SPROJ B (Senior Project)", "credits": "3"},
+   {"code": "MATH 407", "title": "General Topology", "credits": "3"},
+   {"code": null, "title": "Free Elective", "credits": "3"},
+   {"code": null, "title": "University Distribution", "credits": "3 or 4"}
+  ]}
+ ]},
+ {"slug": "bs-economics-and-mathematics", "name": "BS Economics and Mathematics (Joint Major)", "level": "Bachelor", "offeredBy": "Department of Mathematics, Syed Babar Ali School of Science and Engineering", "catalogueYear": "2026-2027 handbook", "totalCredits": 130, "note": "This is the handbook's sample four-year plan for the science and engineering school's stream. University distribution courses and free electives carry 3 or 4 credits, so some semester totals vary.", "source": "https://sdsbadvising.lums.edu.pk/sites/default/files/2026-09/Student%20Handbook%20-%20Undergraduate%20Programme%202026-2027.pdf", "checked": "2026-12-30", "semesters": [
+  {"semester": 1, "courses": [
+   {"code": "MATH 101/MATH 101H", "title": "Calculus I", "credits": "3"},
+   {"code": "CHEM 101", "title": "Principles of Chemistry", "credits": "3"},
+   {"code": "PHY 101", "title": "Mechanics", "credits": "4"},
+   {"code": "CS 100", "title": "Computational Problem Solving", "credits": "3"},
+   {"code": "ENGG 100", "title": "Measurement and Design Lab", "credits": "2"},
+   {"code": "SS 101", "title": "Islamic Studies", "credits": "2"},
+   {"code": "SSE 101", "title": "Freshmen Tutorials", "credits": "0.5"}
+  ]},
+  {"semester": 2, "courses": [
+   {"code": "SS 100", "title": "Writing and Communication", "credits": "4"},
+   {"code": "MATH 120/MATH 120H", "title": "Linear Algebra with Differential Equations/Linear Algebra I (Honours)", "credits": "3"},
+   {"code": "BIO 100", "title": "Experimental Biology Laboratory", "credits": "1"},
+   {"code": "BIO 101", "title": "Introductory Biology", "credits": "3"},
+   {"code": "CHEM 100", "title": "Experimental Chemistry Laboratory", "credits": "1"},
+   {"code": "ECON 111", "title": "Principles of Microeconomics", "credits": "4"},
+   {"code": "SSE 101", "title": "Freshmen Tutorials", "credits": "0.5"}
+  ]},
+  {"semester": 3, "courses": [
+   {"code": "SS 102", "title": "Pakistan Studies", "credits": "2"},
+   {"code": "ECON 121", "title": "Principles of Macroeconomics", "credits": "4"},
+   {"code": "ECON 211", "title": "Intermediate Microeconomics", "credits": "4"},
+   {"code": "MATH 102", "title": "Calculus II", "credits": "3"},
+   {"code": "MATH 204", "title": "Introduction to Formal Mathematics", "credits": "3"}
+  ]},
+  {"semester": 4, "courses": [
+   {"code": "PHY 104", "title": "Modern Physics", "credits": "4"},
+   {"code": "MATH 230/MATH 230H", "title": "Probability", "credits": "3"},
+   {"code": "ECON 221", "title": "Intermediate Macroeconomics", "credits": "4"},
+   {"code": "MATH 205", "title": "Introduction to Analysis I", "credits": "3"},
+   {"code": "ECON XXX", "title": "Economics Elective (200/300+ level)", "credits": "4"}
+  ]},
+  {"semester": 5, "courses": [
+   {"code": "MATH 231", "title": "Statistics", "credits": "3"},
+   {"code": "ECON 330", "title": "Econometrics", "credits": "4"},
+   {"code": "MATH XXX", "title": "Mathematics Elective (300/400 level)", "credits": "3"},
+   {"code": null, "title": "University Distribution", "credits": "3 or 4"},
+   {"code": null, "title": "Free Elective", "credits": "3 or 4"}
+  ]},
+  {"semester": 6, "courses": [
+   {"code": "ECON 411/ECON 421", "title": "Advanced Microeconomics/Advanced Macroeconomics", "credits": "4"},
+   {"code": null, "title": "University Distribution", "credits": "3 or 4"},
+   {"code": null, "title": "SSE Elective", "credits": "3 or 4"},
+   {"code": null, "title": "Free Elective", "credits": "3 or 4"},
+   {"code": null, "title": "Free Elective", "credits": "3 or 4"}
+  ]},
+  {"semester": 7, "courses": [
+   {"code": "ECON XXX", "title": "Economics Elective (400 level)", "credits": "4"},
+   {"code": "MATH XXX", "title": "Mathematics Elective (300/400 level)", "credits": "3"},
+   {"code": null, "title": "University Distribution", "credits": "3 or 4"},
+   {"code": null, "title": "Free Elective", "credits": "3 or 4"},
+   {"code": null, "title": "Free Elective", "credits": "3 or 4"}
+  ]},
+  {"semester": 8, "courses": [
+   {"code": null, "title": "Free Elective", "credits": "3 or 4"},
+   {"code": null, "title": "Free Elective", "credits": "3 or 4"},
+   {"code": null, "title": "Free Elective", "credits": "3 or 4"},
+   {"code": null, "title": "Free Elective", "credits": "3 or 4"}
+  ]}
+ ]},
+ {"slug": "bs-physics", "name": "BS Physics", "level": "Bachelor", "offeredBy": "Department of Physics, Syed Babar Ali School of Science and Engineering", "catalogueYear": "2026-2027 handbook", "totalCredits": 130, "note": "This is the handbook's sample four-year plan. University distribution courses carry 3 or 4 credits, so some semester totals vary.", "source": "https://sdsbadvising.lums.edu.pk/sites/default/files/2026-09/Student%20Handbook%20-%20Undergraduate%20Programme%202026-2027.pdf", "checked": "2026-12-30", "semesters": [
+  {"semester": 1, "courses": [
+   {"code": "CHEM 101", "title": "Principles of Chemistry", "credits": "3"},
+   {"code": "PHY 101", "title": "Mechanics", "credits": "4"},
+   {"code": "MATH 101/MATH 101H", "title": "Calculus I", "credits": "3"},
+   {"code": "CS 100", "title": "Computational Problem Solving", "credits": "3"},
+   {"code": "ENGG 100", "title": "Measurement and Design Lab", "credits": "2"},
+   {"code": "SS 101", "title": "Islamic Studies", "credits": "2"},
+   {"code": "SSE 101", "title": "Freshmen Tutorials", "credits": "0.5"}
+  ]},
+  {"semester": 2, "courses": [
+   {"code": "BIO 100", "title": "Biology Laboratory", "credits": "1"},
+   {"code": "BIO 101", "title": "Introductory Biology", "credits": "3"},
+   {"code": "CHEM 100", "title": "Experimental Chemistry", "credits": "1"},
+   {"code": "PHY 104", "title": "Modern Physics", "credits": "4"},
+   {"code": "MATH 120/MATH 120H/MATH 121", "title": "Linear Algebra with Differential Equations/Linear Algebra I (Honours)", "credits": "3"},
+   {"code": "SS 100", "title": "Writing & Communication", "credits": "4"},
+   {"code": "SSE 101", "title": "Freshmen Tutorials", "credits": "0.5"}
+  ]},
+  {"semester": 3, "courses": [
+   {"code": "PHY 204", "title": "Electricity and Magnetism", "credits": "3"},
+   {"code": "MATH 102", "title": "Calculus II", "credits": "3"},
+   {"code": "PHY 212", "title": "Quantum Mechanics I", "credits": "3"},
+   {"code": "PHY 223", "title": "Mathematical Methods in Physics I", "credits": "3"},
+   {"code": "SS 102", "title": "Pakistan Studies", "credits": "2"},
+   {"code": null, "title": "SBASSE Elective", "credits": "3"}
+  ]},
+  {"semester": 4, "courses": [
+   {"code": "SCI 210", "title": "Energy and Information", "credits": "3"},
+   {"code": "PHY 312", "title": "Quantum Mechanics II", "credits": "3"},
+   {"code": "MATH 230/MATH 230H", "title": "Probability", "credits": "3"},
+   {"code": "PHY 305", "title": "Electromagnetic Fields and Waves", "credits": "3"},
+   {"code": null, "title": "University Distribution", "credits": "3 or 4"}
+  ]},
+  {"semester": 5, "courses": [
+   {"code": "PHY 300", "title": "Experimental Physics Lab II", "credits": "3"},
+   {"code": "PHY 301", "title": "Classical Mechanics", "credits": "3"},
+   {"code": "PHY 313", "title": "Statistical Mechanics", "credits": "3"},
+   {"code": "PHY 404", "title": "Relativistic Electrodynamics", "credits": "3"},
+   {"code": null, "title": "University Distribution", "credits": "3 or 4"}
+  ]},
+  {"semester": 6, "courses": [
+   {"code": "PHY 304", "title": "Computational Physics", "credits": "3"},
+   {"code": "PHY 48X", "title": "Seminars in Physics", "credits": "1"},
+   {"code": "PHY XXX", "title": "Major Elective", "credits": "3"},
+   {"code": "PHY XXX", "title": "Major Elective", "credits": "3"},
+   {"code": null, "title": "University Distribution", "credits": "3 or 4"}
+  ]},
+  {"semester": 7, "courses": [
+   {"code": "PHY 491A", "title": "Senior Year Project A", "credits": "3"},
+   {"code": "PHY XXX", "title": "Major Elective", "credits": "3"},
+   {"code": "PHY XXX", "title": "Major Elective", "credits": "3"},
+   {"code": null, "title": "Free Elective", "credits": "3"},
+   {"code": null, "title": "Free Elective", "credits": "4"}
+  ]},
+  {"semester": 8, "courses": [
+   {"code": "PHY 491B", "title": "Senior Year Project B", "credits": "3"},
+   {"code": "PHY XXX", "title": "Major Elective", "credits": "3"},
+   {"code": null, "title": "Free Elective", "credits": "3"},
+   {"code": null, "title": "Free Elective", "credits": "4"},
+   {"code": null, "title": "Free Elective", "credits": "4"}
+  ]}
+ ]},
+ {"slug": "ba-llb", "name": "BA-LL.B (Honours)", "level": "Bachelor", "offeredBy": "Shaikh Ahmad Hassan School of Law", "catalogueYear": "Fall 2026 onwards", "totalCredits": 148, "note": "This is the handbook's sample plan for the new four-year degree. The 148 credits include two 4-credit summer courses, an outgroup course or free elective after semester 4 and a law elective or clinic after semester 6, not shown in the semesters here.", "source": "https://sdsbadvising.lums.edu.pk/sites/default/files/2026-09/Student%20Handbook%20-%20Undergraduate%20Programme%202026-2027.pdf", "checked": "2026-12-30", "semesters": [
+  {"semester": 1, "courses": [
+   {"code": "SS 100", "title": "Writing and Communication", "credits": "4"},
+   {"code": "GSL 101", "title": "Pakistan Studies and Legal History", "credits": "4"},
+   {"code": "LAW 116", "title": "Introduction to Legal Systems and Reasoning", "credits": "4"},
+   {"code": "LAW 117", "title": "Law and the Social Compact", "credits": "2"},
+   {"code": null, "title": "Outgroup 1", "credits": "4"}
+  ]},
+  {"semester": 2, "courses": [
+   {"code": "LAW 220", "title": "Contract Law", "credits": "4"},
+   {"code": "LAW 240", "title": "Criminal Law", "credits": "4"},
+   {"code": "SS 101", "title": "Islamic Studies", "credits": "2"},
+   {"code": null, "title": "Outgroup 2", "credits": "4"},
+   {"code": null, "title": "Outgroup 3", "credits": "4"}
+  ]},
+  {"semester": 3, "courses": [
+   {"code": "LAW 222", "title": "Torts Law", "credits": "4"},
+   {"code": "LAW 232", "title": "Public Law", "credits": "4"},
+   {"code": "LAW 224", "title": "Property Law", "credits": "4"},
+   {"code": null, "title": "Fehm-e-Quran", "credits": "2"},
+   {"code": "LAW 280", "title": "Legal Practice 1: Legal Research and Writing", "credits": "2"}
+  ]},
+  {"semester": 4, "courses": [
+   {"code": "LAW 210", "title": "Concept of Law", "credits": "4"},
+   {"code": "LAW 223", "title": "Commercial Law", "credits": "4"},
+   {"code": "LAW 225", "title": "Islamic Legal Theory", "credits": "4"},
+   {"code": "LAW 352", "title": "Public International Law", "credits": "4"},
+   {"code": "LAW 4812", "title": "Legal Practice 2: Legal Writing and Analysis", "credits": "2"}
+  ]},
+  {"semester": 5, "courses": [
+   {"code": "LAW 3611", "title": "Family Law", "credits": "4"},
+   {"code": "LAW 471", "title": "Civil Procedure", "credits": "4"},
+   {"code": "LAW XXX", "title": "Constitutional and International Human Rights", "credits": "4"},
+   {"code": "LAW 481B", "title": "Legal Practice 3: Corporate Drafting", "credits": "2"},
+   {"code": "LAW XXX", "title": "Law Elective", "credits": "4"}
+  ]},
+  {"semester": 6, "courses": [
+   {"code": "LAW 470", "title": "Evidence", "credits": "4"},
+   {"code": "LAW 472", "title": "Criminal Procedure", "credits": "4"},
+   {"code": "LAW XXX", "title": "Environmental Law", "credits": "4"},
+   {"code": "LAW 482", "title": "Legal Practice 4: Pleadings/Litigation Drafting (including Cyber Law)", "credits": "2"},
+   {"code": "LAW XXX", "title": "Law Elective", "credits": "4"}
+  ]},
+  {"semester": 7, "courses": [
+   {"code": "LAW XXX", "title": "Alternative Dispute Resolution/Law Elective", "credits": "4"},
+   {"code": "LAW XXX", "title": "Legal Practice 5: Advocacy", "credits": "2"},
+   {"code": "LAW 320", "title": "Equity, Specific Relief and Trusts", "credits": "4"},
+   {"code": "LAW XXX/4XX", "title": "Law Elective/Clinic", "credits": "4"},
+   {"code": "LAW XXX", "title": "Free Elective", "credits": "4"}
+  ]},
+  {"semester": 8, "courses": [
+   {"code": "LAW XXX", "title": "Alternative Dispute Resolution/Law Elective", "credits": "4"},
+   {"code": "LAW XXX/4XX", "title": "Law Elective/Clinic", "credits": "4"},
+   {"code": "LAW XXX/4XX", "title": "Law Elective/Clinic", "credits": "4"},
+   {"code": "LAW XXX/4XX", "title": "Law Elective/Clinic", "credits": "4"}
+  ]}
+ ]},
+ {"slug": "ba-honours-comparative-literature-and-creative-arts", "name": "BA (Honours) Comparative Literature and Creative Arts", "level": "Bachelor", "offeredBy": "Mushtaq Ahmad Gurmani School of Humanities and Social Sciences", "catalogueYear": null, "totalCredits": null, "note": null, "source": "https://www.lums.edu.pk/programme-finder", "checked": "2026-12-30", "semesters": []},
+ {"slug": "ba-honours-english", "name": "BA (Honours) English", "level": "Bachelor", "offeredBy": "Mushtaq Ahmad Gurmani School of Humanities and Social Sciences", "catalogueYear": null, "totalCredits": null, "note": null, "source": "https://www.lums.edu.pk/programme-finder", "checked": "2026-12-30", "semesters": []},
+ {"slug": "ba-honours-history", "name": "BA (Honours) History", "level": "Bachelor", "offeredBy": "Mushtaq Ahmad Gurmani School of Humanities and Social Sciences", "catalogueYear": null, "totalCredits": null, "note": null, "source": "https://www.lums.edu.pk/programme-finder", "checked": "2026-12-30", "semesters": []},
+ {"slug": "bsc-honours-anthropology-and-sociology", "name": "BSc (Honours) Anthropology and Sociology", "level": "Bachelor", "offeredBy": "Mushtaq Ahmad Gurmani School of Humanities and Social Sciences", "catalogueYear": null, "totalCredits": null, "note": null, "source": "https://www.lums.edu.pk/programme-finder", "checked": "2026-12-30", "semesters": []},
+ {"slug": "bsc-honours-economics", "name": "BSc (Honours) Economics", "level": "Bachelor", "offeredBy": "Mushtaq Ahmad Gurmani School of Humanities and Social Sciences", "catalogueYear": null, "totalCredits": null, "note": null, "source": "https://www.lums.edu.pk/programme-finder", "checked": "2026-12-30", "semesters": []},
+ {"slug": "bsc-honours-political-science", "name": "BSc (Honours) Political Science", "level": "Bachelor", "offeredBy": "Mushtaq Ahmad Gurmani School of Humanities and Social Sciences", "catalogueYear": null, "totalCredits": null, "note": null, "source": "https://www.lums.edu.pk/programme-finder", "checked": "2026-12-30", "semesters": []},
+ {"slug": "bsc-honours-politics-and-economics", "name": "BSc (Honours) Politics and Economics", "level": "Bachelor", "offeredBy": "Mushtaq Ahmad Gurmani School of Humanities and Social Sciences", "catalogueYear": null, "totalCredits": null, "note": null, "source": "https://www.lums.edu.pk/programme-finder", "checked": "2026-12-30", "semesters": []},
+ {"slug": "bsc-honours-educational-psychology", "name": "BSc (Honours) Educational Psychology", "level": "Bachelor", "offeredBy": "Syed Ahsan Ali and Syed Maratib Ali School of Education", "catalogueYear": null, "totalCredits": null, "note": null, "source": "https://www.lums.edu.pk/programme-finder", "checked": "2026-12-30", "semesters": []},
+ {"slug": "mba", "name": "MBA", "level": "Master", "offeredBy": "Suleman Dawood School of Business", "catalogueYear": null, "totalCredits": null, "note": null, "source": "https://www.lums.edu.pk/programme-finder", "checked": "2026-12-30", "semesters": []},
+ {"slug": "executive-mba", "name": "Executive MBA", "level": "Master", "offeredBy": "Suleman Dawood School of Business", "catalogueYear": null, "totalCredits": null, "note": null, "source": "https://www.lums.edu.pk/programme-finder", "checked": "2026-12-30", "semesters": []},
+ {"slug": "ms-financial-management", "name": "MS Financial Management", "level": "Master", "offeredBy": "Suleman Dawood School of Business", "catalogueYear": null, "totalCredits": null, "note": null, "source": "https://www.lums.edu.pk/programme-finder", "checked": "2026-12-30", "semesters": []},
+ {"slug": "ms-healthcare-management-and-innovation", "name": "MS Healthcare Management and Innovation", "level": "Master", "offeredBy": "Suleman Dawood School of Business", "catalogueYear": null, "totalCredits": null, "note": null, "source": "https://www.lums.edu.pk/programme-finder", "checked": "2026-12-30", "semesters": []},
+ {"slug": "ms-supply-chain-and-retail-management", "name": "MS Supply Chain and Retail Management", "level": "Master", "offeredBy": "Suleman Dawood School of Business", "catalogueYear": null, "totalCredits": null, "note": null, "source": "https://www.lums.edu.pk/programme-finder", "checked": "2026-12-30", "semesters": []},
+ {"slug": "ms-technology-management-and-entrepreneurship", "name": "MS Technology Management and Entrepreneurship", "level": "Master", "offeredBy": "Suleman Dawood School of Business", "catalogueYear": null, "totalCredits": null, "note": null, "source": "https://www.lums.edu.pk/programme-finder", "checked": "2026-12-30", "semesters": []},
+ {"slug": "phd-management", "name": "PhD Management", "level": "Doctorate", "offeredBy": "Suleman Dawood School of Business", "catalogueYear": null, "totalCredits": null, "note": null, "source": "https://www.lums.edu.pk/programme-finder", "checked": "2026-12-30", "semesters": []},
+ {"slug": "ll-m", "name": "LL.M", "level": "Master", "offeredBy": "Shaikh Ahmad Hassan School of Law", "catalogueYear": null, "totalCredits": null, "note": null, "source": "https://www.lums.edu.pk/programme-finder", "checked": "2026-12-30", "semesters": []},
+ {"slug": "mphil-comparative-humanities", "name": "MPhil Comparative Humanities", "level": "Master", "offeredBy": "Mushtaq Ahmad Gurmani School of Humanities and Social Sciences", "catalogueYear": null, "totalCredits": null, "note": null, "source": "https://www.lums.edu.pk/programme-finder", "checked": "2026-12-30", "semesters": []},
+ {"slug": "mphil-society-culture-and-politics", "name": "MPhil Society, Culture and Politics", "level": "Master", "offeredBy": "Mushtaq Ahmad Gurmani School of Humanities and Social Sciences", "catalogueYear": null, "totalCredits": null, "note": null, "source": "https://www.lums.edu.pk/programme-finder", "checked": "2026-12-30", "semesters": []},
+ {"slug": "ms-economics", "name": "MS Economics", "level": "Master", "offeredBy": "Mushtaq Ahmad Gurmani School of Humanities and Social Sciences", "catalogueYear": null, "totalCredits": null, "note": null, "source": "https://www.lums.edu.pk/programme-finder", "checked": "2026-12-30", "semesters": []},
+ {"slug": "mphil-education-leadership-and-management", "name": "MPhil Education Leadership and Management", "level": "Master", "offeredBy": "Syed Ahsan Ali and Syed Maratib Ali School of Education", "catalogueYear": null, "totalCredits": null, "note": null, "source": "https://www.lums.edu.pk/programme-finder", "checked": "2026-12-30", "semesters": []},
+ {"slug": "mphil-education-leadership-and-management-weekend-track-for-executives", "name": "MPhil Education Leadership and Management - Weekend Track for Executives", "level": "Master", "offeredBy": "Syed Ahsan Ali and Syed Maratib Ali School of Education", "catalogueYear": null, "totalCredits": null, "note": null, "source": "https://www.lums.edu.pk/programme-finder", "checked": "2026-12-30", "semesters": []},
+ {"slug": "ms-artificial-intelligence", "name": "MS Artificial Intelligence", "level": "Master", "offeredBy": "Syed Babar Ali School of Science and Engineering", "catalogueYear": null, "totalCredits": null, "note": null, "source": "https://www.lums.edu.pk/programme-finder", "checked": "2026-12-30", "semesters": []},
+ {"slug": "ms-biology", "name": "MS Biology", "level": "Master", "offeredBy": "Syed Babar Ali School of Science and Engineering", "catalogueYear": null, "totalCredits": null, "note": null, "source": "https://www.lums.edu.pk/programme-finder", "checked": "2026-12-30", "semesters": []},
+ {"slug": "ms-chemistry", "name": "MS Chemistry", "level": "Master", "offeredBy": "Syed Babar Ali School of Science and Engineering", "catalogueYear": null, "totalCredits": null, "note": null, "source": "https://www.lums.edu.pk/programme-finder", "checked": "2026-12-30", "semesters": []},
+ {"slug": "ms-computer-science", "name": "MS Computer Science", "level": "Master", "offeredBy": "Syed Babar Ali School of Science and Engineering", "catalogueYear": null, "totalCredits": null, "note": null, "source": "https://www.lums.edu.pk/programme-finder", "checked": "2026-12-30", "semesters": []},
+ {"slug": "ms-digital-and-embedded-systems", "name": "MS Digital and Embedded Systems", "level": "Master", "offeredBy": "Syed Babar Ali School of Science and Engineering", "catalogueYear": null, "totalCredits": null, "note": null, "source": "https://www.lums.edu.pk/programme-finder", "checked": "2026-12-30", "semesters": []},
+ {"slug": "ms-electrical-engineering", "name": "MS Electrical Engineering", "level": "Master", "offeredBy": "Syed Babar Ali School of Science and Engineering", "catalogueYear": null, "totalCredits": null, "note": null, "source": "https://www.lums.edu.pk/programme-finder", "checked": "2026-12-30", "semesters": []},
+ {"slug": "ms-mathematics", "name": "MS Mathematics", "level": "Master", "offeredBy": "Syed Babar Ali School of Science and Engineering", "catalogueYear": null, "totalCredits": null, "note": null, "source": "https://www.lums.edu.pk/programme-finder", "checked": "2026-12-30", "semesters": []},
+ {"slug": "ms-physics", "name": "MS Physics", "level": "Master", "offeredBy": "Syed Babar Ali School of Science and Engineering", "catalogueYear": null, "totalCredits": null, "note": null, "source": "https://www.lums.edu.pk/programme-finder", "checked": "2026-12-30", "semesters": []},
+ {"slug": "phd-biology", "name": "PhD Biology", "level": "Doctorate", "offeredBy": "Syed Babar Ali School of Science and Engineering", "catalogueYear": null, "totalCredits": null, "note": null, "source": "https://www.lums.edu.pk/programme-finder", "checked": "2026-12-30", "semesters": []},
+ {"slug": "phd-chemical-and-environmental-engineering", "name": "PhD Chemical and Environmental Engineering", "level": "Doctorate", "offeredBy": "Syed Babar Ali School of Science and Engineering", "catalogueYear": null, "totalCredits": null, "note": null, "source": "https://www.lums.edu.pk/programme-finder", "checked": "2026-12-30", "semesters": []},
+ {"slug": "phd-chemistry", "name": "PhD Chemistry", "level": "Doctorate", "offeredBy": "Syed Babar Ali School of Science and Engineering", "catalogueYear": null, "totalCredits": null, "note": null, "source": "https://www.lums.edu.pk/programme-finder", "checked": "2026-12-30", "semesters": []},
+ {"slug": "phd-computer-science", "name": "PhD Computer Science", "level": "Doctorate", "offeredBy": "Syed Babar Ali School of Science and Engineering", "catalogueYear": null, "totalCredits": null, "note": null, "source": "https://www.lums.edu.pk/programme-finder", "checked": "2026-12-30", "semesters": []},
+ {"slug": "phd-electrical-engineering", "name": "PhD Electrical Engineering", "level": "Doctorate", "offeredBy": "Syed Babar Ali School of Science and Engineering", "catalogueYear": null, "totalCredits": null, "note": null, "source": "https://www.lums.edu.pk/programme-finder", "checked": "2026-12-30", "semesters": []},
+ {"slug": "phd-mathematics", "name": "PhD Mathematics", "level": "Doctorate", "offeredBy": "Syed Babar Ali School of Science and Engineering", "catalogueYear": null, "totalCredits": null, "note": null, "source": "https://www.lums.edu.pk/programme-finder", "checked": "2026-12-30", "semesters": []},
+ {"slug": "phd-physics", "name": "PhD Physics", "level": "Doctorate", "offeredBy": "Syed Babar Ali School of Science and Engineering", "catalogueYear": null, "totalCredits": null, "note": null, "source": "https://www.lums.edu.pk/programme-finder", "checked": "2026-12-30", "semesters": []}
+]}

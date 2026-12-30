@@ -1,114 +1,1535 @@
-{
- "university": "giki-topi",
- "programs": [
-  {
-   "slug": "bs-data-science",
-   "name": "BS in Data Science",
-   "level": "Bachelor",
-   "offeredBy": "FCSE",
-   "catalogueYear": null,
-   "totalCredits": 131,
-   "note": "From a file the institute named as its 2023 FCSE prospectus; newer batches may follow a changed plan. Credits show the credit hours, then (lecture hours-lab hours). Electives are chosen from a list.",
-   "source": "https://giki.edu.pk/wp-content/uploads/2024/01/Prospectus-FCSE-2023-v1.6-DS-Semester-wise-Breakdown.pdf",
-   "checked": "2026-12-24",
-   "semesters": [
-    {
-     "semester": 1,
-     "courses": [
-      {"code": "CH101", "title": "Applied Chemistry & Environment", "credits": "2 (2-0)"},
-      {"code": "CH161", "title": "Occupational Health and Safety", "credits": "1 (1-0)"},
-      {"code": "CS101", "title": "Computing and AI", "credits": "2 (2-0)"},
-      {"code": "HM101", "title": "Communication Skills", "credits": "3 (1-6)"},
-      {"code": "MT101", "title": "Calculus I", "credits": "3 (3-0)"},
-      {"code": "PH101", "title": "Applied Physics", "credits": "3 (3-0)"},
-      {"code": "CS101L", "title": "Computing and AI Lab", "credits": "1 (0-3)"},
-      {"code": "IF101L", "title": "Innovation and Makers Lab I", "credits": "1 (0-3)"},
-      {"code": "PH101L", "title": "Applied Physics Lab", "credits": "1 (0-3)"}
-     ]
-    },
-    {
-     "semester": 2,
-     "courses": [
-      {"code": "CS112", "title": "Object Oriented Programming and Design", "credits": "3 (3-0)"},
-      {"code": "ES111", "title": "Probability and Statistics", "credits": "3 (3-0)"},
-      {"code": "HM102", "title": "Critical Thinking and Expository Writing", "credits": "3 (2-3)"},
-      {"code": "MM101", "title": "Materials and Nanotechnology", "credits": "2 (2-0)"},
-      {"code": "MT102", "title": "Differential Equations and Linear Algebra I", "credits": "3 (3-0)"},
-      {"code": "CS112L", "title": "Object Oriented Programming and Design Lab", "credits": "1 (0-3)"},
-      {"code": "IF102L", "title": "Innovation and Makers Lab II", "credits": "1 (0-3)"},
-      {"code": "MM101L", "title": "Materials and Nanotechnology Lab", "credits": "1 (0-3)"}
-     ]
-    },
-    {
-     "semester": 3,
-     "courses": [
-      {"code": "CE221", "title": "Digital Logic Design", "credits": "3 (3-0)"},
-      {"code": "CS202", "title": "Information and Communication Technologies", "credits": "2 (2-0)"},
-      {"code": "CS231", "title": "Discrete Mathematics", "credits": "3 (3-0)"},
-      {"code": "CS221", "title": "Data Structures and Algorithms", "credits": "3 (3-0)"},
-      {"code": "DS221", "title": "Inferential Statistics and Applied Probability", "credits": "3 (3-0)"},
-      {"code": "CE221L", "title": "Digital Logic Design Lab", "credits": "1 (0-3)"},
-      {"code": "CS221L", "title": "Data Structures and Algorithms Lab", "credits": "1 (0-3)"}
-     ]
-    },
-    {
-     "semester": 4,
-     "courses": [
-      {"code": "CE222", "title": "Computer Organization & Assembly Language", "credits": "3 (3-0)"},
-      {"code": "CS241", "title": "Database Management Systems", "credits": "3 (3-0)"},
-      {"code": "DS211", "title": "Theory of Data Science", "credits": "3 (3-0)"},
-      {"code": "ES205", "title": "Advanced Linear Algebra", "credits": "3 (3-0)"},
-      {"code": "HM211", "title": "Pakistan and Islamic Studies", "credits": "3 (3-0)"},
-      {"code": "CE222L", "title": "Computer Organization & Assembly Lang. Lab", "credits": "1 (0-3)"},
-      {"code": "CS241L", "title": "Database Management Systems", "credits": "1 (0-3)"}
-     ]
-    },
-    {
-     "semester": 5,
-     "courses": [
-      {"code": "CS311", "title": "Operating Systems", "credits": "3 (3-0)"},
-      {"code": "CS331", "title": "Software Engineering", "credits": "3 (3-0)"},
-      {"code": "CS351", "title": "Artificial Intelligence", "credits": "3 (3-0)"},
-      {"code": "CS391", "title": "Entrepreneurship and Technology Commercialization", "credits": "3 (3-0)"},
-      {"code": "DS341", "title": "Data Mining", "credits": "3 (3-0)"},
-      {"code": "CS311L", "title": "Operating Systems Lab", "credits": "1 (0-3)"},
-      {"code": "CS351L", "title": "Artificial Intelligence Lab", "credits": "1 (0-3)"}
-     ]
-    },
-    {
-     "semester": 6,
-     "courses": [
-      {"code": "CE313", "title": "Computer Communications and Networks", "credits": "3 (3-0)"},
-      {"code": "CS322", "title": "Design & Analysis of Algorithms", "credits": "3 (3-0)"},
-      {"code": "CS392", "title": "Professional Issues in IT", "credits": "3 (3-0)"},
-      {"code": "DS351", "title": "Data Visualization", "credits": "2 (2-0)"},
-      {"code": "XX3xx", "title": "DS Elective (Breadth) I", "credits": "3 (3-0)"},
-      {"code": "DS351L", "title": "Data Visualization Lab", "credits": "1 (0-3)"}
-     ]
-    },
-    {
-     "semester": 7,
-     "courses": [
-      {"code": "CS462", "title": "Parallel Processing & Distributed Computing", "credits": "3 (3-0)"},
-      {"code": "CS481", "title": "Senior Design Project (Part-I)", "credits": "3 (3-0)"},
-      {"code": "DS431", "title": "Data Warehousing & Business Intelligence", "credits": "3 (3-0)"},
-      {"code": "DS461", "title": "Big Data Analytics", "credits": "3 (3-0)"},
-      {"code": "XX4xx", "title": "DS Specialization Elective (Breadth) II", "credits": "3 (3-0)"},
-      {"code": "DS431L", "title": "Data Warehousing & Business Intelligence Lab", "credits": "1 (0-3)"},
-      {"code": "DS461L", "title": "Big Data Analytics Lab", "credits": "1 (0-3)"}
-     ]
-    },
-    {
-     "semester": 8,
-     "courses": [
-      {"code": "CS471", "title": "Data & Network Security", "credits": "3 (3-0)"},
-      {"code": "CS482", "title": "Senior Design Project (Part-II)", "credits": "3 (3-0)"},
-      {"code": "CS494", "title": "Software Project Management", "credits": "3 (3-0)"},
-      {"code": "DS4xx", "title": "DS Specialization Elective (Depth)", "credits": "3 (3-0)"},
-      {"code": "XX4xx", "title": "DS Specialization Elective (Breadth) III", "credits": "3 (3-0)"}
-     ]
-    }
-   ]
-  }
- ]
-}
+{"university": "giki-topi", "programs": [
+ {"slug": "bs-artificial-intelligence", "name": "BS Artificial Intelligence", "level": "Bachelor", "offeredBy": "Faculty of Computer Science and Engineering", "catalogueYear": "2026 prospectus", "totalCredits": 144, "note": "The 144 credits include a 3-credit summer internship (AI399) after semester 6, not shown in the semesters here.", "source": "https://giki.edu.pk/wp-content/uploads/2026/12/UG_Prospectus_2026_For_Web.pdf", "checked": "2026-12-30", "semesters": [
+  {"semester": 1, "courses": [
+   {"code": "CS101", "title": "Computing & Artificial Intelligence", "credits": "2"},
+   {"code": "CS101L", "title": "Computing & Artificial Intelligence Lab", "credits": "1"},
+   {"code": "HM101, HM101L", "title": "Communication Skills", "credits": "3"},
+   {"code": "IF101L", "title": "Innovation & Makers Lab I", "credits": "1"},
+   {"code": "MT101", "title": "Calculus I", "credits": "3"},
+   {"code": "PH101", "title": "Applied Physics", "credits": "3"},
+   {"code": "PH101L", "title": "Applied Physics Lab", "credits": "1"},
+   {"code": "MM101", "title": "Materials, Nanotech, and Sustainability", "credits": "2"},
+   {"code": "MM141L", "title": "Materials, Nanotech, and Sustainability Lab", "credits": "1"},
+   {"code": "HM113", "title": "Understanding of Holy Quran-I", "credits": "1"}
+  ]},
+  {"semester": 2, "courses": [
+   {"code": "CS112", "title": "Object-oriented Programming & Design", "credits": "2"},
+   {"code": "CS112L", "title": "Object-oriented Programming & Design Lab", "credits": "1"},
+   {"code": "AI102", "title": "Python and Freelancing Essentials", "credits": "1"},
+   {"code": "MT111", "title": "Probability & Statistics", "credits": "3"},
+   {"code": "HM102", "title": "Critical Thinking & Expository Writing", "credits": "3"},
+   {"code": "IF102L", "title": "Innovation & Makers Lab II", "credits": "1"},
+   {"code": "CH161", "title": "Occupational Health & Safety", "credits": "1"},
+   {"code": "CH101", "title": "Chemistry, Environment and Climate Change", "credits": "2"},
+   {"code": "MT102", "title": "Differential Equations & Linear Algebra I", "credits": "3"},
+   {"code": "HM114", "title": "Understanding of Holy Quran-II", "credits": "1"}
+  ]},
+  {"semester": 3, "courses": [
+   {"code": "CS221", "title": "Digital Logic Design", "credits": "2"},
+   {"code": "CS221L", "title": "Digital Logic Design Lab", "credits": "1"},
+   {"code": "CS213", "title": "Information & Communication Technologies", "credits": "2"},
+   {"code": "CS214", "title": "Data Structures & Algorithms", "credits": "3"},
+   {"code": "CS214L", "title": "Data Structures & Algorithms Lab", "credits": "1"},
+   {"code": "CS215", "title": "Discrete Mathematics", "credits": "2"},
+   {"code": "MT205", "title": "Advanced Linear Algebra", "credits": "3"},
+   {"code": "AI211", "title": "Artificial Intelligence & Machine Learning", "credits": "3"},
+   {"code": "AI211L", "title": "Artificial Intelligence & Machine Learning Lab", "credits": "1"}
+  ]},
+  {"semester": 4, "courses": [
+   {"code": "CS222", "title": "Computer Organization & Assembly Language", "credits": "3"},
+   {"code": "CS222L", "title": "Computer Organization & Assembly Language Lab", "credits": "1"},
+   {"code": "AI212", "title": "Knowledge Representation & Problem Solving", "credits": "2"},
+   {"code": "CS224", "title": "Database Management Systems", "credits": "3"},
+   {"code": "CS224L", "title": "Database Management Systems Lab", "credits": "1"},
+   {"code": "HM211", "title": "Islamic Studies", "credits": "2"},
+   {"code": "AI213", "title": "Deep Learning", "credits": "3"},
+   {"code": "AI213L", "title": "Deep Learning Lab", "credits": "1"},
+   {"code": "HM212", "title": "Pakistan Studies", "credits": "2"}
+  ]},
+  {"semester": 5, "courses": [
+   {"code": "CS325", "title": "Operating Systems", "credits": "3"},
+   {"code": "CS325L", "title": "Operating Systems Lab", "credits": "1"},
+   {"code": "CS316", "title": "Design & Analysis of Algorithms", "credits": "3"},
+   {"code": "AI321", "title": "Natural Language Processing", "credits": "3"},
+   {"code": "AI321L", "title": "Natural Language Processing Lab", "credits": "1"},
+   {"code": "AI322", "title": "Computer Vision", "credits": "3"},
+   {"code": "AI322L", "title": "Computer Vision Lab", "credits": "1"},
+   {"code": "HM213", "title": "Ideology and Constitution of Pakistan", "credits": "2"}
+  ]},
+  {"semester": 6, "courses": [
+   {"code": "CS327", "title": "Computer Communications & Networks", "credits": "3"},
+   {"code": "CS327L", "title": "Computer Communications & Networks Lab", "credits": "1"},
+   {"code": "AI323", "title": "Large Language Models", "credits": "3"},
+   {"code": "AI3xx/AI314", "title": "Elective 1/Reinforcement Learning", "credits": "3"},
+   {"code": "MS434", "title": "Entrepreneurship", "credits": "3"},
+   {"code": "CS380", "title": "Senior Design Project", "credits": "1"},
+   {"code": "CS317", "title": "Software Engineering", "credits": "3"},
+   {"code": "CS317L", "title": "Prompt Based Software Engineering", "credits": "1"}
+  ]},
+  {"semester": 7, "courses": [
+   {"code": "AI425", "title": "Generative AI", "credits": "3"},
+   {"code": "AI425L", "title": "Generative AI Lab", "credits": "1"},
+   {"code": "AI426", "title": "Agentic AI", "credits": "2"},
+   {"code": "AI426L", "title": "Agentic AI Lab", "credits": "1"},
+   {"code": "AI4xx/CS435", "title": "AI Elective II/Cloud Computing", "credits": "2"},
+   {"code": "CS433", "title": "Data Science", "credits": "3"},
+   {"code": "CS432", "title": "Information Security", "credits": "3"},
+   {"code": "CS481", "title": "Senior Design Project", "credits": "3"}
+  ]},
+  {"semester": 8, "courses": [
+   {"code": "CS434", "title": "Parallel Processing & Distributed Computing", "credits": "3"},
+   {"code": "CS434L", "title": "Parallel Processing & Distributed Computing Lab", "credits": "1"},
+   {"code": "AI/Cx4xx", "title": "AI Elective III/Edge AI", "credits": "3"},
+   {"code": "AI/Cx4xx", "title": "AI Elective IV/Certifications", "credits": "3"},
+   {"code": "HM432", "title": "Civics and Community Engagement", "credits": "1"},
+   {"code": "HM4xx", "title": "Management Science Elective", "credits": "3"},
+   {"code": "CS482", "title": "Senior Design Project", "credits": "2"}
+  ]}
+ ]},
+ {"slug": "bs-computer-engineering", "name": "BS Computer Engineering", "level": "Bachelor", "offeredBy": "Faculty of Computer Science and Engineering", "catalogueYear": "2026 prospectus", "totalCredits": 143, "note": "The 143 credits include a 3-credit summer internship (CE399) after semester 6, not shown in the semesters here.", "source": "https://giki.edu.pk/wp-content/uploads/2026/12/UG_Prospectus_2026_For_Web.pdf", "checked": "2026-12-30", "semesters": [
+  {"semester": 1, "courses": [
+   {"code": "MM101, MM101L", "title": "Materials, Nanotechnology Sustainability", "credits": "3"},
+   {"code": "CS101, CS101L", "title": "Computing & Artificial Intelligence", "credits": "3"},
+   {"code": "HM101", "title": "Communication Skills", "credits": "3"},
+   {"code": "IF101L", "title": "Innovation & Makers Lab I", "credits": "1"},
+   {"code": "MT101", "title": "Calculus I", "credits": "3"},
+   {"code": "PH101, PH101L", "title": "Applied Physics", "credits": "4"},
+   {"code": "HM113", "title": "Understanding of Holy Quran-I", "credits": "1"}
+  ]},
+  {"semester": 2, "courses": [
+   {"code": "CS112, CS112L", "title": "Object-oriented Programming & Design", "credits": "3"},
+   {"code": "AI102", "title": "Python and Freelancing Essentials", "credits": "1"},
+   {"code": "MT111", "title": "Probability & Statistics", "credits": "3"},
+   {"code": "HM102", "title": "Critical Thinking & Expository Writing", "credits": "3"},
+   {"code": "IF102L", "title": "Innovation & Makers Lab II", "credits": "1"},
+   {"code": "CH161", "title": "Occupational Health & Safety", "credits": "1"},
+   {"code": "CH101", "title": "Chemistry, Environment and Climate Change", "credits": "2"},
+   {"code": "MT102", "title": "Differential Equations & Linear Algebra I", "credits": "3"},
+   {"code": "HM114", "title": "Understanding of Holy Quran-II", "credits": "1"}
+  ]},
+  {"semester": 3, "courses": [
+   {"code": "CE211, CE211L", "title": "Circuit Analysis", "credits": "4"},
+   {"code": "CE221, CE221L", "title": "Digital Logic Design", "credits": "4"},
+   {"code": "CS202", "title": "Information and Communication Technologies", "credits": "2"},
+   {"code": "CS221, CS221L", "title": "Data Structures and Algorithms", "credits": "4"},
+   {"code": "CS231", "title": "Discrete Mathematics", "credits": "3"}
+  ]},
+  {"semester": 4, "courses": [
+   {"code": "CE222, CE222L", "title": "Computer Organization and Assembly Language", "credits": "4"},
+   {"code": "CE231, CE231L", "title": "Electronic Devices and Circuits", "credits": "4"},
+   {"code": "CS232, CS232L", "title": "Database Management Systems", "credits": "4"},
+   {"code": "MT205", "title": "Advanced Linear Algebra", "credits": "3"},
+   {"code": "HM211", "title": "Islamic Studies", "credits": "2"},
+   {"code": "CE251", "title": "AI & ML", "credits": "2"}
+  ]},
+  {"semester": 5, "courses": [
+   {"code": "CE324, CE324L", "title": "Microprocessor Interfacing", "credits": "4"},
+   {"code": "CE341, CE341L", "title": "Signals & Systems", "credits": "4"},
+   {"code": "CS311, CS311L", "title": "Operating Systems", "credits": "4"},
+   {"code": "CS325", "title": "Software Engineering", "credits": "3"},
+   {"code": "HM3xx", "title": "Pakistan Studies", "credits": "2"}
+  ]},
+  {"semester": 6, "courses": [
+   {"code": "CE313", "title": "Computer Communications & Networks", "credits": "3"},
+   {"code": "CE342", "title": "Computational Methods and Techniques", "credits": "3"},
+   {"code": "CE361, CE361L", "title": "Digital Signal Processing", "credits": "4"},
+   {"code": "CS361", "title": "Computer Architecture", "credits": "3"},
+   {"code": "CS392", "title": "Software Project Management", "credits": "2"},
+   {"code": "HM3xx", "title": "Ideology and Constitution of Pakistan", "credits": "2"},
+   {"code": "CS380", "title": "Senior Design Project (Part-I)", "credits": "1"}
+  ]},
+  {"semester": 7, "courses": [
+   {"code": "CE408", "title": "Cloud Computing", "credits": "3"},
+   {"code": "CE436, CE436L", "title": "Digital System Design", "credits": "4"},
+   {"code": "CS478", "title": "Design & Analysis of Algorithms", "credits": "3"},
+   {"code": "CS481", "title": "Senior Design Project (Part-II)", "credits": "3"},
+   {"code": "CX4xx", "title": "Area Elective I", "credits": "3"}
+  ]},
+  {"semester": 8, "courses": [
+   {"code": "CX4xx", "title": "Technical Elective", "credits": "3"},
+   {"code": "CS465", "title": "Data and Network Security", "credits": "3"},
+   {"code": "CS482", "title": "Senior Design Project (Part III)", "credits": "2"},
+   {"code": "CE452", "title": "Applied AI", "credits": "3"},
+   {"code": "HM432", "title": "Civics and Community Engagement", "credits": "1"},
+   {"code": "CX4xx", "title": "Area Elective II", "credits": "3"},
+   {"code": "CS4xx", "title": "Entrepreneurship & Technology Commercialization", "credits": "2"}
+  ]}
+ ]},
+ {"slug": "bs-computer-science", "name": "BS Computer Science", "level": "Bachelor", "offeredBy": "Faculty of Computer Science and Engineering", "catalogueYear": "2026 prospectus", "totalCredits": 142, "note": "The 142 credits include a 3-credit summer internship (CS399) after semester 6, not shown in the semesters here.", "source": "https://giki.edu.pk/wp-content/uploads/2026/12/UG_Prospectus_2026_For_Web.pdf", "checked": "2026-12-30", "semesters": [
+  {"semester": 1, "courses": [
+   {"code": "CS101", "title": "Computing & Artificial Intelligence", "credits": "2"},
+   {"code": "CS101L", "title": "Computing & Artificial Intelligence Lab", "credits": "1"},
+   {"code": "HM101, HM101L", "title": "Communication Skills", "credits": "3"},
+   {"code": "IF101L", "title": "Innovation & Makers Lab I", "credits": "1"},
+   {"code": "MT101", "title": "Calculus I", "credits": "3"},
+   {"code": "PH101", "title": "Applied Physics", "credits": "3"},
+   {"code": "PH101L", "title": "Applied Physics Lab", "credits": "1"},
+   {"code": "MM101", "title": "Materials, Nanotech, and Sustainability", "credits": "2"},
+   {"code": "MM141L", "title": "Materials, Nanotech, and Sustainability Lab", "credits": "1"},
+   {"code": "HM113", "title": "Understanding of Holy Quran-I", "credits": "1"}
+  ]},
+  {"semester": 2, "courses": [
+   {"code": "CS112", "title": "Object-oriented Programming & Design", "credits": "2"},
+   {"code": "CS112L", "title": "Object-oriented Programming & Design Lab", "credits": "1"},
+   {"code": "AI102", "title": "Python and Freelancing Essentials", "credits": "1"},
+   {"code": "MT111", "title": "Probability & Statistics", "credits": "3"},
+   {"code": "HM102", "title": "Critical Thinking & Expository Writing", "credits": "3"},
+   {"code": "IF102L", "title": "Innovation & Makers Lab II", "credits": "1"},
+   {"code": "CH161", "title": "Occupational Health & Safety", "credits": "1"},
+   {"code": "CH101", "title": "Chemistry, Environment and Climate Change", "credits": "2"},
+   {"code": "MT102", "title": "Differential Equations & Linear Algebra I", "credits": "3"},
+   {"code": "HM114", "title": "Understanding of Holy Quran-II", "credits": "1"}
+  ]},
+  {"semester": 3, "courses": [
+   {"code": "CS221", "title": "Digital Logic Design", "credits": "2"},
+   {"code": "CS221L", "title": "Digital Logic Design Lab", "credits": "1"},
+   {"code": "CS213", "title": "Information & Communication Technologies", "credits": "2"},
+   {"code": "CS214", "title": "Data Structures & Algorithms", "credits": "3"},
+   {"code": "CS214L", "title": "Data Structures & Algorithms Lab", "credits": "1"},
+   {"code": "CS215", "title": "Discrete Mathematics", "credits": "2"},
+   {"code": "MT205", "title": "Advanced Linear Algebra", "credits": "3"},
+   {"code": "AI211", "title": "Artificial Intelligence & Machine Learning", "credits": "3"},
+   {"code": "AI211L", "title": "Artificial Intelligence & Machine Learning Lab", "credits": "1"}
+  ]},
+  {"semester": 4, "courses": [
+   {"code": "CS222", "title": "Computer Organization & Assembly Language", "credits": "3"},
+   {"code": "CS222L", "title": "Computer Organization & Assembly Language Lab", "credits": "1"},
+   {"code": "CS223", "title": "Formal Languages & Automata Theory", "credits": "3"},
+   {"code": "CS224", "title": "Database Management Systems", "credits": "3"},
+   {"code": "CS224L", "title": "Database Management Systems Lab", "credits": "1"},
+   {"code": "CS216", "title": "Design and Analysis of Algorithms", "credits": "3"},
+   {"code": "CS227", "title": "Computer Communication & Networks", "credits": "3"},
+   {"code": "CS227L", "title": "Computer Communication & Networks Lab", "credits": "1"}
+  ]},
+  {"semester": 5, "courses": [
+   {"code": "CS325", "title": "Operating Systems", "credits": "3"},
+   {"code": "CS325L", "title": "Operating Systems Lab", "credits": "1"},
+   {"code": "CS326", "title": "Embedded Systems and IoT", "credits": "3"},
+   {"code": "CS326L", "title": "Embedded Systems and IoT Lab", "credits": "1"},
+   {"code": "CS317", "title": "Software Engineering", "credits": "3"},
+   {"code": "CS317L", "title": "Prompt Based Software Engineering", "credits": "1"},
+   {"code": "HM213", "title": "Pakistan Studies", "credits": "2"},
+   {"code": "HM211", "title": "Islamic Studies/Ethics", "credits": "2"},
+   {"code": "HM223", "title": "Sociology", "credits": "2"}
+  ]},
+  {"semester": 6, "courses": [
+   {"code": "CS331", "title": "Full Stack Web Development", "credits": "3"},
+   {"code": "CS331L", "title": "Full Stack Web Development Lab", "credits": "1"},
+   {"code": "Cx3xx", "title": "Computing Elective I", "credits": "3"},
+   {"code": "AI313", "title": "Deep Learning", "credits": "3"},
+   {"code": "AI313L", "title": "Deep Learning Lab", "credits": "1"},
+   {"code": "CS332", "title": "Information Security", "credits": "3"},
+   {"code": "CS333", "title": "Data Science", "credits": "2"},
+   {"code": "CS380", "title": "Senior Design Project", "credits": "1"}
+  ]},
+  {"semester": 7, "courses": [
+   {"code": "AI424", "title": "LLM and Agentic AI", "credits": "2"},
+   {"code": "AI424L", "title": "LLM and Agentic AI Lab", "credits": "1"},
+   {"code": "CS434", "title": "Parallel Processing and Distributed Computing", "credits": "3"},
+   {"code": "CS434L", "title": "Parallel Processing and Distributed Computing Lab", "credits": "1"},
+   {"code": "CS435", "title": "Cloud Computing", "credits": "2"},
+   {"code": "Cx4xx", "title": "Computing Elective II", "credits": "3"},
+   {"code": "HM213", "title": "Ideology and Constitution of Pakistan", "credits": "2"},
+   {"code": "CS481", "title": "Senior Design Project", "credits": "3"}
+  ]},
+  {"semester": 8, "courses": [
+   {"code": "Cx4xx", "title": "Computing Elective III", "credits": "3"},
+   {"code": "HM432", "title": "Civics and Community Engagement", "credits": "1"},
+   {"code": "Cx4xx", "title": "Computing Elective IV/Certification", "credits": "3"},
+   {"code": "HM4xx", "title": "Management Science Elective", "credits": "3"},
+   {"code": "CS482", "title": "Senior Design Project", "credits": "2"},
+   {"code": "MS434", "title": "Entrepreneurship", "credits": "3"}
+  ]}
+ ]},
+ {"slug": "bs-electrical-engineering-robotics-autonomous-systems", "name": "BS Electrical Engineering (Robotics & Autonomous Systems)", "level": "Bachelor", "offeredBy": "Faculty of Electrical Engineering", "catalogueYear": "2026 prospectus", "totalCredits": 140, "note": "This is one of four areas students can choose after year 2; semesters 1 to 4 are the same for all.", "source": "https://giki.edu.pk/wp-content/uploads/2026/12/UG_Prospectus_2026_For_Web.pdf", "checked": "2026-12-30", "semesters": [
+  {"semester": 1, "courses": [
+   {"code": "CH101", "title": "Applied Chemistry & Environment", "credits": "2"},
+   {"code": "CH161", "title": "Occupational Health and Safety", "credits": "1"},
+   {"code": "CS101", "title": "Computing and AI", "credits": "2"},
+   {"code": "HM101", "title": "Communication Skills", "credits": "3"},
+   {"code": "MT101", "title": "Calculus I", "credits": "3"},
+   {"code": "MM101", "title": "Materials, Nanotechnology, & Sustainability", "credits": "2"},
+   {"code": "MM141L", "title": "Materials Lab 1", "credits": "1"},
+   {"code": "IF101L", "title": "Innovation and Makers Lab-1", "credits": "1"},
+   {"code": "CS101L", "title": "Computing and AI Lab", "credits": "1"},
+   {"code": "HM114", "title": "Understanding of Holy Quran-I", "credits": "1"}
+  ]},
+  {"semester": 2, "courses": [
+   {"code": "CS112", "title": "Object Oriented Programming and Design", "credits": "2"},
+   {"code": "MS130", "title": "Entrepreneurship and Freelancing Essentials", "credits": "1"},
+   {"code": "MT111", "title": "Probability and Statistics", "credits": "3"},
+   {"code": "HM102", "title": "Critical Thinking and Expository Writing", "credits": "3"},
+   {"code": "PH101", "title": "Applied Physics", "credits": "3"},
+   {"code": "PH101L", "title": "Applied Physics Lab", "credits": "1"},
+   {"code": "MT102", "title": "Differential Equations & Linear Algebra", "credits": "3"},
+   {"code": "CS112L", "title": "Object Oriented Programming and Design Lab", "credits": "1"},
+   {"code": "IF102L", "title": "Innovation & Makers Lab-2", "credits": "1"},
+   {"code": "HM115", "title": "Understanding of Holy Quran-II", "credits": "1"}
+  ]},
+  {"semester": 3, "courses": [
+   {"code": "EE211", "title": "Linear Circuit Analysis", "credits": "3"},
+   {"code": "EE221", "title": "Digital Logic Design", "credits": "3"},
+   {"code": "EE222", "title": "Data Structures and Algorithms", "credits": "2"},
+   {"code": "HM213", "title": "Ideology and Constitution of Pakistan", "credits": "2"},
+   {"code": "HM211", "title": "Islamic Studies", "credits": "2"},
+   {"code": "MT201", "title": "Calculus II", "credits": "3"},
+   {"code": "EE211L", "title": "Linear Circuit Analysis Lab", "credits": "1"},
+   {"code": "EE221L", "title": "Digital Logic Design Lab", "credits": "1"},
+   {"code": "EE222L", "title": "Data Structures and Algorithms Lab", "credits": "1"}
+  ]},
+  {"semester": 4, "courses": [
+   {"code": "EE212", "title": "Electrical Network Analysis", "credits": "3"},
+   {"code": "EE223", "title": "Microprocessor Systems", "credits": "3"},
+   {"code": "EE231", "title": "Electronic Devices and Circuits", "credits": "3"},
+   {"code": "HM201", "title": "Civics and Community Engagement", "credits": "1"},
+   {"code": "HM212", "title": "Pakistan Studies", "credits": "2"},
+   {"code": "EE241", "title": "Signals and Systems", "credits": "3"},
+   {"code": "EE241L", "title": "Signals and Systems Lab", "credits": "1"},
+   {"code": "EE223L", "title": "Microprocessor Systems Lab", "credits": "1"},
+   {"code": "EE231L", "title": "Electronic Devices and Circuits Lab", "credits": "1"}
+  ]},
+  {"semester": 5, "courses": [
+   {"code": "EE311", "title": "Electric Machines", "credits": "3"},
+   {"code": "EE341", "title": "Numerical Methods for Electrical Engineering", "credits": "3"},
+   {"code": "EE361", "title": "Communication Systems", "credits": "3"},
+   {"code": "EE371", "title": "Electromagnetic Field Theory", "credits": "3"},
+   {"code": "EE315", "title": "Electrical Instrumentation & Measurement", "credits": "2"},
+   {"code": "HM322", "title": "Professional Ethics", "credits": "2"},
+   {"code": "EE311L", "title": "Electric Machines Lab", "credits": "1"},
+   {"code": "EE361L", "title": "Communication Systems Lab", "credits": "1"},
+   {"code": "EE315L", "title": "Electrical Instrumentation & Measurement Lab", "credits": "1"}
+  ]},
+  {"semester": 6, "courses": [
+   {"code": "EE321", "title": "Artificial Intelligence", "credits": "3"},
+   {"code": "EE342", "title": "Digital Signal Processing", "credits": "3"},
+   {"code": "EE351", "title": "Linear Control Systems", "credits": "3"},
+   {"code": "EE312", "title": "Power Distribution and Utilization", "credits": "2"},
+   {"code": "EE391", "title": "Capstone Project - 1", "credits": "1"},
+   {"code": "MS291", "title": "Engineering Economics", "credits": "2"},
+   {"code": "EE342L", "title": "Digital Signal Processing Lab", "credits": "1"},
+   {"code": "EE351L", "title": "Linear Control Systems Lab", "credits": "1"},
+   {"code": "EE312L", "title": "Power Distribution and Utilization Lab", "credits": "1"},
+   {"code": "EE321L", "title": "Artificial Intelligence Lab", "credits": "1"}
+  ]},
+  {"semester": 7, "courses": [
+   {"code": "EE431", "title": "Power Electronics", "credits": "3"},
+   {"code": "EE452", "title": "Robotics in Automation", "credits": "3"},
+   {"code": "EE/CS/ES4xx", "title": "Technical Elective I", "credits": "3"},
+   {"code": "EE431L", "title": "Power Electronics Lab", "credits": "1"},
+   {"code": "EE491", "title": "Capstone Project - 2", "credits": "3"},
+   {"code": "EE452L", "title": "Robotics in Automation Lab", "credits": "1"},
+   {"code": "HM321", "title": "Sociology and Human Behavior", "credits": "2"}
+  ]},
+  {"semester": 8, "courses": [
+   {"code": "EE453", "title": "Electric Machine Drives and Control", "credits": "3"},
+   {"code": "EE492", "title": "Capstone Project - 3", "credits": "2"},
+   {"code": "EE/CS/ES4xx", "title": "Technical Elective II", "credits": "3"},
+   {"code": "EE/CS/ES4xx", "title": "Technical Elective III", "credits": "3"},
+   {"code": "MS49x", "title": "Management Elective", "credits": "3"},
+   {"code": "EE451L", "title": "Industrial Control and Automation Lab", "credits": "1"}
+  ]}
+ ]},
+ {"slug": "bs-electrical-engineering-digital-design-embedded-systems", "name": "BS Electrical Engineering (Digital Design & Embedded Systems)", "level": "Bachelor", "offeredBy": "Faculty of Electrical Engineering", "catalogueYear": "2026 prospectus", "totalCredits": 140, "note": "This is one of four areas students can choose after year 2; semesters 1 to 4 are the same for all.", "source": "https://giki.edu.pk/wp-content/uploads/2026/12/UG_Prospectus_2026_For_Web.pdf", "checked": "2026-12-30", "semesters": [
+  {"semester": 1, "courses": [
+   {"code": "CH101", "title": "Applied Chemistry & Environment", "credits": "2"},
+   {"code": "CH161", "title": "Occupational Health and Safety", "credits": "1"},
+   {"code": "CS101", "title": "Computing and AI", "credits": "2"},
+   {"code": "HM101", "title": "Communication Skills", "credits": "3"},
+   {"code": "MT101", "title": "Calculus I", "credits": "3"},
+   {"code": "MM101", "title": "Materials, Nanotechnology, & Sustainability", "credits": "2"},
+   {"code": "MM141L", "title": "Materials Lab 1", "credits": "1"},
+   {"code": "IF101L", "title": "Innovation and Makers Lab-1", "credits": "1"},
+   {"code": "CS101L", "title": "Computing and AI Lab", "credits": "1"},
+   {"code": "HM114", "title": "Understanding of Holy Quran-I", "credits": "1"}
+  ]},
+  {"semester": 2, "courses": [
+   {"code": "CS112", "title": "Object Oriented Programming and Design", "credits": "2"},
+   {"code": "MS130", "title": "Entrepreneurship and Freelancing Essentials", "credits": "1"},
+   {"code": "MT111", "title": "Probability and Statistics", "credits": "3"},
+   {"code": "HM102", "title": "Critical Thinking and Expository Writing", "credits": "3"},
+   {"code": "PH101", "title": "Applied Physics", "credits": "3"},
+   {"code": "PH101L", "title": "Applied Physics Lab", "credits": "1"},
+   {"code": "MT102", "title": "Differential Equations & Linear Algebra", "credits": "3"},
+   {"code": "CS112L", "title": "Object Oriented Programming and Design Lab", "credits": "1"},
+   {"code": "IF102L", "title": "Innovation & Makers Lab-2", "credits": "1"},
+   {"code": "HM115", "title": "Understanding of Holy Quran-II", "credits": "1"}
+  ]},
+  {"semester": 3, "courses": [
+   {"code": "EE211", "title": "Linear Circuit Analysis", "credits": "3"},
+   {"code": "EE221", "title": "Digital Logic Design", "credits": "3"},
+   {"code": "EE222", "title": "Data Structures and Algorithms", "credits": "2"},
+   {"code": "HM213", "title": "Ideology and Constitution of Pakistan", "credits": "2"},
+   {"code": "HM211", "title": "Islamic Studies", "credits": "2"},
+   {"code": "MT201", "title": "Calculus II", "credits": "3"},
+   {"code": "EE211L", "title": "Linear Circuit Analysis Lab", "credits": "1"},
+   {"code": "EE221L", "title": "Digital Logic Design Lab", "credits": "1"},
+   {"code": "EE222L", "title": "Data Structures and Algorithms Lab", "credits": "1"}
+  ]},
+  {"semester": 4, "courses": [
+   {"code": "EE212", "title": "Electrical Network Analysis", "credits": "3"},
+   {"code": "EE223", "title": "Microprocessor Systems", "credits": "3"},
+   {"code": "EE231", "title": "Electronic Devices and Circuits", "credits": "3"},
+   {"code": "HM201", "title": "Civics and Community Engagement", "credits": "1"},
+   {"code": "HM212", "title": "Pakistan Studies", "credits": "2"},
+   {"code": "EE241", "title": "Signals and Systems", "credits": "3"},
+   {"code": "EE241L", "title": "Signals and Systems Lab", "credits": "1"},
+   {"code": "EE223L", "title": "Microprocessor Systems Lab", "credits": "1"},
+   {"code": "EE231L", "title": "Electronic Devices and Circuits Lab", "credits": "1"}
+  ]},
+  {"semester": 5, "courses": [
+   {"code": "EE311", "title": "Electric Machines", "credits": "3"},
+   {"code": "EE341", "title": "Numerical Methods for Electrical Engineering", "credits": "3"},
+   {"code": "EE361", "title": "Communication Systems", "credits": "3"},
+   {"code": "EE371", "title": "Electromagnetic Field Theory", "credits": "3"},
+   {"code": "HM322", "title": "Professional Ethics", "credits": "2"},
+   {"code": "HM321", "title": "Sociology and Human Behavior", "credits": "2"},
+   {"code": "EE311L", "title": "Electric Machines Lab", "credits": "1"},
+   {"code": "EE361L", "title": "Communication Systems Lab", "credits": "1"}
+  ]},
+  {"semester": 6, "courses": [
+   {"code": "EE321", "title": "Artificial Intelligence", "credits": "3"},
+   {"code": "EE342", "title": "Digital Signal Processing", "credits": "3"},
+   {"code": "EE351", "title": "Linear Control Systems", "credits": "3"},
+   {"code": "EE312", "title": "Power Distribution and Utilization", "credits": "2"},
+   {"code": "EE391", "title": "Capstone Project - 1", "credits": "1"},
+   {"code": "MS291", "title": "Engineering Economics", "credits": "2"},
+   {"code": "EE342L", "title": "Digital Signal Processing Lab", "credits": "1"},
+   {"code": "EE351L", "title": "Linear Control Systems Lab", "credits": "1"},
+   {"code": "EE312L", "title": "Power Distribution and Utilization Lab", "credits": "1"},
+   {"code": "EE321L", "title": "Artificial Intelligence Lab", "credits": "1"}
+  ]},
+  {"semester": 7, "courses": [
+   {"code": "EE421", "title": "Embedded Systems", "credits": "2"},
+   {"code": "EE432", "title": "Electronic Circuit Design", "credits": "3"},
+   {"code": "EE431", "title": "Power Electronics", "credits": "3"},
+   {"code": "EE/CS/ES4xx", "title": "Technical Elective I", "credits": "3"},
+   {"code": "EE441L", "title": "Electronic Circuit Design Lab", "credits": "1"},
+   {"code": "EE431L", "title": "Power Electronics Lab", "credits": "1"},
+   {"code": "EE421L", "title": "Embedded Systems Lab", "credits": "1"},
+   {"code": "EE491", "title": "Capstone Project - 2", "credits": "3"}
+  ]},
+  {"semester": 8, "courses": [
+   {"code": "EE422", "title": "Digital Systems Design", "credits": "2"},
+   {"code": "EE492", "title": "Capstone Project - 3", "credits": "2"},
+   {"code": "EE/CS/ES4xx", "title": "Technical Elective II", "credits": "3"},
+   {"code": "EE/CS/ES4xx", "title": "Technical Elective III", "credits": "3"},
+   {"code": "MS49x", "title": "Management Elective", "credits": "3"},
+   {"code": "EE422L", "title": "Digital Systems Design Lab", "credits": "1"},
+   {"code": "EE451L", "title": "Industrial Control and Automation Lab", "credits": "1"}
+  ]}
+ ]},
+ {"slug": "bs-electrical-engineering-smart-communication-signal-processing", "name": "BS Electrical Engineering (Smart Communication & Signal Processing)", "level": "Bachelor", "offeredBy": "Faculty of Electrical Engineering", "catalogueYear": "2026 prospectus", "totalCredits": 140, "note": "This is one of four areas students can choose after year 2; semesters 1 to 4 are the same for all.", "source": "https://giki.edu.pk/wp-content/uploads/2026/12/UG_Prospectus_2026_For_Web.pdf", "checked": "2026-12-30", "semesters": [
+  {"semester": 1, "courses": [
+   {"code": "CH101", "title": "Applied Chemistry & Environment", "credits": "2"},
+   {"code": "CH161", "title": "Occupational Health and Safety", "credits": "1"},
+   {"code": "CS101", "title": "Computing and AI", "credits": "2"},
+   {"code": "HM101", "title": "Communication Skills", "credits": "3"},
+   {"code": "MT101", "title": "Calculus I", "credits": "3"},
+   {"code": "MM101", "title": "Materials, Nanotechnology, & Sustainability", "credits": "2"},
+   {"code": "MM141L", "title": "Materials Lab 1", "credits": "1"},
+   {"code": "IF101L", "title": "Innovation and Makers Lab-1", "credits": "1"},
+   {"code": "CS101L", "title": "Computing and AI Lab", "credits": "1"},
+   {"code": "HM114", "title": "Understanding of Holy Quran-I", "credits": "1"}
+  ]},
+  {"semester": 2, "courses": [
+   {"code": "CS112", "title": "Object Oriented Programming and Design", "credits": "2"},
+   {"code": "MS130", "title": "Entrepreneurship and Freelancing Essentials", "credits": "1"},
+   {"code": "MT111", "title": "Probability and Statistics", "credits": "3"},
+   {"code": "HM102", "title": "Critical Thinking and Expository Writing", "credits": "3"},
+   {"code": "PH101", "title": "Applied Physics", "credits": "3"},
+   {"code": "PH101L", "title": "Applied Physics Lab", "credits": "1"},
+   {"code": "MT102", "title": "Differential Equations & Linear Algebra", "credits": "3"},
+   {"code": "CS112L", "title": "Object Oriented Programming and Design Lab", "credits": "1"},
+   {"code": "IF102L", "title": "Innovation & Makers Lab-2", "credits": "1"},
+   {"code": "HM115", "title": "Understanding of Holy Quran-II", "credits": "1"}
+  ]},
+  {"semester": 3, "courses": [
+   {"code": "EE211", "title": "Linear Circuit Analysis", "credits": "3"},
+   {"code": "EE221", "title": "Digital Logic Design", "credits": "3"},
+   {"code": "EE222", "title": "Data Structures and Algorithms", "credits": "2"},
+   {"code": "HM213", "title": "Ideology and Constitution of Pakistan", "credits": "2"},
+   {"code": "HM211", "title": "Islamic Studies", "credits": "2"},
+   {"code": "MT201", "title": "Calculus II", "credits": "3"},
+   {"code": "EE211L", "title": "Linear Circuit Analysis Lab", "credits": "1"},
+   {"code": "EE221L", "title": "Digital Logic Design Lab", "credits": "1"},
+   {"code": "EE222L", "title": "Data Structures and Algorithms Lab", "credits": "1"}
+  ]},
+  {"semester": 4, "courses": [
+   {"code": "EE212", "title": "Electrical Network Analysis", "credits": "3"},
+   {"code": "EE223", "title": "Microprocessor Systems", "credits": "3"},
+   {"code": "EE231", "title": "Electronic Devices and Circuits", "credits": "3"},
+   {"code": "HM201", "title": "Civics and Community Engagement", "credits": "1"},
+   {"code": "HM212", "title": "Pakistan Studies", "credits": "2"},
+   {"code": "EE241", "title": "Signals and Systems", "credits": "3"},
+   {"code": "EE241L", "title": "Signals and Systems Lab", "credits": "1"},
+   {"code": "EE223L", "title": "Microprocessor Systems Lab", "credits": "1"},
+   {"code": "EE231L", "title": "Electronic Devices and Circuits Lab", "credits": "1"}
+  ]},
+  {"semester": 5, "courses": [
+   {"code": "EE311", "title": "Electric Machines", "credits": "3"},
+   {"code": "EE341", "title": "Numerical Methods for Electrical Engineering", "credits": "3"},
+   {"code": "EE361", "title": "Communication Systems", "credits": "3"},
+   {"code": "EE371", "title": "Electromagnetic Field Theory", "credits": "3"},
+   {"code": "HM322", "title": "Professional Ethics", "credits": "2"},
+   {"code": "HM321", "title": "Sociology and Human Behavior", "credits": "2"},
+   {"code": "EE311L", "title": "Electric Machines Lab", "credits": "1"},
+   {"code": "EE361L", "title": "Communication Systems Lab", "credits": "1"}
+  ]},
+  {"semester": 6, "courses": [
+   {"code": "EE321", "title": "Artificial Intelligence", "credits": "3"},
+   {"code": "EE342", "title": "Digital Signal Processing", "credits": "3"},
+   {"code": "EE351", "title": "Linear Control Systems", "credits": "3"},
+   {"code": "EE312", "title": "Power Distribution and Utilization", "credits": "2"},
+   {"code": "EE391", "title": "Capstone Project - 1", "credits": "1"},
+   {"code": "MS291", "title": "Engineering Economics", "credits": "2"},
+   {"code": "EE342L", "title": "Digital Signal Processing Lab", "credits": "1"},
+   {"code": "EE351L", "title": "Linear Control Systems Lab", "credits": "1"},
+   {"code": "EE312L", "title": "Power Distribution and Utilization Lab", "credits": "1"},
+   {"code": "EE321L", "title": "Artificial Intelligence Lab", "credits": "1"}
+  ]},
+  {"semester": 7, "courses": [
+   {"code": "EE432", "title": "Electronic Circuit Design", "credits": "3"},
+   {"code": "EE471", "title": "Wave Propagation and Antennas", "credits": "3"},
+   {"code": "EE461", "title": "Computer Communication Network", "credits": "3"},
+   {"code": "EE/CS/ES4xx", "title": "Technical Elective I", "credits": "3"},
+   {"code": "EE432L", "title": "Electronic Circuit Design Lab", "credits": "1"},
+   {"code": "EE471L", "title": "Wave Propagation and Antennas Lab", "credits": "1"},
+   {"code": "EE491", "title": "Capstone Project - 2", "credits": "3"}
+  ]},
+  {"semester": 8, "courses": [
+   {"code": "EE462", "title": "Wireless Communication", "credits": "3"},
+   {"code": "EE492", "title": "Capstone Project - 3", "credits": "2"},
+   {"code": "EE/CS/ES4xx", "title": "Technical Elective II", "credits": "3"},
+   {"code": "EE/CS/ES4xx", "title": "Technical Elective III", "credits": "3"},
+   {"code": "MS49x", "title": "Management Elective", "credits": "3"},
+   {"code": "EE451L", "title": "Industrial Control and Automation Lab", "credits": "1"}
+  ]}
+ ]},
+ {"slug": "bs-electrical-engineering-smart-grid", "name": "BS Electrical Engineering (Smart Grid)", "level": "Bachelor", "offeredBy": "Faculty of Electrical Engineering", "catalogueYear": "2026 prospectus", "totalCredits": 140, "note": "This is one of four areas students can choose after year 2; semesters 1 to 4 are the same for all. The prospectus states 140 credits, but this area's semester totals add up to 141.", "source": "https://giki.edu.pk/wp-content/uploads/2026/12/UG_Prospectus_2026_For_Web.pdf", "checked": "2026-12-30", "semesters": [
+  {"semester": 1, "courses": [
+   {"code": "CH101", "title": "Applied Chemistry & Environment", "credits": "2"},
+   {"code": "CH161", "title": "Occupational Health and Safety", "credits": "1"},
+   {"code": "CS101", "title": "Computing and AI", "credits": "2"},
+   {"code": "HM101", "title": "Communication Skills", "credits": "3"},
+   {"code": "MT101", "title": "Calculus I", "credits": "3"},
+   {"code": "MM101", "title": "Materials, Nanotechnology, & Sustainability", "credits": "2"},
+   {"code": "MM141L", "title": "Materials Lab 1", "credits": "1"},
+   {"code": "IF101L", "title": "Innovation and Makers Lab-1", "credits": "1"},
+   {"code": "CS101L", "title": "Computing and AI Lab", "credits": "1"},
+   {"code": "HM114", "title": "Understanding of Holy Quran-I", "credits": "1"}
+  ]},
+  {"semester": 2, "courses": [
+   {"code": "CS112", "title": "Object Oriented Programming and Design", "credits": "2"},
+   {"code": "MS130", "title": "Entrepreneurship and Freelancing Essentials", "credits": "1"},
+   {"code": "MT111", "title": "Probability and Statistics", "credits": "3"},
+   {"code": "HM102", "title": "Critical Thinking and Expository Writing", "credits": "3"},
+   {"code": "PH101", "title": "Applied Physics", "credits": "3"},
+   {"code": "PH101L", "title": "Applied Physics Lab", "credits": "1"},
+   {"code": "MT102", "title": "Differential Equations & Linear Algebra", "credits": "3"},
+   {"code": "CS112L", "title": "Object Oriented Programming and Design Lab", "credits": "1"},
+   {"code": "IF102L", "title": "Innovation & Makers Lab-2", "credits": "1"},
+   {"code": "HM115", "title": "Understanding of Holy Quran-II", "credits": "1"}
+  ]},
+  {"semester": 3, "courses": [
+   {"code": "EE211", "title": "Linear Circuit Analysis", "credits": "3"},
+   {"code": "EE221", "title": "Digital Logic Design", "credits": "3"},
+   {"code": "EE222", "title": "Data Structures and Algorithms", "credits": "2"},
+   {"code": "HM213", "title": "Ideology and Constitution of Pakistan", "credits": "2"},
+   {"code": "HM211", "title": "Islamic Studies", "credits": "2"},
+   {"code": "MT201", "title": "Calculus II", "credits": "3"},
+   {"code": "EE211L", "title": "Linear Circuit Analysis Lab", "credits": "1"},
+   {"code": "EE221L", "title": "Digital Logic Design Lab", "credits": "1"},
+   {"code": "EE222L", "title": "Data Structures and Algorithms Lab", "credits": "1"}
+  ]},
+  {"semester": 4, "courses": [
+   {"code": "EE212", "title": "Electrical Network Analysis", "credits": "3"},
+   {"code": "EE223", "title": "Microprocessor Systems", "credits": "3"},
+   {"code": "EE231", "title": "Electronic Devices and Circuits", "credits": "3"},
+   {"code": "HM201", "title": "Civics and Community Engagement", "credits": "1"},
+   {"code": "HM212", "title": "Pakistan Studies", "credits": "2"},
+   {"code": "EE241", "title": "Signals and Systems", "credits": "3"},
+   {"code": "EE241L", "title": "Signals and Systems Lab", "credits": "1"},
+   {"code": "EE223L", "title": "Microprocessor Systems Lab", "credits": "1"},
+   {"code": "EE231L", "title": "Electronic Devices and Circuits Lab", "credits": "1"}
+  ]},
+  {"semester": 5, "courses": [
+   {"code": "EE311", "title": "Electric Machines", "credits": "3"},
+   {"code": "EE341", "title": "Numerical Methods for Electrical Engineering", "credits": "3"},
+   {"code": "EE361", "title": "Communication Systems", "credits": "3"},
+   {"code": "EE371", "title": "Electromagnetic Field Theory", "credits": "3"},
+   {"code": "EE313", "title": "Power Generation and Transmission", "credits": "3"},
+   {"code": "EE313L", "title": "Power Generation and Transmission Lab", "credits": "1"},
+   {"code": "EE311L", "title": "Electric Machines Lab", "credits": "1"},
+   {"code": "EE361L", "title": "Communication Systems Lab", "credits": "1"}
+  ]},
+  {"semester": 6, "courses": [
+   {"code": "EE321", "title": "Artificial Intelligence", "credits": "3"},
+   {"code": "EE314", "title": "Power System Analysis", "credits": "2"},
+   {"code": "EE351", "title": "Linear Control Systems", "credits": "3"},
+   {"code": "EE312", "title": "Power Distribution and Utilization", "credits": "2"},
+   {"code": "EE391", "title": "Capstone Project - 1", "credits": "1"},
+   {"code": "MS291", "title": "Engineering Economics", "credits": "2"},
+   {"code": "EE314L", "title": "Power System Analysis Lab", "credits": "1"},
+   {"code": "EE351L", "title": "Linear Control Systems Lab", "credits": "1"},
+   {"code": "EE312L", "title": "Power Distribution and Utilization Lab", "credits": "1"},
+   {"code": "EE321L", "title": "Artificial Intelligence Lab", "credits": "1"}
+  ]},
+  {"semester": 7, "courses": [
+   {"code": "EE431", "title": "Power Electronics", "credits": "3"},
+   {"code": "EE411", "title": "High Voltage Engineering", "credits": "2"},
+   {"code": "EE/CS/ES4xx", "title": "Technical Elective I", "credits": "3"},
+   {"code": "EE491", "title": "Capstone Project - 2", "credits": "3"},
+   {"code": "HM322", "title": "Professional Ethics", "credits": "2"},
+   {"code": "HM321", "title": "Sociology and Human Behavior", "credits": "2"},
+   {"code": "EE431L", "title": "Power Electronics Lab", "credits": "1"},
+   {"code": "EE411L", "title": "High Voltage Engineering Lab", "credits": "1"}
+  ]},
+  {"semester": 8, "courses": [
+   {"code": "EE412", "title": "Power System Protection", "credits": "3"},
+   {"code": "EE482", "title": "Smart Grid", "credits": "3"},
+   {"code": "EE492", "title": "Capstone Project - 3", "credits": "2"},
+   {"code": "EE/CS/ES4xx", "title": "Technical Elective II", "credits": "3"},
+   {"code": "MS49x", "title": "Management Elective", "credits": "3"},
+   {"code": "EE412L", "title": "Power System Protection Lab", "credits": "1"},
+   {"code": "EE451L", "title": "Industrial Control and Automation Lab", "credits": "1"},
+   {"code": "HM413", "title": "Understanding of Qura'an-1", "credits": "1"}
+  ]}
+ ]},
+ {"slug": "bs-materials-engineering-manufacturing", "name": "BS Materials Engineering (Manufacturing)", "level": "Bachelor", "offeredBy": "Department of Materials Science and Engineering", "catalogueYear": "2026 prospectus", "totalCredits": 140, "note": "This is one of three streams; semesters 1 to 4 are the same for all. A pass/fail summer internship in the third year is also required.", "source": "https://giki.edu.pk/wp-content/uploads/2026/12/UG_Prospectus_2026_For_Web.pdf", "checked": "2026-12-30", "semesters": [
+  {"semester": 1, "courses": [
+   {"code": "CH101", "title": "Chemistry, Environment and Climate Change", "credits": "2"},
+   {"code": "CH161", "title": "Occupational Health and Safety", "credits": "1"},
+   {"code": "CS101", "title": "Computing and AI", "credits": "2"},
+   {"code": "CS101L", "title": "Computing and AI Lab", "credits": "1"},
+   {"code": "HM101", "title": "Communication Skills", "credits": "3"},
+   {"code": "IF101", "title": "Innovation and Makers Lab I", "credits": "1"},
+   {"code": "MT101", "title": "Calculus I", "credits": "3"},
+   {"code": "MM101", "title": "Materials, Nanotechnology and Sustainability", "credits": "2"},
+   {"code": "HM114", "title": "Understanding of Holy Quran-I", "credits": "1"},
+   {"code": "MM141L", "title": "Materials, Nanotechnology and Sustainability Lab (Materials Lab I)", "credits": "1"}
+  ]},
+  {"semester": 2, "courses": [
+   {"code": "CS112", "title": "Object Oriented Programming and Design", "credits": "2"},
+   {"code": "CS112L", "title": "Object Oriented Programming and Design Lab", "credits": "1"},
+   {"code": "MS130", "title": "Entrepreneurship and Freelancing", "credits": "1"},
+   {"code": "MT111", "title": "Probability and Statistics", "credits": "3"},
+   {"code": "HM102", "title": "Critical Thinking and Expository Writing", "credits": "3"},
+   {"code": "IF102", "title": "Innovation and Makers Lab II", "credits": "1"},
+   {"code": "PH101", "title": "Applied Physics", "credits": "3"},
+   {"code": "PH101L", "title": "Applied Physics Lab", "credits": "1"},
+   {"code": "HM115", "title": "Understanding of Holy Quran-II", "credits": "1"},
+   {"code": "MT102", "title": "Differential Equations and Linear Algebra I", "credits": "3"}
+  ]},
+  {"semester": 3, "courses": [
+   {"code": "MT202", "title": "Calculus II", "credits": "3"},
+   {"code": "MM212", "title": "Materials Evaluation Techniques and Instrumentation", "credits": "3"},
+   {"code": "MM231", "title": "Thermodynamics of Materials", "credits": "3"},
+   {"code": "MM214", "title": "Minerals Processing and Extractive Metallurgy", "credits": "2"},
+   {"code": "EE201", "title": "Applied Electrical Engineering", "credits": "3"},
+   {"code": "HM211", "title": "Islamic Studies", "credits": "2"},
+   {"code": "MM242L", "title": "Materials Lab II", "credits": "1"},
+   {"code": "HM213", "title": "Ideology and Constitution of Pakistan", "credits": "2"}
+  ]},
+  {"semester": 4, "courses": [
+   {"code": "MM232", "title": "Phase Equilibria and Microstructures", "credits": "3"},
+   {"code": "MM222", "title": "Strength of Materials", "credits": "3"},
+   {"code": "MM233", "title": "Alloy Production and Casting Design", "credits": "3"},
+   {"code": "MM201", "title": "Materials Chemistry", "credits": "3"},
+   {"code": "MS291", "title": "Engineering Economy", "credits": "2"},
+   {"code": "MM244L", "title": "Computational Tools in Materials Science (Materials Lab IV)", "credits": "1"},
+   {"code": "MM243L", "title": "Materials Lab III", "credits": "1"},
+   {"code": "HM212", "title": "Pakistan Studies", "credits": "2"}
+  ]},
+  {"semester": 5, "courses": [
+   {"code": "MM323", "title": "X-ray Diffraction and Electron Microscopy", "credits": "3"},
+   {"code": "MM324", "title": "Deformation & Fracture", "credits": "3"},
+   {"code": "MM334", "title": "Heat Treatment and Processing", "credits": "3"},
+   {"code": "MM351", "title": "Joining of Materials", "credits": "3"},
+   {"code": "HM321", "title": "Sociology and Human Behavior", "credits": "2"},
+   {"code": "HM323", "title": "Civics and Community Engagement", "credits": "1"},
+   {"code": "MM344L", "title": "Materials Lab V", "credits": "2"}
+  ]},
+  {"semester": 6, "courses": [
+   {"code": "MM352", "title": "Manufacturing Processes-I", "credits": "3"},
+   {"code": "MM365", "title": "Polymers and Composites", "credits": "3"},
+   {"code": "MM362", "title": "Ceramics and Glasses", "credits": "3"},
+   {"code": "MT341/CS342", "title": "Numerical Analysis", "credits": "3"},
+   {"code": "HM322", "title": "Corporate Law and Professional Ethics", "credits": "2"},
+   {"code": "MM380", "title": "Senior Design Project-I", "credits": "1"},
+   {"code": "MM345L", "title": "Materials Lab VI", "credits": "1"}
+  ]},
+  {"semester": 7, "courses": [
+   {"code": "MM435", "title": "Corrosion Degradation and Protection", "credits": "3"},
+   {"code": "MMxxx", "title": "MM Technical Elective", "credits": "3"},
+   {"code": "MSxxx", "title": "Management Elective", "credits": "3"},
+   {"code": "MM453/ME418", "title": "CAD/CAM", "credits": "3"},
+   {"code": "MM465", "title": "ML and AI in Materials Engineering", "credits": "3"},
+   {"code": "MM481", "title": "Senior Design Project-II", "credits": "3"},
+   {"code": "MM446L", "title": "Materials Lab VII", "credits": "1"}
+  ]},
+  {"semester": 8, "courses": [
+   {"code": "MM451", "title": "Manufacturing Processes-II", "credits": "3"},
+   {"code": "MM457", "title": "Additive Manufacturing", "credits": "3"},
+   {"code": "MMxxx", "title": "MM Technical Elective", "credits": "3"},
+   {"code": "MSxxx", "title": "Management Elective", "credits": "3"},
+   {"code": "MM482", "title": "Senior Design Project-III", "credits": "2"},
+   {"code": "MM447L", "title": "Materials Lab VIII", "credits": "1"}
+  ]}
+ ]},
+ {"slug": "bs-materials-engineering-nanotechnology", "name": "BS Materials Engineering (Nanotechnology)", "level": "Bachelor", "offeredBy": "Department of Materials Science and Engineering", "catalogueYear": "2026 prospectus", "totalCredits": 140, "note": "This is one of three streams; semesters 1 to 4 are the same for all. A pass/fail summer internship in the third year is also required.", "source": "https://giki.edu.pk/wp-content/uploads/2026/12/UG_Prospectus_2026_For_Web.pdf", "checked": "2026-12-30", "semesters": [
+  {"semester": 1, "courses": [
+   {"code": "CH101", "title": "Chemistry, Environment and Climate Change", "credits": "2"},
+   {"code": "CH161", "title": "Occupational Health and Safety", "credits": "1"},
+   {"code": "CS101", "title": "Computing and AI", "credits": "2"},
+   {"code": "CS101L", "title": "Computing and AI Lab", "credits": "1"},
+   {"code": "HM101", "title": "Communication Skills", "credits": "3"},
+   {"code": "IF101", "title": "Innovation and Makers Lab I", "credits": "1"},
+   {"code": "MT101", "title": "Calculus I", "credits": "3"},
+   {"code": "MM101", "title": "Materials, Nanotechnology and Sustainability", "credits": "2"},
+   {"code": "HM114", "title": "Understanding of Holy Quran-I", "credits": "1"},
+   {"code": "MM141L", "title": "Materials, Nanotechnology and Sustainability Lab (Materials Lab I)", "credits": "1"}
+  ]},
+  {"semester": 2, "courses": [
+   {"code": "CS112", "title": "Object Oriented Programming and Design", "credits": "2"},
+   {"code": "CS112L", "title": "Object Oriented Programming and Design Lab", "credits": "1"},
+   {"code": "MS130", "title": "Entrepreneurship and Freelancing", "credits": "1"},
+   {"code": "MT111", "title": "Probability and Statistics", "credits": "3"},
+   {"code": "HM102", "title": "Critical Thinking and Expository Writing", "credits": "3"},
+   {"code": "IF102", "title": "Innovation and Makers Lab II", "credits": "1"},
+   {"code": "PH101", "title": "Applied Physics", "credits": "3"},
+   {"code": "PH101L", "title": "Applied Physics Lab", "credits": "1"},
+   {"code": "HM115", "title": "Understanding of Holy Quran-II", "credits": "1"},
+   {"code": "MT102", "title": "Differential Equations and Linear Algebra I", "credits": "3"}
+  ]},
+  {"semester": 3, "courses": [
+   {"code": "MT202", "title": "Calculus II", "credits": "3"},
+   {"code": "MM212", "title": "Materials Evaluation Techniques and Instrumentation", "credits": "3"},
+   {"code": "MM231", "title": "Thermodynamics of Materials", "credits": "3"},
+   {"code": "MM214", "title": "Minerals Processing and Extractive Metallurgy", "credits": "2"},
+   {"code": "EE201", "title": "Applied Electrical Engineering", "credits": "3"},
+   {"code": "HM211", "title": "Islamic Studies", "credits": "2"},
+   {"code": "MM242L", "title": "Materials Lab II", "credits": "1"},
+   {"code": "HM213", "title": "Ideology and Constitution of Pakistan", "credits": "2"}
+  ]},
+  {"semester": 4, "courses": [
+   {"code": "MM232", "title": "Phase Equilibria and Microstructures", "credits": "3"},
+   {"code": "MM222", "title": "Strength of Materials", "credits": "3"},
+   {"code": "MM233", "title": "Alloy Production and Casting Design", "credits": "3"},
+   {"code": "MM201", "title": "Materials Chemistry", "credits": "3"},
+   {"code": "MS291", "title": "Engineering Economy", "credits": "2"},
+   {"code": "MM244L", "title": "Computational Tools in Materials Science (Materials Lab IV)", "credits": "1"},
+   {"code": "MM243L", "title": "Materials Lab III", "credits": "1"},
+   {"code": "HM212", "title": "Pakistan Studies", "credits": "2"}
+  ]},
+  {"semester": 5, "courses": [
+   {"code": "MM323", "title": "X-ray Diffraction and Electron Microscopy", "credits": "3"},
+   {"code": "MM324", "title": "Deformation & Fracture", "credits": "3"},
+   {"code": "MM334", "title": "Heat Treatment and Processing", "credits": "3"},
+   {"code": "MM391", "title": "Nanomaterials and Nanotechnology I", "credits": "3"},
+   {"code": "HM321", "title": "Sociology and Human Behavior", "credits": "2"},
+   {"code": "HM323", "title": "Civics and Community Engagement", "credits": "1"},
+   {"code": "MM344L", "title": "Materials Lab V", "credits": "2"}
+  ]},
+  {"semester": 6, "courses": [
+   {"code": "MM392", "title": "Nanomaterials and Nanotechnology II", "credits": "3"},
+   {"code": "MM365", "title": "Polymers and Composites", "credits": "3"},
+   {"code": "MM362", "title": "Ceramics and Glasses", "credits": "3"},
+   {"code": "MT341/CS342", "title": "Numerical Analysis", "credits": "3"},
+   {"code": "HM322", "title": "Corporate Law and Professional Ethics", "credits": "2"},
+   {"code": "MM380", "title": "Senior Design Project-I", "credits": "1"},
+   {"code": "MM345L", "title": "Materials Lab VI", "credits": "1"}
+  ]},
+  {"semester": 7, "courses": [
+   {"code": "MM435", "title": "Corrosion Degradation and Protection", "credits": "3"},
+   {"code": "MMxxx", "title": "MM Technical Elective", "credits": "3"},
+   {"code": "MSxxx", "title": "Management Elective", "credits": "3"},
+   {"code": "MM494", "title": "Materials Characterization", "credits": "3"},
+   {"code": "MM465", "title": "ML and AI in Materials Engineering", "credits": "3"},
+   {"code": "MM481", "title": "Senior Design Project-II", "credits": "3"},
+   {"code": "MM446L", "title": "Materials Lab VII", "credits": "1"}
+  ]},
+  {"semester": 8, "courses": [
+   {"code": "MM495", "title": "Nanosystems and Devices", "credits": "3"},
+   {"code": "MM499", "title": "Nanotechnology for Energy", "credits": "3"},
+   {"code": "MMxxx", "title": "MM Technical Elective", "credits": "3"},
+   {"code": "MSxxx", "title": "Management Elective", "credits": "3"},
+   {"code": "MM482", "title": "Senior Design Project-III", "credits": "2"},
+   {"code": "MM447L", "title": "Materials Lab VIII", "credits": "1"}
+  ]}
+ ]},
+ {"slug": "bs-materials-engineering-minerals-processing", "name": "BS Materials Engineering (Minerals Processing)", "level": "Bachelor", "offeredBy": "Department of Materials Science and Engineering", "catalogueYear": "2026 prospectus", "totalCredits": 140, "note": "This is one of three streams; semesters 1 to 4 are the same for all. A pass/fail summer internship in the third year is also required.", "source": "https://giki.edu.pk/wp-content/uploads/2026/12/UG_Prospectus_2026_For_Web.pdf", "checked": "2026-12-30", "semesters": [
+  {"semester": 1, "courses": [
+   {"code": "CH101", "title": "Chemistry, Environment and Climate Change", "credits": "2"},
+   {"code": "CH161", "title": "Occupational Health and Safety", "credits": "1"},
+   {"code": "CS101", "title": "Computing and AI", "credits": "2"},
+   {"code": "CS101L", "title": "Computing and AI Lab", "credits": "1"},
+   {"code": "HM101", "title": "Communication Skills", "credits": "3"},
+   {"code": "IF101", "title": "Innovation and Makers Lab I", "credits": "1"},
+   {"code": "MT101", "title": "Calculus I", "credits": "3"},
+   {"code": "MM101", "title": "Materials, Nanotechnology and Sustainability", "credits": "2"},
+   {"code": "HM114", "title": "Understanding of Holy Quran-I", "credits": "1"},
+   {"code": "MM141L", "title": "Materials, Nanotechnology and Sustainability Lab (Materials Lab I)", "credits": "1"}
+  ]},
+  {"semester": 2, "courses": [
+   {"code": "CS112", "title": "Object Oriented Programming and Design", "credits": "2"},
+   {"code": "CS112L", "title": "Object Oriented Programming and Design Lab", "credits": "1"},
+   {"code": "MS130", "title": "Entrepreneurship and Freelancing", "credits": "1"},
+   {"code": "MT111", "title": "Probability and Statistics", "credits": "3"},
+   {"code": "HM102", "title": "Critical Thinking and Expository Writing", "credits": "3"},
+   {"code": "IF102", "title": "Innovation and Makers Lab II", "credits": "1"},
+   {"code": "PH101", "title": "Applied Physics", "credits": "3"},
+   {"code": "PH101L", "title": "Applied Physics Lab", "credits": "1"},
+   {"code": "HM115", "title": "Understanding of Holy Quran-II", "credits": "1"},
+   {"code": "MT102", "title": "Differential Equations and Linear Algebra I", "credits": "3"}
+  ]},
+  {"semester": 3, "courses": [
+   {"code": "MT202", "title": "Calculus II", "credits": "3"},
+   {"code": "MM212", "title": "Materials Evaluation Techniques and Instrumentation", "credits": "3"},
+   {"code": "MM231", "title": "Thermodynamics of Materials", "credits": "3"},
+   {"code": "MM214", "title": "Minerals Processing and Extractive Metallurgy", "credits": "2"},
+   {"code": "EE201", "title": "Applied Electrical Engineering", "credits": "3"},
+   {"code": "HM211", "title": "Islamic Studies", "credits": "2"},
+   {"code": "MM242L", "title": "Materials Lab II", "credits": "1"},
+   {"code": "HM213", "title": "Ideology and Constitution of Pakistan", "credits": "2"}
+  ]},
+  {"semester": 4, "courses": [
+   {"code": "MM232", "title": "Phase Equilibria and Microstructures", "credits": "3"},
+   {"code": "MM222", "title": "Strength of Materials", "credits": "3"},
+   {"code": "MM233", "title": "Alloy Production and Casting Design", "credits": "3"},
+   {"code": "MM201", "title": "Materials Chemistry", "credits": "3"},
+   {"code": "MS291", "title": "Engineering Economy", "credits": "2"},
+   {"code": "MM244L", "title": "Computational Tools in Materials Science (Materials Lab IV)", "credits": "1"},
+   {"code": "MM243L", "title": "Materials Lab III", "credits": "1"},
+   {"code": "HM212", "title": "Pakistan Studies", "credits": "2"}
+  ]},
+  {"semester": 5, "courses": [
+   {"code": "MM323", "title": "X-ray Diffraction and Electron Microscopy", "credits": "3"},
+   {"code": "MM324", "title": "Deformation & Fracture", "credits": "3"},
+   {"code": "MM334", "title": "Heat Treatment and Processing", "credits": "3"},
+   {"code": "MM371", "title": "Geochemistry, Minerals and the Crystalline State", "credits": "3"},
+   {"code": "HM321", "title": "Sociology and Human Behavior", "credits": "2"},
+   {"code": "HM323", "title": "Civics and Community Engagement", "credits": "1"},
+   {"code": "MM344L", "title": "Materials Lab V", "credits": "2"}
+  ]},
+  {"semester": 6, "courses": [
+   {"code": "MM372", "title": "Mineral Evaluation and Petrography", "credits": "3"},
+   {"code": "MM365", "title": "Polymers and Composites", "credits": "3"},
+   {"code": "MM362", "title": "Ceramics and Glasses", "credits": "3"},
+   {"code": "MT341/CS342", "title": "Numerical Analysis", "credits": "3"},
+   {"code": "HM322", "title": "Corporate Law and Professional Ethics", "credits": "2"},
+   {"code": "MM380", "title": "Senior Design Project-I", "credits": "1"},
+   {"code": "MM345L", "title": "Materials Lab VI", "credits": "1"}
+  ]},
+  {"semester": 7, "courses": [
+   {"code": "MM435", "title": "Corrosion Degradation and Protection", "credits": "3"},
+   {"code": "MMxxx", "title": "MM Technical Elective", "credits": "3"},
+   {"code": "MSxxx", "title": "Management Elective", "credits": "3"},
+   {"code": "MM473", "title": "Extraction of Cu and Precious Metals", "credits": "3"},
+   {"code": "MM465", "title": "ML and AI in Materials Engineering", "credits": "3"},
+   {"code": "MM481", "title": "Senior Design Project-II", "credits": "3"},
+   {"code": "MM446L", "title": "Materials Lab VII", "credits": "1"}
+  ]},
+  {"semester": 8, "courses": [
+   {"code": "MM474", "title": "Minerals for Energy Applications", "credits": "3"},
+   {"code": "MM475", "title": "Construction Minerals", "credits": "3"},
+   {"code": "MMxxx", "title": "MM Technical Elective", "credits": "3"},
+   {"code": "MSxxx", "title": "Management Elective", "credits": "3"},
+   {"code": "MM482", "title": "Senior Design Project-III", "credits": "2"},
+   {"code": "MM447L", "title": "Materials Lab VIII", "credits": "1"}
+  ]}
+ ]},
+ {"slug": "bs-chemical-engineering", "name": "BS Chemical Engineering", "level": "Bachelor", "offeredBy": "Department of Chemical Engineering", "catalogueYear": "2026 prospectus", "totalCredits": 140, "note": "Students also complete an eight-week summer training in the third year (pass/fail, no credit). A second version of this degree has electives in oil and gas.", "source": "https://giki.edu.pk/wp-content/uploads/2026/12/UG_Prospectus_2026_For_Web.pdf", "checked": "2026-12-30", "semesters": [
+  {"semester": 1, "courses": [
+   {"code": "CH101", "title": "Chemistry, Environment and Climate Change", "credits": "2"},
+   {"code": "CH161", "title": "Occupational Health and Safety", "credits": "1"},
+   {"code": "CS101", "title": "Computing and AI", "credits": "2"},
+   {"code": "CS101L", "title": "Computing and AI Lab", "credits": "1"},
+   {"code": "HM101", "title": "Communication Skills", "credits": "3"},
+   {"code": "IF101L", "title": "Innovation and Makers Lab I", "credits": "1"},
+   {"code": "MT101", "title": "Calculus I", "credits": "3"},
+   {"code": "MM101", "title": "Materials, Nanotechnology and Sustainability", "credits": "2"},
+   {"code": "MM141L", "title": "Materials, Nanotechnology and Sustainability Lab", "credits": "1"},
+   {"code": "HM113", "title": "Understanding of Holy Quran-I", "credits": "1"}
+  ]},
+  {"semester": 2, "courses": [
+   {"code": "CS112", "title": "Object Oriented Programming and Design", "credits": "2"},
+   {"code": "CS112L", "title": "Object Oriented Programming and Design Lab", "credits": "1"},
+   {"code": "MS130", "title": "Entrepreneurship and Freelancing", "credits": "1"},
+   {"code": "MT111", "title": "Probability and Statistics", "credits": "3"},
+   {"code": "HM102", "title": "Critical Thinking and Expository Writing", "credits": "3"},
+   {"code": "IF102L", "title": "Innovation and Makers Lab II", "credits": "1"},
+   {"code": "MT102", "title": "Differential Equations and Linear Algebra I", "credits": "3"},
+   {"code": "PH101", "title": "Applied Physics", "credits": "3"},
+   {"code": "PH101L", "title": "Applied Physics Lab", "credits": "1"},
+   {"code": "HM114", "title": "Understanding of Holy Quran-II", "credits": "1"}
+  ]},
+  {"semester": 3, "courses": [
+   {"code": "CH201", "title": "Physical and Analytical Chemistry", "credits": "2"},
+   {"code": "CH203", "title": "Chemical and Mineral Processing", "credits": "2"},
+   {"code": "CH231", "title": "Chemical Engineering Principles", "credits": "3"},
+   {"code": "CH251L", "title": "Applied Chemistry and Process Industries Lab", "credits": "1"},
+   {"code": "EE201", "title": "Applied Electrical Engineering", "credits": "3"},
+   {"code": "HM211", "title": "Islamic Studies", "credits": "2"},
+   {"code": "MT202", "title": "Calculus II", "credits": "3"},
+   {"code": "HM213", "title": "Ideology and Constitution of Pakistan", "credits": "2"}
+  ]},
+  {"semester": 4, "courses": [
+   {"code": "CH202", "title": "Inorganic and Organic Chemistry", "credits": "3"},
+   {"code": "CH212", "title": "Energy Engineering", "credits": "3"},
+   {"code": "CH214", "title": "Chemical Engg. Thermodynamics I", "credits": "3"},
+   {"code": "CH241", "title": "Fluid Mechanics", "credits": "3"},
+   {"code": "CH252L", "title": "Energy and Thermodynamic Lab", "credits": "1"},
+   {"code": "CH253L", "title": "Fluid Mechanics Lab", "credits": "1"},
+   {"code": "HM212", "title": "Pakistan Studies", "credits": "2"},
+   {"code": "MS291", "title": "Engineering Economy", "credits": "2"}
+  ]},
+  {"semester": 5, "courses": [
+   {"code": "CH311", "title": "Heat Transfer", "credits": "3"},
+   {"code": "CH313", "title": "Mass Transfer", "credits": "3"},
+   {"code": "CH321", "title": "Chemical Engg. Thermodynamics II", "credits": "2"},
+   {"code": "CH341", "title": "Particle Technology", "credits": "3"},
+   {"code": "CH351L", "title": "Heat Transfer Lab", "credits": "1"},
+   {"code": "CH352L", "title": "Particle Technology Lab", "credits": "1"},
+   {"code": "HM321", "title": "Sociology and Human Behaviour", "credits": "2"},
+   {"code": "HM323", "title": "Civics and Community Engagement", "credits": "1"}
+  ]},
+  {"semester": 6, "courses": [
+   {"code": "CH322", "title": "Reaction Kinetics and Reactor Design", "credits": "3"},
+   {"code": "CH331", "title": "Process Modelling & Simulation", "credits": "2"},
+   {"code": "CH336", "title": "Separation Processes", "credits": "3"},
+   {"code": "CH353L", "title": "Environment and Reaction Engg. Lab", "credits": "1"},
+   {"code": "CH361", "title": "Environmental Engineering", "credits": "2"},
+   {"code": "CH363", "title": "Process Safety", "credits": "1"},
+   {"code": "CH380", "title": "Senior Design Project-I", "credits": "1"},
+   {"code": "MT341/CS342", "title": "Numerical Analysis", "credits": "3"},
+   {"code": "HM322", "title": "Professional Ethics", "credits": "2"}
+  ]},
+  {"semester": 7, "courses": [
+   {"code": "CH437", "title": "AI-Enabled Process Analytics", "credits": "3"},
+   {"code": "CH415", "title": "Instrumentation and Process Control", "credits": "3"},
+   {"code": "CH451L", "title": "Separation Processes and Mass Transfer Lab", "credits": "1"},
+   {"code": "CH453L", "title": "Instrumentation and Process Control Lab", "credits": "1"},
+   {"code": "CH481", "title": "Senior Design Project-II", "credits": "3"},
+   {"code": null, "title": "Technical Elective I", "credits": "3"},
+   {"code": null, "title": "Management Elective I", "credits": "3"}
+  ]},
+  {"semester": 8, "courses": [
+   {"code": "CH412", "title": "Transport Phenomena", "credits": "3"},
+   {"code": "CH441", "title": "Chemical Engg. Plant Design", "credits": "3"},
+   {"code": "CH452L", "title": "Process Modelling and Simulation Lab", "credits": "1"},
+   {"code": "CH473", "title": "Product Design and Commercialisation", "credits": "2"},
+   {"code": "CH482", "title": "Senior Design Project-III", "credits": "2"},
+   {"code": null, "title": "Technical Elective II", "credits": "3"},
+   {"code": null, "title": "Management Elective II", "credits": "3"}
+  ]}
+ ]},
+ {"slug": "bs-chemical-engineering-oil-and-gas", "name": "BS Chemical Engineering (Oil and Gas Electives)", "level": "Bachelor", "offeredBy": "Department of Chemical Engineering", "catalogueYear": "2026 prospectus", "totalCredits": 140, "note": "This is the version with technical electives in oil and gas engineering; semesters 1 to 4 are the same as the regular plan. An eight-week summer training (no credit) is also required.", "source": "https://giki.edu.pk/wp-content/uploads/2026/12/UG_Prospectus_2026_For_Web.pdf", "checked": "2026-12-30", "semesters": [
+  {"semester": 1, "courses": [
+   {"code": "CH101", "title": "Chemistry, Environment and Climate Change", "credits": "2"},
+   {"code": "CH161", "title": "Occupational Health and Safety", "credits": "1"},
+   {"code": "CS101", "title": "Computing and AI", "credits": "2"},
+   {"code": "CS101L", "title": "Computing and AI Lab", "credits": "1"},
+   {"code": "HM101", "title": "Communication Skills", "credits": "3"},
+   {"code": "IF101L", "title": "Innovation and Makers Lab I", "credits": "1"},
+   {"code": "MT101", "title": "Calculus I", "credits": "3"},
+   {"code": "MM101", "title": "Materials, Nanotechnology and Sustainability", "credits": "2"},
+   {"code": "MM141L", "title": "Materials, Nanotechnology and Sustainability Lab", "credits": "1"},
+   {"code": "HM113", "title": "Understanding of Holy Quran-I", "credits": "1"}
+  ]},
+  {"semester": 2, "courses": [
+   {"code": "CS112", "title": "Object Oriented Programming and Design", "credits": "2"},
+   {"code": "CS112L", "title": "Object Oriented Programming and Design Lab", "credits": "1"},
+   {"code": "MS130", "title": "Entrepreneurship and Freelancing", "credits": "1"},
+   {"code": "MT111", "title": "Probability and Statistics", "credits": "3"},
+   {"code": "HM102", "title": "Critical Thinking and Expository Writing", "credits": "3"},
+   {"code": "IF102L", "title": "Innovation and Makers Lab II", "credits": "1"},
+   {"code": "MT102", "title": "Differential Equations and Linear Algebra I", "credits": "3"},
+   {"code": "PH101", "title": "Applied Physics", "credits": "3"},
+   {"code": "PH101L", "title": "Applied Physics Lab", "credits": "1"},
+   {"code": "HM114", "title": "Understanding of Holy Quran-II", "credits": "1"}
+  ]},
+  {"semester": 3, "courses": [
+   {"code": "CH201", "title": "Physical and Analytical Chemistry", "credits": "2"},
+   {"code": "CH203", "title": "Chemical and Mineral Processing", "credits": "2"},
+   {"code": "CH231", "title": "Chemical Engineering Principles", "credits": "3"},
+   {"code": "CH251L", "title": "Applied Chemistry and Process Industries Lab", "credits": "1"},
+   {"code": "EE201", "title": "Applied Electrical Engineering", "credits": "3"},
+   {"code": "HM211", "title": "Islamic Studies", "credits": "2"},
+   {"code": "MT202", "title": "Calculus II", "credits": "3"},
+   {"code": "HM213", "title": "Ideology and Constitution of Pakistan", "credits": "2"}
+  ]},
+  {"semester": 4, "courses": [
+   {"code": "CH202", "title": "Inorganic and Organic Chemistry", "credits": "3"},
+   {"code": "CH212", "title": "Energy Engineering", "credits": "3"},
+   {"code": "CH214", "title": "Chemical Engg. Thermodynamics I", "credits": "3"},
+   {"code": "CH241", "title": "Fluid Mechanics", "credits": "3"},
+   {"code": "CH252L", "title": "Energy and Thermodynamic Lab", "credits": "1"},
+   {"code": "CH253L", "title": "Fluid Mechanics Lab", "credits": "1"},
+   {"code": "HM212", "title": "Pakistan Studies", "credits": "2"},
+   {"code": "MS291", "title": "Engineering Economy", "credits": "2"}
+  ]},
+  {"semester": 5, "courses": [
+   {"code": "CH311", "title": "Heat Transfer", "credits": "3"},
+   {"code": "CH313", "title": "Mass Transfer", "credits": "3"},
+   {"code": "CH321", "title": "Chemical Engg. Thermodynamics II", "credits": "2"},
+   {"code": "CH362", "title": "Natural Gas Processing and Pipeline Management", "credits": "2"},
+   {"code": "CH351L", "title": "Heat Transfer Lab", "credits": "1"},
+   {"code": "CH362L", "title": "Natural Gas Processing and Piping Lab", "credits": "1"},
+   {"code": "HM321", "title": "Sociology and Human Behaviour", "credits": "2"},
+   {"code": "HM323", "title": "Civics and Community Engagement", "credits": "1"}
+  ]},
+  {"semester": 6, "courses": [
+   {"code": "CH322", "title": "Reaction Kinetics and Reactor Design", "credits": "3"},
+   {"code": "CH323", "title": "Petroleum Refining", "credits": "2"},
+   {"code": "CH336", "title": "Separation Processes", "credits": "3"},
+   {"code": "CH353L", "title": "Environment and Reaction Engg. Lab", "credits": "1"},
+   {"code": "CH361", "title": "Environmental Engineering", "credits": "2"},
+   {"code": "CH363", "title": "Process Safety", "credits": "1"},
+   {"code": "CH380", "title": "Senior Design Project-I", "credits": "1"},
+   {"code": "MT341/CS342", "title": "Numerical Analysis", "credits": "3"},
+   {"code": "HM322", "title": "Professional Ethics", "credits": "2"},
+   {"code": "CH372L", "title": "Integrated Petroleum Engineering Lab", "credits": "1"}
+  ]},
+  {"semester": 7, "courses": [
+   {"code": "CH437", "title": "AI-Enabled Process Analytics", "credits": "3"},
+   {"code": "CH415", "title": "Instrumentation and Process Control", "credits": "3"},
+   {"code": "CH478", "title": "Field Operations and Production", "credits": "2"},
+   {"code": "CH451L", "title": "Separation Processes and Mass Transfer Lab", "credits": "1"},
+   {"code": "CH453L", "title": "Instrumentation and Process Control Lab", "credits": "1"},
+   {"code": "CH474L", "title": "Petroleum Processes Simulation Lab", "credits": "1"},
+   {"code": "CH481", "title": "Senior Design Project-II", "credits": "3"},
+   {"code": null, "title": "Management Elective I", "credits": "3"}
+  ]},
+  {"semester": 8, "courses": [
+   {"code": "CH412", "title": "Transport Phenomena", "credits": "3"},
+   {"code": "CH441", "title": "Chemical Engg. Plant Design", "credits": "3"},
+   {"code": "CH452L", "title": "Process Modelling and Simulation Lab", "credits": "1"},
+   {"code": "CH473", "title": "Product Design and Commercialisation", "credits": "2"},
+   {"code": "CH475", "title": "Principles of Enhanced Oil Recovery", "credits": "3"},
+   {"code": "CH482", "title": "Senior Design Project-III", "credits": "2"},
+   {"code": null, "title": "Management Elective II", "credits": "3"}
+  ]}
+ ]},
+ {"slug": "bs-mechanical-engineering", "name": "BS Mechanical Engineering", "level": "Bachelor", "offeredBy": "Faculty of Mechanical Engineering", "catalogueYear": "2026 prospectus", "totalCredits": 140, "note": "Students also complete a 6 to 8 week summer internship in the third year (pass/fail, no credit).", "source": "https://giki.edu.pk/wp-content/uploads/2026/12/UG_Prospectus_2026_For_Web.pdf", "checked": "2026-12-30", "semesters": [
+  {"semester": 1, "courses": [
+   {"code": "CH101", "title": "Chemistry, Environment and Climate Change", "credits": "2"},
+   {"code": "CH161", "title": "Occupational Health and Safety", "credits": "1"},
+   {"code": "CS101", "title": "Computing and AI", "credits": "2"},
+   {"code": "CS101L", "title": "Computing and AI Lab", "credits": "1"},
+   {"code": "HM101", "title": "Communication Skills", "credits": "3"},
+   {"code": "IF101", "title": "Innovation and Makers Lab I", "credits": "1"},
+   {"code": "MT101", "title": "Calculus I", "credits": "3"},
+   {"code": "PH101", "title": "Applied Physics", "credits": "3"},
+   {"code": "PH101L", "title": "Applied Physics Lab", "credits": "1"},
+   {"code": "HM114", "title": "Understanding of Holy Quran-I", "credits": "1"}
+  ]},
+  {"semester": 2, "courses": [
+   {"code": "CS112", "title": "Object Oriented Programming and Design", "credits": "2"},
+   {"code": "CS112L", "title": "Object Oriented Programming and Design Lab", "credits": "1"},
+   {"code": "MS130", "title": "Entrepreneurship & Freelancing Essentials", "credits": "1"},
+   {"code": "MT111", "title": "Probability and Statistics", "credits": "3"},
+   {"code": "HM102", "title": "Critical Thinking and Expository Writing", "credits": "3"},
+   {"code": "IF102", "title": "Innovation and Makers Lab II", "credits": "1"},
+   {"code": "MM101", "title": "Materials and Nanotechnology", "credits": "2"},
+   {"code": "MM141", "title": "Materials Lab I", "credits": "1"},
+   {"code": "MT102", "title": "Differential Equations and Linear Algebra I", "credits": "3"},
+   {"code": "HM115", "title": "Understanding of Holy Quran-II", "credits": "1"}
+  ]},
+  {"semester": 3, "courses": [
+   {"code": "MT202", "title": "Calculus II", "credits": "3"},
+   {"code": "MS291", "title": "Engineering Economy", "credits": "2"},
+   {"code": "ME211", "title": "Statics", "credits": "2"},
+   {"code": "ME204", "title": "Engineering Graphics", "credits": "2"},
+   {"code": "HM212", "title": "Pakistan Studies", "credits": "2"},
+   {"code": "ME203", "title": "Circuits and Electronic Devices", "credits": "3"},
+   {"code": "ME245", "title": "Workshop Practice", "credits": "1"},
+   {"code": "ME231", "title": "Fundamentals of Thermodynamics", "credits": "3"}
+  ]},
+  {"semester": 4, "courses": [
+   {"code": "ME212", "title": "Dynamics", "credits": "3"},
+   {"code": "ME213", "title": "Mechanics of Solids", "credits": "3"},
+   {"code": "ME205", "title": "Electrical Machines and Drives", "credits": "2"},
+   {"code": "ME243", "title": "Electronics and Electrical Machines Lab", "credits": "1"},
+   {"code": "ME244", "title": "Mechanics and Design Lab", "credits": "1"},
+   {"code": "HM211", "title": "Islamic Studies", "credits": "2"},
+   {"code": "ME232", "title": "Applied Thermodynamics", "credits": "3"},
+   {"code": "MT241", "title": "Numerical Analysis", "credits": "3"}
+  ]},
+  {"semester": 5, "courses": [
+   {"code": "ME321", "title": "Fluid Mechanics", "credits": "3"},
+   {"code": "ME363", "title": "Design of Machine Elements I", "credits": "2"},
+   {"code": "ME313", "title": "Theory of Machines", "credits": "3"},
+   {"code": "ME354", "title": "Manufacturing Processes", "credits": "2"},
+   {"code": "ME302", "title": "Instrumentation and Digital Twin", "credits": "2"},
+   {"code": "ME346", "title": "Thermo-Fluid Lab-I", "credits": "1"},
+   {"code": "HM322", "title": "Professional Ethics", "credits": "2"},
+   {"code": "ME314", "title": "Stress Analysis", "credits": "2"},
+   {"code": "ME348", "title": "Mechanics of Solids and Machines Lab", "credits": "1"}
+  ]},
+  {"semester": 6, "courses": [
+   {"code": "ME322", "title": "Fluid Dynamics and Turbomachinery", "credits": "3"},
+   {"code": "ME333", "title": "Heat Transfer", "credits": "3"},
+   {"code": "ME315", "title": "Mechanical Vibration", "credits": "3"},
+   {"code": "ME364", "title": "Design of Machine Elements-II", "credits": "2"},
+   {"code": "ME316", "title": "Computer Aided Engineering", "credits": "2"},
+   {"code": "ME347", "title": "Thermo-Fluid Lab-II", "credits": "1"},
+   {"code": "HM321", "title": "Sociology", "credits": "2"},
+   {"code": "ME380", "title": "Senior Design Project-I", "credits": "1"}
+  ]},
+  {"semester": 7, "courses": [
+   {"code": "MS49x", "title": "Management Elective I", "credits": "3"},
+   {"code": "ME4xx", "title": "Technical Elective I", "credits": "3"},
+   {"code": "ME464", "title": "System Dynamics and Control", "credits": "3"},
+   {"code": "ME446", "title": "Mechanical Vibration and Control Systems Lab", "credits": "1"},
+   {"code": "ME481", "title": "Senior Design Project-II", "credits": "3"},
+   {"code": "ME461", "title": "Robotics and Automation", "credits": "2"},
+   {"code": "ME448", "title": "Robotics and Electric Vehicle Lab", "credits": "1"}
+  ]},
+  {"semester": 8, "courses": [
+   {"code": "MS49x", "title": "Management Elective II", "credits": "3"},
+   {"code": "ME467", "title": "Finite Element Analysis", "credits": "3"},
+   {"code": "ME4xx", "title": "Technical Elective II", "credits": "3"},
+   {"code": "ME4xx", "title": "Technical Elective III", "credits": "3"},
+   {"code": "ME482", "title": "Senior Design Project-III", "credits": "2"},
+   {"code": "HM213", "title": "Ideology and Constitution of Pakistan", "credits": "2"},
+   {"code": "HM423", "title": "Civics and Community Engagement", "credits": "1"}
+  ]}
+ ]},
+ {"slug": "bs-civil-engineering", "name": "BS Civil Engineering", "level": "Bachelor", "offeredBy": "Department of Civil Engineering", "catalogueYear": "2026 prospectus", "totalCredits": 141, "note": "Students must also complete a survey camp after semester 4, community service and a 6 to 8 week summer internship (all pass/fail, no credit).", "source": "https://giki.edu.pk/wp-content/uploads/2026/12/UG_Prospectus_2026_For_Web.pdf", "checked": "2026-12-30", "semesters": [
+  {"semester": 1, "courses": [
+   {"code": "MT101", "title": "Calculus I", "credits": "3"},
+   {"code": "PH101", "title": "Applied Physics", "credits": "3"},
+   {"code": "PH101L", "title": "Applied Physics Lab", "credits": "1"},
+   {"code": "CS101", "title": "Computing and AI", "credits": "2"},
+   {"code": "CS101L", "title": "Computing and AI Lab", "credits": "1"},
+   {"code": "CH101", "title": "Chemistry, Environment and Climate Change", "credits": "2"},
+   {"code": "CH161", "title": "Occupational Health and Safety", "credits": "1"},
+   {"code": "HM101", "title": "Communication Skills", "credits": "3"},
+   {"code": "IF101", "title": "Innovation and Makers Lab I", "credits": "1"},
+   {"code": "HM114", "title": "Understanding of Holy Quran-I", "credits": "1"}
+  ]},
+  {"semester": 2, "courses": [
+   {"code": "MT102", "title": "Differential Equations and Linear Algebra I", "credits": "3"},
+   {"code": "MT111", "title": "Probability and Statistics", "credits": "3"},
+   {"code": "CS112", "title": "Object Oriented Programming and Design", "credits": "2"},
+   {"code": "CS112L", "title": "Object Oriented Programming and Design Lab", "credits": "1"},
+   {"code": "MS130", "title": "Entrepreneurship and Freelancing Essentials", "credits": "1"},
+   {"code": "MM101", "title": "Materials and Nanotechnology", "credits": "2"},
+   {"code": "MM141", "title": "Materials Lab 1", "credits": "1"},
+   {"code": "HM102", "title": "Critical Thinking and Expository Writing", "credits": "3"},
+   {"code": "IF102", "title": "Innovation and Makers Lab II", "credits": "1"},
+   {"code": "HM115", "title": "Understanding of Holy Quran-II", "credits": "1"}
+  ]},
+  {"semester": 3, "courses": [
+   {"code": "MT202", "title": "Calculus II", "credits": "3"},
+   {"code": "CV201", "title": "Engineering Surveying", "credits": "2"},
+   {"code": "CV201L", "title": "Engineering Surveying Lab", "credits": "1"},
+   {"code": "CV209L", "title": "Civil Engineering Drawing I", "credits": "1"},
+   {"code": "CV211", "title": "Mechanics of Solids I", "credits": "3"},
+   {"code": "CV221", "title": "Fluid Mechanics", "credits": "2"},
+   {"code": "CV221L", "title": "Fluid Mechanics Lab", "credits": "1"},
+   {"code": "CV230", "title": "Geology for Engineers", "credits": "2"},
+   {"code": "HM212", "title": "Pakistan Studies", "credits": "2"}
+  ]},
+  {"semester": 4, "courses": [
+   {"code": "CV202", "title": "Advanced Engineering Surveying", "credits": "1"},
+   {"code": "CV202L", "title": "Advanced Engineering Surveying Lab", "credits": "1"},
+   {"code": "CV210L", "title": "Civil Engineering Drawing II", "credits": "1"},
+   {"code": "CV213", "title": "Basic Structural Analysis", "credits": "3"},
+   {"code": "CV215", "title": "Construction Materials and Concrete Technology", "credits": "2"},
+   {"code": "CV215L", "title": "Construction Materials and Concrete Technology Lab", "credits": "1"},
+   {"code": "CV231", "title": "Soil Mechanics", "credits": "3"},
+   {"code": "CV231L", "title": "Soil Mechanics Lab", "credits": "1"},
+   {"code": "CV241", "title": "Transportation Engineering", "credits": "2"},
+   {"code": "HM211", "title": "Islamic Studies", "credits": "2"},
+   {"code": "HM213", "title": "Ideology and Constitution of Pakistan", "credits": "2"}
+  ]},
+  {"semester": 5, "courses": [
+   {"code": "MT341", "title": "Numerical Analysis", "credits": "3"},
+   {"code": "CV312", "title": "Mechanics of Solids II", "credits": "2"},
+   {"code": "CV312L", "title": "Mechanics of Solids Lab", "credits": "1"},
+   {"code": "CV313", "title": "Indeterminate Structural Analysis", "credits": "3"},
+   {"code": "CV322", "title": "Advanced Fluid Mechanics", "credits": "3"},
+   {"code": "CV322L", "title": "Advanced Fluid Mechanics Lab", "credits": "1"},
+   {"code": "CV332", "title": "Geotechnical and Foundation Engineering", "credits": "3"},
+   {"code": "CV332L", "title": "Geotechnical and Foundation Engineering Lab", "credits": "1"}
+  ]},
+  {"semester": 6, "courses": [
+   {"code": "CV303L", "title": "Quantity and Cost Estimation", "credits": "1"},
+   {"code": "CV314", "title": "Reinforced Concrete Design I", "credits": "3"},
+   {"code": "CV315", "title": "Design of Steel Structures", "credits": "3"},
+   {"code": "CV323", "title": "Engineering Hydrology", "credits": "2"},
+   {"code": "CV323L", "title": "Engineering Hydrology Lab", "credits": "1"},
+   {"code": "CV351", "title": "Construction Engineering", "credits": "2"},
+   {"code": "CV361", "title": "Environmental Engineering", "credits": "2"},
+   {"code": "CV361L", "title": "Environmental Engineering Lab", "credits": "1"},
+   {"code": "HM322", "title": "Professional Ethics", "credits": "2"},
+   {"code": "CV480", "title": "Senior Design Project I", "credits": "1"}
+  ]},
+  {"semester": 7, "courses": [
+   {"code": "CV405", "title": "Geo Informatics", "credits": "1"},
+   {"code": "CV405L", "title": "Geo Informatics Lab", "credits": "1"},
+   {"code": "MS291", "title": "Engineering Economics", "credits": "2"},
+   {"code": "CV414", "title": "Reinforced Concrete Design II", "credits": "3"},
+   {"code": "CV414L", "title": "Reinforced Concrete Design II Lab", "credits": "1"},
+   {"code": "CV442", "title": "Highway Engineering", "credits": "3"},
+   {"code": "CV442L", "title": "Highway Engineering Lab", "credits": "1"},
+   {"code": "CVxxx", "title": "Technical Elective I", "credits": "3"},
+   {"code": "CV481", "title": "Senior Design Project II", "credits": "3"}
+  ]},
+  {"semester": 8, "courses": [
+   {"code": "CV408", "title": "Machine Learning Applications in Civil Engineering", "credits": "2"},
+   {"code": "CV425", "title": "Hydraulics & Irrigation Engineering", "credits": "3"},
+   {"code": "CV453", "title": "Architectural and Building Information Modeling", "credits": "2"},
+   {"code": "CV452", "title": "Construction Management", "credits": "3"},
+   {"code": "CVxxx", "title": "Technical Elective II", "credits": "3"},
+   {"code": "CV482", "title": "Senior Design Project III", "credits": "2"},
+   {"code": "HM323", "title": "Civics and Community Engagement", "credits": "1"}
+  ]}
+ ]},
+ {"slug": "bs-management-sciences", "name": "BS Management Sciences", "level": "Bachelor", "offeredBy": "School of Management Sciences", "catalogueYear": "2026 prospectus", "totalCredits": 139, "note": "Students choose one specialization (accounting and finance, supply chain, or entrepreneurship and marketing) for four courses in semesters 7 and 8; a summer internship in the third year is also required.", "source": "https://giki.edu.pk/wp-content/uploads/2026/12/UG_Prospectus_2026_For_Web.pdf", "checked": "2026-12-30", "semesters": [
+  {"semester": 1, "courses": [
+   {"code": "HM101", "title": "Communication Skills", "credits": "2"},
+   {"code": "HM101-L", "title": "Communication Skills Lab", "credits": "1"},
+   {"code": "CS101", "title": "Computing and AI", "credits": "2"},
+   {"code": "CS101-L", "title": "Computing and AI Lab", "credits": "1"},
+   {"code": "MS101", "title": "Business Mathematics", "credits": "3"},
+   {"code": "HM114", "title": "Understanding of Holy Quran-I", "credits": "0+1"},
+   {"code": "MS121", "title": "Fundamentals of Management", "credits": "3"},
+   {"code": "MS131", "title": "Principles of Marketing", "credits": "3"},
+   {"code": "IF101", "title": "Innovation and Makers Lab 1", "credits": "1"}
+  ]},
+  {"semester": 2, "courses": [
+   {"code": "HM102", "title": "Critical Thinking and Expository Writing", "credits": "2"},
+   {"code": "HM102-L", "title": "Critical Thinking and Expository Writing Lab", "credits": "1"},
+   {"code": "MS102", "title": "Business Statistics", "credits": "3"},
+   {"code": "HM112", "title": "Ideology and Constitution of Pakistan", "credits": "2"},
+   {"code": "HM121", "title": "Civics and Community Engagement", "credits": "2"},
+   {"code": "MS141", "title": "Microeconomics", "credits": "3"},
+   {"code": "MS151", "title": "Financial Accounting", "credits": "3"},
+   {"code": "IF102", "title": "Innovation and Makers Lab 2", "credits": "1"},
+   {"code": "HM115", "title": "Understanding of Holy Quran-II", "credits": "0+1"}
+  ]},
+  {"semester": 3, "courses": [
+   {"code": "HM203", "title": "Business Communication", "credits": "3"},
+   {"code": "HM213", "title": "Pakistan Studies", "credits": "2"},
+   {"code": "HM222", "title": "Art of Learning", "credits": "2"},
+   {"code": "MS222", "title": "Organizational Behavior", "credits": "3"},
+   {"code": "MS232", "title": "Marketing Management", "credits": "3"},
+   {"code": "MS242", "title": "Macroeconomics", "credits": "3"},
+   {"code": "MS252", "title": "Management Accounting", "credits": "3"}
+  ]},
+  {"semester": 4, "courses": [
+   {"code": "MS203", "title": "Business Research Methods", "credits": "3"},
+   {"code": "MS211", "title": "Environmental Sciences", "credits": "3"},
+   {"code": "HM223", "title": "Sociology", "credits": "2"},
+   {"code": "MS233", "title": "Consumer Behavior", "credits": "3"},
+   {"code": "MS234", "title": "Entrepreneurship", "credits": "3"},
+   {"code": "MS253", "title": "Business Finance", "credits": "3"},
+   {"code": "HMxxx", "title": "Islamic Studies/Ethics", "credits": "2"}
+  ]},
+  {"semester": 5, "courses": [
+   {"code": "MS323", "title": "Human Resources Management", "credits": "3"},
+   {"code": "HM324", "title": "Corporate Law", "credits": "3"},
+   {"code": "MS354", "title": "Financial Management", "credits": "3"},
+   {"code": "MS361", "title": "Operations and Supply Chain Management", "credits": "3"},
+   {"code": "MS3XX", "title": "Management Elective 1", "credits": "3"},
+   {"code": "MS3XX", "title": "Management Elective 2", "credits": "3"}
+  ]},
+  {"semester": 6, "courses": [
+   {"code": "MS304", "title": "Business Analytics", "credits": "3"},
+   {"code": "MS324", "title": "Business Strategy", "credits": "3"},
+   {"code": "MS335", "title": "Hospitality and Tourism Marketing", "credits": "3"},
+   {"code": "MS362", "title": "Decision Analysis", "credits": "3"},
+   {"code": "MS3XX", "title": "Management Elective 3", "credits": "3"},
+   {"code": "MS3XX", "title": "Management Elective 4", "credits": "3"}
+  ]},
+  {"semester": 7, "courses": [
+   {"code": "MS463", "title": "Project Management", "credits": "3"},
+   {"code": "MS4XX", "title": "Management Elective 5", "credits": "3"},
+   {"code": "AF/EM/SC 4XX", "title": "Specialization I", "credits": "3"},
+   {"code": "AF/EM/SC 4XX", "title": "Specialization II", "credits": "3"},
+   {"code": "MS471", "title": "Research Project I", "credits": "3"}
+  ]},
+  {"semester": 8, "courses": [
+   {"code": "MS427", "title": "Leadership and Change Management", "credits": "3"},
+   {"code": "MS445", "title": "Contemporary Issues in Global Economics", "credits": "3"},
+   {"code": "AF/EM/SC 4XX", "title": "Specialization III", "credits": "3"},
+   {"code": "AF/EM/SC 4XX", "title": "Specialization IV", "credits": "3"},
+   {"code": "MS472", "title": "Research Project II", "credits": "3"}
+  ]}
+ ]},
+ {"slug": "bs-data-science", "name": "BS Data Science", "level": "Bachelor", "offeredBy": "Faculty of Computer Science and Engineering", "catalogueYear": "2026 prospectus", "totalCredits": 138, "note": "The 138 credits include a 3-credit summer internship (DS399) after semester 6, not shown in the semesters here.", "source": "https://giki.edu.pk/wp-content/uploads/2026/12/UG_Prospectus_2026_For_Web.pdf", "checked": "2026-12-30", "semesters": [
+  {"semester": 1, "courses": [
+   {"code": "CH101", "title": "Chemistry, Environment and Climate Change", "credits": "2"},
+   {"code": "CS101, CS101L", "title": "Computing & Artificial Intelligence", "credits": "3"},
+   {"code": "HM101, HM101L", "title": "Communication Skills", "credits": "3"},
+   {"code": "IF101L", "title": "Innovation & Makers Lab I", "credits": "1"},
+   {"code": "MT101", "title": "Calculus I", "credits": "3"},
+   {"code": "PH101, PH101L", "title": "Applied Physics", "credits": "4"},
+   {"code": "CH161", "title": "Occupational Health & Safety", "credits": "1"},
+   {"code": "HM113", "title": "Understanding of Holy Quran-I", "credits": "1"}
+  ]},
+  {"semester": 2, "courses": [
+   {"code": "CS112, CS112L", "title": "Object-oriented Programming and Design", "credits": "3"},
+   {"code": "AI102L", "title": "Python and Freelancing Essentials", "credits": "1"},
+   {"code": "MT111", "title": "Probability & Statistics", "credits": "3"},
+   {"code": "HM102", "title": "Critical Thinking & Expository Writing", "credits": "3"},
+   {"code": "IF102L", "title": "Innovation & Makers Lab II", "credits": "1"},
+   {"code": "MM101, MM101L", "title": "Materials & Nanotechnology", "credits": "3"},
+   {"code": "MT102", "title": "Differential Equations & Linear Algebra I", "credits": "3"},
+   {"code": "HM114", "title": "Understanding of Holy Quran-II", "credits": "1"}
+  ]},
+  {"semester": 3, "courses": [
+   {"code": "CE221, CE221L", "title": "Digital Logic Design", "credits": "4"},
+   {"code": "CS232, CS232L", "title": "Database Management Systems", "credits": "4"},
+   {"code": "CS221, CS221L", "title": "Data Structure & Algorithms", "credits": "4"},
+   {"code": "CS231", "title": "Discrete Mathematics", "credits": "3"},
+   {"code": "MT205", "title": "Advanced Linear Algebra", "credits": "3"}
+  ]},
+  {"semester": 4, "courses": [
+   {"code": "CE222, CE222L", "title": "Computer Organization & Assembly Language", "credits": "4"},
+   {"code": "HM2xx", "title": "Ideology and Constitution of Pakistan", "credits": "2"},
+   {"code": "CS251, CS251L", "title": "Artificial Intelligence", "credits": "4"},
+   {"code": "DS222", "title": "Inferential Statistics with Data Science", "credits": "3"},
+   {"code": "HM2xx", "title": "Islamic Studies", "credits": "2"},
+   {"code": "HM2xx", "title": "Pakistan Studies", "credits": "2"}
+  ]},
+  {"semester": 5, "courses": [
+   {"code": "CS311, CS311L", "title": "Operating Systems", "credits": "4"},
+   {"code": "CS325", "title": "Software Engineering", "credits": "3"},
+   {"code": "CS378", "title": "Design & Analysis of Algorithms", "credits": "3"},
+   {"code": "DS341, DS341L", "title": "Data Mining", "credits": "3"},
+   {"code": "SE302L", "title": "Development Operations Lab", "credits": "1"},
+   {"code": "MS3XX", "title": "Management Elective", "credits": "2"}
+  ]},
+  {"semester": 6, "courses": [
+   {"code": "CE313", "title": "Computer Communications and Networks", "credits": "3"},
+   {"code": "CS392", "title": "Professional Issues in IT", "credits": "2"},
+   {"code": "DS331, DS331L", "title": "Data Warehousing & Business Intelligence", "credits": "3"},
+   {"code": "CS3XX", "title": "Area Elective I", "credits": "3"},
+   {"code": "DS361, DS361L", "title": "Big Data Analytics", "credits": "3"},
+   {"code": "HM2xx", "title": "Foreign Language I & II", "credits": "2"},
+   {"code": "CS380", "title": "Senior Design Project (Part-I)", "credits": "1"}
+  ]},
+  {"semester": 7, "courses": [
+   {"code": "DS351, DS351L", "title": "Data Visualization", "credits": "3"},
+   {"code": "CS481", "title": "Senior Design Project (Part-II)", "credits": "2"},
+   {"code": "CS417", "title": "Parallel Processing & Distributed Computing", "credits": "3"},
+   {"code": "DS465, DS465L", "title": "LLM Applications with Agentic AI", "credits": "3"},
+   {"code": "CX4XX", "title": "Area Elective II", "credits": "3"},
+   {"code": "DS463", "title": "Data Engineering", "credits": "2"}
+  ]},
+  {"semester": 8, "courses": [
+   {"code": "CS465", "title": "Data & Networks Security", "credits": "3"},
+   {"code": "CS482", "title": "Senior Design Project (Part III)", "credits": "3"},
+   {"code": "CS429", "title": "Software Project Management", "credits": "2"},
+   {"code": "HM211", "title": "Civics and Community Engagement", "credits": "1"},
+   {"code": "XX4xx", "title": "Area Elective III", "credits": "3"},
+   {"code": "XX4xx", "title": "Area Elective IV", "credits": "3"}
+  ]}
+ ]},
+ {"slug": "bs-software-engineering", "name": "BS Software Engineering", "level": "Bachelor", "offeredBy": "Faculty of Computer Science and Engineering", "catalogueYear": "2026 prospectus", "totalCredits": 140, "note": "A 3-credit summer internship (SE399) after semester 6 comes on top of the 140 credits. The prospectus prints 19 credits for semester 7, but its courses add up to 18.", "source": "https://giki.edu.pk/wp-content/uploads/2026/12/UG_Prospectus_2026_For_Web.pdf", "checked": "2026-12-30", "semesters": [
+  {"semester": 1, "courses": [
+   {"code": "CS101", "title": "Computing & Artificial Intelligence", "credits": "2"},
+   {"code": "CS101L", "title": "Computing & Artificial Intelligence Lab", "credits": "1"},
+   {"code": "HM101", "title": "Communication Skills", "credits": "2"},
+   {"code": "HM101L", "title": "Communication Skills Lab", "credits": "1"},
+   {"code": "IF101L", "title": "Innovation & Makers Lab I", "credits": "1"},
+   {"code": "MT101", "title": "Calculus I", "credits": "3"},
+   {"code": "PH101", "title": "Applied Physics", "credits": "3"},
+   {"code": "PH101L", "title": "Applied Physics Lab", "credits": "1"},
+   {"code": "MM101", "title": "Materials, Nanotech and Sustainability", "credits": "2"},
+   {"code": "MM141L", "title": "Materials, Nanotech and Sustainability Lab", "credits": "1"},
+   {"code": "HM113", "title": "Understanding of Holy Quran-I", "credits": "1"}
+  ]},
+  {"semester": 2, "courses": [
+   {"code": "CS112", "title": "Object-oriented Programming & Design", "credits": "2"},
+   {"code": "CS112L", "title": "Object-oriented Programming & Design Lab", "credits": "1"},
+   {"code": "AI102L", "title": "Python Programming and Freelancing Essentials", "credits": "1"},
+   {"code": "HM102", "title": "Critical Thinking & Expository Writing", "credits": "2"},
+   {"code": "HM102L", "title": "Critical Thinking & Expository Writing Lab", "credits": "1"},
+   {"code": "IF102L", "title": "Innovation & Makers Lab II", "credits": "1"},
+   {"code": "MT111", "title": "Probability & Statistics", "credits": "3"},
+   {"code": "MT102", "title": "Differential Equations & Linear Algebra I", "credits": "3"},
+   {"code": "CH101", "title": "Chemistry, Environment and Climate Change", "credits": "2"},
+   {"code": "CH161", "title": "Occupational Health & Safety", "credits": "1"},
+   {"code": "HM114", "title": "Understanding of Holy Quran-II", "credits": "1"}
+  ]},
+  {"semester": 3, "courses": [
+   {"code": "CS222", "title": "Data Structures & Algorithms", "credits": "3"},
+   {"code": "CS222L", "title": "Data Structures & Algorithms Lab", "credits": "1"},
+   {"code": "CS221", "title": "Digital Logic Design", "credits": "3"},
+   {"code": "CS221L", "title": "Digital Logic Design Lab", "credits": "1"},
+   {"code": "CS231", "title": "Discrete Mathematics", "credits": "3"},
+   {"code": "ES2xx", "title": "Linear Algebra II", "credits": "3"},
+   {"code": "SE201", "title": "Introduction to Software Engineering", "credits": "3"}
+  ]},
+  {"semester": 4, "courses": [
+   {"code": "CS232", "title": "Database Management Systems", "credits": "3"},
+   {"code": "CS232L", "title": "Database Management Systems Lab", "credits": "1"},
+   {"code": "CS223", "title": "Computer Organization & Assembly Language", "credits": "3"},
+   {"code": "CS223L", "title": "Computer Organization & Assembly Language Lab", "credits": "1"},
+   {"code": "CS202", "title": "Information & Communication Technologies", "credits": "2"},
+   {"code": "HM212", "title": "Pakistan Studies", "credits": "2"},
+   {"code": "CSxxx", "title": "Entrepreneurship", "credits": "2"},
+   {"code": "SE211", "title": "Software Requirement Engineering", "credits": "3"}
+  ]},
+  {"semester": 5, "courses": [
+   {"code": "CS351", "title": "Artificial Intelligence", "credits": "3"},
+   {"code": "CS351L", "title": "Artificial Intelligence Lab", "credits": "1"},
+   {"code": "CS314", "title": "Computer Communications & Networks", "credits": "2"},
+   {"code": "CS314L", "title": "Computer Communications & Networks Lab", "credits": "1"},
+   {"code": "CS378", "title": "Design & Analysis of Algorithms", "credits": "3"},
+   {"code": "HM3xx", "title": "Islamic Studies", "credits": "2"},
+   {"code": "HM3xx", "title": "Ideology and Constitution of Pakistan", "credits": "2"},
+   {"code": "SE322", "title": "Software Design and Architecture", "credits": "2"},
+   {"code": "SE322L", "title": "Software Design & Architecture Lab", "credits": "1"}
+  ]},
+  {"semester": 6, "courses": [
+   {"code": "CS372", "title": "UI/UX", "credits": "3"},
+   {"code": "SE351", "title": "Web Engineering & Mobile App Development", "credits": "3"},
+   {"code": "SE351L", "title": "Web Engineering & Mobile App Development Lab", "credits": "1"},
+   {"code": "CS380", "title": "Senior Design Project", "credits": "1"},
+   {"code": "SE302", "title": "Development Operations", "credits": "2"},
+   {"code": "SE302L", "title": "Development Operations Lab", "credits": "1"},
+   {"code": "SE331", "title": "Software Quality Engineering", "credits": "2"},
+   {"code": "SE331L", "title": "Software Quality Engineering Lab", "credits": "1"},
+   {"code": "SE323", "title": "Software Construction & Development", "credits": "3"},
+   {"code": "SE323L", "title": "Software Construction & Development Lab", "credits": "1"}
+  ]},
+  {"semester": 7, "courses": [
+   {"code": "CS411", "title": "Operating Systems", "credits": "3"},
+   {"code": "CS411L", "title": "Operating Systems Lab", "credits": "1"},
+   {"code": "CS492", "title": "Software Project Management", "credits": "2"},
+   {"code": "CS481", "title": "Senior Design Project", "credits": "3"},
+   {"code": "CS493", "title": "Scientific Communication", "credits": "3"},
+   {"code": "SE/CXxxx", "title": "Domain Elective III", "credits": "3"},
+   {"code": "SE/CXxxx", "title": "Domain Elective IV", "credits": "3"}
+  ]},
+  {"semester": 8, "courses": [
+   {"code": "CS417", "title": "Parallel Processing and Distributed Computing", "credits": "3"},
+   {"code": "CS417L", "title": "Parallel Processing and Distributed Computing Lab", "credits": "1"},
+   {"code": "CS465", "title": "Data and Network Security", "credits": "3"},
+   {"code": "CS482", "title": "Senior Design Project", "credits": "2"},
+   {"code": "HM4xx", "title": "Corporate Law and Professional Ethics", "credits": "2"},
+   {"code": "HM432", "title": "Civics and Community Engagement", "credits": "1"},
+   {"code": "SE/CXxxx", "title": "Domain Elective V", "credits": "3"},
+   {"code": "SE4xx", "title": "AI-Driven Software Engineering", "credits": "2"}
+  ]}
+ ]},
+ {"slug": "bs-cyber-security", "name": "BS Cyber Security", "level": "Bachelor", "offeredBy": "Faculty of Computer Science and Engineering", "catalogueYear": "2026 intake", "totalCredits": 144, "note": "The 144 credits include a 3-credit summer internship after semester 6, not shown in the semesters here.", "source": "https://giki.edu.pk/bachelors-of-science-in-cyber-security/", "checked": "2026-12-30", "semesters": [
+  {"semester": 1, "courses": [
+   {"code": "CS101", "title": "Computing & Artificial Intelligence", "credits": "2"},
+   {"code": "CS101L", "title": "Computing & Artificial Intelligence Lab", "credits": "1"},
+   {"code": "HM101", "title": "Communication Skills", "credits": "2"},
+   {"code": "HM101L", "title": "Communication Skills Lab", "credits": "1"},
+   {"code": "IF101L", "title": "Innovation & Makers Lab I", "credits": "1"},
+   {"code": "MT101", "title": "Calculus I", "credits": "3"},
+   {"code": "PH101", "title": "Applied Physics", "credits": "3"},
+   {"code": "PH101L", "title": "Applied Physics Lab", "credits": "1"},
+   {"code": "MM101", "title": "Materials, Nanotech, and Sustainability", "credits": "2"},
+   {"code": "MM141L", "title": "Materials, Nanotech, and Sustainability Lab", "credits": "1"},
+   {"code": "HM112", "title": "Fehm-e-Quran-I", "credits": "1"}
+  ]},
+  {"semester": 2, "courses": [
+   {"code": "CS112", "title": "Object-oriented Programming & Design", "credits": "2"},
+   {"code": "CS112L", "title": "Object-oriented Programming & Design Lab", "credits": "1"},
+   {"code": "AI102L", "title": "Python and Freelancing Essentials", "credits": "1"},
+   {"code": "MT111", "title": "Probability & Statistics", "credits": "3"},
+   {"code": "HM102", "title": "Critical Thinking & Expository Writing", "credits": "2"},
+   {"code": "HM102L", "title": "Critical Thinking & Expository Writing Lab", "credits": "1"},
+   {"code": "IF102L", "title": "Innovation & Makers Lab II", "credits": "1"},
+   {"code": "CH161", "title": "Occupational Health & Safety", "credits": "1"},
+   {"code": "CH101", "title": "Chemistry, Environment and Climate Change", "credits": "2"},
+   {"code": "MT102", "title": "Differential Equations & Linear Algebra I", "credits": "3"},
+   {"code": "HM113", "title": "Fehm-e-Quran-II", "credits": "1"}
+  ]},
+  {"semester": 3, "courses": [
+   {"code": "CS221", "title": "Digital Logic Design", "credits": "3"},
+   {"code": "CS221L", "title": "Digital Logic Design Lab", "credits": "1"},
+   {"code": "CS202", "title": "Information & Communication Technologies", "credits": "2"},
+   {"code": "CY201", "title": "Cyber Security Essentials", "credits": "3"},
+   {"code": "CS222", "title": "Data Structures & Algorithms", "credits": "3"},
+   {"code": "CS222L", "title": "Data Structures & Algorithms Lab", "credits": "1"},
+   {"code": "CS231", "title": "Discrete Mathematics", "credits": "3"},
+   {"code": "HM212", "title": "Pakistan Studies", "credits": "2"}
+  ]},
+  {"semester": 4, "courses": [
+   {"code": "CS223", "title": "Computer Organization & Assembly Language", "credits": "3"},
+   {"code": "CS223L", "title": "Computer Organization & Assembly Language Lab", "credits": "1"},
+   {"code": "CY232", "title": "Database Security", "credits": "2"},
+   {"code": "CY232L", "title": "Database Security Lab", "credits": "1"},
+   {"code": "CY233", "title": "Cryptography", "credits": "2"},
+   {"code": "CY233L", "title": "Cryptography Lab", "credits": "1"},
+   {"code": "CS213", "title": "Computer Communications & Networks", "credits": "3"},
+   {"code": "CS213L", "title": "Computer Communications & Networks Lab", "credits": "1"},
+   {"code": "HM213", "title": "Ideology and Constitution of Pakistan", "credits": "2"},
+   {"code": "HM211", "title": "Islamic Studies", "credits": "2"}
+  ]},
+  {"semester": 5, "courses": [
+   {"code": "CS311", "title": "Operating Systems", "credits": "3"},
+   {"code": "CS311L", "title": "Operating Systems Lab", "credits": "1"},
+   {"code": "CY322", "title": "Cloud and Application Security", "credits": "2"},
+   {"code": "CY322L", "title": "Cloud and Application Security Lab", "credits": "1"},
+   {"code": "CS365", "title": "Network and Information Security", "credits": "4"},
+   {"code": "CS378", "title": "Design & Analysis of Algorithms", "credits": "3"},
+   {"code": "CY380", "title": "Vulnerability Assessment and Penetration Testing", "credits": "2"},
+   {"code": "CY380L", "title": "Vulnerability Assessment and Penetration Testing Lab", "credits": "1"}
+  ]},
+  {"semester": 6, "courses": [
+   {"code": "CS351", "title": "Artificial Intelligence", "credits": "3"},
+   {"code": "CS351L", "title": "Artificial Intelligence Lab", "credits": "1"},
+   {"code": "CY392", "title": "Project Management for Cyber Security", "credits": "2"},
+   {"code": "CY331", "title": "Information Assurance", "credits": "2"},
+   {"code": "CY341", "title": "Digital Forensics", "credits": "3"},
+   {"code": "CY341L", "title": "Digital Forensics Lab", "credits": "1"},
+   {"code": "CXxx", "title": "Domain Elective IV/Certification", "credits": "3"},
+   {"code": "CS380", "title": "Senior Design Project", "credits": "1"},
+   {"code": "CS334", "title": "Entrepreneurship", "credits": "2"}
+  ]},
+  {"semester": 7, "courses": [
+   {"code": "CY478", "title": "Secure Software Design and Development", "credits": "3"},
+   {"code": "CY478 Lab", "title": "Secure Software Design and Development Lab", "credits": "1"},
+   {"code": "CS481", "title": "Senior Design Project", "credits": "3"},
+   {"code": "CS493", "title": "Scientific Communication", "credits": "2"},
+   {"code": "CY490", "title": "Graph-Based Approaches in Cybersecurity", "credits": "2"},
+   {"code": "CXxxx", "title": "Domain Elective V/Certification", "credits": "3"},
+   {"code": "CY412", "title": "System and Unix Administration", "credits": "2"},
+   {"code": "CY412L", "title": "System and Unix Administration Lab", "credits": "1"}
+  ]},
+  {"semester": 8, "courses": [
+   {"code": "CS417", "title": "Parallel Processing & Distributed Computing", "credits": "3"},
+   {"code": "CS417L", "title": "Parallel Processing & Distributed Computing Lab", "credits": "1"},
+   {"code": "CY424", "title": "Applications of AI in Cyber Security", "credits": "2"},
+   {"code": "CY424L", "title": "Applications of AI in Cyber Security Lab", "credits": "1"},
+   {"code": "CS482", "title": "Senior Design Project", "credits": "2"},
+   {"code": "CY491", "title": "Cyber Law, Regulations and Ethics", "credits": "1"},
+   {"code": "HM432", "title": "Civics and Community Engagement", "credits": "1"},
+   {"code": "CXxxx", "title": "Domain Elective VI/Certification", "credits": "3"},
+   {"code": "CY492", "title": "Malware Analysis and Reverse Engineering", "credits": "2"},
+   {"code": "CY492L", "title": "Malware Analysis and Reverse Engineering Lab", "credits": "1"}
+  ]}
+ ]},
+ {"slug": "bs-engineering-sciences", "name": "BS Engineering Sciences", "level": "Bachelor", "offeredBy": "Faculty of Basic Sciences", "catalogueYear": null, "totalCredits": null, "note": null, "source": "https://giki.edu.pk/programs/", "checked": "2026-12-30", "semesters": []},
+ {"slug": "ms-computer-engineering", "name": "MS Computer Engineering", "level": "Master", "offeredBy": "Faculty of Computer Science and Engineering", "catalogueYear": null, "totalCredits": null, "note": null, "source": "https://giki.edu.pk/programs/", "checked": "2026-12-30", "semesters": []},
+ {"slug": "ms-computer-science", "name": "MS Computer Science", "level": "Master", "offeredBy": "Faculty of Computer Science and Engineering", "catalogueYear": null, "totalCredits": null, "note": null, "source": "https://giki.edu.pk/programs/", "checked": "2026-12-30", "semesters": []},
+ {"slug": "ms-electronic-engineering", "name": "MS Electronic Engineering", "level": "Master", "offeredBy": "Faculty of Electrical Engineering", "catalogueYear": null, "totalCredits": null, "note": null, "source": "https://giki.edu.pk/programs/", "checked": "2026-12-30", "semesters": []},
+ {"slug": "ms-electrical-engineering", "name": "MS Electrical Engineering", "level": "Master", "offeredBy": "Faculty of Electrical Engineering", "catalogueYear": null, "totalCredits": null, "note": null, "source": "https://giki.edu.pk/programs/", "checked": "2026-12-30", "semesters": []},
+ {"slug": "ms-engineering-sciences-applied-mathematics", "name": "MS Engineering Sciences (Applied Mathematics)", "level": "Master", "offeredBy": "Faculty of Basic Sciences", "catalogueYear": null, "totalCredits": null, "note": null, "source": "https://giki.edu.pk/programs/", "checked": "2026-12-30", "semesters": []},
+ {"slug": "ms-mechanical-engineering", "name": "MS Mechanical Engineering", "level": "Master", "offeredBy": "Faculty of Mechanical Engineering", "catalogueYear": null, "totalCredits": null, "note": null, "source": "https://giki.edu.pk/programs/", "checked": "2026-12-30", "semesters": []},
+ {"slug": "ms-materials-engineering", "name": "MS Materials Engineering", "level": "Master", "offeredBy": "Department of Materials Science and Engineering", "catalogueYear": null, "totalCredits": null, "note": null, "source": "https://giki.edu.pk/programs/", "checked": "2026-12-30", "semesters": []},
+ {"slug": "ms-chemical-engineering", "name": "MS Chemical Engineering", "level": "Master", "offeredBy": "Department of Chemical Engineering", "catalogueYear": null, "totalCredits": null, "note": null, "source": "https://giki.edu.pk/programs/", "checked": "2026-12-30", "semesters": []},
+ {"slug": "ms-civil-engineering", "name": "MS Civil Engineering", "level": "Master", "offeredBy": "Department of Civil Engineering", "catalogueYear": null, "totalCredits": null, "note": null, "source": "https://giki.edu.pk/programs/", "checked": "2026-12-30", "semesters": []},
+ {"slug": "ms-nanotechnology-and-materials-engineering", "name": "MS Nanotechnology and Materials Engineering", "level": "Master", "offeredBy": "Department of Materials Science and Engineering", "catalogueYear": null, "totalCredits": null, "note": null, "source": "https://giki.edu.pk/programs/", "checked": "2026-12-30", "semesters": []},
+ {"slug": "ms-engineering-management", "name": "MS Engineering Management", "level": "Master", "offeredBy": "School of Management Sciences", "catalogueYear": null, "totalCredits": null, "note": null, "source": "https://giki.edu.pk/programs/", "checked": "2026-12-30", "semesters": []},
+ {"slug": "phd-computer-engineering", "name": "PhD Computer Engineering", "level": "Doctorate", "offeredBy": "Faculty of Computer Science and Engineering", "catalogueYear": null, "totalCredits": null, "note": null, "source": "https://giki.edu.pk/programs/", "checked": "2026-12-30", "semesters": []},
+ {"slug": "phd-computer-science", "name": "PhD Computer Science", "level": "Doctorate", "offeredBy": "Faculty of Computer Science and Engineering", "catalogueYear": null, "totalCredits": null, "note": null, "source": "https://giki.edu.pk/programs/", "checked": "2026-12-30", "semesters": []},
+ {"slug": "phd-electronic-engineering", "name": "PhD Electronic Engineering", "level": "Doctorate", "offeredBy": "Faculty of Electrical Engineering", "catalogueYear": null, "totalCredits": null, "note": null, "source": "https://giki.edu.pk/programs/", "checked": "2026-12-30", "semesters": []},
+ {"slug": "phd-electrical-engineering", "name": "PhD Electrical Engineering", "level": "Doctorate", "offeredBy": "Faculty of Electrical Engineering", "catalogueYear": null, "totalCredits": null, "note": null, "source": "https://giki.edu.pk/programs/", "checked": "2026-12-30", "semesters": []},
+ {"slug": "phd-engineering-sciences-applied-mathematics", "name": "PhD Engineering Sciences (Applied Mathematics)", "level": "Doctorate", "offeredBy": "Faculty of Basic Sciences", "catalogueYear": null, "totalCredits": null, "note": null, "source": "https://giki.edu.pk/programs/", "checked": "2026-12-30", "semesters": []},
+ {"slug": "phd-mechanical-engineering", "name": "PhD Mechanical Engineering", "level": "Doctorate", "offeredBy": "Faculty of Mechanical Engineering", "catalogueYear": null, "totalCredits": null, "note": null, "source": "https://giki.edu.pk/programs/", "checked": "2026-12-30", "semesters": []},
+ {"slug": "phd-materials-engineering", "name": "PhD Materials Engineering", "level": "Doctorate", "offeredBy": "Department of Materials Science and Engineering", "catalogueYear": null, "totalCredits": null, "note": null, "source": "https://giki.edu.pk/programs/", "checked": "2026-12-30", "semesters": []},
+ {"slug": "phd-chemical-engineering", "name": "PhD Chemical Engineering", "level": "Doctorate", "offeredBy": "Department of Chemical Engineering", "catalogueYear": null, "totalCredits": null, "note": null, "source": "https://giki.edu.pk/programs/", "checked": "2026-12-30", "semesters": []},
+ {"slug": "phd-civil-engineering", "name": "PhD Civil Engineering", "level": "Doctorate", "offeredBy": "Department of Civil Engineering", "catalogueYear": null, "totalCredits": null, "note": null, "source": "https://giki.edu.pk/programs/", "checked": "2026-12-30", "semesters": []}
+]}

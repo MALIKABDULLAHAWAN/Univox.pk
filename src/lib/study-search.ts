@@ -19,7 +19,7 @@ export async function searchStudy(q: string, take: number): Promise<StudyMatches
   const inName = (w: string) => ({ name: has(w) });
   const inCourse = (w: string) => ({ OR: [{ title: has(w) }, { code: has(w) }] });
   const findPrograms = (where: Prisma.ProgramWhereInput) =>
-    prisma.program.findMany({ where, select: { name: true, slug: true, university }, orderBy: { name: 'asc' }, take });
+    prisma.program.findMany({ where: { ...where, courses: { some: {} } }, select: { name: true, slug: true, university }, orderBy: { name: 'asc' }, take });
   const findCourses = (where: Prisma.ProgramCourseWhereInput) =>
     prisma.programCourse.findMany({
       where,

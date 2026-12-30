@@ -44,9 +44,11 @@ export default async function ProgramPage(props: Props) {
         {program.note && <p className="text-sm">{program.note}</p>}
         <p className="text-xs text-text-muted">Read on the university&apos;s site on {checked}. Plans change, so confirm yours with your department.</p>
         <a href={program.sourceUrl} target="_blank" rel="noreferrer" className="inline-flex min-h-11 items-center gap-1 text-sm font-bold text-primary">
-          Official plan of study <ExternalLink className="h-3.5 w-3.5" aria-hidden />
+          {semesters.length ? 'Official plan of study' : 'On the university site'} <ExternalLink className="h-3.5 w-3.5" aria-hidden />
         </a>
       </header>
+
+      {!semesters.length && <p className="card p-5 text-sm text-text-muted">The courses for this program aren&apos;t added yet.</p>}
 
       {semesters.length > 1 && (
         <nav aria-label="Semesters" className="scroll-row">

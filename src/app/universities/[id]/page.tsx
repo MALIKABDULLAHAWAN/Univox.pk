@@ -1,7 +1,7 @@
 import type { Metadata } from 'next';
 import Link from 'next/link';
 import { notFound } from 'next/navigation';
-import { BookOpen, ExternalLink, PenLine, Scale } from 'lucide-react';
+import { BookOpen, ChevronDown, ExternalLink, PenLine, Scale } from 'lucide-react';
 import Avatar from '@/components/Avatar';
 import ReviewList from '@/components/ReviewList';
 import SaveButton from '@/components/SaveButton';
@@ -24,8 +24,24 @@ const TABS = [
   ['departments', 'Courses'],
 ] as const;
 
+const LEVELS = [['Bachelor', "Bachelor's"], ['Master', "Master's"], ['Doctorate', 'PhD']] as const;
+
 const card = 'card p-5';
 const HEC_LIST = 'https://www.hec.gov.pk/english/universities/pages/recognised.aspx';
+
+/** A long list that opens on tap. */
+function Group({ title, count, open, children }: { title: string; count: number; open: boolean; children: React.ReactNode }) {
+  if (!count) return null;
+  return (
+    <details open={open} className="group card">
+      <summary className="flex min-h-14 cursor-pointer list-none items-center justify-between gap-3 px-5 py-3 font-bold [&::-webkit-details-marker]:hidden">
+        <span className="min-w-0">{title} <span className="font-semibold text-text-muted">{count}</span></span>
+        <ChevronDown className="h-5 w-5 shrink-0 transition-transform group-open:rotate-180" aria-hidden />
+      </summary>
+      <ul className="divide-y divide-border border-t border-border px-5">{children}</ul>
+    </details>
+  );
+}
 
 export async function generateMetadata(props: { params: Promise<{ id: string }> }): Promise<Metadata> {
   const { id } = await props.params;
@@ -35,7 +51,7 @@ export async function generateMetadata(props: { params: Promise<{ id: string }> 
   const description = [
     `${u.sector ? `${u.sector} university` : 'University'} in ${u.city}.`,
     u.minFee === null ? '' : `Fees from PKR ${u.minFee.toLocaleString('en-US')} a year${u.feesChecked ? '' : ' (not checked yet)'}.`,
-    u.plans.length ? 'Courses by semester.' : '',
+    u.plans.length ? 'Programs, departments and courses.' : '',
     u.reviewCount ? `${u.reviewCount} ${u.reviewCount === 1 ? 'review' : 'reviews'} from verified students.` : 'Be the first student to review it.',
   ].filter(Boolean).join(' ');
   return { title, description, openGraph: { title, description } };
@@ -51,7 +67,7 @@ export default async function UniversityPage(props: { params: Promise<{ id: stri
     include: {
       fees: { orderBy: { programName: 'asc' } },
       scholarships: true,
-      programs: { orderBy: { name: 'asc' }, select: { id: true, slug: true, name: true, offeredBy: true, catalogueYear: true } },
+      programs: { orderBy: { name: 'asc' }, select: { id: true, slug: true, name: true, level: true, offeredBy: true, catalogueYear: true, _count: { select: { courses: true } } } },
       departments: { orderBy: { name: 'asc' }, include: { _count: { select: { reviews: { where: { status: 'PUBLISHED' } } } } } },
     },
   });
@@ -60,7 +76,13 @@ export default async function UniversityPage(props: { params: Promise<{ id: stri
 
   const tab = TABS.find(([id]) => id === searchParams.tab)?.[0] ?? 'overview';
   const base = `/universities/${summary.slug}`;
-  const deptQuery = searchParams.dept?.toLowerCase() ?? '';
+  const deptQuery = searchParams.dept?.trim().toLowerCase() ?? '';
+  const matches = (...texts: (string | null)[]) => deptQuery.split(/\s+/).every((word) => texts.join(' ').toLowerCase().includes(word));
+  const plans = university.programs.filter((p) => p._count.courses);
+  const listed = university.programs.filter((p) => !p._count.courses && matches(p.name));
+  const departments = university.departments.filter((d) => matches(d.name, d.school));
+  // Schools and departments that stand on their own come first.
+  const schools = [...new Set(departments.map((d) => d.school ?? ''))].sort((a, b) => a.localeCompare(b));
   const unchecked = [
     university.fees.some((f) => !f.lastVerified) && 'Fees',
     university.scholarships.some((s) => !s.sourceUrl) && 'Scholarships',
@@ -142,8 +164,8 @@ export default async function UniversityPage(props: { params: Promise<{ id: stri
             <Link href={`${base}?tab=departments`} scroll={false} prefetch={false} className={`${card} flex items-center gap-3 hover:border-primary`}>
               <BookOpen className="h-6 w-6 shrink-0 text-primary" aria-hidden />
               <span className="min-w-0 text-sm">
-                <span className="block font-bold">Courses by semester</span>
-                <span className="text-text-muted">{university.programs.length} {university.programs.length === 1 ? 'program' : 'programs'} so far</span>
+                <span className="block font-bold">{plans.length ? 'Courses by semester' : 'Programs offered'}</span>
+                <span className="text-text-muted">{plans.length ? `${plans.length} ${plans.length === 1 ? 'program' : 'programs'} so far` : `${university.programs.length} programs listed, courses not added yet`}</span>
               </span>
             </Link>
           )}
@@ -259,24 +281,44 @@ export default async function UniversityPage(props: { params: Promise<{ id: stri
           </form>
           )}
           <h2 className="font-display text-lg font-extrabold">Courses by semester</h2>
-          {!university.programs.length && <p className={`${card} text-sm text-text-muted`}>Not added yet. We add a program only from the university&apos;s own plan of study.</p>}
-          {university.programs
-            .filter((p) => p.name.toLowerCase().includes(deptQuery))
-            .map((p) => (
-              <Link key={p.id} href={`${base}/programs/${p.slug}`} className={`${card} block hover:border-primary`}>
-                <h3 className="font-semibold">{p.name}</h3>
-                <p className="text-xs text-text-muted">{[p.offeredBy, p.catalogueYear].filter(Boolean).join(' · ') || 'See every semester'}</p>
-              </Link>
-            ))}
-          {university.departments.length > 0 && <h2 className="pt-2 font-display text-lg font-extrabold">Departments</h2>}
-          {university.departments
-            .filter((d) => d.name.toLowerCase().includes(deptQuery))
-            .map((d) => (
-              <Link key={d.id} href={`${base}/departments/${d.slug}`} className={`${card} block hover:border-primary`}>
-                <h3 className="font-semibold">{d.name}</h3>
-                <p className="text-xs text-text-muted">{d._count.reviews} verified reviews</p>
-              </Link>
-            ))}
+          {!plans.length && <p className={`${card} text-sm text-text-muted`}>Not added yet. We add a program only from the university&apos;s own plan of study.</p>}
+          {plans.filter((p) => matches(p.name)).map((p) => (
+            <Link key={p.id} href={`${base}/programs/${p.slug}`} prefetch={false} className={`${card} block hover:border-primary`}>
+              <h3 className="font-semibold">{p.name}</h3>
+              <p className="text-xs text-text-muted">{[p.offeredBy, p.catalogueYear].filter(Boolean).join(' · ') || 'See every semester'}</p>
+            </Link>
+          ))}
+
+          {listed.length > 0 && (
+            <>
+              <h2 className="pt-2 font-display text-lg font-extrabold">{plans.length ? 'Other programs offered' : 'Programs offered'}</h2>
+              <p className="text-sm text-text-muted">Listed by the university. Their courses by semester aren&apos;t added yet.</p>
+              {LEVELS.map(([level, label]) => (
+                <Group key={level} title={label} count={listed.filter((p) => p.level === level).length} open={Boolean(deptQuery) || level === 'Bachelor'}>
+                  {listed.filter((p) => p.level === level).map((p) => (
+                    <li key={p.id} className="py-2.5">
+                      <span className="block font-semibold leading-snug">{p.name}</span>
+                      {p.offeredBy && <span className="block text-xs text-text-muted">{p.offeredBy}</span>}
+                    </li>
+                  ))}
+                </Group>
+              ))}
+            </>
+          )}
+
+          {departments.length > 0 && <h2 className="pt-2 font-display text-lg font-extrabold">Departments</h2>}
+          {schools.map((school) => (
+            <Group key={school} title={school || (schools.length > 1 ? 'Schools and departments' : 'All departments')} count={departments.filter((d) => (d.school ?? '') === school).length} open={Boolean(deptQuery) || schools.length === 1 || !school}>
+              {departments.filter((d) => (d.school ?? '') === school).map((d) => (
+                <li key={d.id}>
+                  <Link href={`${base}/departments/${d.slug}`} prefetch={false} className="flex min-h-12 flex-col justify-center py-2.5 hover:text-primary">
+                    <span className="font-semibold leading-snug">{d.name}</span>
+                    {d._count.reviews > 0 && <span className="text-xs text-text-muted">{d._count.reviews} verified {d._count.reviews === 1 ? 'review' : 'reviews'}</span>}
+                  </Link>
+                </li>
+              ))}
+            </Group>
+          ))}
         </div>
       )}
     </div>

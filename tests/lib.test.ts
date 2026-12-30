@@ -19,6 +19,7 @@ import { passwordProblems } from '../src/lib/password.ts';
 import { safeCallbackPath } from '../src/lib/safe-redirect.ts';
 import { filterOptions, filterUniversities, parseFilters, type FilterableUniversity } from '../src/lib/filters.ts';
 import { loadDirectory } from '../prisma/directory.ts';
+import { loadDepartments } from '../prisma/departments.ts';
 import { loadPrograms } from '../prisma/programs.ts';
 import { compactPkr, monogram, shortName } from '../src/lib/labels.ts';
 import { parseShortlist, SHORTLIST_MAX, withSaved } from '../src/lib/shortlist.ts';
@@ -362,10 +363,28 @@ test('every plan of study is complete and says where it came from', () => {
       assert.match(p.source, /^https?:\/\//, name);
       assert.ok(!Number.isNaN(Date.parse(p.checked)), name);
       assert.deepEqual(p.semesters.map((s) => s.semester), p.semesters.map((_, i) => i + 1), name);
-      assert.ok(p.semesters.length >= 4, name);
+      // None means the plan has not been read. Anything else must be whole.
+      assert.ok(!p.semesters.length || p.semesters.length >= (p.level === 'Bachelor' ? 8 : 3), name);
+      assert.ok(['Bachelor', 'Master', 'Doctorate'].includes(p.level), name);
       for (const s of p.semesters) {
-        assert.ok(s.courses.length >= 2 && s.courses.every((c) => c.title.length > 2), `${name} semester ${s.semester}`);
+        assert.ok(s.courses.length >= 1 && s.courses.every((c) => c.title.length > 2), `${name} semester ${s.semester}`);
       }
+    }
+  }
+});
+
+test('every department names its university and its source', () => {
+  const listed = new Set(loadDirectory().map((u) => u.slug));
+  const all = loadDepartments();
+  assert.equal(new Set(all.map((u) => u.university)).size, all.length);
+  for (const { university, checked, departments } of all) {
+    assert.ok(listed.has(university), university);
+    assert.ok(!Number.isNaN(Date.parse(checked)), university);
+    assert.equal(new Set(departments.map((d) => d.slug)).size, departments.length, university);
+    for (const d of departments) {
+      assert.match(d.slug, /^[a-z0-9]+(-[a-z0-9]+)*$/, `${university} ${d.slug}`);
+      assert.ok(d.name.length > 2, `${university} ${d.slug}`);
+      assert.match(d.source, /^https?:\/\//, `${university} ${d.slug}`);
     }
   }
 });

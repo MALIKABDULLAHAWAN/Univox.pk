@@ -1,105 +1,368 @@
-{
- "university": "nust-islamabad",
- "programs": [
-  {
-   "slug": "bs-computer-science-balochistan-campus",
-   "name": "BS Computer Science (Balochistan Campus)",
-   "level": "Bachelor",
-   "offeredBy": "NUST Balochistan Campus",
-   "catalogueYear": null,
-   "totalCredits": 137,
-   "note": "Applies to the NUST Balochistan Campus only; the Islamabad campus has its own plan. A 3-credit field experience/internship is counted in the 137 total but not placed in a semester. Pre-medical students follow a different first year.",
-   "source": "https://nbc.nust.edu.pk/department-page/cs-tentative-study-plan/",
-   "checked": "2026-12-24",
-   "semesters": [
-    {
-     "semester": 1,
-     "courses": [
-      {"code": "CS-110", "title": "Fundamentals of Computer Programming", "credits": "3+1"},
-      {"code": "MATH-101", "title": "Calculus & Analytical Geometry", "credits": "3+0"},
-      {"code": "MATH-161", "title": "Discrete Mathematics", "credits": "3+0"},
-      {"code": "HU-114", "title": "Functional English", "credits": "3+0"},
-      {"code": "CS-108", "title": "Application of Information & Communication Technologies", "credits": "2+1"},
-      {"code": "HU-131", "title": "Understanding of Quran-I", "credits": "0+1"}
-     ]
-    },
-    {
-     "semester": 2,
-     "courses": [
-      {"code": "CS-220", "title": "Database Systems", "credits": "3+1"},
-      {"code": "MATH-222", "title": "Linear Algebra", "credits": "3+0"},
-      {"code": "MATH-234", "title": "Multivariable Calculus", "credits": "3+0"},
-      {"code": "CS-212", "title": "Object Oriented Programming (OOP)", "credits": "3+1"},
-      {"code": "EE-223", "title": "Digital Logic Design", "credits": "2+1"},
-      {"code": "HU-132", "title": "Understanding of Quran-II", "credits": "0+1"}
-     ]
-    },
-    {
-     "semester": 3,
-     "courses": [
-      {"code": "MATH-361", "title": "Probability & Statistics", "credits": "3+0"},
-      {"code": "CS-353", "title": "Information Security", "credits": "2+1"},
-      {"code": "HU-101", "title": "Islamic Studies", "credits": "2+0"},
-      {"code": "CS-272", "title": "Artificial Intelligence", "credits": "2+1"},
-      {"code": "EE-347", "title": "Computer Networks", "credits": "2+1"},
-      {"code": "CS-250", "title": "Data Structures & Algorithms", "credits": "3+1"}
-     ]
-    },
-    {
-     "semester": 4,
-     "courses": [
-      {"code": "CS-352", "title": "Theory of Automata and Formal Languages", "credits": "3+0"},
-      {"code": "PHY-102", "title": "Applied Physics", "credits": "2+1"},
-      {"code": "ENGL-104", "title": "Expository Writing", "credits": "3+0"},
-      {"code": "CS-236", "title": "Advanced Database Management Systems", "credits": "2+1"},
-      {"code": "CS-234", "title": "Computer Organization and Assembly Language", "credits": "2+1"},
-      {"code": "XX-XXX", "title": "CS Elective-I", "credits": "2+1"}
-     ]
-    },
-    {
-     "semester": 5,
-     "courses": [
-      {"code": "MGT-164", "title": "Introduction to Management", "credits": "2+0"},
-      {"code": "CS-339", "title": "Computer Architecture", "credits": "2+1"},
-      {"code": "CS-333", "title": "Operating Systems", "credits": "2+1"},
-      {"code": "CS-337", "title": "HCI & Computer Graphics", "credits": "2+1"},
-      {"code": "XX-XXX", "title": "CS Elective-II", "credits": "2+1"},
-      {"code": "XX-XXX", "title": "CS Elective-III", "credits": "2+1"}
-     ]
-    },
-    {
-     "semester": 6,
-     "courses": [
-      {"code": "CS-325", "title": "Compiler Construction", "credits": "2+1"},
-      {"code": "SE-200", "title": "Software Engineering", "credits": "3+0"},
-      {"code": "CS-347", "title": "Parallel and Distributed Computing", "credits": "2+1"},
-      {"code": "XX-XXX", "title": "CS Elective-IV", "credits": "2+1"},
-      {"code": "XX-XXX", "title": "CS Elective-V", "credits": "2+1"}
-     ]
-    },
-    {
-     "semester": 7,
-     "courses": [
-      {"code": "CS-251", "title": "Design & Analysis of Algorithms", "credits": "3+0"},
-      {"code": "MGT-271", "title": "Entrepreneurship", "credits": "2+0"},
-      {"code": "HU-202", "title": "Technical & Business Writing", "credits": "3+0"},
-      {"code": "HU-107", "title": "Pakistan Studies", "credits": "2+0"},
-      {"code": "CS-498", "title": "Final Year Project-I", "credits": "0+2"},
-      {"code": "XX-XXX", "title": "CS Elective-VI", "credits": "2+1"}
-     ]
-    },
-    {
-     "semester": 8,
-     "courses": [
-      {"code": "CCE-401", "title": "Civic and Community Engagement", "credits": "1+1"},
-      {"code": "HU-102", "title": "Psychology", "credits": "3+0"},
-      {"code": "HU-127", "title": "Ideology and Constitution of Pakistan", "credits": "2+0"},
-      {"code": "HU-222", "title": "Professional Ethics", "credits": "2+0"},
-      {"code": "CS-499", "title": "Final Year Project-II", "credits": "0+4"},
-      {"code": "CS-4XX", "title": "CS Elective-VII", "credits": "2+1"}
-     ]
-    }
-   ]
-  }
- ]
-}
+{"university": "nust-islamabad", "programs": [
+ {"slug": "bs-computer-science-balochistan-campus", "name": "BS Computer Science (Balochistan Campus)", "level": "Bachelor", "offeredBy": "NUST Balochistan Campus", "catalogueYear": null, "totalCredits": 137, "note": "Applies to the NUST Balochistan Campus only; the Islamabad campus has its own plan. A 3-credit field experience/internship is counted in the 137 total but not placed in a semester. Pre-medical students follow a different first year.", "source": "https://nbc.nust.edu.pk/department-page/cs-tentative-study-plan/", "checked": "2026-12-24", "semesters": [
+  {"semester": 1, "courses": [
+   {"code": "CS-110", "title": "Fundamentals of Computer Programming", "credits": "3+1"},
+   {"code": "MATH-101", "title": "Calculus & Analytical Geometry", "credits": "3+0"},
+   {"code": "MATH-161", "title": "Discrete Mathematics", "credits": "3+0"},
+   {"code": "HU-114", "title": "Functional English", "credits": "3+0"},
+   {"code": "CS-108", "title": "Application of Information & Communication Technologies", "credits": "2+1"},
+   {"code": "HU-131", "title": "Understanding of Quran-I", "credits": "0+1"}
+  ]},
+  {"semester": 2, "courses": [
+   {"code": "CS-220", "title": "Database Systems", "credits": "3+1"},
+   {"code": "MATH-222", "title": "Linear Algebra", "credits": "3+0"},
+   {"code": "MATH-234", "title": "Multivariable Calculus", "credits": "3+0"},
+   {"code": "CS-212", "title": "Object Oriented Programming (OOP)", "credits": "3+1"},
+   {"code": "EE-223", "title": "Digital Logic Design", "credits": "2+1"},
+   {"code": "HU-132", "title": "Understanding of Quran-II", "credits": "0+1"}
+  ]},
+  {"semester": 3, "courses": [
+   {"code": "MATH-361", "title": "Probability & Statistics", "credits": "3+0"},
+   {"code": "CS-353", "title": "Information Security", "credits": "2+1"},
+   {"code": "HU-101", "title": "Islamic Studies", "credits": "2+0"},
+   {"code": "CS-272", "title": "Artificial Intelligence", "credits": "2+1"},
+   {"code": "EE-347", "title": "Computer Networks", "credits": "2+1"},
+   {"code": "CS-250", "title": "Data Structures & Algorithms", "credits": "3+1"}
+  ]},
+  {"semester": 4, "courses": [
+   {"code": "CS-352", "title": "Theory of Automata and Formal Languages", "credits": "3+0"},
+   {"code": "PHY-102", "title": "Applied Physics", "credits": "2+1"},
+   {"code": "ENGL-104", "title": "Expository Writing", "credits": "3+0"},
+   {"code": "CS-236", "title": "Advanced Database Management Systems", "credits": "2+1"},
+   {"code": "CS-234", "title": "Computer Organization and Assembly Language", "credits": "2+1"},
+   {"code": "XX-XXX", "title": "CS Elective-I", "credits": "2+1"}
+  ]},
+  {"semester": 5, "courses": [
+   {"code": "MGT-164", "title": "Introduction to Management", "credits": "2+0"},
+   {"code": "CS-339", "title": "Computer Architecture", "credits": "2+1"},
+   {"code": "CS-333", "title": "Operating Systems", "credits": "2+1"},
+   {"code": "CS-337", "title": "HCI & Computer Graphics", "credits": "2+1"},
+   {"code": "XX-XXX", "title": "CS Elective-II", "credits": "2+1"},
+   {"code": "XX-XXX", "title": "CS Elective-III", "credits": "2+1"}
+  ]},
+  {"semester": 6, "courses": [
+   {"code": "CS-325", "title": "Compiler Construction", "credits": "2+1"},
+   {"code": "SE-200", "title": "Software Engineering", "credits": "3+0"},
+   {"code": "CS-347", "title": "Parallel and Distributed Computing", "credits": "2+1"},
+   {"code": "XX-XXX", "title": "CS Elective-IV", "credits": "2+1"},
+   {"code": "XX-XXX", "title": "CS Elective-V", "credits": "2+1"}
+  ]},
+  {"semester": 7, "courses": [
+   {"code": "CS-251", "title": "Design & Analysis of Algorithms", "credits": "3+0"},
+   {"code": "MGT-271", "title": "Entrepreneurship", "credits": "2+0"},
+   {"code": "HU-202", "title": "Technical & Business Writing", "credits": "3+0"},
+   {"code": "HU-107", "title": "Pakistan Studies", "credits": "2+0"},
+   {"code": "CS-498", "title": "Final Year Project-I", "credits": "0+2"},
+   {"code": "XX-XXX", "title": "CS Elective-VI", "credits": "2+1"}
+  ]},
+  {"semester": 8, "courses": [
+   {"code": "CCE-401", "title": "Civic and Community Engagement", "credits": "1+1"},
+   {"code": "HU-102", "title": "Psychology", "credits": "3+0"},
+   {"code": "HU-127", "title": "Ideology and Constitution of Pakistan", "credits": "2+0"},
+   {"code": "HU-222", "title": "Professional Ethics", "credits": "2+0"},
+   {"code": "CS-499", "title": "Final Year Project-II", "credits": "0+4"},
+   {"code": "CS-4XX", "title": "CS Elective-VII", "credits": "2+1"}
+  ]}
+ ]},
+ {"slug": "be-civil-engineering-balochistan-campus", "name": "BE Civil Engineering (Balochistan Campus)", "level": "Bachelor", "offeredBy": "NUST Balochistan Campus", "catalogueYear": null, "totalCredits": 136, "note": "Applies to the NUST Balochistan Campus only. A 6 to 8 week internship and community service are required but carry no counted credits.", "source": "https://nbc.nust.edu.pk/department-page/be-ce-study-plan/", "checked": "2026-12-30", "semesters": [
+  {"semester": 1, "courses": [
+   {"code": "QR-100", "title": "Quantitative Reasoning-I", "credits": "3+0"},
+   {"code": "HU-101", "title": "Islamic Studies", "credits": "2+0"},
+   {"code": "HU-114", "title": "Functional English", "credits": "3+0"},
+   {"code": "CE-115", "title": "Civil Engineering Materials", "credits": "2+1"},
+   {"code": "ME-116", "title": "Engineering Drawing", "credits": "1+2"},
+   {"code": "PHY-113", "title": "Applied Physics & Electro-Mechanical Fundamentals", "credits": "2+1"}
+  ]},
+  {"semester": 2, "courses": [
+   {"code": "QR-101", "title": "Quantitative Reasoning-II", "credits": "3+0"},
+   {"code": "HU-127", "title": "Ideology and Constitution of Pakistan", "credits": "2+0"},
+   {"code": "ME-107", "title": "Engineering Mechanics", "credits": "2+1"},
+   {"code": "CE-112", "title": "Geology for Engineers", "credits": "2+0"},
+   {"code": "CS-112", "title": "Computer Programming", "credits": "2+1"},
+   {"code": "CE-113", "title": "Construction Engineering", "credits": "2+0"},
+   {"code": "HU-1XX", "title": "Arts and Humanities Elective", "credits": "2+0"}
+  ]},
+  {"semester": 3, "courses": [
+   {"code": "CE-103", "title": "Mechanics of Solids-I", "credits": "2+1"},
+   {"code": "MATH-212", "title": "Advanced Calculus", "credits": "3+0"},
+   {"code": "CE-211", "title": "Fluid Mechanics", "credits": "2+1"},
+   {"code": "CE-212", "title": "Engineering Surveying", "credits": "2+1"},
+   {"code": "CE-213", "title": "Civil Engineering Drawing, Graphics & BIM", "credits": "1+2"},
+   {"code": "CE-214", "title": "Quantity & Cost Estimation", "credits": "2+1"}
+  ]},
+  {"semester": 4, "courses": [
+   {"code": "CE-205", "title": "Mechanics of Solids-II", "credits": "2+1"},
+   {"code": "CE-206", "title": "Structural Analysis-I", "credits": "3+0"},
+   {"code": "CE-215", "title": "Advanced Fluid Mechanics", "credits": "2+1"},
+   {"code": "CE-216", "title": "Advanced Engineering Survey", "credits": "1+2"},
+   {"code": "CE-217", "title": "Soil Mechanics", "credits": "2+1"},
+   {"code": "MATH-214", "title": "Applied Mathematics", "credits": "3+0"}
+  ]},
+  {"semester": 5, "courses": [
+   {"code": "HU-222", "title": "Professional Ethics", "credits": "2+0"},
+   {"code": "CE-358", "title": "Engineering Hydrology", "credits": "2+1"},
+   {"code": "CE-306", "title": "Structural Analysis-II", "credits": "3+0"},
+   {"code": "CE-312", "title": "Artificial Intelligence in the Built Environment", "credits": "2+0"},
+   {"code": "CE-311", "title": "Geotechnical Engineering", "credits": "3+1"},
+   {"code": "CE-313", "title": "Reinforced Concrete Design-I", "credits": "3+1"}
+  ]},
+  {"semester": 6, "courses": [
+   {"code": "MATH-331", "title": "Numerical Analysis", "credits": "3+0"},
+   {"code": "CE-463", "title": "Irrigation Engineering", "credits": "2+1"},
+   {"code": "CE-325", "title": "Reinforced Concrete Design-II", "credits": "3+1"},
+   {"code": "ENGL-101", "title": "Expository Writing", "credits": "3+0"},
+   {"code": "CE-321", "title": "Highway and Traffic Engineering", "credits": "3+0"},
+   {"code": "CS-323", "title": "Modeling & Simulation", "credits": "1+1"},
+   {"code": null, "title": "Internship (6-8 weeks), mandatory and qualifying", "credits": null}
+  ]},
+  {"semester": 7, "courses": [
+   {"code": "CE-498", "title": "Project-II", "credits": "0+2"},
+   {"code": "OHS-101", "title": "Occupational Health and Safety", "credits": "1+0"},
+   {"code": "CE-464", "title": "Hydraulic Engineering", "credits": "2+1"},
+   {"code": "CE-421", "title": "Project Management", "credits": "2+0"},
+   {"code": "CE-406", "title": "Foundation Engineering", "credits": "2+0"},
+   {"code": "CE-417", "title": "Steel Structures", "credits": "2+0"},
+   {"code": "CE-422", "title": "Pavement Analysis & Design", "credits": "2+1"}
+  ]},
+  {"semester": 8, "courses": [
+   {"code": "ARCH-305", "title": "Architecture & Town Planning", "credits": "2+0"},
+   {"code": "CCE-401", "title": "Civic and Community Engagement", "credits": "1+1"},
+   {"code": "MGT-271", "title": "Entrepreneurship", "credits": "2+0"},
+   {"code": "CE-288", "title": "Geoinformatics", "credits": "1+1"},
+   {"code": "CE-423", "title": "Environmental Engineering", "credits": "2+1"},
+   {"code": null, "title": "Community Service (qualifying)", "credits": null},
+   {"code": "CE-499", "title": "FYDP-II", "credits": "0+4"}
+  ]}
+ ]},
+ {"slug": "be-metallurgy-and-materials-engineering", "name": "BE Metallurgy and Materials Engineering", "level": "Bachelor", "offeredBy": "School of Chemical and Materials Engineering (SCME)", "catalogueYear": "2020 intake and onwards", "totalCredits": 134, "note": "This is the 2020 plan. SCME also lists a newer Fall 2025 plan, so check with the school if you joined in 2023 or later.", "source": "https://scme.nust.edu.pk/wp-content/uploads/2021/09/BE-Metallurgy-Materials.pdf", "checked": "2026-12-30", "semesters": [
+  {"semester": 1, "courses": [
+   {"code": "EE-103", "title": "Electrical Engineering", "credits": "3"},
+   {"code": "HU-100", "title": "English", "credits": "2"},
+   {"code": "MATH-101", "title": "Calculus and Analytical Geometry", "credits": "3"},
+   {"code": "ME-105", "title": "Workshop Practice", "credits": "1"},
+   {"code": "PHY-102", "title": "Applied Physics", "credits": "3"},
+   {"code": "HU-107", "title": "Pakistan Studies", "credits": "2"},
+   {"code": "CS-114", "title": "Fundamentals of Programming", "credits": "3"}
+  ]},
+  {"semester": 2, "courses": [
+   {"code": "MATH-121", "title": "Linear Algebra and ODEs", "credits": "3"},
+   {"code": "ME-109", "title": "Engineering Drawing", "credits": "2"},
+   {"code": "HU-109", "title": "Communication Skills", "credits": "2"},
+   {"code": "CS-100", "title": "Fundamentals of ICT", "credits": "3"},
+   {"code": "HU-101", "title": "Islamic Studies", "credits": "2"},
+   {"code": "MSE-101", "title": "Fundamentals of Engineering Materials", "credits": "3"}
+  ]},
+  {"semester": 3, "courses": [
+   {"code": "CH-108", "title": "Applied Chemistry", "credits": "4"},
+   {"code": "MATH-243", "title": "Vector Calculus", "credits": "3"},
+   {"code": "MSE-201", "title": "Materials Engineering Lab-1", "credits": "1"},
+   {"code": "MSE-241", "title": "Polymer Science", "credits": "3"},
+   {"code": "MSE-221", "title": "Materials Thermodynamics & Kinetics", "credits": "3"},
+   {"code": "MSE-231", "title": "X-ray Diffraction & Crystallography", "credits": "3"}
+  ]},
+  {"semester": 4, "courses": [
+   {"code": "ECO-130", "title": "Engineering Economics", "credits": "2"},
+   {"code": "MATH-351", "title": "Numerical Methods", "credits": "3"},
+   {"code": "MSE-202", "title": "Materials Engineering Lab 2", "credits": "1"},
+   {"code": "MSE-224", "title": "Deformation & Fracture", "credits": "3"},
+   {"code": "MSE-222", "title": "Phase Transformation & Equilibria", "credits": "3"},
+   {"code": "HU-212", "title": "Technical & Business Writing", "credits": "2"},
+   {"code": "PHY-213", "title": "Physics of Materials", "credits": "2"}
+  ]},
+  {"semester": 5, "courses": [
+   {"code": "MSE-303", "title": "Materials Engineering Lab 3", "credits": "2"},
+   {"code": "MSE-313", "title": "Welding & Joining", "credits": "2"},
+   {"code": "MSE-316", "title": "Foundry Engineering", "credits": "3"},
+   {"code": "MSE-333", "title": "Materials Testing Techniques", "credits": "3"},
+   {"code": "MSE-342", "title": "Polymer Engineering", "credits": "3"},
+   {"code": "MSE-213", "title": "Metals and Alloys-1", "credits": "3"},
+   {"code": "MGT-271", "title": "Entrepreneurship", "credits": "2"}
+  ]},
+  {"semester": 6, "courses": [
+   {"code": "MSE-314", "title": "Manufacturing Processes", "credits": "3"},
+   {"code": "MSE-304", "title": "Materials Engineering Lab 4", "credits": "2"},
+   {"code": "MSE-326", "title": "Corrosion & Protection", "credits": "3"},
+   {"code": "MSE-317", "title": "Metals and Alloys-2", "credits": "3"},
+   {"code": "MSE-351", "title": "Ceramics & Glasses", "credits": "3"},
+   {"code": "MSE-XXX", "title": "Technical Elective-I", "credits": "3"}
+  ]},
+  {"semester": 7, "courses": [
+   {"code": "MSE-461", "title": "Composite Materials", "credits": "3"},
+   {"code": "OTM-454", "title": "Project Management", "credits": "3"},
+   {"code": "MSE-405", "title": "Materials Engineering Lab 5", "credits": "1"},
+   {"code": "MSE-474", "title": "Surface Engineering of Materials", "credits": "3"},
+   {"code": "MSE-325", "title": "Heat Treatment of Materials", "credits": "3"},
+   {"code": "MSE-499", "title": "Final Year Project-I", "credits": "2"},
+   {"code": "MSE/MGT-XXX", "title": "Technical Elective-II", "credits": "3"}
+  ]},
+  {"semester": 8, "courses": [
+   {"code": "MSE-483", "title": "Plant Design", "credits": "3"},
+   {"code": "HU-222", "title": "Professional Ethics", "credits": "2"},
+   {"code": "ME-312", "title": "Measurement & Instrumentation", "credits": "2"},
+   {"code": "MSE-463", "title": "Nano-materials", "credits": "2"},
+   {"code": "MSE-499", "title": "Final Year Project-II", "credits": "4"},
+   {"code": "MSE-XXX", "title": "Technical Elective-III", "credits": "3"}
+  ]}
+ ]},
+ {"slug": "mechanical-engineering", "name": "Mechanical Engineering", "level": "Bachelor", "offeredBy": "School of Mechanical and Manufacturing Engineering (SMME), Islamabad; College of Electrical and Mechanical Engineering (CEME), Rawalpindi; Pakistan Navy Engineering College (PNEC), Karachi", "catalogueYear": null, "totalCredits": null, "note": null, "source": "https://nust.edu.pk/admissions/undergraduates/list-of-ug-programmes-and-institutions/", "checked": "2026-12-30", "semesters": []},
+ {"slug": "electrical-engineering", "name": "Electrical Engineering", "level": "Bachelor", "offeredBy": "School of Electrical Engineering and Computer Science (SEECS), Islamabad; College of Electrical and Mechanical Engineering (CEME), Rawalpindi; Pakistan Navy Engineering College (PNEC), Karachi; Military College of Signals (MCS), Rawalpindi", "catalogueYear": null, "totalCredits": null, "note": null, "source": "https://nust.edu.pk/admissions/undergraduates/list-of-ug-programmes-and-institutions/", "checked": "2026-12-30", "semesters": []},
+ {"slug": "mechatronics-engineering", "name": "Mechatronics Engineering", "level": "Bachelor", "offeredBy": "College of Electrical and Mechanical Engineering (CEME), Rawalpindi", "catalogueYear": null, "totalCredits": null, "note": null, "source": "https://nust.edu.pk/admissions/undergraduates/list-of-ug-programmes-and-institutions/", "checked": "2026-12-30", "semesters": []},
+ {"slug": "civil-engineering", "name": "Civil Engineering", "level": "Bachelor", "offeredBy": "School of Civil and Environmental Engineering (SCEE), Islamabad; Military College of Engineering (MCE), Risalpur; NUST Balochistan Campus (NBC), Quetta", "catalogueYear": null, "totalCredits": null, "note": null, "source": "https://nust.edu.pk/admissions/undergraduates/list-of-ug-programmes-and-institutions/", "checked": "2026-12-30", "semesters": []},
+ {"slug": "chemical-engineering", "name": "Chemical Engineering", "level": "Bachelor", "offeredBy": "School of Chemical and Materials Engineering (SCME), Islamabad", "catalogueYear": null, "totalCredits": null, "note": null, "source": "https://nust.edu.pk/admissions/undergraduates/list-of-ug-programmes-and-institutions/", "checked": "2026-12-30", "semesters": []},
+ {"slug": "avionics-engineering", "name": "Avionics Engineering", "level": "Bachelor", "offeredBy": "College of Aeronautical Engineering (CAE), Risalpur", "catalogueYear": null, "totalCredits": null, "note": null, "source": "https://nust.edu.pk/admissions/undergraduates/list-of-ug-programmes-and-institutions/", "checked": "2026-12-30", "semesters": []},
+ {"slug": "aerospace-engineering", "name": "Aerospace Engineering", "level": "Bachelor", "offeredBy": "School of Mechanical and Manufacturing Engineering (SMME), Islamabad; College of Aeronautical Engineering (CAE), Risalpur", "catalogueYear": null, "totalCredits": null, "note": null, "source": "https://nust.edu.pk/admissions/undergraduates/list-of-ug-programmes-and-institutions/", "checked": "2026-12-30", "semesters": []},
+ {"slug": "environmental-engineering", "name": "Environmental Engineering", "level": "Bachelor", "offeredBy": "School of Civil and Environmental Engineering (SCEE), Islamabad", "catalogueYear": null, "totalCredits": null, "note": null, "source": "https://nust.edu.pk/admissions/undergraduates/list-of-ug-programmes-and-institutions/", "checked": "2026-12-30", "semesters": []},
+ {"slug": "naval-architecture-and-marine-engineering", "name": "Naval Architecture and Marine Engineering", "level": "Bachelor", "offeredBy": "Pakistan Navy Engineering College (PNEC), Karachi", "catalogueYear": null, "totalCredits": null, "note": null, "source": "https://nust.edu.pk/admissions/undergraduates/list-of-ug-programmes-and-institutions/", "checked": "2026-12-30", "semesters": []},
+ {"slug": "software-engineering", "name": "Software Engineering", "level": "Bachelor", "offeredBy": "Military College of Signals (MCS), Rawalpindi; School of Electrical Engineering and Computer Science (SEECS), Islamabad", "catalogueYear": null, "totalCredits": null, "note": null, "source": "https://nust.edu.pk/admissions/undergraduates/list-of-ug-programmes-and-institutions/", "checked": "2026-12-30", "semesters": []},
+ {"slug": "computer-engineering", "name": "Computer Engineering", "level": "Bachelor", "offeredBy": "College of Electrical and Mechanical Engineering (CEME), Rawalpindi; School of Electrical Engineering and Computer Science (SEECS), Islamabad", "catalogueYear": null, "totalCredits": null, "note": null, "source": "https://nust.edu.pk/admissions/undergraduates/list-of-ug-programmes-and-institutions/", "checked": "2026-12-30", "semesters": []},
+ {"slug": "be-information-security", "name": "BE Information Security", "level": "Bachelor", "offeredBy": "Military College of Signals (MCS), Rawalpindi", "catalogueYear": null, "totalCredits": null, "note": null, "source": "https://nust.edu.pk/admissions/undergraduates/list-of-ug-programmes-and-institutions/", "checked": "2026-12-30", "semesters": []},
+ {"slug": "geoinformatics-engineering", "name": "Geoinformatics Engineering", "level": "Bachelor", "offeredBy": "School of Civil and Environmental Engineering (SCEE), Islamabad", "catalogueYear": null, "totalCredits": null, "note": null, "source": "https://nust.edu.pk/admissions/undergraduates/list-of-ug-programmes-and-institutions/", "checked": "2026-12-30", "semesters": []},
+ {"slug": "energy-engineering", "name": "Energy Engineering", "level": "Bachelor", "offeredBy": "US-Pakistan Center for Advanced Studies in Energy (USPCAS-E)", "catalogueYear": null, "totalCredits": null, "note": null, "source": "https://nust.edu.pk/admissions/undergraduates/list-of-ug-programmes-and-institutions/", "checked": "2026-12-30", "semesters": []},
+ {"slug": "bs-computer-science", "name": "BS Computer Science", "level": "Bachelor", "offeredBy": "School of Electrical Engineering and Computer Science (SEECS), Islamabad; NUST Balochistan Campus (NBC), Quetta; Pakistan Navy Engineering College (PNEC), Karachi", "catalogueYear": null, "totalCredits": null, "note": null, "source": "https://nust.edu.pk/admissions/undergraduates/list-of-ug-programmes-and-institutions/", "checked": "2026-12-30", "semesters": []},
+ {"slug": "bs-data-science", "name": "BS Data Science", "level": "Bachelor", "offeredBy": "School of Electrical Engineering and Computer Science (SEECS), Islamabad", "catalogueYear": null, "totalCredits": null, "note": null, "source": "https://nust.edu.pk/admissions/undergraduates/list-of-ug-programmes-and-institutions/", "checked": "2026-12-30", "semesters": []},
+ {"slug": "bs-bioinformatics", "name": "BS Bioinformatics", "level": "Bachelor", "offeredBy": "School of Interdisciplinary Engineering & Sciences (SINES), Islamabad", "catalogueYear": null, "totalCredits": null, "note": null, "source": "https://nust.edu.pk/admissions/undergraduates/list-of-ug-programmes-and-institutions/", "checked": "2026-12-30", "semesters": []},
+ {"slug": "bs-artificial-intelligence", "name": "BS Artificial Intelligence", "level": "Bachelor", "offeredBy": "School of Electrical Engineering and Computer Science (SEECS), Islamabad; NUST Balochistan Campus (NBC), Quetta", "catalogueYear": null, "totalCredits": null, "note": null, "source": "https://nust.edu.pk/admissions/undergraduates/list-of-ug-programmes-and-institutions/", "checked": "2026-12-30", "semesters": []},
+ {"slug": "bachelor-of-business-administration", "name": "Bachelor of Business Administration", "level": "Bachelor", "offeredBy": "NUST Business School (NBS), Islamabad", "catalogueYear": null, "totalCredits": null, "note": null, "source": "https://nust.edu.pk/admissions/undergraduates/list-of-ug-programmes-and-institutions/", "checked": "2026-12-30", "semesters": []},
+ {"slug": "bs-accounting-and-finance", "name": "BS Accounting and Finance", "level": "Bachelor", "offeredBy": "NUST Business School (NBS), Islamabad", "catalogueYear": null, "totalCredits": null, "note": null, "source": "https://nbs.nust.edu.pk/programs/", "checked": "2026-12-30", "semesters": []},
+ {"slug": "bs-tourism-and-hospitality-management", "name": "BS Tourism and Hospitality Management", "level": "Bachelor", "offeredBy": "NUST Business School (NBS), Islamabad", "catalogueYear": null, "totalCredits": null, "note": null, "source": "https://nbs.nust.edu.pk/programs/", "checked": "2026-12-30", "semesters": []},
+ {"slug": "bs-economics", "name": "BS Economics", "level": "Bachelor", "offeredBy": "School of Social Sciences & Humanities (S3H), Islamabad", "catalogueYear": null, "totalCredits": null, "note": null, "source": "https://nust.edu.pk/admissions/undergraduates/list-of-ug-programmes-and-institutions/", "checked": "2026-12-30", "semesters": []},
+ {"slug": "bs-mass-communication", "name": "BS Mass Communication", "level": "Bachelor", "offeredBy": "School of Social Sciences & Humanities (S3H), Islamabad", "catalogueYear": null, "totalCredits": null, "note": null, "source": "https://nust.edu.pk/admissions/undergraduates/list-of-ug-programmes-and-institutions/", "checked": "2026-12-30", "semesters": []},
+ {"slug": "bs-psychology", "name": "BS Psychology", "level": "Bachelor", "offeredBy": "School of Social Sciences & Humanities (S3H), Islamabad", "catalogueYear": null, "totalCredits": null, "note": null, "source": "https://nust.edu.pk/admissions/undergraduates/list-of-ug-programmes-and-institutions/", "checked": "2026-12-30", "semesters": []},
+ {"slug": "bs-liberal-arts-and-humanities", "name": "BS Liberal Arts & Humanities", "level": "Bachelor", "offeredBy": "School of Social Sciences & Humanities (S3H), Islamabad", "catalogueYear": null, "totalCredits": null, "note": null, "source": "https://nust.edu.pk/admissions/undergraduates/list-of-ug-programmes-and-institutions/", "checked": "2026-12-30", "semesters": []},
+ {"slug": "bachelor-of-public-administration", "name": "Bachelor of Public Administration", "level": "Bachelor", "offeredBy": "Jinnah School of Public Policy & Leadership (JSPPL), Islamabad", "catalogueYear": null, "totalCredits": null, "note": null, "source": "https://nust.edu.pk/admissions/undergraduates/list-of-ug-programmes-and-institutions/", "checked": "2026-12-30", "semesters": []},
+ {"slug": "llb", "name": "LLB", "level": "Bachelor", "offeredBy": "NUST Law School (NLS), Islamabad", "catalogueYear": null, "totalCredits": null, "note": null, "source": "https://nust.edu.pk/admissions/undergraduates/list-of-ug-programmes-and-institutions/", "checked": "2026-12-30", "semesters": []},
+ {"slug": "bs-international-relations", "name": "BS International Relations", "level": "Bachelor", "offeredBy": "Centre for International Peace & Stability (CIPS), Islamabad", "catalogueYear": null, "totalCredits": null, "note": null, "source": "https://nust.edu.pk/admissions/undergraduates/list-of-ug-programmes-and-institutions/", "checked": "2026-12-30", "semesters": []},
+ {"slug": "bachelor-of-architecture", "name": "Bachelor of Architecture", "level": "Bachelor", "offeredBy": "School of Art, Design and Architecture (SADA), Islamabad", "catalogueYear": null, "totalCredits": null, "note": null, "source": "https://nust.edu.pk/admissions/undergraduates/list-of-ug-programmes-and-institutions/", "checked": "2026-12-30", "semesters": []},
+ {"slug": "bachelor-of-industrial-design", "name": "Bachelor of Industrial Design", "level": "Bachelor", "offeredBy": "School of Art, Design and Architecture (SADA), Islamabad", "catalogueYear": null, "totalCredits": null, "note": null, "source": "https://nust.edu.pk/admissions/undergraduates/list-of-ug-programmes-and-institutions/", "checked": "2026-12-30", "semesters": []},
+ {"slug": "bs-mathematics", "name": "BS Mathematics", "level": "Bachelor", "offeredBy": "School of Natural Sciences (SNS), Islamabad", "catalogueYear": null, "totalCredits": null, "note": null, "source": "https://nust.edu.pk/admissions/undergraduates/list-of-ug-programmes-and-institutions/", "checked": "2026-12-30", "semesters": []},
+ {"slug": "bs-physics", "name": "BS Physics", "level": "Bachelor", "offeredBy": "School of Natural Sciences (SNS), Islamabad", "catalogueYear": null, "totalCredits": null, "note": null, "source": "https://nust.edu.pk/admissions/undergraduates/list-of-ug-programmes-and-institutions/", "checked": "2026-12-30", "semesters": []},
+ {"slug": "bs-chemistry", "name": "BS Chemistry", "level": "Bachelor", "offeredBy": "School of Natural Sciences (SNS), Islamabad", "catalogueYear": null, "totalCredits": null, "note": null, "source": "https://nust.edu.pk/admissions/undergraduates/list-of-ug-programmes-and-institutions/", "checked": "2026-12-30", "semesters": []},
+ {"slug": "bs-biotechnology", "name": "BS Biotechnology", "level": "Bachelor", "offeredBy": "Atta Ur Rahman School of Applied Biosciences (ASAB), Islamabad", "catalogueYear": null, "totalCredits": null, "note": null, "source": "https://nust.edu.pk/admissions/undergraduates/list-of-ug-programmes-and-institutions/", "checked": "2026-12-30", "semesters": []},
+ {"slug": "bs-agriculture", "name": "BS Agriculture", "level": "Bachelor", "offeredBy": "Atta Ur Rahman School of Applied Biosciences (ASAB), Islamabad", "catalogueYear": null, "totalCredits": null, "note": null, "source": "https://nust.edu.pk/admissions/undergraduates/list-of-ug-programmes-and-institutions/", "checked": "2026-12-30", "semesters": []},
+ {"slug": "bs-environmental-science", "name": "BS Environmental Science", "level": "Bachelor", "offeredBy": "School of Civil and Environmental Engineering (SCEE), Islamabad", "catalogueYear": null, "totalCredits": null, "note": null, "source": "https://nust.edu.pk/admissions/undergraduates/list-of-ug-programmes-and-institutions/", "checked": "2026-12-30", "semesters": []},
+ {"slug": "bs-robotics-and-ai", "name": "BS Robotics & AI", "level": "Bachelor", "offeredBy": "School of Mechanical and Manufacturing Engineering (SMME), Islamabad; College of Electrical and Mechanical Engineering (CEME), Rawalpindi", "catalogueYear": null, "totalCredits": null, "note": null, "source": "https://nust.edu.pk/admissions/undergraduates/list-of-ug-programmes-and-institutions/", "checked": "2026-12-30", "semesters": []},
+ {"slug": "bs-food-science-and-technology", "name": "BS Food Science and Technology", "level": "Bachelor", "offeredBy": "Atta Ur Rahman School of Applied Biosciences (ASAB), Islamabad", "catalogueYear": null, "totalCredits": null, "note": null, "source": "https://nust.edu.pk/admissions/undergraduates/list-of-ug-programmes-and-institutions/", "checked": "2026-12-30", "semesters": []},
+ {"slug": "ms-information-technology", "name": "MS Information Technology", "level": "Master", "offeredBy": "School of Electrical Engineering and Computer Science (SEECS), Islamabad", "catalogueYear": null, "totalCredits": null, "note": null, "source": "https://seecs.nust.edu.pk/programs/", "checked": "2026-12-30", "semesters": []},
+ {"slug": "ms-computer-science", "name": "MS Computer Science", "level": "Master", "offeredBy": "School of Electrical Engineering and Computer Science (SEECS), Islamabad; Military College of Signals (MCS), Rawalpindi; NUST Balochistan Campus (NBC), Quetta", "catalogueYear": null, "totalCredits": null, "note": null, "source": "https://seecs.nust.edu.pk/programs/", "checked": "2026-12-30", "semesters": []},
+ {"slug": "ms-innovative-technologies-in-learning", "name": "MS Innovative Technologies in Learning", "level": "Master", "offeredBy": "School of Electrical Engineering and Computer Science (SEECS), Islamabad; School of Social Sciences & Humanities (S3H), Islamabad", "catalogueYear": null, "totalCredits": null, "note": null, "source": "https://seecs.nust.edu.pk/programs/", "checked": "2026-12-30", "semesters": []},
+ {"slug": "ms-electrical-engineering", "name": "MS Electrical Engineering", "level": "Master", "offeredBy": "School of Electrical Engineering and Computer Science (SEECS), Islamabad; College of Electrical and Mechanical Engineering (CEME), Rawalpindi; US-Pakistan Center for Advanced Studies in Energy (USPCAS-E); Military College of Signals (MCS), Rawalpindi; College of Aeronautical Engineering (CAE), Risalpur; Pakistan Navy Engineering College (PNEC), Karachi", "catalogueYear": null, "totalCredits": null, "note": null, "source": "https://seecs.nust.edu.pk/programs/", "checked": "2026-12-30", "semesters": []},
+ {"slug": "ms-information-security", "name": "MS Information Security", "level": "Master", "offeredBy": "School of Electrical Engineering and Computer Science (SEECS), Islamabad; Military College of Signals (MCS), Rawalpindi", "catalogueYear": null, "totalCredits": null, "note": null, "source": "https://seecs.nust.edu.pk/programs/", "checked": "2026-12-30", "semesters": []},
+ {"slug": "ms-data-science", "name": "MS Data Science", "level": "Master", "offeredBy": "School of Electrical Engineering and Computer Science (SEECS), Islamabad", "catalogueYear": null, "totalCredits": null, "note": null, "source": "https://seecs.nust.edu.pk/programs/", "checked": "2026-12-30", "semesters": []},
+ {"slug": "ms-artificial-intelligence", "name": "MS Artificial Intelligence", "level": "Master", "offeredBy": "School of Electrical Engineering and Computer Science (SEECS), Islamabad; College of Electrical and Mechanical Engineering (CEME), Rawalpindi; Pakistan Navy Engineering College (PNEC), Karachi", "catalogueYear": null, "totalCredits": null, "note": null, "source": "https://seecs.nust.edu.pk/programs/", "checked": "2026-12-30", "semesters": []},
+ {"slug": "ms-ai-and-autonomous-systems", "name": "MS AI & Autonomous Systems", "level": "Master", "offeredBy": "School of Electrical Engineering and Computer Science (SEECS), Islamabad", "catalogueYear": null, "totalCredits": null, "note": null, "source": "https://seecs.nust.edu.pk/programs/", "checked": "2026-12-30", "semesters": []},
+ {"slug": "phd-information-technology", "name": "PhD Information Technology", "level": "Doctorate", "offeredBy": "School of Electrical Engineering and Computer Science (SEECS), Islamabad", "catalogueYear": null, "totalCredits": null, "note": null, "source": "https://seecs.nust.edu.pk/programs/", "checked": "2026-12-30", "semesters": []},
+ {"slug": "phd-electrical-engineering", "name": "PhD Electrical Engineering", "level": "Doctorate", "offeredBy": "School of Electrical Engineering and Computer Science (SEECS), Islamabad; College of Electrical and Mechanical Engineering (CEME), Rawalpindi; US-Pakistan Center for Advanced Studies in Energy (USPCAS-E); Military College of Signals (MCS), Rawalpindi; College of Aeronautical Engineering (CAE), Risalpur; Pakistan Navy Engineering College (PNEC), Karachi", "catalogueYear": null, "totalCredits": null, "note": null, "source": "https://seecs.nust.edu.pk/programs/", "checked": "2026-12-30", "semesters": []},
+ {"slug": "phd-information-security", "name": "PhD Information Security", "level": "Doctorate", "offeredBy": "School of Electrical Engineering and Computer Science (SEECS), Islamabad; Military College of Signals (MCS), Rawalpindi", "catalogueYear": null, "totalCredits": null, "note": null, "source": "https://seecs.nust.edu.pk/programs/", "checked": "2026-12-30", "semesters": []},
+ {"slug": "phd-computer-science", "name": "PhD Computer Science", "level": "Doctorate", "offeredBy": "School of Electrical Engineering and Computer Science (SEECS), Islamabad; Military College of Signals (MCS), Rawalpindi; NUST Balochistan Campus (NBC), Quetta", "catalogueYear": null, "totalCredits": null, "note": null, "source": "https://seecs.nust.edu.pk/programs/", "checked": "2026-12-30", "semesters": []},
+ {"slug": "phd-artificial-intelligence", "name": "PhD Artificial Intelligence", "level": "Doctorate", "offeredBy": "School of Electrical Engineering and Computer Science (SEECS), Islamabad; College of Electrical and Mechanical Engineering (CEME), Rawalpindi", "catalogueYear": null, "totalCredits": null, "note": null, "source": "https://seecs.nust.edu.pk/programs/", "checked": "2026-12-30", "semesters": []},
+ {"slug": "phd-ai-and-autonomous-systems", "name": "PhD AI & Autonomous Systems", "level": "Doctorate", "offeredBy": "School of Electrical Engineering and Computer Science (SEECS), Islamabad", "catalogueYear": null, "totalCredits": null, "note": null, "source": "https://seecs.nust.edu.pk/programs/", "checked": "2026-12-30", "semesters": []},
+ {"slug": "ms-construction-engineering-and-management", "name": "MS Construction Engineering and Management", "level": "Master", "offeredBy": "School of Civil and Environmental Engineering (SCEE), Islamabad; Military College of Engineering (MCE), Risalpur", "catalogueYear": null, "totalCredits": null, "note": null, "source": "https://scee.nust.edu.pk/programs/", "checked": "2026-12-30", "semesters": []},
+ {"slug": "ms-urban-and-regional-planning", "name": "MS Urban & Regional Planning", "level": "Master", "offeredBy": "School of Civil and Environmental Engineering (SCEE), Islamabad", "catalogueYear": null, "totalCredits": null, "note": null, "source": "https://scee.nust.edu.pk/programs/", "checked": "2026-12-30", "semesters": []},
+ {"slug": "ms-remote-sensing-and-geographical-information-systems", "name": "MS Remote Sensing and Geographical Information Systems", "level": "Master", "offeredBy": "School of Civil and Environmental Engineering (SCEE), Islamabad", "catalogueYear": null, "totalCredits": null, "note": null, "source": "https://scee.nust.edu.pk/programs/", "checked": "2026-12-30", "semesters": []},
+ {"slug": "ms-environmental-engineering", "name": "MS Environmental Engineering", "level": "Master", "offeredBy": "School of Civil and Environmental Engineering (SCEE), Islamabad", "catalogueYear": null, "totalCredits": null, "note": null, "source": "https://scee.nust.edu.pk/programs/", "checked": "2026-12-30", "semesters": []},
+ {"slug": "ms-environmental-science", "name": "MS Environmental Science", "level": "Master", "offeredBy": "School of Civil and Environmental Engineering (SCEE), Islamabad", "catalogueYear": null, "totalCredits": null, "note": null, "source": "https://scee.nust.edu.pk/programs/", "checked": "2026-12-30", "semesters": []},
+ {"slug": "ms-structural-engineering", "name": "MS Structural Engineering", "level": "Master", "offeredBy": "School of Civil and Environmental Engineering (SCEE), Islamabad", "catalogueYear": null, "totalCredits": null, "note": null, "source": "https://scee.nust.edu.pk/programs/", "checked": "2026-12-30", "semesters": []},
+ {"slug": "ms-transportation-engineering", "name": "MS Transportation Engineering", "level": "Master", "offeredBy": "School of Civil and Environmental Engineering (SCEE), Islamabad", "catalogueYear": null, "totalCredits": null, "note": null, "source": "https://scee.nust.edu.pk/programs/", "checked": "2026-12-30", "semesters": []},
+ {"slug": "ms-geotechnical-engineering", "name": "MS Geotechnical Engineering", "level": "Master", "offeredBy": "School of Civil and Environmental Engineering (SCEE), Islamabad", "catalogueYear": null, "totalCredits": null, "note": null, "source": "https://scee.nust.edu.pk/programs/", "checked": "2026-12-30", "semesters": []},
+ {"slug": "ms-water-resources-and-hydropower-engineering", "name": "MS Water Resources and Hydropower Engineering", "level": "Master", "offeredBy": "School of Civil and Environmental Engineering (SCEE), Islamabad", "catalogueYear": null, "totalCredits": null, "note": null, "source": "https://scee.nust.edu.pk/programs/", "checked": "2026-12-30", "semesters": []},
+ {"slug": "phd-construction-engineering-and-management", "name": "PhD Construction Engineering and Management", "level": "Doctorate", "offeredBy": "School of Civil and Environmental Engineering (SCEE), Islamabad; Military College of Engineering (MCE), Risalpur", "catalogueYear": null, "totalCredits": null, "note": null, "source": "https://scee.nust.edu.pk/programs/", "checked": "2026-12-30", "semesters": []},
+ {"slug": "phd-urban-and-regional-planning", "name": "PhD Urban & Regional Planning", "level": "Doctorate", "offeredBy": "School of Civil and Environmental Engineering (SCEE), Islamabad", "catalogueYear": null, "totalCredits": null, "note": null, "source": "https://scee.nust.edu.pk/programs/", "checked": "2026-12-30", "semesters": []},
+ {"slug": "phd-remote-sensing-and-geographical-information-systems", "name": "PhD Remote Sensing and Geographical Information Systems", "level": "Doctorate", "offeredBy": "School of Civil and Environmental Engineering (SCEE), Islamabad", "catalogueYear": null, "totalCredits": null, "note": null, "source": "https://scee.nust.edu.pk/programs/", "checked": "2026-12-30", "semesters": []},
+ {"slug": "phd-environmental-engineering", "name": "PhD Environmental Engineering", "level": "Doctorate", "offeredBy": "School of Civil and Environmental Engineering (SCEE), Islamabad", "catalogueYear": null, "totalCredits": null, "note": null, "source": "https://scee.nust.edu.pk/programs/", "checked": "2026-12-30", "semesters": []},
+ {"slug": "phd-environmental-science", "name": "PhD Environmental Science", "level": "Doctorate", "offeredBy": "School of Civil and Environmental Engineering (SCEE), Islamabad", "catalogueYear": null, "totalCredits": null, "note": null, "source": "https://scee.nust.edu.pk/programs/", "checked": "2026-12-30", "semesters": []},
+ {"slug": "phd-structural-engineering", "name": "PhD Structural Engineering", "level": "Doctorate", "offeredBy": "School of Civil and Environmental Engineering (SCEE), Islamabad", "catalogueYear": null, "totalCredits": null, "note": null, "source": "https://scee.nust.edu.pk/programs/", "checked": "2026-12-30", "semesters": []},
+ {"slug": "phd-transportation-engineering", "name": "PhD Transportation Engineering", "level": "Doctorate", "offeredBy": "School of Civil and Environmental Engineering (SCEE), Islamabad", "catalogueYear": null, "totalCredits": null, "note": null, "source": "https://scee.nust.edu.pk/programs/", "checked": "2026-12-30", "semesters": []},
+ {"slug": "phd-geotechnical-engineering", "name": "PhD Geotechnical Engineering", "level": "Doctorate", "offeredBy": "School of Civil and Environmental Engineering (SCEE), Islamabad", "catalogueYear": null, "totalCredits": null, "note": null, "source": "https://scee.nust.edu.pk/programs/", "checked": "2026-12-30", "semesters": []},
+ {"slug": "phd-water-resources-and-hydropower-engineering", "name": "PhD Water Resources and Hydropower Engineering", "level": "Doctorate", "offeredBy": "School of Civil and Environmental Engineering (SCEE), Islamabad", "catalogueYear": null, "totalCredits": null, "note": null, "source": "https://scee.nust.edu.pk/programs/", "checked": "2026-12-30", "semesters": []},
+ {"slug": "mbbs", "name": "MBBS", "level": "Bachelor", "offeredBy": "NUST School of Health Sciences (NSHS), Islamabad", "catalogueYear": null, "totalCredits": null, "note": null, "source": "https://nust.edu.pk/wp-content/uploads/2020/03/MARCOMS-PROSPECTUS-2025-V.5.0-04032025_compressed.pdf", "checked": "2026-12-30", "semesters": []},
+ {"slug": "bs-human-nutrition-and-dietetics", "name": "BS Human Nutrition and Dietetics", "level": "Bachelor", "offeredBy": "NUST School of Health Sciences (NSHS), Islamabad", "catalogueYear": null, "totalCredits": null, "note": null, "source": "https://nust.edu.pk/wp-content/uploads/2020/03/MARCOMS-PROSPECTUS-2025-V.5.0-04032025_compressed.pdf", "checked": "2026-12-30", "semesters": []},
+ {"slug": "bs-english-language-and-literature", "name": "BS English (Language and Literature)", "level": "Bachelor", "offeredBy": "NUST Balochistan Campus (NBC), Quetta", "catalogueYear": null, "totalCredits": null, "note": null, "source": "https://nust.edu.pk/wp-content/uploads/2020/03/MARCOMS-PROSPECTUS-2025-V.5.0-04032025_compressed.pdf", "checked": "2026-12-30", "semesters": []},
+ {"slug": "ms-materials-and-surface-engineering", "name": "MS Materials and Surface Engineering", "level": "Master", "offeredBy": "School of Chemical and Materials Engineering (SCME), Islamabad", "catalogueYear": null, "totalCredits": null, "note": null, "source": "https://scme.nust.edu.pk/programs/", "checked": "2026-12-30", "semesters": []},
+ {"slug": "ms-chemical-engineering", "name": "MS Chemical Engineering", "level": "Master", "offeredBy": "School of Chemical and Materials Engineering (SCME), Islamabad", "catalogueYear": null, "totalCredits": null, "note": null, "source": "https://scme.nust.edu.pk/programs/", "checked": "2026-12-30", "semesters": []},
+ {"slug": "ms-nanoscience-and-engineering", "name": "MS Nanoscience & Engineering", "level": "Master", "offeredBy": "School of Chemical and Materials Engineering (SCME), Islamabad", "catalogueYear": null, "totalCredits": null, "note": null, "source": "https://scme.nust.edu.pk/programs/", "checked": "2026-12-30", "semesters": []},
+ {"slug": "phd-materials-and-surface-engineering", "name": "PhD Materials and Surface Engineering", "level": "Doctorate", "offeredBy": "School of Chemical and Materials Engineering (SCME), Islamabad", "catalogueYear": null, "totalCredits": null, "note": null, "source": "https://scme.nust.edu.pk/programs/", "checked": "2026-12-30", "semesters": []},
+ {"slug": "phd-chemical-engineering", "name": "PhD Chemical Engineering", "level": "Doctorate", "offeredBy": "School of Chemical and Materials Engineering (SCME), Islamabad", "catalogueYear": null, "totalCredits": null, "note": null, "source": "https://scme.nust.edu.pk/programs/", "checked": "2026-12-30", "semesters": []},
+ {"slug": "phd-nanoscience-and-engineering", "name": "PhD Nanoscience & Engineering", "level": "Doctorate", "offeredBy": "School of Chemical and Materials Engineering (SCME), Islamabad", "catalogueYear": null, "totalCredits": null, "note": null, "source": "https://scme.nust.edu.pk/programs/", "checked": "2026-12-30", "semesters": []},
+ {"slug": "masters-in-business-administration-mba", "name": "Masters in Business Administration (MBA)", "level": "Master", "offeredBy": "NUST Business School (NBS), Islamabad", "catalogueYear": null, "totalCredits": null, "note": null, "source": "https://nbs.nust.edu.pk/programs/", "checked": "2026-12-30", "semesters": []},
+ {"slug": "executive-mba", "name": "Executive MBA", "level": "Master", "offeredBy": "NUST Business School (NBS), Islamabad", "catalogueYear": null, "totalCredits": null, "note": null, "source": "https://nbs.nust.edu.pk/programs/", "checked": "2026-12-30", "semesters": []},
+ {"slug": "ms-human-resource-management", "name": "MS Human Resource Management", "level": "Master", "offeredBy": "NUST Business School (NBS), Islamabad", "catalogueYear": null, "totalCredits": null, "note": null, "source": "https://nbs.nust.edu.pk/programs/", "checked": "2026-12-30", "semesters": []},
+ {"slug": "ms-innovation-and-entrepreneurship", "name": "MS Innovation and Entrepreneurship", "level": "Master", "offeredBy": "NUST Business School (NBS), Islamabad", "catalogueYear": null, "totalCredits": null, "note": null, "source": "https://nbs.nust.edu.pk/programs/", "checked": "2026-12-30", "semesters": []},
+ {"slug": "ms-logistics-and-supply-chain-management", "name": "MS Logistics & Supply Chain Management", "level": "Master", "offeredBy": "NUST Business School (NBS), Islamabad", "catalogueYear": null, "totalCredits": null, "note": null, "source": "https://nbs.nust.edu.pk/programs/", "checked": "2026-12-30", "semesters": []},
+ {"slug": "ms-marketing", "name": "MS Marketing", "level": "Master", "offeredBy": "NUST Business School (NBS), Islamabad", "catalogueYear": null, "totalCredits": null, "note": null, "source": "https://nbs.nust.edu.pk/programs/", "checked": "2026-12-30", "semesters": []},
+ {"slug": "phd-business-administration", "name": "PhD Business Administration", "level": "Doctorate", "offeredBy": "NUST Business School (NBS), Islamabad", "catalogueYear": null, "totalCredits": null, "note": null, "source": "https://nbs.nust.edu.pk/programs/", "checked": "2026-12-30", "semesters": []},
+ {"slug": "ms-mathematics", "name": "MS Mathematics", "level": "Master", "offeredBy": "School of Natural Sciences (SNS), Islamabad; Military College of Engineering (MCE), Risalpur", "catalogueYear": null, "totalCredits": null, "note": null, "source": "https://sns.nust.edu.pk/programs/", "checked": "2026-12-30", "semesters": []},
+ {"slug": "ms-physics", "name": "MS Physics", "level": "Master", "offeredBy": "School of Natural Sciences (SNS), Islamabad", "catalogueYear": null, "totalCredits": null, "note": null, "source": "https://sns.nust.edu.pk/programs/", "checked": "2026-12-30", "semesters": []},
+ {"slug": "ms-chemistry", "name": "MS Chemistry", "level": "Master", "offeredBy": "School of Natural Sciences (SNS), Islamabad", "catalogueYear": null, "totalCredits": null, "note": null, "source": "https://sns.nust.edu.pk/programs/", "checked": "2026-12-30", "semesters": []},
+ {"slug": "ms-statistics-with-data-science", "name": "MS Statistics with Data Science", "level": "Master", "offeredBy": "School of Natural Sciences (SNS), Islamabad", "catalogueYear": null, "totalCredits": null, "note": null, "source": "https://sns.nust.edu.pk/programs/", "checked": "2026-12-30", "semesters": []},
+ {"slug": "phd-mathematics", "name": "PhD Mathematics", "level": "Doctorate", "offeredBy": "School of Natural Sciences (SNS), Islamabad; Military College of Engineering (MCE), Risalpur", "catalogueYear": null, "totalCredits": null, "note": null, "source": "https://sns.nust.edu.pk/programs/", "checked": "2026-12-30", "semesters": []},
+ {"slug": "phd-physics", "name": "PhD Physics", "level": "Doctorate", "offeredBy": "School of Natural Sciences (SNS), Islamabad", "catalogueYear": null, "totalCredits": null, "note": null, "source": "https://sns.nust.edu.pk/programs/", "checked": "2026-12-30", "semesters": []},
+ {"slug": "phd-chemistry", "name": "PhD Chemistry", "level": "Doctorate", "offeredBy": "School of Natural Sciences (SNS), Islamabad", "catalogueYear": null, "totalCredits": null, "note": null, "source": "https://sns.nust.edu.pk/programs/", "checked": "2026-12-30", "semesters": []},
+ {"slug": "phd-statistics", "name": "PhD Statistics", "level": "Doctorate", "offeredBy": "School of Natural Sciences (SNS), Islamabad", "catalogueYear": null, "totalCredits": null, "note": null, "source": "https://sns.nust.edu.pk/programs/", "checked": "2026-12-30", "semesters": []},
+ {"slug": "masters-in-architectural-design", "name": "Masters in Architectural Design", "level": "Master", "offeredBy": "School of Art, Design and Architecture (SADA), Islamabad", "catalogueYear": null, "totalCredits": null, "note": null, "source": "https://sada.nust.edu.pk/programs/", "checked": "2026-12-30", "semesters": []},
+ {"slug": "ms-career-counseling-and-education", "name": "MS Career Counseling and Education", "level": "Master", "offeredBy": "School of Social Sciences & Humanities (S3H), Islamabad", "catalogueYear": null, "totalCredits": null, "note": null, "source": "https://s3h.nust.edu.pk/programs/", "checked": "2026-12-30", "semesters": []},
+ {"slug": "ms-economics", "name": "MS Economics", "level": "Master", "offeredBy": "School of Social Sciences & Humanities (S3H), Islamabad", "catalogueYear": null, "totalCredits": null, "note": null, "source": "https://s3h.nust.edu.pk/programs/", "checked": "2026-12-30", "semesters": []},
+ {"slug": "ms-clinical-psychology", "name": "MS Clinical Psychology", "level": "Master", "offeredBy": "School of Social Sciences & Humanities (S3H), Islamabad", "catalogueYear": null, "totalCredits": null, "note": null, "source": "https://s3h.nust.edu.pk/programs/", "checked": "2026-12-30", "semesters": []},
+ {"slug": "ms-mass-communication", "name": "MS Mass Communication", "level": "Master", "offeredBy": "School of Social Sciences & Humanities (S3H), Islamabad", "catalogueYear": null, "totalCredits": null, "note": null, "source": "https://s3h.nust.edu.pk/programs/", "checked": "2026-12-30", "semesters": []},
+ {"slug": "ms-development-studies", "name": "MS Development Studies", "level": "Master", "offeredBy": "School of Social Sciences & Humanities (S3H), Islamabad", "catalogueYear": null, "totalCredits": null, "note": null, "source": "https://s3h.nust.edu.pk/programs/", "checked": "2026-12-30", "semesters": []},
+ {"slug": "ms-governance-and-public-policy", "name": "MS Governance & Public Policy", "level": "Master", "offeredBy": "School of Social Sciences & Humanities (S3H), Islamabad", "catalogueYear": null, "totalCredits": null, "note": null, "source": "https://s3h.nust.edu.pk/programs/", "checked": "2026-12-30", "semesters": []},
+ {"slug": "phd-psychology", "name": "PhD Psychology", "level": "Doctorate", "offeredBy": "School of Social Sciences & Humanities (S3H), Islamabad", "catalogueYear": null, "totalCredits": null, "note": null, "source": "https://s3h.nust.edu.pk/programs/", "checked": "2026-12-30", "semesters": []},
+ {"slug": "phd-economics", "name": "PhD Economics", "level": "Doctorate", "offeredBy": "School of Social Sciences & Humanities (S3H), Islamabad", "catalogueYear": null, "totalCredits": null, "note": null, "source": "https://s3h.nust.edu.pk/programs/", "checked": "2026-12-30", "semesters": []},
+ {"slug": "phd-development-studies", "name": "PhD Development Studies", "level": "Doctorate", "offeredBy": "School of Social Sciences & Humanities (S3H), Islamabad", "catalogueYear": null, "totalCredits": null, "note": null, "source": "https://s3h.nust.edu.pk/programs/", "checked": "2026-12-30", "semesters": []},
+ {"slug": "ms-mechanical-engineering", "name": "MS Mechanical Engineering", "level": "Master", "offeredBy": "College of Electrical and Mechanical Engineering (CEME), Rawalpindi; School of Mechanical and Manufacturing Engineering (SMME), Islamabad; College of Aeronautical Engineering (CAE), Risalpur; Pakistan Navy Engineering College (PNEC), Karachi", "catalogueYear": null, "totalCredits": null, "note": null, "source": "https://ceme.nust.edu.pk/programs/", "checked": "2026-12-30", "semesters": []},
+ {"slug": "ms-computer-engineering", "name": "MS Computer Engineering", "level": "Master", "offeredBy": "College of Electrical and Mechanical Engineering (CEME), Rawalpindi", "catalogueYear": null, "totalCredits": null, "note": null, "source": "https://ceme.nust.edu.pk/programs/", "checked": "2026-12-30", "semesters": []},
+ {"slug": "ms-mechatronics-engineering", "name": "MS Mechatronics Engineering", "level": "Master", "offeredBy": "College of Electrical and Mechanical Engineering (CEME), Rawalpindi", "catalogueYear": null, "totalCredits": null, "note": null, "source": "https://ceme.nust.edu.pk/programs/", "checked": "2026-12-30", "semesters": []},
+ {"slug": "ms-engineering-management", "name": "MS Engineering Management", "level": "Master", "offeredBy": "College of Electrical and Mechanical Engineering (CEME), Rawalpindi; College of Aeronautical Engineering (CAE), Risalpur", "catalogueYear": null, "totalCredits": null, "note": null, "source": "https://ceme.nust.edu.pk/programs/", "checked": "2026-12-30", "semesters": []},
+ {"slug": "ms-software-engineering", "name": "MS Software Engineering", "level": "Master", "offeredBy": "College of Electrical and Mechanical Engineering (CEME), Rawalpindi; Military College of Signals (MCS), Rawalpindi", "catalogueYear": null, "totalCredits": null, "note": null, "source": "https://ceme.nust.edu.pk/programs/", "checked": "2026-12-30", "semesters": []},
+ {"slug": "ms-applied-mathematics", "name": "MS Applied Mathematics", "level": "Master", "offeredBy": "College of Electrical and Mechanical Engineering (CEME), Rawalpindi", "catalogueYear": null, "totalCredits": null, "note": null, "source": "https://ceme.nust.edu.pk/programs/", "checked": "2026-12-30", "semesters": []},
+ {"slug": "phd-mechanical-engineering", "name": "PhD Mechanical Engineering", "level": "Doctorate", "offeredBy": "College of Electrical and Mechanical Engineering (CEME), Rawalpindi; School of Mechanical and Manufacturing Engineering (SMME), Islamabad; College of Aeronautical Engineering (CAE), Risalpur; Pakistan Navy Engineering College (PNEC), Karachi", "catalogueYear": null, "totalCredits": null, "note": null, "source": "https://ceme.nust.edu.pk/programs/", "checked": "2026-12-30", "semesters": []},
+ {"slug": "phd-computer-engineering", "name": "PhD Computer Engineering", "level": "Doctorate", "offeredBy": "College of Electrical and Mechanical Engineering (CEME), Rawalpindi", "catalogueYear": null, "totalCredits": null, "note": null, "source": "https://ceme.nust.edu.pk/programs/", "checked": "2026-12-30", "semesters": []},
+ {"slug": "phd-mechatronics-engineering", "name": "PhD Mechatronics Engineering", "level": "Doctorate", "offeredBy": "College of Electrical and Mechanical Engineering (CEME), Rawalpindi", "catalogueYear": null, "totalCredits": null, "note": null, "source": "https://ceme.nust.edu.pk/programs/", "checked": "2026-12-30", "semesters": []},
+ {"slug": "phd-engineering-management", "name": "PhD Engineering Management", "level": "Doctorate", "offeredBy": "College of Electrical and Mechanical Engineering (CEME), Rawalpindi", "catalogueYear": null, "totalCredits": null, "note": null, "source": "https://ceme.nust.edu.pk/programs/", "checked": "2026-12-30", "semesters": []},
+ {"slug": "phd-software-engineering", "name": "PhD Software Engineering", "level": "Doctorate", "offeredBy": "College of Electrical and Mechanical Engineering (CEME), Rawalpindi; Military College of Signals (MCS), Rawalpindi", "catalogueYear": null, "totalCredits": null, "note": null, "source": "https://ceme.nust.edu.pk/programs/", "checked": "2026-12-30", "semesters": []},
+ {"slug": "phd-applied-mathematics", "name": "PhD Applied Mathematics", "level": "Doctorate", "offeredBy": "College of Electrical and Mechanical Engineering (CEME), Rawalpindi", "catalogueYear": null, "totalCredits": null, "note": null, "source": "https://ceme.nust.edu.pk/programs/", "checked": "2026-12-30", "semesters": []},
+ {"slug": "ms-biomedical-engineering", "name": "MS Biomedical Engineering", "level": "Master", "offeredBy": "School of Mechanical and Manufacturing Engineering (SMME), Islamabad", "catalogueYear": null, "totalCredits": null, "note": null, "source": "https://smme.nust.edu.pk/programs/", "checked": "2026-12-30", "semesters": []},
+ {"slug": "ms-biomedical-sciences", "name": "MS Biomedical Sciences", "level": "Master", "offeredBy": "School of Mechanical and Manufacturing Engineering (SMME), Islamabad", "catalogueYear": null, "totalCredits": null, "note": null, "source": "https://smme.nust.edu.pk/programs/", "checked": "2026-12-30", "semesters": []},
+ {"slug": "ms-design-and-manufacturing-engineering", "name": "MS Design and Manufacturing Engineering", "level": "Master", "offeredBy": "School of Mechanical and Manufacturing Engineering (SMME), Islamabad", "catalogueYear": null, "totalCredits": null, "note": null, "source": "https://smme.nust.edu.pk/programs/", "checked": "2026-12-30", "semesters": []},
+ {"slug": "ms-robotics-and-artificial-intelligence-engineering", "name": "MS Robotics and Artificial Intelligence Engineering", "level": "Master", "offeredBy": "School of Mechanical and Manufacturing Engineering (SMME), Islamabad", "catalogueYear": null, "totalCredits": null, "note": null, "source": "https://smme.nust.edu.pk/programs/", "checked": "2026-12-30", "semesters": []},
+ {"slug": "phd-biomedical-engineering", "name": "PhD Biomedical Engineering", "level": "Doctorate", "offeredBy": "School of Mechanical and Manufacturing Engineering (SMME), Islamabad", "catalogueYear": null, "totalCredits": null, "note": null, "source": "https://smme.nust.edu.pk/programs/", "checked": "2026-12-30", "semesters": []},
+ {"slug": "phd-biomedical-sciences", "name": "PhD Biomedical Sciences", "level": "Doctorate", "offeredBy": "School of Mechanical and Manufacturing Engineering (SMME), Islamabad", "catalogueYear": null, "totalCredits": null, "note": null, "source": "https://smme.nust.edu.pk/programs/", "checked": "2026-12-30", "semesters": []},
+ {"slug": "phd-design-and-manufacturing-engineering", "name": "PhD Design and Manufacturing Engineering", "level": "Doctorate", "offeredBy": "School of Mechanical and Manufacturing Engineering (SMME), Islamabad", "catalogueYear": null, "totalCredits": null, "note": null, "source": "https://smme.nust.edu.pk/programs/", "checked": "2026-12-30", "semesters": []},
+ {"slug": "phd-robotics-and-artificial-intelligence-engineering", "name": "PhD Robotics and Artificial Intelligence Engineering", "level": "Doctorate", "offeredBy": "School of Mechanical and Manufacturing Engineering (SMME), Islamabad", "catalogueYear": null, "totalCredits": null, "note": null, "source": "https://smme.nust.edu.pk/programs/", "checked": "2026-12-30", "semesters": []},
+ {"slug": "ms-computational-science-and-engineering", "name": "MS Computational Science and Engineering", "level": "Master", "offeredBy": "School of Interdisciplinary Engineering & Sciences (SINES), Islamabad", "catalogueYear": null, "totalCredits": null, "note": null, "source": "https://nust.edu.pk/wp-content/uploads/2020/03/MARCOMS-PROSPECTUS-2025-V.5.0-04032025_compressed.pdf", "checked": "2026-12-30", "semesters": []},
+ {"slug": "ms-systems-engineering", "name": "MS Systems Engineering", "level": "Master", "offeredBy": "School of Interdisciplinary Engineering & Sciences (SINES), Islamabad", "catalogueYear": null, "totalCredits": null, "note": null, "source": "https://nust.edu.pk/wp-content/uploads/2020/03/MARCOMS-PROSPECTUS-2025-V.5.0-04032025_compressed.pdf", "checked": "2026-12-30", "semesters": []},
+ {"slug": "ms-bioinformatics", "name": "MS Bioinformatics", "level": "Master", "offeredBy": "School of Interdisciplinary Engineering & Sciences (SINES), Islamabad", "catalogueYear": null, "totalCredits": null, "note": null, "source": "https://nust.edu.pk/wp-content/uploads/2020/03/MARCOMS-PROSPECTUS-2025-V.5.0-04032025_compressed.pdf", "checked": "2026-12-30", "semesters": []},
+ {"slug": "ms-climate-change-and-sustainable-development", "name": "MS Climate Change & Sustainable Development", "level": "Master", "offeredBy": "School of Interdisciplinary Engineering & Sciences (SINES), Islamabad", "catalogueYear": null, "totalCredits": null, "note": null, "source": "https://nust.edu.pk/wp-content/uploads/2020/03/MARCOMS-PROSPECTUS-2025-V.5.0-04032025_compressed.pdf", "checked": "2026-12-30", "semesters": []},
+ {"slug": "phd-computational-science-and-engineering", "name": "PhD Computational Science and Engineering", "level": "Doctorate", "offeredBy": "School of Interdisciplinary Engineering & Sciences (SINES), Islamabad", "catalogueYear": null, "totalCredits": null, "note": null, "source": "https://nust.edu.pk/wp-content/uploads/2020/03/MARCOMS-PROSPECTUS-2025-V.5.0-04032025_compressed.pdf", "checked": "2026-12-30", "semesters": []},
+ {"slug": "phd-bioinformatics", "name": "PhD Bioinformatics", "level": "Doctorate", "offeredBy": "School of Interdisciplinary Engineering & Sciences (SINES), Islamabad", "catalogueYear": null, "totalCredits": null, "note": null, "source": "https://nust.edu.pk/wp-content/uploads/2020/03/MARCOMS-PROSPECTUS-2025-V.5.0-04032025_compressed.pdf", "checked": "2026-12-30", "semesters": []},
+ {"slug": "phd-climate-change-and-sustainable-development", "name": "PhD Climate Change & Sustainable Development", "level": "Doctorate", "offeredBy": "School of Interdisciplinary Engineering & Sciences (SINES), Islamabad", "catalogueYear": null, "totalCredits": null, "note": null, "source": "https://nust.edu.pk/wp-content/uploads/2020/03/MARCOMS-PROSPECTUS-2025-V.5.0-04032025_compressed.pdf", "checked": "2026-12-30", "semesters": []},
+ {"slug": "ms-healthcare-biotechnology", "name": "MS Healthcare Biotechnology", "level": "Master", "offeredBy": "Atta Ur Rahman School of Applied Biosciences (ASAB), Islamabad", "catalogueYear": null, "totalCredits": null, "note": null, "source": "https://nust.edu.pk/wp-content/uploads/2020/03/MARCOMS-PROSPECTUS-2025-V.5.0-04032025_compressed.pdf", "checked": "2026-12-30", "semesters": []},
+ {"slug": "ms-industrial-biotechnology", "name": "MS Industrial Biotechnology", "level": "Master", "offeredBy": "Atta Ur Rahman School of Applied Biosciences (ASAB), Islamabad", "catalogueYear": null, "totalCredits": null, "note": null, "source": "https://nust.edu.pk/wp-content/uploads/2020/03/MARCOMS-PROSPECTUS-2025-V.5.0-04032025_compressed.pdf", "checked": "2026-12-30", "semesters": []},
+ {"slug": "ms-plant-biotechnology", "name": "MS Plant Biotechnology", "level": "Master", "offeredBy": "Atta Ur Rahman School of Applied Biosciences (ASAB), Islamabad", "catalogueYear": null, "totalCredits": null, "note": null, "source": "https://nust.edu.pk/wp-content/uploads/2020/03/MARCOMS-PROSPECTUS-2025-V.5.0-04032025_compressed.pdf", "checked": "2026-12-30", "semesters": []},
+ {"slug": "ms-agribusiness-management", "name": "MS Agribusiness Management", "level": "Master", "offeredBy": "Atta Ur Rahman School of Applied Biosciences (ASAB), Islamabad", "catalogueYear": null, "totalCredits": null, "note": null, "source": "https://nust.edu.pk/wp-content/uploads/2020/03/MARCOMS-PROSPECTUS-2025-V.5.0-04032025_compressed.pdf", "checked": "2026-12-30", "semesters": []},
+ {"slug": "ms-molecular-medicine", "name": "MS Molecular Medicine", "level": "Master", "offeredBy": "Atta Ur Rahman School of Applied Biosciences (ASAB), Islamabad", "catalogueYear": null, "totalCredits": null, "note": null, "source": "https://nust.edu.pk/wp-content/uploads/2020/03/MARCOMS-PROSPECTUS-2025-V.5.0-04032025_compressed.pdf", "checked": "2026-12-30", "semesters": []},
+ {"slug": "phd-applied-biosciences", "name": "PhD Applied Biosciences", "level": "Doctorate", "offeredBy": "Atta Ur Rahman School of Applied Biosciences (ASAB), Islamabad", "catalogueYear": null, "totalCredits": null, "note": null, "source": "https://nust.edu.pk/wp-content/uploads/2020/03/MARCOMS-PROSPECTUS-2025-V.5.0-04032025_compressed.pdf", "checked": "2026-12-30", "semesters": []},
+ {"slug": "ms-energy-systems-engineering", "name": "MS Energy Systems Engineering", "level": "Master", "offeredBy": "US-Pakistan Center for Advanced Studies in Energy (USPCAS-E)", "catalogueYear": null, "totalCredits": null, "note": null, "source": "https://nust.edu.pk/wp-content/uploads/2020/03/MARCOMS-PROSPECTUS-2025-V.5.0-04032025_compressed.pdf", "checked": "2026-12-30", "semesters": []},
+ {"slug": "ms-thermal-energy-engineering", "name": "MS Thermal Energy Engineering", "level": "Master", "offeredBy": "US-Pakistan Center for Advanced Studies in Energy (USPCAS-E)", "catalogueYear": null, "totalCredits": null, "note": null, "source": "https://nust.edu.pk/wp-content/uploads/2020/03/MARCOMS-PROSPECTUS-2025-V.5.0-04032025_compressed.pdf", "checked": "2026-12-30", "semesters": []},
+ {"slug": "ms-renewable-engineering", "name": "MS Renewable Engineering", "level": "Master", "offeredBy": "US-Pakistan Center for Advanced Studies in Energy (USPCAS-E)", "catalogueYear": null, "totalCredits": null, "note": null, "source": "https://nust.edu.pk/wp-content/uploads/2020/03/MARCOMS-PROSPECTUS-2025-V.5.0-04032025_compressed.pdf", "checked": "2026-12-30", "semesters": []},
+ {"slug": "phd-energy-systems-engineering", "name": "PhD Energy Systems Engineering", "level": "Doctorate", "offeredBy": "US-Pakistan Center for Advanced Studies in Energy (USPCAS-E)", "catalogueYear": null, "totalCredits": null, "note": null, "source": "https://nust.edu.pk/wp-content/uploads/2020/03/MARCOMS-PROSPECTUS-2025-V.5.0-04032025_compressed.pdf", "checked": "2026-12-30", "semesters": []},
+ {"slug": "phd-thermal-energy-engineering", "name": "PhD Thermal Energy Engineering", "level": "Doctorate", "offeredBy": "US-Pakistan Center for Advanced Studies in Energy (USPCAS-E)", "catalogueYear": null, "totalCredits": null, "note": null, "source": "https://nust.edu.pk/wp-content/uploads/2020/03/MARCOMS-PROSPECTUS-2025-V.5.0-04032025_compressed.pdf", "checked": "2026-12-30", "semesters": []},
+ {"slug": "ms-peace-and-conflict-studies", "name": "MS Peace & Conflict Studies", "level": "Master", "offeredBy": "Centre for International Peace & Stability (CIPS), Islamabad", "catalogueYear": null, "totalCredits": null, "note": null, "source": "https://nust.edu.pk/wp-content/uploads/2020/03/MARCOMS-PROSPECTUS-2025-V.5.0-04032025_compressed.pdf", "checked": "2026-12-30", "semesters": []},
+ {"slug": "ms-strategic-studies", "name": "MS Strategic Studies", "level": "Master", "offeredBy": "Centre for International Peace & Stability (CIPS), Islamabad", "catalogueYear": null, "totalCredits": null, "note": null, "source": "https://nust.edu.pk/wp-content/uploads/2020/03/MARCOMS-PROSPECTUS-2025-V.5.0-04032025_compressed.pdf", "checked": "2026-12-30", "semesters": []},
+ {"slug": "phd-peace-and-conflict-studies", "name": "PhD Peace & Conflict Studies", "level": "Doctorate", "offeredBy": "Centre for International Peace & Stability (CIPS), Islamabad", "catalogueYear": null, "totalCredits": null, "note": null, "source": "https://nust.edu.pk/wp-content/uploads/2020/03/MARCOMS-PROSPECTUS-2025-V.5.0-04032025_compressed.pdf", "checked": "2026-12-30", "semesters": []},
+ {"slug": "ms-disaster-management", "name": "MS Disaster Management", "level": "Master", "offeredBy": "Military College of Engineering (MCE), Risalpur", "catalogueYear": null, "totalCredits": null, "note": null, "source": "https://nust.edu.pk/wp-content/uploads/2020/03/MARCOMS-PROSPECTUS-2025-V.5.0-04032025_compressed.pdf", "checked": "2026-12-30", "semesters": []},
+ {"slug": "ms-mining-engineering", "name": "MS Mining Engineering", "level": "Master", "offeredBy": "Military College of Engineering (MCE), Risalpur; NUST Balochistan Campus (NBC), Quetta", "catalogueYear": null, "totalCredits": null, "note": null, "source": "https://nust.edu.pk/wp-content/uploads/2020/03/MARCOMS-PROSPECTUS-2025-V.5.0-04032025_compressed.pdf", "checked": "2026-12-30", "semesters": []},
+ {"slug": "ms-water-resources-engineering-and-management", "name": "MS Water Resources Engineering & Management", "level": "Master", "offeredBy": "Military College of Engineering (MCE), Risalpur", "catalogueYear": null, "totalCredits": null, "note": null, "source": "https://nust.edu.pk/wp-content/uploads/2020/03/MARCOMS-PROSPECTUS-2025-V.5.0-04032025_compressed.pdf", "checked": "2026-12-30", "semesters": []},
+ {"slug": "phd-mining-engineering", "name": "PhD Mining Engineering", "level": "Doctorate", "offeredBy": "Military College of Engineering (MCE), Risalpur; NUST Balochistan Campus (NBC), Quetta", "catalogueYear": null, "totalCredits": null, "note": null, "source": "https://nust.edu.pk/wp-content/uploads/2020/03/MARCOMS-PROSPECTUS-2025-V.5.0-04032025_compressed.pdf", "checked": "2026-12-30", "semesters": []},
+ {"slug": "phd-water-resources-engineering-and-management", "name": "PhD Water Resources Engineering & Management", "level": "Doctorate", "offeredBy": "Military College of Engineering (MCE), Risalpur", "catalogueYear": null, "totalCredits": null, "note": null, "source": "https://nust.edu.pk/wp-content/uploads/2020/03/MARCOMS-PROSPECTUS-2025-V.5.0-04032025_compressed.pdf", "checked": "2026-12-30", "semesters": []},
+ {"slug": "ms-aerospace-engineering", "name": "MS Aerospace Engineering", "level": "Master", "offeredBy": "College of Aeronautical Engineering (CAE), Risalpur", "catalogueYear": null, "totalCredits": null, "note": null, "source": "https://nust.edu.pk/wp-content/uploads/2020/03/MARCOMS-PROSPECTUS-2025-V.5.0-04032025_compressed.pdf", "checked": "2026-12-30", "semesters": []},
+ {"slug": "ms-avionics-engineering", "name": "MS Avionics Engineering", "level": "Master", "offeredBy": "College of Aeronautical Engineering (CAE), Risalpur", "catalogueYear": null, "totalCredits": null, "note": null, "source": "https://nust.edu.pk/wp-content/uploads/2020/03/MARCOMS-PROSPECTUS-2025-V.5.0-04032025_compressed.pdf", "checked": "2026-12-30", "semesters": []},
+ {"slug": "ms-industrial-and-manufacturing-engineering", "name": "MS Industrial and Manufacturing Engineering", "level": "Master", "offeredBy": "College of Aeronautical Engineering (CAE), Risalpur", "catalogueYear": null, "totalCredits": null, "note": null, "source": "https://nust.edu.pk/wp-content/uploads/2020/03/MARCOMS-PROSPECTUS-2025-V.5.0-04032025_compressed.pdf", "checked": "2026-12-30", "semesters": []},
+ {"slug": "ms-aviation-management", "name": "MS Aviation Management", "level": "Master", "offeredBy": "College of Aeronautical Engineering (CAE), Risalpur", "catalogueYear": null, "totalCredits": null, "note": null, "source": "https://nust.edu.pk/wp-content/uploads/2020/03/MARCOMS-PROSPECTUS-2025-V.5.0-04032025_compressed.pdf", "checked": "2026-12-30", "semesters": []},
+ {"slug": "phd-aerospace-engineering", "name": "PhD Aerospace Engineering", "level": "Doctorate", "offeredBy": "College of Aeronautical Engineering (CAE), Risalpur", "catalogueYear": null, "totalCredits": null, "note": null, "source": "https://nust.edu.pk/wp-content/uploads/2020/03/MARCOMS-PROSPECTUS-2025-V.5.0-04032025_compressed.pdf", "checked": "2026-12-30", "semesters": []},
+ {"slug": "phd-avionics-engineering", "name": "PhD Avionics Engineering", "level": "Doctorate", "offeredBy": "College of Aeronautical Engineering (CAE), Risalpur", "catalogueYear": null, "totalCredits": null, "note": null, "source": "https://nust.edu.pk/wp-content/uploads/2020/03/MARCOMS-PROSPECTUS-2025-V.5.0-04032025_compressed.pdf", "checked": "2026-12-30", "semesters": []},
+ {"slug": "ms-manufacturing-engineering-and-management", "name": "MS Manufacturing Engineering and Management", "level": "Master", "offeredBy": "Pakistan Navy Engineering College (PNEC), Karachi", "catalogueYear": null, "totalCredits": null, "note": null, "source": "https://nust.edu.pk/wp-content/uploads/2020/03/MARCOMS-PROSPECTUS-2025-V.5.0-04032025_compressed.pdf", "checked": "2026-12-30", "semesters": []},
+ {"slug": "ms-naval-architecture", "name": "MS Naval Architecture", "level": "Master", "offeredBy": "Pakistan Navy Engineering College (PNEC), Karachi", "catalogueYear": null, "totalCredits": null, "note": null, "source": "https://nust.edu.pk/wp-content/uploads/2020/03/MARCOMS-PROSPECTUS-2025-V.5.0-04032025_compressed.pdf", "checked": "2026-12-30", "semesters": []},
+ {"slug": "ms-cyber-security", "name": "MS Cyber Security", "level": "Master", "offeredBy": "Pakistan Navy Engineering College (PNEC), Karachi", "catalogueYear": null, "totalCredits": null, "note": null, "source": "https://nust.edu.pk/wp-content/uploads/2020/03/MARCOMS-PROSPECTUS-2025-V.5.0-04032025_compressed.pdf", "checked": "2026-12-30", "semesters": []},
+ {"slug": "ms-civil-engineering", "name": "MS Civil Engineering", "level": "Master", "offeredBy": "NUST Balochistan Campus (NBC), Quetta", "catalogueYear": null, "totalCredits": null, "note": null, "source": "https://nust.edu.pk/wp-content/uploads/2020/03/MARCOMS-PROSPECTUS-2025-V.5.0-04032025_compressed.pdf", "checked": "2026-12-30", "semesters": []},
+ {"slug": "phd-civil-engineering", "name": "PhD Civil Engineering", "level": "Doctorate", "offeredBy": "NUST Balochistan Campus (NBC), Quetta", "catalogueYear": null, "totalCredits": null, "note": null, "source": "https://nust.edu.pk/wp-content/uploads/2020/03/MARCOMS-PROSPECTUS-2025-V.5.0-04032025_compressed.pdf", "checked": "2026-12-30", "semesters": []}
+]}
