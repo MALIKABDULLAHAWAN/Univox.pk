@@ -1,12 +1,12 @@
-import { ApiError, requireModerator, route } from '@/lib/api';
+import { ApiError, requireAdmin, route } from '@/lib/api';
 import { prisma } from '@/lib/prisma';
 import { imageResponse, readImage } from '@/lib/storage';
 import { NextResponse } from 'next/server';
 
-/** Evidence and enrolment proofs are only ever shown to moderators. */
+/** Evidence and enrolment proofs are only ever shown to admins. */
 export const GET = route<{ params: Promise<{ id: string }> }>(async (request, { params }) => {
   const { id } = await params;
-  await requireModerator();
+  await requireAdmin();
   const isProof = request.nextUrl.searchParams.get('kind') === 'proof';
   const record = isProof
     ? await prisma.affiliation

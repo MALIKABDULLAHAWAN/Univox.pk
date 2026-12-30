@@ -3,6 +3,19 @@ import { createHash, createHmac } from 'node:crypto';
 export const CONFIRMATIONS_FOR_BADGE = 3;
 export const MIN_COMMENT_LENGTH = 50;
 export const MAX_COMMENT_LENGTH = 5000;
+/** This many open reports hide a review until an admin looks. Only verified students of that university can report. */
+export const REPORTS_TO_HIDE = 3;
+/** New reviews one account may send in a day, so nobody can flood the site. */
+export const REVIEWS_PER_DAY = 10;
+
+/**
+ * A verified student's review that passes the filter is published at once.
+ * `heldBack` is for reviews that reports or an admin have already stopped:
+ * editing those does not put them back on the site.
+ */
+export function statusForReview(review: { verified: boolean; outcome: 'clean' | 'hold'; heldBack?: boolean }) {
+  return review.verified && review.outcome === 'clean' && !review.heldBack ? ('PUBLISHED' as const) : ('PENDING' as const);
+}
 
 /** Pakistani academic years start in August: Aug 2026 to Jul 2027 is "2026-27". */
 export function academicYearFor(date: Date): string {

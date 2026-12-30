@@ -9,7 +9,7 @@ export const POST = route<{ params: Promise<{ id: string }> }>(async (request, {
   const user = await requireUser();
   const review = await prisma.review.findUnique({ where: { id }, include: { evidence: true } });
   if (!review || review.userId !== user.id) throw new ApiError(404, 'Review not found');
-  if (review.status !== 'PENDING') throw new ApiError(409, 'Evidence can only be added while a review is waiting');
+  if (review.status !== 'PENDING' && review.status !== 'PUBLISHED') throw new ApiError(409, 'Evidence cannot be added to this review');
   if (review.evidence.length >= MAX_FILES) throw new ApiError(409, `At most ${MAX_FILES} images per review`);
 
   const form = await request.formData().catch(() => null);

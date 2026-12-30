@@ -2,25 +2,35 @@ import { z } from 'zod';
 import { ApiError, readJson, requireReviewer, requireUser, route } from '@/lib/api';
 import { prisma } from '@/lib/prisma';
 import { refreshPublicData } from '@/lib/public-cache';
-import { hashReview, MAX_COMMENT_LENGTH, MIN_COMMENT_LENGTH } from '@/lib/review-rules';
-import { screenComment } from '@/lib/screening';
+import { hashReview, MAX_COMMENT_LENGTH, MIN_COMMENT_LENGTH, REPORTS_TO_HIDE, statusForReview } from '@/lib/review-rules';
+import { rephraseMessage, screenComment } from '@/lib/screening';
 
 const schema = z.object({ comment: z.string().trim().min(MIN_COMMENT_LENGTH).max(MAX_COMMENT_LENGTH) });
 
-/** An edit adds a revision and sends the review back to moderation. */
+/** An edit adds a revision and is checked like a new review. */
 export const PATCH = route<{ params: Promise<{ id: string }> }>(async (request, { params }) => {
   const { id } = await params;
   const user = await requireUser();
   const { comment } = await readJson(request, schema);
-  const review = await prisma.review.findUnique({ where: { id } });
+  const review = await prisma.review.findUnique({
+    where: { id },
+    include: {
+      flags: { where: { status: 'OPEN' }, select: { id: true } },
+      actions: { orderBy: { createdAt: 'desc' }, take: 1, select: { action: true } },
+    },
+  });
   if (!review || review.userId !== user.id) throw new ApiError(404, 'Review not found');
   if (review.status === 'REJECTED') throw new ApiError(409, 'A removed review cannot be edited');
-  await requireReviewer(user.id, review.universityId);
+  const { verified } = await requireReviewer(user.id, review.universityId);
 
-  const screening = screenComment(comment);
-  if (screening.outcome === 'rephrase') {
-    throw new ApiError(422, 'Please rephrase: your comment contains insulting language');
-  }
+  const screening = screenComment(`${comment}\n${review.program ?? ''}`);
+  if (screening.outcome === 'rephrase') throw new ApiError(422, rephraseMessage(screening));
+  const status = statusForReview({
+    verified,
+    outcome: screening.outcome,
+    heldBack:
+      review.status === 'FLAGGED' || review.flags.length >= REPORTS_TO_HIDE || review.actions[0]?.action === 'request-evidence',
+  });
 
   const createdAt = new Date();
   const hash = hashReview(
@@ -52,11 +62,12 @@ export const PATCH = route<{ params: Promise<{ id: string }> }>(async (request, 
       data: {
         comment,
         hash,
-        status: 'PENDING',
+        status,
         screeningNotes: screening.reasons,
         revisions: { create: { comment, hash, createdAt } },
       },
     }),
   ]);
   refreshPublicData();
+  return { success: true, status, reasons: screening.reasons };
 });

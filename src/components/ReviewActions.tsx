@@ -1,7 +1,8 @@
 'use client';
 
 import { useState } from 'react';
-import { useRouter } from 'next/navigation';
+import Link from 'next/link';
+import { usePathname, useRouter } from 'next/navigation';
 import { Flag, ThumbsUp } from 'lucide-react';
 import { apiRequest } from '@/components/api-client';
 
@@ -17,6 +18,7 @@ export default function ReviewActions({ reviewId, confirmations }: { reviewId: s
   const [message, setMessage] = useState('');
   const [flagging, setFlagging] = useState(false);
   const router = useRouter();
+  const pathname = usePathname();
 
   const send = async (path: string, body: unknown, done: string) => {
     setMessage('');
@@ -39,16 +41,19 @@ export default function ReviewActions({ reviewId, confirmations }: { reviewId: s
         </button>
         <button type="button" onClick={() => setFlagging(!flagging)} aria-expanded={flagging} className="flex min-h-11 items-center gap-1.5 hover:text-danger">
           <Flag className="h-5 w-5" aria-hidden />
-          Flag
+          Report
         </button>
       </div>
       {flagging && (
-        <div className="flex flex-wrap gap-2" role="group" aria-label="Why are you flagging this review?">
+        <div className="flex flex-wrap gap-2" role="group" aria-label="Why are you reporting this review?">
           {REASONS.map(([reason, label]) => (
-            <button key={reason} type="button" onClick={() => send('flag', { reason }, 'Sent to the moderators.')} className="px-3 min-h-11 rounded-full border border-border hover:border-primary">
+            <button key={reason} type="button" onClick={() => send('flag', { reason }, 'Report sent. Thank you.')} className="px-3 min-h-11 rounded-full border border-border hover:border-primary">
               {label}
             </button>
           ))}
+          <Link href={`/takedown?url=${encodeURIComponent(`${pathname}#review-${reviewId}`)}`} prefetch={false} className="flex min-h-11 w-full items-center text-primary">
+            Not a student here? Ask for it to be removed
+          </Link>
         </div>
       )}
       {message && <p role="status" className="text-text">{message}</p>}

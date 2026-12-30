@@ -61,11 +61,11 @@ export default function VerifyEnrolment({
       const file = form.get('file');
       if (file instanceof File && file.size) form.set('file', await shrinkImage(file));
       await apiRequest('/api/verification', 'POST', form);
-      setMessage('Sent. A moderator will check it and then you can write your review.');
+      setMessage('Sent. We will check it, and you can write your review now.');
       router.refresh();
     });
 
-  // A moderator has to look at every card, so it is offered only when a code cannot be used.
+  // Someone has to look at every card, so it is offered only when a code cannot be used.
   const offerCard = emailDomains.length === 0 || codeUnavailable;
 
   return (
@@ -123,11 +123,11 @@ export default function VerifyEnrolment({
           }}
         >
           <p className="text-sm font-medium">
-            {emailDomains.length > 0 ? 'Or have' : 'Have'} a moderator check your student card or fee voucher
+            {emailDomains.length > 0 ? 'Or have' : 'Have'} us check your student card or fee voucher
           </p>
           <input name="note" required minLength={5} aria-label="Department and program" placeholder="Department and program" className="field" />
           <input name="file" type="file" required accept="image/jpeg,image/png" aria-label="Photo of card or voucher" className="block w-full text-sm file:mr-3 file:min-h-11 file:rounded-full file:border-0 file:bg-primary-soft file:px-4 file:font-bold file:text-primary" />
-          <p className="text-xs text-text-muted">JPEG or PNG up to 4 MB. Deleted once a moderator has decided.</p>
+          <p className="text-xs text-text-muted">JPEG or PNG up to 4 MB. Deleted once it has been checked.</p>
           <Button type="submit" variant="secondary" disabled={busy}>Send for checking</Button>
         </form>
       )}

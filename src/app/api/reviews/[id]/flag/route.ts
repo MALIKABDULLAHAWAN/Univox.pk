@@ -1,13 +1,15 @@
 import { z } from 'zod';
 import { ApiError, isDuplicate, readJson, requireUser, requireVerified, route } from '@/lib/api';
 import { prisma } from '@/lib/prisma';
+import { refreshPublicData } from '@/lib/public-cache';
+import { REPORTS_TO_HIDE } from '@/lib/review-rules';
 
 const schema = z.object({
   reason: z.enum(['SPAM', 'ABUSE', 'FALSE_INFO', 'PERSONAL_ATTACK', 'OTHER']),
   comment: z.string().trim().max(1000).optional(),
 });
 
-/** The review stays visible until a moderator decides. */
+/** Enough reports hide the review until an admin decides. Fewer leave it visible. */
 export const POST = route<{ params: Promise<{ id: string }> }>(async (request, { params }) => {
   const { id } = await params;
   const user = await requireUser();
@@ -21,5 +23,9 @@ export const POST = route<{ params: Promise<{ id: string }> }>(async (request, {
   } catch (error) {
     if (isDuplicate(error)) throw new ApiError(409, 'You already flagged this review');
     throw error;
+  }
+  if ((await prisma.flag.count({ where: { reviewId: review.id, status: 'OPEN' } })) >= REPORTS_TO_HIDE) {
+    await prisma.review.updateMany({ where: { id: review.id, status: 'PUBLISHED' }, data: { status: 'FLAGGED' } });
+    refreshPublicData();
   }
 });

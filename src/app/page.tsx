@@ -93,7 +93,7 @@ export default async function Home() {
 
       <section className="card space-y-2 p-5 text-sm">
         <h2 className="font-display text-lg font-extrabold">Who can review</h2>
-        <p>Only students who prove they study there, with a university email or a student card. A moderator reads each review before it shows.</p>
+        <p>Only students who prove they study there, with a university email or a student card. Their reviews show straight away. Insults and names are turned back, and serious accusations are held for a check.</p>
         <Link href="/static/how-verification-works" className="inline-flex min-h-11 items-center font-bold text-primary">How reviews are checked</Link>
       </section>
     </div>

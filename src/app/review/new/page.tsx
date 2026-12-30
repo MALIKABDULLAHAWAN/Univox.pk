@@ -40,7 +40,7 @@ export default async function WriteReviewPage(props: { searchParams: Promise<{ u
   const affiliation = university
     ? await prisma.affiliation.findUnique({ where: { userId_universityId: { userId: user.id, universityId: university.id } } })
     : null;
-  // A card on its way to a moderator is enough to write. Nothing is published until both are checked.
+  // A card waiting to be checked is enough to write. Nothing is published until it is.
   const waiting = affiliation?.status === 'PENDING' && affiliation.method === 'MODERATOR';
   const alreadySent =
     university && affiliation && !searchParams.course
