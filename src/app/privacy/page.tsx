@@ -20,6 +20,7 @@ export default function PrivacyPage() {
           <ul className="list-disc list-inside space-y-1.5 text-text-muted">
             <li><strong>Account data:</strong> Name, email address, and authentication provider identifiers.</li>
             <li><strong>Verification proof:</strong> University email confirmation or temporary document uploads. Verification documents are inspected privately by authorized moderators and deleted following verification approval.</li>
+            <li><strong>Saved universities:</strong> Kept in your account when you are signed in. Without an account, the list stays in a cookie on your own device.</li>
             <li><strong>Review contributions:</strong> Star ratings, criteria scores, program names, and written comments.</li>
           </ul>
         </section>

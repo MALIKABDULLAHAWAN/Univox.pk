@@ -15,14 +15,14 @@ export default function UniversityCard({ university: u, saved = false, signedIn 
         <Avatar name={u.name} slug={u.slug} />
         <div className="min-w-0 flex-1">
           <h3 className="line-clamp-2 font-display text-base font-bold leading-tight">
-            <Link href={href}>{u.name}</Link>
+            <Link href={href} prefetch={false}>{u.name}</Link>
           </h3>
           <p className="truncate text-sm text-text-muted">{u.city}{u.campusCities.length ? ` +${u.campusCities.length} more` : ''}{u.sector ? ` · ${u.sector}` : ''}</p>
         </div>
-        <SaveButton universityId={u.id} initialSaved={saved} signedIn={signedIn} compact />
+        <SaveButton universityId={u.id} slug={u.slug} initialSaved={saved} signedIn={signedIn} compact />
       </header>
 
-      <Link href={href} className="mx-3 block flex-1 rounded-2xl bg-surface-muted p-4">
+      <Link href={href} prefetch={false} className="mx-3 block flex-1 rounded-2xl bg-surface-muted p-4">
         <p className="font-display text-2xl font-extrabold leading-tight tracking-tight">{u.feeRange.replace(' / year', '')}</p>
         <p className="text-sm text-text-muted">{u.minFee === null ? '' : u.feesChecked ? 'a year, from the university' : 'a year, not checked yet'}</p>
         <div className="mt-3 flex flex-wrap items-center gap-2">
@@ -40,13 +40,13 @@ export default function UniversityCard({ university: u, saved = false, signedIn 
       </Link>
 
       <footer className="mt-3 flex border-t border-border">
-        <Link href={`${href}?tab=reviews`} className={action}>
+        <Link href={`${href}?tab=reviews`} prefetch={false} className={action}>
           {u.reviewCount} {u.reviewCount === 1 ? 'review' : 'reviews'}
         </Link>
-        <Link href={`/compare?u=${u.slug}`} className={action}>
+        <Link href={`/compare?u=${u.slug}`} prefetch={false} className={action}>
           <Scale className="h-4 w-4" aria-hidden /> Compare
         </Link>
-        <Link href={`/review/new?university=${u.slug}`} className={action}>
+        <Link href={`/review/new?university=${u.slug}`} prefetch={false} className={action}>
           <PenLine className="h-4 w-4" aria-hidden /> Review
         </Link>
       </footer>

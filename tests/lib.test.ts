@@ -21,6 +21,10 @@ import { filterOptions, filterUniversities, parseFilters, type FilterableUnivers
 import { loadDirectory } from '../prisma/directory.ts';
 import { loadPrograms } from '../prisma/programs.ts';
 import { compactPkr, monogram, shortName } from '../src/lib/labels.ts';
+import { parseShortlist, SHORTLIST_MAX, withSaved } from '../src/lib/shortlist.ts';
+import { findUniversities, type SearchEntry } from '../src/lib/search-entry.ts';
+import { siteUrl } from '../src/lib/site.ts';
+import { studyWords } from '../src/lib/study-words.ts';
 
 const uni = (id: string, fee: number, stars: number[], program = 'BS Computer Science'): ScoringUniversity => ({
   id,
@@ -402,4 +406,35 @@ test('the sign-in secret is derived from the server key when none is set', () =>
   assert.equal(authSecret({ NEXT_PUBLIC_SUPABASE_PUBLISHABLE_KEY: 'public' }), undefined);
   assert.throws(() => pseudonymSecret({ NODE_ENV: 'production' }));
   assert.equal(pseudonymSecret({ NODE_ENV: 'development' }), 'development-only');
+});
+
+test('a shortlist without an account survives odd cookies and stays small', () => {
+  assert.deepEqual(parseShortlist(undefined), []);
+  assert.deepEqual(parseShortlist('nust-islamabad.<script>..giki-topi.nust-islamabad'), ['nust-islamabad', 'giki-topi']);
+  assert.deepEqual(withSaved(['a', 'b'], 'c', true), ['c', 'a', 'b']);
+  assert.deepEqual(withSaved(['a', 'b'], 'a', false), ['b']);
+  const full = Array.from({ length: SHORTLIST_MAX }, (_, i) => `u-${i}`);
+  const next = withSaved(full, 'new', true);
+  assert.equal(next.length, SHORTLIST_MAX);
+  assert.equal(next[0], 'new');
+  assert.ok(!next.includes(full.at(-1)!));
+});
+
+test('the search box finds universities the way the results page does', () => {
+  const entries: SearchEntry[] = loadDirectory().map((u) => [u.slug, u.name, u.city, u.province, u.campusCities ?? []]);
+  const first = (q: string) => findUniversities(entries, q)[0]?.slug;
+  assert.equal(first('nust'), 'nust-islamabad');
+  assert.equal(first('punjab university'), 'university-of-the-punjab');
+  assert.equal(first('zzzz'), undefined);
+});
+
+test('course search looks up only real words', () => {
+  assert.deepEqual(studyWords('  Data Structures & Algorithms '), ['data', 'structures', 'algorithms']);
+  assert.deepEqual(studyWords('Introduction to the CS-201'), ['introduction', 'cs', '201']);
+  assert.deepEqual(studyWords('%_ of a'), []);
+});
+
+test('shared links carry the address of the live site', () => {
+  assert.equal(siteUrl({ NEXTAUTH_URL: 'https://a.pk/' }), 'https://a.pk');
+  assert.equal(siteUrl({ VERCEL_PROJECT_PRODUCTION_URL: 'b.vercel.app' }), 'https://b.vercel.app');
 });
