@@ -5,6 +5,7 @@ import FilterForm from '@/components/FilterForm';
 import SearchBox from '@/components/SearchBox';
 import UncheckedNote from '@/components/UncheckedNote';
 import Button from '@/components/ui/Button';
+import { shortName } from '@/lib/labels';
 import { getUniversitySummaries } from '@/lib/data';
 import { filterOptions, filterUniversities, parseFilters } from '@/lib/filters';
 import { getSaved } from '@/lib/saved';
@@ -22,8 +23,8 @@ export default async function BrowseUniversitiesPage(props: { searchParams: Prom
   const results = filterUniversities(all, filters);
   const [saved, study] = await Promise.all([getSaved(), searchStudy(filters.q, 6)]);
   const studyRows = [
-    ...study.programs.map((p) => ({ href: p.href, title: p.name, detail: p.university })),
-    ...study.courses.map((c) => ({ href: c.href, title: c.title, detail: `Semester ${c.semester} of ${c.program} · ${c.university}` })),
+    ...study.programs.map((p) => ({ href: p.href, title: p.name, detail: shortName(p.university) })),
+    ...study.courses.map((c) => ({ href: c.href, title: c.title, detail: `Semester ${c.semester} of ${c.program} · ${shortName(c.university)}` })),
   ];
   const shown = Number(searchParams.show) > 0 ? Number(searchParams.show) : PAGE_SIZE;
 
@@ -68,7 +69,7 @@ export default async function BrowseUniversitiesPage(props: { searchParams: Prom
         </div>
       ) : (
         <div className="text-center py-10 space-y-4">
-          <p className="text-text-muted">{studyRows.length ? 'No university has that in its name or city.' : 'No university matches these filters.'}</p>
+          <p className="text-text-muted">{studyRows.length ? 'No university has that in its name or city.' : filters.q ? `Nothing matches “${filters.q}” with these filters.` : 'No university matches these filters.'}</p>
           <Button variant="secondary" href="/universities">See all universities</Button>
         </div>
       )}

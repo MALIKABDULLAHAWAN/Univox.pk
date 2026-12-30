@@ -72,7 +72,7 @@ export default async function DepartmentPage(props: { params: Promise<{ id: stri
         <div>
           <h1 className="text-2xl font-display font-extrabold">{department.name}</h1>
           {department.school && <p className="text-sm font-semibold">{department.school}</p>}
-          <p className="text-sm text-text-muted">{reviews.length} verified {reviews.length === 1 ? 'review' : 'reviews'}</p>
+          {reviews.length > 0 && <p className="text-sm text-text-muted">{reviews.length} verified {reviews.length === 1 ? 'review' : 'reviews'}</p>}
         </div>
         {elsewhere ? (
           <p className="text-sm text-text-muted">You can read this department. Only its students can add or review here.</p>
