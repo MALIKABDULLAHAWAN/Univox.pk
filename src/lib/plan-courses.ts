@@ -1,5 +1,5 @@
 /** Turns a department's study plans into the courses a student browses. Free of the database so it can be tested. */
-import { codeKey, titleKey } from './contribution-rules.ts';
+import { codeKey, courseKey, titleKey } from './contribution-rules.ts';
 
 /** Marks a course that is in a study plan and has no row of its own yet. */
 export const PLAN_REF = 'plan:';
@@ -27,6 +27,8 @@ export type CourseEntry = {
   slug: string;
   /** The address the study plan gives it, which may differ from the row's. */
   planSlug: string | null;
+  /** Addresses of the other spellings the plans use for this course. */
+  aliases: string[];
   code: string;
   title: string;
   credits: string | null;
@@ -41,6 +43,13 @@ export type CourseEntry = {
 export const titleSlug = (title: string) => titleKey(title).replace(/ /g, '-');
 
 export const isElectiveSlot = (title: string) => /\belectives?\b/i.test(title);
+
+/** The department whose courses a plan's entries open, if any claims it. */
+export function planDepartment<D extends { name: string; school: string | null }>(departments: D[], program: { name: string; offeredBy: string | null; level: string }): D | undefined {
+  // Reviews live on a department's course, and the eight semesters are a Bachelor's degree.
+  if (program.level !== 'Bachelor') return undefined;
+  return departments.filter((d) => offersProgram(d, program)).sort((a, b) => b.name.length - a.name.length)[0];
+}
 
 /** "Department of Computer Science (E-8 Campus)" and "…Science, E-8 Campus" are one name. */
 const words = (text: string) => ` ${titleKey(text)} `;
@@ -63,19 +72,37 @@ export function offersProgram(department: { name: string; school: string | null 
   return !offeredBy || (department.school !== null && offeredBy.includes(words(department.school)));
 }
 
+/** A plan's own course number, or nothing for "CS-4XX" and other blanks. */
+const courseNumber = (code: string | null) => {
+  const key = codeKey((code ?? '').split(/[,/+&]/)[0]);
+  return /\d$|\d\d[a-z]$/i.test(key) ? key : '';
+};
+
+/** "Nanotech" and "Nanotechnology": the same words, one of them cut short. */
+const shortened = (a: string, b: string) => {
+  const x = courseKey(a).split(' ');
+  const y = courseKey(b).split(' ');
+  return x.length === y.length && x.every((w, i) => w === y[i] || (Math.min(w.length, y[i].length) >= 5 && (w.startsWith(y[i]) || y[i].startsWith(w))));
+};
+
 /** One entry per course, however many of the department's programs teach it. */
 export function mergeCourses(programs: PlanProgram[], rows: ListedRow[]): CourseEntry[] {
   const planned = new Map<string, CourseEntry>();
+  const numbered = new Map<string, CourseEntry[]>();
   for (const program of programs) {
     for (const course of program.courses) {
       const slug = titleSlug(course.title);
       if (!slug) continue;
-      let entry = planned.get(slug);
+      const key = courseKey(course.title);
+      const number = courseNumber(course.code);
+      let entry = planned.get(key) ?? numbered.get(number)?.find((e) => shortened(e.title, course.title));
       if (!entry) {
         const slot = isElectiveSlot(course.title);
-        entry = { ref: PLAN_REF + slug, id: null, slug, planSlug: slug, code: course.code ?? '', title: course.title, credits: course.credits, sourceUrl: null, semesters: [], programs: [], slot };
-        planned.set(slug, entry);
+        entry = { ref: PLAN_REF + slug, id: null, slug, planSlug: slug, aliases: [], code: course.code ?? '', title: course.title, credits: course.credits, sourceUrl: null, semesters: [], programs: [], slot };
+        planned.set(key, entry);
+        if (number) numbered.set(number, [...(numbered.get(number) ?? []), entry]);
       }
+      if (slug !== entry.slug && !entry.aliases.includes(slug)) entry.aliases.push(slug);
       if (!entry.semesters.includes(course.semester)) entry.semesters.push(course.semester);
       if (!entry.programs.includes(program.name)) entry.programs.push(program.name);
     }
@@ -85,8 +112,9 @@ export function mergeCourses(programs: PlanProgram[], rows: ListedRow[]): Course
   const added: CourseEntry[] = [];
   for (const row of rows) {
     const free = (e: CourseEntry) => e.id === null;
+    const named = (e: CourseEntry, slug: string) => e.planSlug === slug || e.aliases.includes(slug);
     const match =
-      open.find((e) => free(e) && (e.planSlug === row.slug || e.planSlug === titleSlug(row.title))) ??
+      open.find((e) => free(e) && (named(e, row.slug) || named(e, titleSlug(row.title)))) ??
       open.find((e) => free(e) && codeKey(row.code) !== '' && codeKey(e.code) === codeKey(row.code));
     const own = { ref: row.id, id: row.id, slug: row.slug, title: row.title, sourceUrl: row.sourceUrl };
     if (match) {
@@ -100,7 +128,7 @@ export function mergeCourses(programs: PlanProgram[], rows: ListedRow[]): Course
         semesters: row.semester ? [row.semester] : match.semesters,
       });
     } else {
-      added.push({ ...own, planSlug: null, code: row.code, credits: row.credits, semesters: row.semester ? [row.semester] : [], programs: [], slot: false });
+      added.push({ ...own, planSlug: null, aliases: [], code: row.code, credits: row.credits, semesters: row.semester ? [row.semester] : [], programs: [], slot: false });
     }
   }
   return [...planned.values(), ...added].sort((a, b) => Number(a.slot) - Number(b.slot) || (a.code || a.title).localeCompare(b.code || b.title));

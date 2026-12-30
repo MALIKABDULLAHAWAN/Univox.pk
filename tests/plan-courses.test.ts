@@ -59,3 +59,22 @@ test('a program belongs to the department its plan names, or the one with the sa
 test('course addresses come from the title', () => {
   assert.equal(titleSlug('Calculus & Analytical Geometry (I)'), 'calculus-and-analytical-geometry-i');
 });
+
+test('two spellings of one course are listed once, and both addresses still find it', () => {
+  const list = mergeCourses(
+    [
+      { name: 'A', courses: [course(1, 'CS220', 'Database Management Systems'), course(2, 'MM101', 'Materials, Nanotech, and Sustainability')] },
+      { name: 'B', courses: [course(1, 'CS220', 'Database Management System'), course(2, 'MM101, MM101L', 'Materials, Nanotechnology Sustainability')] },
+    ],
+    []
+  );
+  assert.deepEqual(list.map((c) => c.title), ['Database Management Systems', 'Materials, Nanotech, and Sustainability']);
+  assert.deepEqual(list[0].aliases, ['database-management-system']);
+  assert.deepEqual(list[1].aliases, ['materials-nanotechnology-sustainability']);
+});
+
+test('a lab, a second part or another course under the same number stays separate', () => {
+  const titles = ['Machine Learning', 'Machine Learning Lab', 'Final Year Project I', 'Final Year Project II', 'Cloud Computing', 'Field Experience', 'GEN(NS) General Course', 'GEN(SS) General Course'];
+  const list = mergeCourses([{ name: 'A', courses: titles.map((t) => course(1, 'CS401', t)) }], []);
+  assert.equal(list.length, titles.length);
+});

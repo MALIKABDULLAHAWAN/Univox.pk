@@ -45,7 +45,7 @@ export default function AuthForm({ mode, callbackUrl, google, initialError }: { 
         <h1 className="font-display text-2xl font-extrabold">{signup ? 'Create your account' : 'Welcome back'}</h1>
         {reviewing && (
           <p className="mt-1 text-sm text-text-muted">
-            {signup ? 'It takes a minute, then you can write your review. Your name stays hidden unless you choose to show it.' : 'Sign in to write your review.'}
+            {signup ? 'Next you show that you study there, then you write your review. Your name stays hidden unless you choose to show it.' : 'Sign in to write your review.'}
           </p>
         )}
       </div>

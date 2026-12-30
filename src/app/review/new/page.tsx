@@ -1,5 +1,6 @@
 import Link from 'next/link';
 import Avatar from '@/components/Avatar';
+import { DepartmentPicker } from '@/components/ContributionActions';
 import ReviewForm from '@/components/ReviewForm';
 import SearchBox from '@/components/SearchBox';
 import VerifyEnrolment from '@/components/VerifyEnrolment';
@@ -26,9 +27,14 @@ export default async function WriteReviewPage(props: { searchParams: Promise<{ u
   const user = await requirePageUser(query ? `/review/new?${query}` : '/review/new', 'signup');
 
   const found = searchParams.university ? [] : filterUniversities(await getUniversitySummaries(), parseFilters({ q: searchParams.q }));
-  // Before a search, whatever they saved is the likeliest pick.
-  const saved = searchParams.university || searchParams.q ? new Set<string>() : (await getSaved()).slugs;
-  const matches = [...found.filter((u) => saved.has(u.slug)), ...found.filter((u) => !saved.has(u.slug))];
+  // Before a search, where they study is the likeliest pick, then whatever they saved.
+  const picking = !searchParams.university && !searchParams.q;
+  const studies = picking
+    ? new Set((await prisma.affiliation.findMany({ where: { userId: user.id, status: { not: 'REJECTED' } }, select: { universityId: true } })).map((a) => a.universityId))
+    : new Set<string>();
+  const saved = picking ? (await getSaved()).slugs : new Set<string>();
+  const rank = (u: { id: string; slug: string }) => (studies.has(u.id) ? 0 : saved.has(u.slug) ? 1 : 2);
+  const matches = [...found].sort((a, b) => rank(a) - rank(b));
   const university = searchParams.university
     ? await prisma.university.findUnique({
         where: { slug: searchParams.university },
@@ -109,6 +115,16 @@ export default async function WriteReviewPage(props: { searchParams: Promise<{ u
                 <Button href="/dashboard">See my review</Button>
               </div>
             ) : affiliation?.status === 'VERIFIED' || waiting ? (
+              <>
+              {!user.departmentId && university.departments.length > 0 && (
+                <div className="mb-6 space-y-3 border-b border-border pb-6">
+                  <h2 className="font-display text-xl font-extrabold">
+                    {searchParams.course ? 'Choose your department to review this course' : 'Choose your department to review its courses'}
+                  </h2>
+                  <p className="text-sm text-text-muted">Or skip this and review the university below.</p>
+                  <DepartmentPicker groups={[{ university: university.name, departments: university.departments.map((d) => ({ id: d.id, name: d.school ? `${d.name}, ${d.school}` : d.name })) }]} />
+                </div>
+              )}
               <ReviewForm
                 universityId={university.id}
                 // Only their own department, so the form cannot offer what the server would refuse.
@@ -117,7 +133,7 @@ export default async function WriteReviewPage(props: { searchParams: Promise<{ u
                   !university.departments.length
                     ? ''
                     : !user.departmentId
-                      ? 'To review a department or course, choose your department in Settings first.'
+                      ? 'To review a department or course, choose your department at the top first.'
                       : university.departments.some((d) => d.id === user.departmentId)
                         ? 'You can review your own department and its courses.'
                         : 'Your department is at another university, so this review is about the university as a whole.'
@@ -128,6 +144,7 @@ export default async function WriteReviewPage(props: { searchParams: Promise<{ u
                 initialDepartment={searchParams.department ?? ''}
                 initialCourse={searchParams.course ?? ''}
               />
+              </>
             ) : (
               <div className="space-y-4">
                 <h2 className="font-display text-xl font-extrabold">First, show that you study here</h2>
