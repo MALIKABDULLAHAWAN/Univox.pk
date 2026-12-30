@@ -54,6 +54,9 @@ export default function AuthForm({ mode, callbackUrl, google, initialError }: { 
         {signup && <TextInput label="Name" autoComplete="nickname" helperText="A nickname is fine." required minLength={2} maxLength={60} value={name} onChange={(e) => setName(e.target.value)} />}
         <TextInput label="Email" type="email" required autoComplete="email" value={email} onChange={(e) => setEmail(e.target.value)} helperText={signup ? 'Any email you use. You show that you study there in the next step.' : undefined} />
         <TextInput label="Password" type="password" required autoComplete={signup ? 'new-password' : 'current-password'} value={password} onChange={(e) => setPassword(e.target.value)} />
+        {!signup && (
+          <Link href="/auth/forgot" className="flex min-h-11 w-fit items-center text-sm font-bold text-primary">Forgot password?</Link>
+        )}
         {signup && (
           <p className="text-xs text-text-muted">
             {passwordProblems(password).length ? `Needs: ${passwordProblems(password).join(', ')}` : 'Password looks good.'}

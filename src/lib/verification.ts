@@ -15,7 +15,7 @@ const MINUTE = 60 * 1000;
 const HOUR = 60 * MINUTE;
 const DAY = 24 * HOUR;
 /** Stays under the 300 a day that Brevo's free plan sends. */
-const SENDS_PER_DAY_FOR_EVERYONE = 250;
+export const SENDS_PER_DAY_FOR_EVERYONE = 250;
 
 export interface PendingCode {
   emailHash: string;
