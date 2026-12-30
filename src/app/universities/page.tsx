@@ -33,7 +33,7 @@ export default async function BrowseUniversitiesPage(props: { searchParams: Prom
 
   return (
     <div className="max-w-[1080px] mx-auto px-4 py-5">
-      <h1 className="text-3xl font-display font-bold">Universities</h1>
+      <h1 className="text-3xl font-display font-extrabold">Universities</h1>
       <p className="text-text-muted text-sm mt-1 mb-4" role="status">
         Showing {Math.min(shown, results.length)} of {results.length}
       </p>
