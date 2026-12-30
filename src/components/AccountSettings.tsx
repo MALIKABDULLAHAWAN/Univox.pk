@@ -1,6 +1,7 @@
 'use client';
 
 import { useEffect, useState } from 'react';
+import Link from 'next/link';
 import { useRouter } from 'next/navigation';
 import { Monitor, Moon, Sun } from 'lucide-react';
 import Button from '@/components/ui/Button';
@@ -49,7 +50,7 @@ export function NameForm({ name }: { name: string }) {
         save({ name: value }, 'Name saved.');
       }}
     >
-      <TextInput label="Display name" autoComplete="nickname" helperText="A nickname is fine. It shows only on reviews where you choose to show it." required minLength={2} maxLength={60} value={value} onChange={(e) => setValue(e.target.value)} />
+      <TextInput label="Display name" autoComplete="nickname" helperText="A nickname is fine." required minLength={2} maxLength={60} value={value} onChange={(e) => setValue(e.target.value)} />
       <Button type="submit" disabled={busy || value.trim() === name}>Save name</Button>
       {message}
     </form>
@@ -75,7 +76,10 @@ export function PasswordForm() {
     >
       <TextInput label="Current password" type="password" autoComplete="current-password" required value={current} onChange={(e) => setCurrent(e.target.value)} />
       <TextInput label="New password" type="password" autoComplete="new-password" required helperText={next && problems.length ? `Needs: ${problems.join(', ')}` : 'At least 8 characters with a number.'} value={next} onChange={(e) => setNext(e.target.value)} />
-      <Button type="submit" disabled={busy || !current || problems.length > 0}>Change password</Button>
+      <div className="flex flex-wrap items-center gap-3">
+        <Button type="submit" disabled={busy || !current || problems.length > 0}>Change password</Button>
+        <Link href="/auth/forgot" className="inline-flex min-h-11 items-center text-sm font-bold text-primary">Forgot it?</Link>
+      </div>
       <p className="text-xs text-text-muted">Changing it does not sign out devices that are already signed in.</p>
       {message}
     </form>
@@ -113,18 +117,15 @@ export function ReviewName({ reviewId, hidden }: { reviewId: string; hidden: boo
   const { busy, save, message } = useSave();
 
   return (
-    <div className="space-y-1">
-      <div className="flex flex-wrap items-center justify-between gap-2 border-t border-border pt-3 text-sm">
-        <span className="text-text-muted">{hidden ? 'Your name is hidden' : 'Shows your name'}</span>
-        <button
-          type="button"
-          disabled={busy}
-          className="min-h-11 px-2 font-bold text-primary disabled:opacity-50"
-          onClick={() => (hidden ? window.confirm(SHOW_WARNING) : true) && save({ hideName: !hidden, reviewId }, 'Saved.')}
-        >
-          {hidden ? 'Show my name' : 'Hide my name'}
-        </button>
-      </div>
+    <div className="ml-auto space-y-1 text-right">
+      <button
+        type="button"
+        disabled={busy}
+        className="min-h-11 px-2 text-sm font-bold text-primary disabled:opacity-50"
+        onClick={() => (hidden ? window.confirm(SHOW_WARNING) : true) && save({ hideName: !hidden, reviewId }, 'Saved.')}
+      >
+        {hidden ? 'Show my name' : 'Hide my name'}
+      </button>
       {message}
     </div>
   );

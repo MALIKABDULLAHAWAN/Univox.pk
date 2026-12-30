@@ -26,7 +26,7 @@ export function EditReview({ reviewId, comment, canAddEvidence }: { reviewId: st
   };
 
   return (
-    <div className="space-y-2">
+    <div className={editing ? 'w-full space-y-2' : 'space-y-2'}>
       {editing ? (
         <>
           <textarea value={text} onChange={(e) => setText(e.target.value)} aria-label="Your review" className="w-full h-32 p-3 rounded-xl border border-border bg-surface text-sm" />
@@ -39,29 +39,29 @@ export function EditReview({ reviewId, comment, canAddEvidence }: { reviewId: st
             </Button>
             <Button type="button" size="compact" variant="secondary" onClick={() => setEditing(false)}>Cancel</Button>
           </div>
+          {canAddEvidence && (
+            <label className="block text-xs text-text-muted">
+              Add evidence (JPEG or PNG, up to 4 MB)
+              <input
+                type="file"
+                accept="image/jpeg,image/png"
+                className="block mt-1"
+                onChange={(e) => {
+                  const file = e.target.files?.[0];
+                  if (!file) return;
+                  run(async () => {
+                    const form = new FormData();
+                    form.set('file', await shrinkImage(file));
+                    await apiRequest(`/api/reviews/${reviewId}/evidence`, 'POST', form);
+                  }, 'Evidence added.');
+                  e.target.value = '';
+                }}
+              />
+            </label>
+          )}
         </>
       ) : (
         <Button type="button" size="compact" variant="secondary" onClick={() => setEditing(true)}>Edit</Button>
-      )}
-      {canAddEvidence && (
-        <label className="block text-xs text-text-muted">
-          Add evidence (JPEG or PNG, up to 4 MB)
-          <input
-            type="file"
-            accept="image/jpeg,image/png"
-            className="block mt-1"
-            onChange={(e) => {
-              const file = e.target.files?.[0];
-              if (!file) return;
-              run(async () => {
-                const form = new FormData();
-                form.set('file', await shrinkImage(file));
-                await apiRequest(`/api/reviews/${reviewId}/evidence`, 'POST', form);
-              }, 'Evidence added.');
-              e.target.value = '';
-            }}
-          />
-        </label>
       )}
       {message && <p role="status" className="text-sm">{message}</p>}
     </div>

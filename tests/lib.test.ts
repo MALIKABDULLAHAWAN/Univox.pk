@@ -19,6 +19,7 @@ import {
   type VerificationDeps,
 } from '../src/lib/verification.ts';
 import { sendCode } from '../src/lib/mail.ts';
+import { RESET_LIFETIME_MS, resetToken, resetTokenUser, resetTokenValid } from '../src/lib/reset.ts';
 import { screenComment } from '../src/lib/screening.ts';
 import { rateWindow } from '../src/lib/rate-limit.ts';
 import { supabaseStorage } from '../src/lib/supabase-storage.ts';
@@ -669,4 +670,15 @@ test('course search looks up only real words', () => {
 test('shared links carry the address of the live site', () => {
   assert.equal(siteUrl({ NEXTAUTH_URL: 'https://a.pk/' }), 'https://a.pk');
   assert.equal(siteUrl({ VERCEL_PROJECT_PRODUCTION_URL: 'b.vercel.app' }), 'https://b.vercel.app');
+});
+
+test('a password reset link works once, for 30 minutes, for its own account', () => {
+  const token = resetToken('secret', 'user1', 'old-hash', 1000);
+  assert.equal(resetTokenUser(token), 'user1');
+  assert.equal(resetTokenValid('secret', token, 'old-hash', 1000), true);
+  assert.equal(resetTokenValid('secret', token, 'new-hash', 1000), false);
+  assert.equal(resetTokenValid('other', token, 'old-hash', 1000), false);
+  assert.equal(resetTokenValid('secret', token, 'old-hash', 1000 + RESET_LIFETIME_MS), false);
+  assert.equal(resetTokenValid('secret', token.replace('user1', 'user2'), 'old-hash', 1000), false);
+  assert.equal(resetTokenValid('secret', `${token}.x`, 'old-hash', 1000), false);
 });

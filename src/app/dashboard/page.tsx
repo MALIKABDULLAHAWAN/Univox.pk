@@ -1,27 +1,31 @@
 import Link from 'next/link';
+import { ChevronDown, Download, EyeOff, GraduationCap, KeyRound, Palette, Star, UserRound, type LucideIcon } from 'lucide-react';
 import { NameForm, NameOnReviews, PasswordForm, ReviewName, ThemePicker } from '@/components/AccountSettings';
 import { DepartmentPicker } from '@/components/ContributionActions';
 import { DeleteAccount, EditReview, SignOut } from '@/components/DashboardActions';
 import Button from '@/components/ui/Button';
+import { shortName } from '@/lib/labels';
 import { prisma } from '@/lib/prisma';
 import { CONFIRMATIONS_FOR_BADGE } from '@/lib/review-rules';
 import { isAdmin, requirePageUser } from '@/lib/session';
 
 export const dynamic = 'force-dynamic';
 
-const card = 'card p-5 space-y-3';
 const STATUS = { PENDING: 'Held for a check', PUBLISHED: 'Published', REJECTED: 'Removed', FLAGGED: 'Hidden after reports' };
 const VERIFICATION = { VERIFIED: 'Verified', PENDING: 'Waiting', REJECTED: 'Not approved' };
 
-function Section({ title, about, children }: { title: string; about?: string; children: React.ReactNode }) {
+/** One setting: what it is and how it stands, with its controls behind a tap. */
+function Row({ icon: Icon, label, value, open, children }: { icon: LucideIcon; label: string; value?: string; open?: boolean; children: React.ReactNode }) {
   return (
-    <section className="card space-y-4 p-5">
-      <div>
-        <h2 className="text-xl font-display font-extrabold">{title}</h2>
-        {about && <p className="mt-1 text-sm text-text-muted">{about}</p>}
-      </div>
-      {children}
-    </section>
+    <details className="group" open={open}>
+      <summary className="flex min-h-14 cursor-pointer list-none items-center gap-3 px-4 [&::-webkit-details-marker]:hidden">
+        <Icon className="h-5 w-5 shrink-0 text-primary" aria-hidden />
+        <span className="shrink-0 font-bold">{label}</span>
+        <span className="ml-auto min-w-0 truncate text-sm text-text-muted">{value}</span>
+        <ChevronDown className="h-4 w-4 shrink-0 text-text-muted group-open:rotate-180" aria-hidden />
+      </summary>
+      <div className="space-y-3 px-4 pb-4">{children}</div>
+    </details>
   );
 }
 
@@ -63,15 +67,17 @@ export default async function DashboardPage(props: { searchParams: Promise<{ tab
           include: { departments: { orderBy: { name: 'asc' } } },
         })
       : [];
-  const stats = [
-    ['Reviews', reviews.length],
-    ['Saved', savedCount],
+  const stats: [string, number, string?][] = [
+    ['Reviews', reviews.length, '/dashboard'],
+    ['Saved', savedCount, '/saved'],
     ['Confirmations', reviews.reduce((n, r) => n + r._count.confirmations, 0)],
   ];
+  const shownNames = reviews.filter((r) => !r.isAnonymous).length;
+  const university = verified[0] ?? affiliations[0];
   const tabStyle = (active: boolean) => `flex min-h-11 items-center justify-center rounded-full text-sm font-bold ${active ? 'bg-surface text-text shadow-sm' : 'text-text-muted'}`;
 
   return (
-    <div className="max-w-[720px] mx-auto px-4 lg:px-8 py-8 space-y-6">
+    <div className="max-w-[720px] mx-auto px-4 lg:px-8 py-6 space-y-4">
       <header className="card space-y-5 p-5">
         <div className="flex items-center gap-4">
           <span aria-hidden className="grid h-16 w-16 shrink-0 place-items-center rounded-3xl bg-primary font-display text-2xl font-extrabold text-on-primary">
@@ -81,24 +87,28 @@ export default async function DashboardPage(props: { searchParams: Promise<{ tab
             <h1 className="truncate text-2xl font-display font-extrabold">{user.name || 'Your account'}</h1>
             <p className="truncate text-sm text-text-muted">{user.email}</p>
             <p className="mt-2 inline-block rounded-full bg-primary-soft px-3 py-1 text-xs font-bold text-primary">
-              {admin ? 'Admin' : verified.length ? `Verified student · ${credibility}` : 'Not verified yet'}
+              {admin ? 'Admin' : verified.length ? (credibility === 'New' ? 'Verified student' : `Verified student · ${credibility}`) : 'Not verified yet'}
             </p>
           </div>
         </div>
         {!admin && (
           <dl className="grid grid-cols-3 gap-2 text-center">
-            {stats.map(([label, value]) => (
-              <div key={label} className="flex flex-col-reverse rounded-2xl bg-surface-muted py-3">
-                <dt className="text-xs text-text-muted">{label}</dt>
+            {stats.map(([label, value, href]) => (
+              <div key={label} className="relative flex flex-col-reverse rounded-2xl bg-surface-muted py-3">
+                <dt className="text-xs text-text-muted">
+                  {href ? <Link href={href} className="after:absolute after:inset-0">{label}</Link> : label}
+                </dt>
                 <dd className="font-display text-2xl font-extrabold">{value}</dd>
               </div>
             ))}
           </dl>
         )}
-        <div className="flex flex-wrap gap-2">
-          <Button href="/saved" variant="secondary">Saved universities</Button>
-          {admin && <Button href="/admin">Admin</Button>}
-        </div>
+        {admin && (
+          <div className="flex flex-wrap gap-2">
+            <Button href="/saved" variant="secondary">Saved universities</Button>
+            <Button href="/admin">Admin</Button>
+          </div>
+        )}
       </header>
 
       {!admin && (
@@ -109,57 +119,68 @@ export default async function DashboardPage(props: { searchParams: Promise<{ tab
       )}
 
       {!settings ? (
-        <section className="space-y-4">
+        <section className="space-y-3">
           <h2 className="sr-only">My reviews</h2>
           {!reviews.length && (
-            <div className={card}>
-              <p className="text-sm text-text-muted">You have not written any reviews yet.</p>
-              <Button variant="accent" href="/review/new">{verified.length ? 'Write a review' : 'Verify and write a review'}</Button>
+            <div className="card flex justify-center p-6">
+              <Button variant="accent" href="/review/new">{verified.length ? 'Write your first review' : 'Verify and write a review'}</Button>
             </div>
           )}
           {reviews.map((r) => (
-            <article key={r.id} className={card}>
-              <div className="flex flex-wrap justify-between gap-2 text-sm">
-                <strong>{r.university.name} · {r.program} · {r.academicYear}</strong>
-                <span>{STATUS[r.status]}</span>
+            <article key={r.id} className="card space-y-2 p-4">
+              <div className="flex flex-wrap items-center justify-between gap-2">
+                <span role="img" aria-label={`${r.overallRating} out of 5`} className="flex gap-0.5">
+                  {[1, 2, 3, 4, 5].map((n) => (
+                    <Star key={n} className={n <= r.overallRating ? 'h-4 w-4 fill-star text-star' : 'h-4 w-4 text-border'} aria-hidden />
+                  ))}
+                </span>
+                {r.status !== 'PUBLISHED' && <span className="rounded-full bg-surface-muted px-3 py-1 text-xs font-bold">{STATUS[r.status]}</span>}
               </div>
-              <p className="text-sm whitespace-pre-line break-words">{r.comment}</p>
-              <p className="text-xs text-text-muted">
-                {r.overallRating}/5 · {r._count.confirmations} confirmations · {r._count.evidence} evidence files
-              </p>
+              <h3 className="text-sm font-bold">
+                {shortName(r.university.name)} <span className="font-normal text-text-muted">· {r.program} · {r.academicYear}</span>
+              </h3>
+              <p className="line-clamp-3 whitespace-pre-line break-words text-sm">{r.comment}</p>
+              {r._count.confirmations + r._count.evidence > 0 && (
+                <p className="text-xs text-text-muted">
+                  {[r._count.confirmations && `${r._count.confirmations} confirmed`, r._count.evidence && `${r._count.evidence} attached`].filter(Boolean).join(' · ')}
+                </p>
+              )}
               {r.actions[0]?.reason && <p className="text-sm">Note from univox: {r.actions[0].reason}</p>}
               {r.status !== 'REJECTED' && (
-                <>
+                <div className="flex flex-wrap items-start justify-between gap-2">
                   <EditReview reviewId={r.id} comment={r.comment} canAddEvidence={(r.status === 'PENDING' || r.status === 'PUBLISHED') && r._count.evidence < 3} />
                   <ReviewName reviewId={r.id} hidden={r.isAnonymous} />
-                </>
+                </div>
               )}
             </article>
           ))}
         </section>
       ) : (
         <>
-          <Section title="Profile">
-            <NameForm name={user.name ?? ''} />
-            <p className="text-sm text-text-muted">You sign in with <strong className="break-all text-text">{user.email}</strong></p>
-          </Section>
+          <div className="card divide-y divide-border overflow-hidden">
+            <Row icon={UserRound} label="Name" value={user.name ?? ''}>
+              <NameForm name={user.name ?? ''} />
+            </Row>
 
-          {!admin && (
-            <>
-              <Section title="Your university" about="Verifying lets you write reviews.">
-                {!affiliations.length && <p className="text-sm">You have not verified a university yet.</p>}
-                <ul className="space-y-2">
+            {!admin && (
+              <Row
+                icon={GraduationCap}
+                label="University"
+                value={university ? `${shortName(university.university.name)} · ${VERIFICATION[university.status]}` : 'Not verified'}
+                open={!verified.length || (!department && choices.some((u) => u.departments.length))}
+              >
+                <ul className="space-y-1">
                   {affiliations.map((a) => (
                     <li key={a.id} className="flex flex-wrap items-center justify-between gap-2 text-sm">
-                      <Link href={`/universities/${a.university.slug}`} className="font-bold">{a.university.name}</Link>
+                      <Link href={`/universities/${a.university.slug}`} className="inline-flex min-h-11 items-center font-bold">{a.university.name}</Link>
                       <span className="rounded-full bg-surface-muted px-3 py-1 text-xs font-bold">{VERIFICATION[a.status]}</span>
                     </li>
                   ))}
                 </ul>
-                <Button href="/review/new" variant="secondary">Verify or write a review</Button>
                 {department ? (
                   <p className="text-sm">
-                    Your department: <Link href={`/universities/${department.university.slug}/departments/${department.slug}`} className="font-bold">{department.name}</Link>, {department.university.name}. Only a univox admin can change it.
+                    <Link href={`/universities/${department.university.slug}/departments/${department.slug}`} className="font-bold text-primary">{department.name}</Link>
+                    <span className="block text-xs text-text-muted">Only an admin can change your department.</span>
                   </p>
                 ) : choices.some((u) => u.departments.length) ? (
                   <DepartmentPicker
@@ -168,33 +189,34 @@ export default async function DashboardPage(props: { searchParams: Promise<{ tab
                 ) : (
                   choices.length > 0 && <p className="text-sm text-text-muted">We haven&apos;t listed the departments of your university yet.</p>
                 )}
-              </Section>
+                {!verified.length && <Button href="/review/new">Verify your university</Button>}
+              </Row>
+            )}
 
-              <Section title="Privacy" about="Whether other people see your name on your reviews.">
-                <NameOnReviews total={reviews.length} shown={reviews.filter((r) => !r.isAnonymous).length} />
-              </Section>
-            </>
-          )}
+            {!admin && (
+              <Row icon={EyeOff} label="Name on reviews" value={!shownNames ? 'Hidden' : shownNames === reviews.length ? 'Shown' : `Shown on ${shownNames}`}>
+                <NameOnReviews total={reviews.length} shown={shownNames} />
+              </Row>
+            )}
 
-          <Section title="Password">
-            {login?.password ? <PasswordForm /> : <p className="text-sm">You sign in with Google, so there is no password here.</p>}
-          </Section>
+            <Row icon={KeyRound} label="Password">
+              {login?.password ? <PasswordForm /> : <p className="text-sm">You sign in with Google, so there is no password here.</p>}
+            </Row>
 
-          <Section title="Appearance" about="Saved on this device.">
-            <ThemePicker />
-          </Section>
+            <Row icon={Palette} label="Theme">
+              <ThemePicker />
+            </Row>
 
-          <Section title="Your data" about="A file with your profile, reviews and saved universities.">
-            <a href="/api/account/export" download className="inline-flex h-11 items-center justify-center rounded-full border border-border bg-surface px-5 text-sm font-bold hover:bg-surface-muted">
+            <a href="/api/account/export" download className="flex min-h-14 items-center gap-3 px-4 font-bold hover:bg-surface-muted">
+              <Download className="h-5 w-5 shrink-0 text-primary" aria-hidden />
               Download my data
             </a>
-            <p className="text-sm"><Link href="/privacy" className="text-primary">Privacy Policy</Link></p>
-          </Section>
+          </div>
 
-          <Section title="Account">
+          <div className="flex flex-wrap items-start gap-2">
             <SignOut />
             <DeleteAccount />
-          </Section>
+          </div>
         </>
       )}
     </div>
