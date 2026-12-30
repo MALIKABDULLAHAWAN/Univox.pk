@@ -9,6 +9,13 @@ import { apiRequest } from '@/components/api-client';
 import ThemeToggle from '@/components/layout/ThemeToggle';
 import { readShortlist, writeShortlist } from '@/lib/shortlist';
 
+const NAV = [
+  ['/universities', 'Universities'],
+  ['/rankings', 'Rankings'],
+  ['/compare', 'Compare'],
+  ['/static/how-verification-works', 'How it works'],
+];
+
 export default function TopBar() {
   const [signedIn, setSignedIn] = useState<boolean | null>(null);
   const [bell, setBell] = useState<{ count: number; href: string | null }>({ count: 0, href: null });
@@ -49,11 +56,15 @@ export default function TopBar() {
         <Link href="/" className="font-display text-2xl font-extrabold tracking-tight">
           univox<span className="ml-0.5 inline-block h-2.5 w-2.5 rounded-full bg-primary" aria-hidden />
         </Link>
-        <nav className="hidden items-center gap-6 text-sm font-semibold text-text-muted md:flex">
-          <Link href="/universities" className="hover:text-text">Universities</Link>
-          <Link href="/rankings" className="hover:text-text">Rankings</Link>
-          <Link href="/compare" className="hover:text-text">Compare</Link>
-          <Link href="/static/how-verification-works" className="hover:text-text">How it works</Link>
+        <nav aria-label="Main" className="hidden items-center gap-6 text-sm font-semibold text-text-muted md:flex">
+          {NAV.map(([href, label]) => {
+            const active = pathname === href || pathname.startsWith(`${href}/`);
+            return (
+              <Link key={href} href={href} aria-current={active ? 'page' : undefined} className={`inline-flex min-h-11 items-center border-b-2 hover:text-text ${active ? 'border-primary text-text' : 'border-transparent'}`}>
+                {label}
+              </Link>
+            );
+          })}
         </nav>
       </div>
 

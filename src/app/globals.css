@@ -111,3 +111,21 @@
     display: none;
   }
 }
+
+@media (prefers-reduced-motion: reduce) {
+  .animate-pulse {
+    animation: none;
+  }
+}
+
+/* With a mouse a hidden sideways scroll is hard to find, so wide screens wrap. */
+@media (min-width: 768px) {
+  .scroll-row {
+    margin-left: 0;
+    margin-right: 0;
+    padding-left: 0;
+    padding-right: 0;
+    flex-wrap: wrap;
+    overflow: visible;
+  }
+}

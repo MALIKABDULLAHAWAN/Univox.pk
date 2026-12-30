@@ -271,7 +271,7 @@ export default function ReviewForm({ universityId, inviteHref, departments, prog
         <span><strong>Hide my name.</strong> Others see “Student” and a code instead.</span>
       </label>
       {error && Boolean(data.ratings.overall) && <p role="alert" className="text-sm font-semibold text-danger">{error}</p>}
-      <Button type="submit" size="large" className="w-full" disabled={busy}>{busy ? 'Sending...' : 'Send review'}</Button>
+      <Button type="submit" variant="accent" size="large" className="w-full" disabled={busy}>{busy ? 'Sending...' : 'Send review'}</Button>
     </form>
   );
 }
