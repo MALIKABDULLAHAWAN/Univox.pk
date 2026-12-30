@@ -58,7 +58,7 @@ export default async function AdminReviewsPage(props: { searchParams: Promise<{ 
 
   return (
     <>
-      <h1 className="font-display text-3xl font-bold">Reviews</h1>
+      <h1 className="font-display text-3xl font-extrabold">Reviews</h1>
       <div className="flex flex-wrap gap-2">
         {Object.entries(VIEWS).map(([key, v]) => (
           <Link

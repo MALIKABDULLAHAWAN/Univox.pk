@@ -126,7 +126,7 @@ export default async function UniversityPage(props: { params: Promise<{ id: stri
           </p>
         </div>
         <div className="grid grid-cols-2 gap-2">
-          <Button href={`/review/new?university=${summary.slug}`} className="gap-2 px-3">
+          <Button variant="accent" href={`/review/new?university=${summary.slug}`} className="gap-2 px-3">
             <PenLine className="h-4 w-4" aria-hidden /> Write a review
           </Button>
           <SaveButton universityId={summary.id} slug={summary.slug} initialSaved={saved.slugs.has(summary.slug)} signedIn={saved.signedIn} />

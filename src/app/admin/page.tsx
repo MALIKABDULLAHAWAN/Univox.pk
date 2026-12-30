@@ -27,7 +27,7 @@ export default async function AdminPage() {
 
   return (
     <>
-      <h1 className="font-display text-3xl font-bold">Waiting for you</h1>
+      <h1 className="font-display text-3xl font-extrabold">Waiting for you</h1>
       <ul className="grid gap-3 sm:grid-cols-2">
         {waiting.map((w) => (
           <li key={w.href}>
