@@ -18,13 +18,16 @@ export default function VerifyEnrolment({
   codePending: boolean;
 }) {
   const [message, setMessage] = useState('');
+  /** Which form was last used, so its answer shows beside it. */
+  const [from, setFrom] = useState<'email' | 'card'>('email');
   const [busy, setBusy] = useState(false);
   const [email, setEmail] = useState('');
   const [entering, setEntering] = useState(codePending);
   const [codeUnavailable, setCodeUnavailable] = useState(false);
   const router = useRouter();
 
-  const run = async (action: () => Promise<void>) => {
+  const run = async (form: 'email' | 'card', action: () => Promise<void>) => {
+    setFrom(form);
     setBusy(true);
     setMessage('');
     try {
@@ -40,23 +43,24 @@ export default function VerifyEnrolment({
   };
 
   const sendCode = () =>
-    run(async () => {
+    run('email', async () => {
       const result = await apiRequest('/api/verification/code', 'POST', { universityId, email });
       if (result.status === 'SENT') {
         setEntering(true);
         setMessage('Code sent. Look in your university inbox and spam folder.');
-      } else router.refresh();
+      } else if (result.status === 'VERIFIED') router.refresh();
+      else throw new Error('The code was not sent. Please reload the page and try again.');
     });
 
   const confirm = (form: FormData) =>
-    run(async () => {
+    run('email', async () => {
       await apiRequest('/api/verification/confirm', 'POST', { universityId, code: String(form.get('code')) });
       setMessage('You are verified.');
       router.refresh();
     });
 
   const sendCard = (form: FormData) =>
-    run(async () => {
+    run('card', async () => {
       form.set('universityId', universityId);
       const file = form.get('file');
       if (file instanceof File && file.size) form.set('file', await shrinkImage(file));
@@ -67,6 +71,11 @@ export default function VerifyEnrolment({
 
   // Someone has to look at every card, so it is offered only when a code cannot be used.
   const offerCard = emailDomains.length === 0 || codeUnavailable;
+
+  const answer = (form: 'email' | 'card') =>
+    message && from === form ? (
+      <p role="status" className="rounded-2xl bg-primary-soft px-4 py-3 text-sm font-bold">{message}</p>
+    ) : null;
 
   return (
     <div className="space-y-6">
@@ -96,6 +105,7 @@ export default function VerifyEnrolment({
                 Send a new code
               </button>
             </div>
+            {answer('email')}
           </form>
         ) : (
           <form
@@ -111,7 +121,8 @@ export default function VerifyEnrolment({
             <p className="text-xs text-text-muted">
               Accepted: {emailDomains.map((d) => `@${d}`).join(', ')}. Our database does not keep the address itself.
             </p>
-            <Button type="submit" disabled={busy}>Email me a code</Button>
+            <Button type="submit" disabled={busy}>{busy && from === 'email' ? 'Sending…' : 'Email me a code'}</Button>
+            {answer('email')}
           </form>
         ))}
       {offerCard && (
@@ -129,9 +140,9 @@ export default function VerifyEnrolment({
           <input name="file" type="file" required accept="image/jpeg,image/png" aria-label="Photo of card or voucher" className="block w-full text-sm file:mr-3 file:min-h-11 file:rounded-full file:border-0 file:bg-primary-soft file:px-4 file:font-bold file:text-primary" />
           <p className="text-xs text-text-muted">JPEG or PNG up to 4 MB. Deleted once it has been checked.</p>
           <Button type="submit" variant="secondary" disabled={busy}>Send for checking</Button>
+          {answer('card')}
         </form>
       )}
-      {message && <p role="status" className="text-sm font-medium">{message}</p>}
     </div>
   );
 }
