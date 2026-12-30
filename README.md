@@ -54,17 +54,17 @@ Preview and production builds share one database. Schema changes that would
 lose data stop the build.
 
 Students verify with a code sent to their university email. A card or voucher
-photo that a moderator checks is offered only where a code cannot be used. The
-email option stays hidden until both of these are set, and a redeploy picks them
-up:
+photo that a moderator checks is offered only where a code cannot be used. The email option stays hidden until both
+of these are set, and a redeploy picks them up:
 
 | Variable | Value |
 | --- | --- |
-| `GMAIL_USER` | The address of a Gmail account made for the site |
-| `GMAIL_APP_PASSWORD` | An app password for it, from Google account security (needs 2-Step Verification) |
+| `BREVO_API_KEY` | Brevo, **SMTP & API**, **API Keys** |
+| `MAIL_FROM` | A sender address verified in Brevo |
 
-A free Gmail account sends about 500 emails a day, and new ones may get less.
-The site stops at 400. Some universities may put codes in spam. Accepted university domains are in `prisma/seed.ts`.
+To move from a free mailbox to an address on your own domain, verify it in Brevo
+and change `MAIL_FROM`. Brevo's free plan sends 300 emails a day; the site stops
+at 250. Accepted university domains are in `prisma/seed.ts`.
 
 Free limits to watch: 500 MB database, 1 GB files and 5 GB egress on Supabase
 (a free project pauses after a week without activity); 1 million function calls,
