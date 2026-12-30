@@ -1,5 +1,6 @@
 import Link from 'next/link';
 import { NameForm, NameOnReviews, PasswordForm, ReviewName, ThemePicker } from '@/components/AccountSettings';
+import { DepartmentPicker } from '@/components/ContributionActions';
 import { DeleteAccount, EditReview, SignOut } from '@/components/DashboardActions';
 import Button from '@/components/ui/Button';
 import { prisma } from '@/lib/prisma';
@@ -51,6 +52,17 @@ export default async function DashboardPage(props: { searchParams: Promise<{ tab
   // An admin has no reviews of their own to manage, only the account.
   const settings = admin || tab === 'settings';
   const verified = affiliations.filter((a) => a.status === 'VERIFIED');
+  const department = user.departmentId
+    ? await prisma.department.findUnique({ where: { id: user.departmentId }, include: { university: true } })
+    : null;
+  // Where they may pick from: verified, or with a card still waiting.
+  const choices =
+    settings && !admin && !department
+      ? await prisma.university.findMany({
+          where: { id: { in: affiliations.filter((a) => a.status === 'VERIFIED' || (a.status === 'PENDING' && a.method === 'MODERATOR')).map((a) => a.universityId) } },
+          include: { departments: { orderBy: { name: 'asc' } } },
+        })
+      : [];
   const stats = [
     ['Reviews', reviews.length],
     ['Saved', savedCount],
@@ -145,6 +157,17 @@ export default async function DashboardPage(props: { searchParams: Promise<{ tab
                   ))}
                 </ul>
                 <Button href="/review/new" variant="secondary">Verify or write a review</Button>
+                {department ? (
+                  <p className="text-sm">
+                    Your department: <Link href={`/universities/${department.university.slug}/departments/${department.slug}`} className="font-bold">{department.name}</Link>, {department.university.name}. Only a univox admin can change it.
+                  </p>
+                ) : choices.some((u) => u.departments.length) ? (
+                  <DepartmentPicker
+                    groups={choices.filter((u) => u.departments.length).map((u) => ({ university: u.name, departments: u.departments.map((d) => ({ id: d.id, name: d.school ? `${d.name}, ${d.school}` : d.name })) }))}
+                  />
+                ) : (
+                  choices.length > 0 && <p className="text-sm text-text-muted">We haven&apos;t listed the departments of your university yet.</p>
+                )}
               </Section>
 
               <Section title="Privacy" about="Whether other people see your name on your reviews.">

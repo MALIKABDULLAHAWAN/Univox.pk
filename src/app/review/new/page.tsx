@@ -97,7 +97,17 @@ export default async function WriteReviewPage(props: { searchParams: Promise<{ u
             ) : affiliation?.status === 'VERIFIED' || waiting ? (
               <ReviewForm
                 universityId={university.id}
-                departments={university.departments.map((d) => ({ ...d, name: d.school ? `${d.name}, ${d.school}` : d.name }))}
+                // Only their own department, so the form cannot offer what the server would refuse.
+                departments={university.departments.filter((d) => d.id === user.departmentId).map((d) => ({ ...d, name: d.school ? `${d.name}, ${d.school}` : d.name }))}
+                departmentNote={
+                  !university.departments.length
+                    ? ''
+                    : !user.departmentId
+                      ? 'To review a department or course, choose your department in Settings first.'
+                      : university.departments.some((d) => d.id === user.departmentId)
+                        ? 'You can review your own department and its courses.'
+                        : 'Your department is at another university, so this review is about the university as a whole.'
+                }
                 programs={[...new Set([...university.programs, ...university.fees.map((f) => ({ name: f.programName }))].map((p) => p.name))].sort()}
                 waiting={waiting}
                 inviteHref={`https://wa.me/?text=${encodeURIComponent(`I just reviewed ${shortName(university.name)} on univox. Add yours so new students know what it's really like: ${siteUrl()}/review/new?university=${university.slug}`)}`}

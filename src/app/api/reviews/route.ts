@@ -1,5 +1,5 @@
 import { z } from 'zod';
-import { ApiError, isDuplicate, readJson, requireReviewer, requireUser, route } from '@/lib/api';
+import { ApiError, isDuplicate, readJson, requireOwnDepartment, requireReviewer, requireUser, route } from '@/lib/api';
 import { getPublishedReviews } from '@/lib/data';
 import { allowRequest } from '@/lib/limiter';
 import { prisma } from '@/lib/prisma';
@@ -58,6 +58,9 @@ export const POST = route(async (request) => {
       throw new ApiError(400, 'That department is not at this university');
     }
   }
+
+  // Anyone may read any department. Writing about one is for its own students.
+  requireOwnDepartment(user, departmentId);
 
   // The program is shown with the review, so it is checked too.
   const screening = screenComment(`${input.comment}\n${input.program}`);

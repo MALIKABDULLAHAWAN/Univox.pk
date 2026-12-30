@@ -21,6 +21,7 @@ export default function PrivacyPage() {
             <li><strong>Account data:</strong> Name, email address, and authentication provider identifiers.</li>
             <li><strong>Verification proof:</strong> A code sent to your university email, or temporary document uploads. Our database keeps only a scrambled (keyed hash) form of your university address, so one address can verify only one account. The code is sent through our email provider, Brevo, which handles the address to deliver it and can keep a record of the message. Verification documents are inspected privately by the UniVox PK admin and deleted following verification approval.</li>
             <li><strong>Saved universities:</strong> Kept in your account when you are signed in. Without an account, the list stays in a cookie on your own device.</li>
+            <li><strong>Department, courses and notes:</strong> The department you choose, what you add to it and how you vote. Your name is not shown beside them; a reason you give for disagreeing is shown without it. What went live stays if you delete your account.</li>
             <li><strong>Review contributions:</strong> Star ratings, criteria scores, program names, and written comments.</li>
           </ul>
         </section>

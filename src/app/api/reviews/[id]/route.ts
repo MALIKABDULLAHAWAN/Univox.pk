@@ -1,5 +1,5 @@
 import { z } from 'zod';
-import { ApiError, readJson, requireReviewer, requireUser, route } from '@/lib/api';
+import { ApiError, readJson, requireOwnDepartment, requireReviewer, requireUser, route } from '@/lib/api';
 import { prisma } from '@/lib/prisma';
 import { refreshPublicData } from '@/lib/public-cache';
 import { hashReview, MAX_COMMENT_LENGTH, MIN_COMMENT_LENGTH, REPORTS_TO_HIDE, statusForReview } from '@/lib/review-rules';
@@ -22,6 +22,7 @@ export const PATCH = route<{ params: Promise<{ id: string }> }>(async (request, 
   if (!review || review.userId !== user.id) throw new ApiError(404, 'Review not found');
   if (review.status === 'REJECTED') throw new ApiError(409, 'A removed review cannot be edited');
   const { verified } = await requireReviewer(user.id, review.universityId);
+  requireOwnDepartment(user, review.departmentId);
 
   const screening = screenComment(`${comment}\n${review.program ?? ''}`);
   if (screening.outcome === 'rephrase') throw new ApiError(422, rephraseMessage(screening));

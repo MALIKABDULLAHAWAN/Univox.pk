@@ -2,8 +2,8 @@
 
 import { useEffect, useState } from 'react';
 import Link from 'next/link';
-import { useRouter } from 'next/navigation';
-import { Search } from 'lucide-react';
+import { usePathname, useRouter } from 'next/navigation';
+import { Bell, Search } from 'lucide-react';
 import { signOut } from 'next-auth/react';
 import { apiRequest } from '@/components/api-client';
 import ThemeToggle from '@/components/layout/ThemeToggle';
@@ -11,7 +11,18 @@ import { readShortlist, writeShortlist } from '@/lib/shortlist';
 
 export default function TopBar() {
   const [signedIn, setSignedIn] = useState<boolean | null>(null);
+  const [bell, setBell] = useState<{ count: number; href: string | null }>({ count: 0, href: null });
   const router = useRouter();
+  const pathname = usePathname();
+
+  // Counted again on every page, so a vote or a new item shows.
+  useEffect(() => {
+    if (!signedIn) return;
+    fetch('/api/notifications')
+      .then((r) => (r.ok ? r.json() : null))
+      .then((b) => b && setBell(b))
+      .catch(() => {});
+  }, [signedIn, pathname]);
 
   useEffect(() => {
     fetch('/api/auth/session')
@@ -47,6 +58,16 @@ export default function TopBar() {
           <Search className="h-5 w-5" />
         </Link>
         <ThemeToggle />
+        {signedIn && bell.href && (
+          <Link href={bell.href} aria-label={bell.count ? `Notifications, ${bell.count} waiting` : 'Notifications'} className="relative grid h-11 w-11 place-items-center rounded-full hover:bg-surface-muted">
+            <Bell className="h-5 w-5" />
+            {bell.count > 0 && (
+              <span aria-hidden className="absolute right-0.5 top-0.5 grid h-5 min-w-5 place-items-center rounded-full bg-accent px-1 text-[11px] font-bold text-on-accent">
+                {bell.count > 9 ? '9+' : bell.count}
+              </span>
+            )}
+          </Link>
+        )}
         {signedIn === false && (
           <Link href="/auth/signin" className="ml-1 inline-flex h-11 items-center rounded-full bg-primary px-4 text-sm font-bold text-on-primary">
             Sign in

@@ -10,6 +10,7 @@ const PAGES = [
   ['/admin/reviews', 'Reviews'],
   ['/admin/takedowns', 'Removal requests'],
   ['/admin/cards', 'Card checks'],
+  ['/admin/courses', 'Added by students'],
 ];
 
 export default async function AdminLayout({ children }: { children: React.ReactNode }) {

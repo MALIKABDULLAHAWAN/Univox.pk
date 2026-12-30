@@ -4,12 +4,13 @@ import { applyDatabaseEnv } from '../src/lib/server-env.ts';
 
 applyDatabaseEnv();
 
-for (const command of [
-  'prisma generate',
+// Preview and production share one database, so a preview build must not change it.
+const database = [
   'prisma db push --skip-generate',
   'prisma db execute --file prisma/lock-down.sql --schema prisma/schema.prisma',
   'prisma db seed',
-  'next build',
-]) {
+];
+
+for (const command of ['prisma generate', ...(process.env.VERCEL_ENV === 'preview' ? [] : database), 'next build']) {
   execSync(command, { stdio: 'inherit' });
 }

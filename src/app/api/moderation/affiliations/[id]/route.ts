@@ -23,6 +23,13 @@ export const POST = route<{ params: Promise<{ id: string }> }>(async (request, {
       proofMimeType: null,
     },
   });
+  // A rejected student has no department there, and can choose again.
+  if (action === 'reject') {
+    await prisma.user.updateMany({
+      where: { id: affiliation.userId, department: { universityId: affiliation.universityId } },
+      data: { departmentId: null },
+    });
+  }
   if (affiliation.proofFile) await deleteImage(affiliation.proofFile);
   if (action === 'approve') await publishWaitingReviews(affiliation.userId, affiliation.universityId);
 });
