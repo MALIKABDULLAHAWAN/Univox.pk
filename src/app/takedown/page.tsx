@@ -1,6 +1,6 @@
 'use client';
 
-import { useState } from 'react';
+import { useEffect, useState } from 'react';
 import Button from '@/components/ui/Button';
 import TextInput from '@/components/ui/TextInput';
 import { apiRequest } from '@/components/api-client';
@@ -17,6 +17,14 @@ export default function TakedownPage() {
     reason: 'DEFAMATION',
     details: '',
   });
+
+  // Coming from a review's Report button, its address is already known.
+  useEffect(() => {
+    const url = new URLSearchParams(window.location.search).get('url');
+    if (url?.startsWith('/') && !url.startsWith('//')) {
+      setFormData((d) => ({ ...d, reviewUrl: `${window.location.origin}${url}` }));
+    }
+  }, []);
 
   const handleSubmit = async (e: React.FormEvent) => {
     e.preventDefault();
@@ -37,7 +45,7 @@ export default function TakedownPage() {
         </div>
         <h1 className="text-3xl font-display font-bold">Request Received</h1>
         <p className="text-sm text-text-muted max-w-md mx-auto">
-          Your notice is in the moderation queue.
+          We have your notice and will look at it.
         </p>
         <Button href="/" variant="secondary">
           Return to Home
@@ -54,20 +62,20 @@ export default function TakedownPage() {
       </div>
 
       <p className="text-sm text-text-muted mb-8 leading-relaxed">
-        If you are an authorized representative of an academic institution or an individual subject to demonstrable defamation or copyright infringement, please submit formal notice using this form.
+        If a review names you or your institution, states something false, shares private details or copies your work, tell us here. You do not need an account.
       </p>
 
       <form onSubmit={handleSubmit} className="card p-6 lg:p-8 space-y-6 shadow-sm">
         <div className="grid grid-cols-1 sm:grid-cols-2 gap-4">
           <TextInput
-            label="Representative Name"
-            placeholder="Dr. / Prof. / Registrar Name"
+            label="Your name"
+            placeholder="Full name"
             value={formData.name}
             onChange={(e) => setFormData({ ...formData, name: e.target.value })}
             required
           />
           <TextInput
-            label="Institution / Department"
+            label="Institution, or “Individual”"
             placeholder="e.g. Registrar Office, NUST"
             value={formData.institution}
             onChange={(e) => setFormData({ ...formData, institution: e.target.value })}
@@ -76,12 +84,12 @@ export default function TakedownPage() {
         </div>
 
         <TextInput
-          label="Official Institutional Email (@edu.pk)"
-          placeholder="registrar@institution.edu.pk"
+          label="Your email"
+          placeholder="name@institution.edu.pk"
           type="email"
           value={formData.officialEmail}
           onChange={(e) => setFormData({ ...formData, officialEmail: e.target.value })}
-          helperText="Requests from non-institutional email addresses require additional identity verification"
+          helperText="For an institution, use its official address. We may ask you to show who you are."
           required
         />
 

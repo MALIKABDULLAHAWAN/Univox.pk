@@ -6,7 +6,7 @@ import { cn } from '@/lib/utils';
 
 export default function ReviewCard({ review, showUniversity = false, className }: { review: PublicReview; showUniversity?: boolean; className?: string }) {
   return (
-    <article className={cn('card flex flex-col gap-3 p-4', className)}>
+    <article id={`review-${review.id}`} className={cn('card flex flex-col gap-3 p-4', className)}>
       <header className="flex items-center gap-3">
         <span aria-hidden className="grid h-11 w-11 shrink-0 place-items-center rounded-full bg-primary-soft font-display text-lg font-extrabold uppercase text-primary">
           {review.pseudonym.charAt(0)}

@@ -5,12 +5,18 @@ export default function HowVerificationWorks() {
       
       <div className="space-y-10">
         <div className="space-y-4">
-          <h2 className="text-2xl font-display font-bold mb-4">Four Layers of Trust</h2>
+          <h2 className="text-2xl font-display font-bold mb-4">Five Layers of Trust</h2>
           <ol className="list-decimal list-inside space-y-6 text-text leading-relaxed">
             <li>
               <strong>Verified Affiliation</strong>
               <p className="text-sm text-text-muted mt-1">
-                Students prove enrollment with a code sent to their university email. Where a code cannot be sent, moderators check a student card or fee voucher instead. Reviews show a "Verified student" badge and a pseudonym; the real identity stays private.
+                Students prove enrollment with a code sent to their university email. Where a code cannot be sent, we check a student card or fee voucher instead. Reviews show a "Verified student" badge and a pseudonym; the real identity stays private.
+              </p>
+            </li>
+            <li>
+              <strong>Automatic Filter</strong>
+              <p className="text-sm text-text-muted mt-1">
+                A verified student's review shows straight away, without a person reading it first. Insults and named people are turned back to be rewritten. Phone numbers, links, ID numbers, accusations such as bribery or harassment, and mentions of religion or family are held for a check. A filter cannot tell whether a claim is true, and it can miss things.
               </p>
             </li>
             <li>
@@ -22,13 +28,13 @@ export default function HowVerificationWorks() {
             <li>
               <strong>Peer Confirmation and Flags</strong>
               <p className="text-sm text-text-muted mt-1">
-                Verified students of the same university can confirm or flag a review. Three confirmations mark it "Community confirmed"; flags go to the moderator queue.
+                Verified students of the same university can confirm or flag a review. Three confirmations mark it "Community confirmed"; three reports hide a review until it has been looked at.
               </p>
             </li>
             <li>
               <strong>Credibility Score</strong>
               <p className="text-sm text-text-muted mt-1">
-                A simple, visible tier based on confirmed reviews and upheld flags. It is a badge first and does not weight ratings until there is enough data to justify it.
+                A simple, visible tier based on confirmed reviews and upheld reports. It is a badge first and does not weight ratings until there is enough data to justify it.
               </p>
             </li>
           </ol>
@@ -46,7 +52,7 @@ export default function HowVerificationWorks() {
           <ul className="list-disc list-inside text-sm text-text-muted space-y-2">
             <li>One review per student per university per academic year</li>
             <li>No average score is shown until a university has at least 5 verified reviews</li>
-            <li>Staff may not review their own institution; moderators remove such reviews</li>
+            <li>Staff may not review their own institution; we remove such reviews when we learn of them</li>
           </ul>
         </div>
       </div>

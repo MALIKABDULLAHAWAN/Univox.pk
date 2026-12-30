@@ -30,7 +30,7 @@ type Props = {
   programs: string[];
   initialDepartment: string;
   initialCourse: string;
-  /** The student card is still with a moderator. */
+  /** The student card is still waiting to be checked. */
   waiting: boolean;
 };
 
@@ -67,7 +67,7 @@ export default function ReviewForm({ universityId, inviteHref, departments, prog
   const [evidence, setEvidence] = useState<File | null>(null);
   const [error, setError] = useState('');
   const [busy, setBusy] = useState(false);
-  const [done, setDone] = useState('');
+  const [done, setDone] = useState<{ live: boolean; note: string } | null>(null);
   const [loaded, setLoaded] = useState(false);
   const stars = useRef<HTMLDivElement>(null);
   const comment = useRef<HTMLTextAreaElement>(null);
@@ -119,7 +119,7 @@ export default function ReviewForm({ universityId, inviteHref, departments, prog
     setBusy(true);
     setError('');
     try {
-      const { reviewId } = await apiRequest('/api/reviews', 'POST', {
+      const { reviewId, status, reasons } = await apiRequest('/api/reviews', 'POST', {
         universityId,
         departmentId: data.departmentId || undefined,
         courseId: data.courseId || undefined,
@@ -130,9 +130,13 @@ export default function ReviewForm({ universityId, inviteHref, departments, prog
         isAnonymous: data.isAnonymous,
       });
       localStorage.removeItem(draftKey);
-      let note = waiting
-        ? 'It shows on the site once a moderator has checked your card and read your review.'
-        : 'It shows on the site once a moderator has read it.';
+      const held = reasons.length ? `It's held for a check: ${reasons.join('; ').toLowerCase()}.` : '';
+      let note =
+        status === 'PUBLISHED'
+          ? 'Your review is on univox now.'
+          : waiting
+            ? `${held} It shows on the site once we've checked your card.`.trim()
+            : `${held} You can change it from your dashboard.`.trim();
       if (evidence) {
         const form = new FormData();
         form.set('file', await shrinkImage(evidence));
@@ -140,7 +144,7 @@ export default function ReviewForm({ universityId, inviteHref, departments, prog
           note += ` The photo was not added: ${err.message}. You can add it from your dashboard.`;
         });
       }
-      setDone(note);
+      setDone({ live: status === 'PUBLISHED', note });
       window.scrollTo({ top: 0 });
     } catch (err) {
       setError((err as Error).message);
@@ -153,8 +157,8 @@ export default function ReviewForm({ universityId, inviteHref, departments, prog
     return (
       <div className="flex flex-col items-center gap-4 py-4 text-center" role="status">
         <span className="grid h-16 w-16 place-items-center rounded-full bg-accent text-on-accent"><Check className="h-8 w-8" strokeWidth={3} aria-hidden /></span>
-        <h2 className="font-display text-2xl font-extrabold">Thanks, it&apos;s sent</h2>
-        <p className="text-text-muted">{done}</p>
+        <h2 className="font-display text-2xl font-extrabold">{done.live ? 'Thanks, it\u2019s live' : 'Thanks, it\u2019s sent'}</h2>
+        <p className="text-text-muted">{done.note}</p>
         <div className="flex w-full flex-col gap-2">
           <a href={inviteHref} target="_blank" rel="noreferrer" className="inline-flex min-h-12 items-center justify-center rounded-full bg-primary px-6 font-bold text-on-primary">Invite classmates on WhatsApp</a>
           <Button href="/dashboard" variant="secondary" className="h-12">See my reviews</Button>
@@ -169,7 +173,7 @@ export default function ReviewForm({ universityId, inviteHref, departments, prog
     <form onSubmit={submit} className="space-y-6">
       {waiting && (
         <p role="status" className="rounded-2xl bg-primary-soft px-4 py-3 text-sm">
-          <strong>We have your card.</strong> You can write now. Your review shows once a moderator has checked both.
+          <strong>We have your card.</strong> You can write now. Your review shows once we&apos;ve checked the card.
         </p>
       )}
       <div ref={stars}>
@@ -240,7 +244,7 @@ export default function ReviewForm({ universityId, inviteHref, departments, prog
             </label>
           )}
           <label className="block text-sm font-medium">
-            A photo that backs it up (JPEG or PNG). Only moderators see it.
+            A photo that backs it up (JPEG or PNG). Only the univox admin sees it.
             <input type="file" accept="image/jpeg,image/png" onChange={(e) => setEvidence(e.target.files?.[0] ?? null)} className="mt-1 block w-full text-sm file:mr-3 file:min-h-11 file:rounded-full file:border-0 file:bg-primary-soft file:px-4 file:font-bold file:text-primary" />
           </label>
         </div>

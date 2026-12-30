@@ -2,7 +2,7 @@ import { ApiError, requireUser, route } from '@/lib/api';
 import { prisma } from '@/lib/prisma';
 import { deleteImage, saveImage } from '@/lib/storage';
 
-/** A student card or fee voucher for a moderator to check. Email codes are in ./code. */
+/** A student card or fee voucher for the admin to check. Email codes are in ./code. */
 export const POST = route(async (request) => {
   const user = await requireUser();
   const form = await request.formData().catch(() => null);

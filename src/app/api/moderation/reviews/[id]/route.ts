@@ -1,5 +1,5 @@
 import { z } from 'zod';
-import { ApiError, readJson, requireModerator, route } from '@/lib/api';
+import { ApiError, readJson, requireAdmin, route } from '@/lib/api';
 import { prisma } from '@/lib/prisma';
 import { refreshPublicData } from '@/lib/public-cache';
 
@@ -14,12 +14,12 @@ const schema = z
 
 export const POST = route<{ params: Promise<{ id: string }> }>(async (request, { params }) => {
   const { id } = await params;
-  const moderator = await requireModerator();
+  const admin = await requireAdmin();
   const { action, reason, hash } = await readJson(request, schema);
   const review = await prisma.review.findUnique({ where: { id }, include: { user: { select: { deletedAt: true } } } });
   if (!review) throw new ApiError(404, 'Review not found');
   if (review.hash !== hash) throw new ApiError(409, 'The author changed this review. Reload and read it again.');
-  if (review.userId === moderator.id) throw new ApiError(403, 'You cannot moderate your own review');
+  if (review.userId === admin.id) throw new ApiError(403, 'You cannot moderate your own review');
 
   // Someone may write while their card waits. Deleting an account removes the
   // verification with it, and leaves only reviews that had one.
@@ -34,7 +34,7 @@ export const POST = route<{ params: Promise<{ id: string }> }>(async (request, {
   const status = action === 'approve' ? 'PUBLISHED' : action === 'remove' ? 'REJECTED' : 'PENDING';
   await prisma.$transaction([
     prisma.review.update({ where: { id: review.id }, data: { status } }),
-    prisma.moderationAction.create({ data: { moderatorId: moderator.id, reviewId: review.id, action, reason } }),
+    prisma.moderationAction.create({ data: { moderatorId: admin.id, reviewId: review.id, action, reason } }),
     ...(action === 'request-evidence'
       ? []
       : [

@@ -8,7 +8,7 @@ export default function ReviewList({ reviews, showUniversity, writeHref = '/revi
     return (
       <div className="card flex flex-col items-center gap-3 p-6 text-center">
         <p className="font-display text-lg font-extrabold">No published reviews yet</p>
-        <p className="text-sm text-text-muted">Study here? Yours would be the first. A moderator reads each one before it shows.</p>
+        <p className="text-sm text-text-muted">Study here? Yours would be the first, and it shows as soon as you send it.</p>
         <Link href={writeHref} prefetch={false} className="inline-flex min-h-12 items-center gap-2 rounded-full bg-accent px-6 font-bold text-on-accent">
           <PenLine className="h-4 w-4" aria-hidden /> Write a review
         </Link>

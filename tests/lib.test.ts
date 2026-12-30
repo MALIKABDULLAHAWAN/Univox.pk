@@ -1,5 +1,6 @@
 import { test } from 'node:test';
 import assert from 'node:assert/strict';
+import { readdirSync, readFileSync } from 'node:fs';
 import {
   calculateBayesianScore,
   calculateCombinedScore,
@@ -8,7 +9,7 @@ import {
   tierFromFees,
   type ScoringUniversity,
 } from '../src/lib/ranking.ts';
-import { academicYearFor, hashReview, pseudonymFor, type HashedReview } from '../src/lib/review-rules.ts';
+import { academicYearFor, hashReview, pseudonymFor, statusForReview, type HashedReview } from '../src/lib/review-rules.ts';
 import {
   confirmCode,
   emailMatchesDomains,
@@ -334,6 +335,57 @@ test('screening holds personal details and allegations, and asks to rephrase rud
   assert.equal(screenComment('CNIC 37405-1234567-1').outcome, 'hold');
   assert.equal(screenComment('The office takes rishwat for transcripts').outcome, 'hold');
   assert.equal(screenComment('The teacher is stupid').outcome, 'rephrase');
+});
+
+const outcomes = (texts: string[]) => texts.map((t) => [t, screenComment(t).outcome]);
+const all = (texts: string[], outcome: string) => texts.map((t) => [t, outcome]);
+
+test('ordinary reviews, criticism included, pass the filter', () => {
+  const texts = [
+    'Worst wifi ever, the hostel is expensive and the placement office is very disappointing.',
+    'Lund University exchange is offered, and the drug design course is tough but fair.',
+    'Ye idea chor do, fee bohot zyada hai aur washrooms gande hain.',
+    'کتاب اچھی ہے اور کتنی فیس ہے',
+    'Sir Syed University is near the Dr. Essa Lab Road.',
+    'I miss Karachi but Sir Teaching is clear here.',
+    'BS CS 2022-2026, fee was 185000 per semester, assessments are strict.',
+  ];
+  assert.deepEqual(outcomes(texts), all(texts, 'clean'));
+});
+
+test('insults and named people are turned back, disguised or not', () => {
+  const texts = [
+    'teachers are s t u p i d here', 'management is sh1t', 'f*ck this place', 'admin is bilkul bakwaaas',
+    'ye log harami hain', 'انتظامیہ بالکل بکواس ہے', 'Sir Ahmed never comes to class', 'Dr. Sana marks unfairly',
+  ];
+  assert.deepEqual(outcomes(texts), all(texts, 'rephrase'));
+});
+
+test('accusations, personal details and religion are held', () => {
+  const texts = [
+    'call 0300 123 4567', '۰۳۰۰۱۲۳۴۵۶۷ پر کال کریں', 'CNIC 3740512345671', 'see facebook.com/someone', 'follow @ahmed_k',
+    'Staff harass female students', 'this university is a scam', 'paisay le kar number dete hain', 'office walay chor hain',
+    'یہاں رشوت چلتی ہے', 'gustakhi hoti hai', 'r i s h w a t lete hain',
+  ];
+  assert.deepEqual(outcomes(texts), all(texts, 'hold'));
+});
+
+test('only a verified, clean review that nothing has stopped is published at once', () => {
+  assert.equal(statusForReview({ verified: true, outcome: 'clean' }), 'PUBLISHED');
+  assert.equal(statusForReview({ verified: false, outcome: 'clean' }), 'PENDING');
+  assert.equal(statusForReview({ verified: true, outcome: 'hold' }), 'PENDING');
+  assert.equal(statusForReview({ verified: true, outcome: 'clean', heldBack: true }), 'PENDING');
+});
+
+test('every admin page and admin route checks for an admin', () => {
+  const files = (dir: string): string[] =>
+    readdirSync(dir, { withFileTypes: true }).flatMap((e) => (e.isDirectory() ? files(`${dir}/${e.name}`) : [`${dir}/${e.name}`]));
+  const root = new URL('../src/app', import.meta.url).pathname;
+  const pages = files(`${root}/admin`);
+  const routes = [...files(`${root}/api/admin`), ...files(`${root}/api/moderation`), `${root}/api/evidence/[id]/route.ts`];
+  assert.ok(pages.length >= 5 && routes.length >= 4);
+  for (const file of pages) assert.match(readFileSync(file, 'utf8'), /await requireAdminPage\(\)/, file);
+  for (const file of routes) assert.match(readFileSync(file, 'utf8'), /await requireAdmin\(\)/, file);
 });
 
 test('rate limit windows are per caller and hide who the caller is', () => {

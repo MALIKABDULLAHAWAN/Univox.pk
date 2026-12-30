@@ -1,6 +1,6 @@
 import { NextRequest, NextResponse } from 'next/server';
 import { allowRequest } from '@/lib/limiter';
-import { getCurrentUser, isModerator } from '@/lib/session';
+import { getCurrentUser, isAdmin } from '@/lib/session';
 
 export class ApiError extends Error {
   constructor(public status: number, message: string, public details?: unknown) {
@@ -61,9 +61,10 @@ export async function requireUser() {
   return user;
 }
 
-export async function requireModerator() {
+export async function requireAdmin() {
   const user = await requireUser();
-  if (!isModerator(user)) throw new ApiError(403, 'Moderators only');
+  // "Not found", so the admin routes do not announce themselves.
+  if (!isAdmin(user)) throw new ApiError(404, 'Not found');
   return user;
 }
 
@@ -78,8 +79,8 @@ export async function requireVerified(userId: string, universityId: string) {
 }
 
 /**
- * Writing is open to verified students and to those whose card is with a
- * moderator. Says which, because only a verified author's review can be published.
+ * Writing is open to verified students and to those whose card is waiting to be
+ * checked. Says which, because only a verified author's review can be published.
  */
 export async function requireReviewer(userId: string, universityId: string) {
   const { prisma } = await import('@/lib/prisma');
