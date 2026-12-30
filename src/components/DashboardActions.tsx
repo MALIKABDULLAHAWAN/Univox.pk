@@ -68,6 +68,14 @@ export function EditReview({ reviewId, comment, canAddEvidence }: { reviewId: st
   );
 }
 
+export function SignOut() {
+  return (
+    <Button type="button" variant="secondary" onClick={() => signOut({ callbackUrl: '/' })}>
+      Sign out
+    </Button>
+  );
+}
+
 export function DeleteAccount() {
   const [confirming, setConfirming] = useState(false);
   const [error, setError] = useState('');
