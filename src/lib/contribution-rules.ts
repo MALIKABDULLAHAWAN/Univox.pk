@@ -40,7 +40,7 @@ export function findDuplicate<T extends { id: string; code: string | null; title
   ignoreId?: string | null
 ): T | undefined {
   return listed.find(
-    (c) => c.id !== ignoreId && ((c.code !== null && codeKey(c.code) === codeKey(wanted.code)) || titleKey(c.title) === titleKey(wanted.title))
+    (c) => c.id !== ignoreId && ((c.code !== null && codeKey(wanted.code) !== '' && codeKey(c.code) === codeKey(wanted.code)) || titleKey(c.title) === titleKey(wanted.title))
   );
 }
 

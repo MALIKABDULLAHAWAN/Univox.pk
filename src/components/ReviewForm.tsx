@@ -26,7 +26,7 @@ type Props = {
   universityId: string;
   /** Shown to a friend in the message after submitting. */
   inviteHref: string;
-  departments: { id: string; name: string; courses: { id: string; code: string; title: string }[] }[];
+  departments: { id: string; name: string; courses: { id: string; plan: string | null; label: string }[] }[];
   programs: string[];
   initialDepartment: string;
   initialCourse: string;
@@ -100,6 +100,7 @@ export default function ReviewForm({ universityId, inviteHref, departments, prog
   // A link or an old draft may name a department they cannot write about.
   const own = departments.find((d) => d.id === data.departmentId);
   const courses = own?.courses ?? [];
+  const chosen = courses.find((c) => c.id === data.courseId || (data.courseId && c.plan === data.courseId));
   const missing = MIN_LENGTH - data.comment.trim().length;
   const rate = (key: string) => (value: number) => setData((d) => ({ ...d, ratings: { ...d.ratings, [key]: value } }));
 
@@ -126,7 +127,7 @@ export default function ReviewForm({ universityId, inviteHref, departments, prog
       const { reviewId, status, reasons } = await apiRequest('/api/reviews', 'POST', {
         universityId,
         departmentId: own?.id,
-        courseId: courses.find((c) => c.id === data.courseId)?.id,
+        courseId: chosen?.id,
         program: data.program,
         enrollmentYear: Number(data.enrollmentYear),
         ratings: data.ratings,
@@ -178,6 +179,11 @@ export default function ReviewForm({ universityId, inviteHref, departments, prog
       {waiting && (
         <p role="status" className="rounded-2xl bg-primary-soft px-4 py-3 text-sm">
           <strong>We have your card.</strong> You can write now. Your review shows once we&apos;ve checked the card.
+        </p>
+      )}
+      {chosen && (
+        <p className="rounded-2xl bg-primary-soft px-4 py-3 text-sm">
+          Reviewing the course <strong>{chosen.label}</strong>. You can change it under “Add more detail”.
         </p>
       )}
       <div ref={stars}>
@@ -242,9 +248,9 @@ export default function ReviewForm({ universityId, inviteHref, departments, prog
           {courses.length > 0 && (
             <label className="block text-sm font-medium">
               Course
-              <select value={data.courseId} onChange={(e) => setData({ ...data, courseId: e.target.value })} className={select}>
+              <select value={chosen?.id ?? ''} onChange={(e) => setData({ ...data, courseId: e.target.value })} className={select}>
                 <option value="">No particular course</option>
-                {courses.map((c) => <option key={c.id} value={c.id}>{c.code}: {c.title}</option>)}
+                {courses.map((c) => <option key={c.id} value={c.id}>{c.label}</option>)}
               </select>
             </label>
           )}

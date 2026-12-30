@@ -7,6 +7,8 @@ import ReviewList from '@/components/ReviewList';
 import Button from '@/components/ui/Button';
 import { getMembership } from '@/lib/contribution-store';
 import { getPublishedReviews } from '@/lib/data';
+import { departmentCourses } from '@/lib/department-courses';
+import { offersProgram } from '@/lib/plan-courses';
 import { prisma } from '@/lib/prisma';
 import { getCurrentUser } from '@/lib/session';
 
@@ -14,25 +16,33 @@ export const dynamic = 'force-dynamic';
 
 const card = 'card p-6';
 
-export default async function DepartmentPage(props: { params: Promise<{ id: string; deptId: string }>; searchParams: Promise<{ view?: string }> }) {
+export default async function DepartmentPage(props: { params: Promise<{ id: string; deptId: string }>; searchParams: Promise<{ semester?: string }> }) {
   const params = await props.params;
   const searchParams = await props.searchParams;
   const department = await prisma.department.findFirst({
     where: { slug: params.deptId, university: { slug: params.id } },
     include: {
       university: true,
-      courses: { orderBy: { code: 'asc' }, include: { _count: { select: { reviews: { where: { status: 'PUBLISHED' } } } } } },
+      courses: { select: { id: true, _count: { select: { reviews: { where: { status: 'PUBLISHED' } } } } } },
       instructors: { orderBy: { name: 'asc' } },
     },
   });
   if (!department) notFound();
   const reviews = await getPublishedReviews({ departmentId: department.id }, { take: 100 });
   const base = `/universities/${params.id}`;
-  const programs = await prisma.program.findMany({
-    where: { universityId: department.universityId, offeredBy: { contains: department.name, mode: 'insensitive' } },
-    orderBy: { name: 'asc' },
-    select: { id: true, slug: true, name: true, _count: { select: { courses: true } } },
-  });
+  const programs = (
+    await prisma.program.findMany({
+      where: { universityId: department.universityId },
+      orderBy: { name: 'asc' },
+      select: { id: true, slug: true, name: true, offeredBy: true, _count: { select: { courses: true } } },
+    })
+  ).filter((p) => offersProgram(department, p));
+  const entries = await departmentCourses(department.id);
+  const reviewed = new Map(department.courses.map((c) => [c.id, c._count.reviews]));
+  const semesters = [...new Set([1, 2, 3, 4, 5, 6, 7, 8, ...entries.flatMap((c) => c.semesters)])].sort((a, b) => a - b);
+  // "other" holds electives and anything with no set semester.
+  const semester = searchParams.semester === 'other' ? null : semesters.find((n) => String(n) === searchParams.semester) ?? 1;
+  const shown = entries.filter((c) => (semester === null ? !c.semesters.length && !c.slot : c.semesters.includes(semester)));
   const user = await getCurrentUser();
   const membership = user && (await getMembership(user));
   const member = Boolean(membership?.verified && membership.department.id === department.id);
@@ -46,8 +56,6 @@ export default async function DepartmentPage(props: { params: Promise<{ id: stri
   // What is still being voted on is for this department's students only.
   const open = member ? pending : [];
   const disputed = new Set(pending.filter((p) => p.isFix).map((p) => p.courseId ?? p.replacesId));
-  // Instructor pages wait until there is enough data, so this lists names and no scores.
-  const view = searchParams.view === 'instructors' && department.instructors.length ? 'instructors' : 'courses';
 
   return (
     <div className="max-w-[960px] mx-auto px-4 lg:px-8 py-8 space-y-6">
@@ -68,11 +76,51 @@ export default async function DepartmentPage(props: { params: Promise<{ id: stri
           <Button href={`/review/new?university=${params.id}&department=${department.id}`}>Write a Review</Button>
         )}
       </header>
+      <section id="courses" className="scroll-mt-20 space-y-3">
+        <h2 className="font-display text-xl font-medium">Courses by semester</h2>
+        <nav aria-label="Semesters" className="flex flex-wrap gap-2">
+          {[...semesters, null].map((n) => (
+            <Link
+              key={n ?? 'other'}
+              href={`?semester=${n ?? 'other'}`}
+              scroll={false}
+              prefetch={false}
+              aria-current={semester === n ? 'page' : undefined}
+              className={`inline-flex min-h-11 items-center rounded-full px-4 text-sm font-bold ${semester === n ? 'bg-primary text-on-primary' : 'bg-surface-muted'}`}
+            >
+              {n === null ? 'Electives and other' : `Semester ${n}`}
+            </Link>
+          ))}
+        </nav>
+        {!shown.length && (
+          <p className={`${card} text-sm text-text-muted`}>
+            {semester === null
+              ? 'No electives listed yet. Students of this department can add the ones it offers.'
+              : 'No courses listed for this semester yet. We list them from the university\'s own study plan.'}
+          </p>
+        )}
+        {shown.map((c) =>
+          c.slot ? (
+            <div key={c.ref} className="rounded-3xl border border-dashed border-border p-4 text-sm text-text-muted">
+              {c.title}: the study plan leaves this open. Look under <Link href="?semester=other" scroll={false} className="font-bold text-primary">Electives and other</Link>.
+            </div>
+          ) : (
+            <Link key={c.ref} href={`${base}/departments/${department.slug}/courses/${c.slug}`} prefetch={false} className="card block p-4 hover:border-primary">
+              <h3 className="font-semibold leading-snug">{c.title}</h3>
+              <p className="text-xs text-text-muted">
+                {[c.code, c.credits && `${c.credits} cr`, `${reviewed.get(c.id ?? '') ?? 0} reviews`].filter(Boolean).join(' · ')}
+              </p>
+              {c.programs.length > 0 && <p className="text-xs text-text-muted">{c.programs.join(', ')}</p>}
+              {c.id && disputed.has(c.id) && <p className="text-xs font-bold text-danger">Disputed: a correction is being voted on</p>}
+            </Link>
+          )
+        )}
+      </section>
       {member && (
         <section className="space-y-3">
           <h2 className="font-display text-xl font-medium">Add to your department</h2>
           <div className="flex flex-wrap items-start gap-3">
-            <AddContribution departmentId={department.id} kind="COURSE" label="Add a course" />
+            <AddContribution key={semester ?? 'other'} departmentId={department.id} kind="COURSE" current={{ semester }} label="Add an elective or a missing course" />
             <AddContribution departmentId={department.id} kind="INFO" label="Add other information" />
           </div>
         </section>
@@ -85,6 +133,19 @@ export default async function DepartmentPage(props: { params: Promise<{ id: stri
               {item.userId !== user!.id && <VoteButtons id={item.id} mine={item.votes.find((v) => v.userId === user!.id)?.agree} />}
             </ContributionCard>
           ))}
+        </section>
+      )}
+      {department.instructors.length > 0 && (
+        <section className={card}>
+          <h2 className="font-display text-xl font-medium mb-2">Instructors</h2>
+          <ul className="divide-y divide-border">
+            {department.instructors.map((i) => (
+              <li key={i.id} className="py-2">
+                <span className="block font-semibold">{i.name}</span>
+                <span className="text-xs text-text-muted">{i.designation}</span>
+              </li>
+            ))}
+          </ul>
         </section>
       )}
       {programs.length > 0 && (
@@ -105,36 +166,6 @@ export default async function DepartmentPage(props: { params: Promise<{ id: stri
       <section className={card}>
         <h2 className="font-display text-xl font-medium mb-4">Ratings out of 5</h2>
         <Criteria reviews={reviews} />
-      </section>
-      <section className="space-y-3">
-        <div className="flex gap-3">
-          <Link href="?view=courses" aria-current={view === 'courses' ? 'page' : undefined} className={view === 'courses' ? 'font-bold text-primary' : 'text-text-muted'}>Courses</Link>
-          {department.instructors.length > 0 && (
-            <Link href="?view=instructors" aria-current={view === 'instructors' ? 'page' : undefined} className={view === 'instructors' ? 'font-bold text-primary' : 'text-text-muted'}>Instructors</Link>
-          )}
-        </div>
-        {view === 'courses' ? (
-          department.courses.length ? (
-            department.courses.map((c) => (
-              <Link key={c.id} href={`${base}/departments/${department.slug}/courses/${c.slug}`} className={`${card} block hover:border-primary`}>
-                <h3 className="font-medium">{c.code}: {c.title}</h3>
-                <p className="text-xs text-text-muted">
-                  {c.semester ? `Semester ${c.semester} · ` : ''}{c.credits ? `${c.credits} credit hours · ` : ''}{c._count.reviews} verified reviews
-                </p>
-                {disputed.has(c.id) && <p className="text-xs font-bold text-danger">Disputed: a correction is being voted on</p>}
-              </Link>
-            ))
-          ) : (
-            <p className="text-sm text-text-muted">No courses listed yet.</p>
-          )
-        ) : (
-          department.instructors.map((i) => (
-            <div key={i.id} className={card}>
-              <h3 className="font-medium">{i.name}</h3>
-              <p className="text-xs text-text-muted">{i.designation}</p>
-            </div>
-          ))
-        )}
       </section>
       {notes.length > 0 && (
         <section className="space-y-3">

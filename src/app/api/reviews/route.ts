@@ -1,7 +1,9 @@
 import { z } from 'zod';
 import { ApiError, isDuplicate, readJson, requireOwnDepartment, requireReviewer, requireUser, route } from '@/lib/api';
 import { getPublishedReviews } from '@/lib/data';
+import { ensureCourse } from '@/lib/department-courses';
 import { allowRequest } from '@/lib/limiter';
+import { PLAN_REF } from '@/lib/plan-courses';
 import { prisma } from '@/lib/prisma';
 import { refreshPublicData } from '@/lib/public-cache';
 import {
@@ -42,7 +44,10 @@ export const POST = route(async (request) => {
   }
 
   let departmentId = input.departmentId ?? null;
-  const courseId = input.courseId ?? null;
+  let courseId = input.courseId ?? null;
+  const planned = courseId?.startsWith(PLAN_REF) ? courseId : null;
+  if (planned) courseId = null;
+  if (planned && !departmentId) throw new ApiError(400, 'Choose the department of that course');
   if (courseId) {
     const course = await prisma.course.findUnique({ where: { id: courseId }, include: { department: true } });
     if (!course || course.department.universityId !== input.universityId) {
@@ -69,6 +74,7 @@ export const POST = route(async (request) => {
     throw new ApiError(429, 'That is a lot of reviews for one day. Try again tomorrow.');
   }
   const status = statusForReview({ verified, outcome: screening.outcome });
+  if (planned) courseId = await ensureCourse(departmentId!, planned);
 
   const createdAt = new Date();
   const academicYear = academicYearFor(createdAt);

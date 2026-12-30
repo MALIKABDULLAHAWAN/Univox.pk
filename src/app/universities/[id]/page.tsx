@@ -280,7 +280,21 @@ export default async function UniversityPage(props: { params: Promise<{ id: stri
             <Button type="submit" variant="secondary">Search</Button>
           </form>
           )}
-          <h2 className="font-display text-lg font-extrabold">Courses by semester</h2>
+          {departments.length > 0 && <h2 className="font-display text-lg font-extrabold">Departments</h2>}
+          {departments.length > 0 && <p className="text-sm text-text-muted">Open a department to see its courses semester by semester.</p>}
+          {schools.map((school) => (
+            <Group key={school} title={school || (schools.length > 1 ? 'Schools and departments' : 'All departments')} count={departments.filter((d) => (d.school ?? '') === school).length} open={Boolean(deptQuery) || schools.length === 1 || !school}>
+              {departments.filter((d) => (d.school ?? '') === school).map((d) => (
+                <li key={d.id}>
+                  <Link href={`${base}/departments/${d.slug}`} prefetch={false} className="flex min-h-12 flex-col justify-center py-2.5 hover:text-primary">
+                    <span className="font-semibold leading-snug">{d.name}</span>
+                    {d._count.reviews > 0 && <span className="text-xs text-text-muted">{d._count.reviews} verified {d._count.reviews === 1 ? 'review' : 'reviews'}</span>}
+                  </Link>
+                </li>
+              ))}
+            </Group>
+          ))}
+          <h2 className="pt-2 font-display text-lg font-extrabold">Study plans by program</h2>
           {!plans.length && <p className={`${card} text-sm text-text-muted`}>Not added yet. We add a program only from the university&apos;s own plan of study.</p>}
           {plans.filter((p) => matches(p.name)).map((p) => (
             <Link key={p.id} href={`${base}/programs/${p.slug}`} prefetch={false} className={`${card} block hover:border-primary`}>
@@ -306,19 +320,6 @@ export default async function UniversityPage(props: { params: Promise<{ id: stri
             </>
           )}
 
-          {departments.length > 0 && <h2 className="pt-2 font-display text-lg font-extrabold">Departments</h2>}
-          {schools.map((school) => (
-            <Group key={school} title={school || (schools.length > 1 ? 'Schools and departments' : 'All departments')} count={departments.filter((d) => (d.school ?? '') === school).length} open={Boolean(deptQuery) || schools.length === 1 || !school}>
-              {departments.filter((d) => (d.school ?? '') === school).map((d) => (
-                <li key={d.id}>
-                  <Link href={`${base}/departments/${d.slug}`} prefetch={false} className="flex min-h-12 flex-col justify-center py-2.5 hover:text-primary">
-                    <span className="font-semibold leading-snug">{d.name}</span>
-                    {d._count.reviews > 0 && <span className="text-xs text-text-muted">{d._count.reviews} verified {d._count.reviews === 1 ? 'review' : 'reviews'}</span>}
-                  </Link>
-                </li>
-              ))}
-            </Group>
-          ))}
         </div>
       )}
     </div>

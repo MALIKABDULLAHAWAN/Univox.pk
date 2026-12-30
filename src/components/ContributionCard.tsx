@@ -23,7 +23,12 @@ export default function ContributionCard({ item, note, children }: { item: Shown
         {item.isFix ? 'Correction of a ' : 'New '}{item.kind === 'COURSE' ? 'course' : 'note'}{note ? ` · ${note}` : ''}
       </p>
       <h3 className="font-semibold break-words">{item.code ? `${item.code}: ` : ''}{item.title}</h3>
-      {item.kind === 'COURSE' && <p className="text-sm text-text-muted">Semester {item.semester} · {item.credits} credit hours</p>}
+      {item.kind === 'COURSE' && (
+        <p className="text-sm text-text-muted">
+          {item.semester ? `Semester ${item.semester}` : item.isFix ? 'Semester as in the study plan' : 'Elective, no set semester'}
+          {item.credits ? ` · ${item.credits} credit hours` : ''}
+        </p>
+      )}
       {item.details && <p className="whitespace-pre-line break-words text-sm">{item.details}</p>}
       {item.sourceUrl && (
         <a href={item.sourceUrl} target="_blank" rel="noreferrer nofollow ugc" className="block break-all text-sm font-bold text-primary">{item.sourceUrl}</a>
