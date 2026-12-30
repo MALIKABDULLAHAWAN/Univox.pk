@@ -1,202 +1,830 @@
-{
- "university": "international-islamic-university-islamabad",
- "programs": [
-  {
-   "slug": "bs-computer-science",
-   "name": "BS Computer Science",
-   "level": "Bachelor",
-   "offeredBy": null,
-   "catalogueYear": "Fall 2024 onwards",
-   "totalCredits": 133,
-   "note": "Lab credits are included in each course. Pre-medical students also take two non-credit Mathematics courses in semesters 1 and 2. A non-credit internship falls in the summer after semester 6.",
-   "source": "https://www.iiu.edu.pk/wp-content/uploads/2025/07/Scheme-of-Study-BSCS-2024-18072025.pdf",
-   "checked": "2026-12-24",
-   "semesters": [
-    {
-     "semester": 1,
-     "courses": [
-      {"code": "GEC 102", "title": "Functional English", "credits": "3(3-0)"},
-      {"code": "GEC 113", "title": "Discrete Structure (QR-I)", "credits": "3(3-0)"},
-      {"code": "GEC 114", "title": "Application of Information & Communication Technologies", "credits": "3(2-3)"},
-      {"code": "GEC 215", "title": "Calculus & Analytical Geometry (QR-II)", "credits": "3(3-0)"},
-      {"code": "PHY 251", "title": "Applied Physics (Basic Electronics)", "credits": "3(2-3)"}
-     ]
-    },
-    {
-     "semester": 2,
-     "courses": [
-      {"code": "CS 111", "title": "Programming Fundamentals", "credits": "4(3-3)"},
-      {"code": "CS 141", "title": "Digital Logic Design", "credits": "3(2-3)"},
-      {"code": "URC 201", "title": "Functional Arabic", "credits": "3(3-0)"},
-      {"code": "GEC 205", "title": "Expository Writing", "credits": "3(3-0)"},
-      {"code": "MAT 122", "title": "Multivariable Calculus", "credits": "3(3-0)"},
-      {"code": "GEC 103", "title": "Islamic Studies", "credits": "2(2-0)"}
-     ]
-    },
-    {
-     "semester": 3,
-     "courses": [
-      {"code": "CS 212", "title": "Object Oriented Programming", "credits": "4(3-3)"},
-      {"code": "URC 302", "title": "Understanding Quran", "credits": "3(3-0)"},
-      {"code": "GEC 112", "title": "Introduction to Social Sciences (Intro to Management)", "credits": "2(2-0)"},
-      {"code": "MAT 221", "title": "Linear Algebra", "credits": "3(3-0)"},
-      {"code": "SE 111", "title": "Software Engineering", "credits": "3(3-0)"}
-     ]
-    },
-    {
-     "semester": 4,
-     "courses": [
-      {"code": "CS 221", "title": "Data Structures", "credits": "4(3-3)"},
-      {"code": "CS 251", "title": "Computer Networks", "credits": "3(2-3)"},
-      {"code": "CS 231", "title": "Database Systems", "credits": "4(3-3)"},
-      {"code": "SE 232", "title": "Object Oriented Analysis & Design", "credits": "3(2-3)"},
-      {"code": "ASE 211", "title": "Probability & Statistics", "credits": "3(3-0)"}
-     ]
-    },
-    {
-     "semester": 5,
-     "courses": [
-      {"code": "CS 313", "title": "Advance Programming", "credits": "3(2-3)"},
-      {"code": "CS 322", "title": "Analysis of Algorithms", "credits": "3(3-0)"},
-      {"code": "CS 342", "title": "Operating Systems", "credits": "3(2-3)"},
-      {"code": "CS 352", "title": "Information Security", "credits": "3(2-3)"},
-      {"code": "CS 332", "title": "Advance Database Management Systems", "credits": "3(2-3)"},
-      {"code": "CS 344", "title": "Computer Architecture", "credits": "3(2-3)"}
-     ]
-    },
-    {
-     "semester": 6,
-     "courses": [
-      {"code": "AI 201", "title": "Artificial Intelligence", "credits": "3(2-3)"},
-      {"code": "CS 323", "title": "Theory of Automata", "credits": "3(3-0)"},
-      {"code": "GEC 306", "title": "Technical & Business Writing", "credits": "3(3-0)"},
-      {"code": "SE 481", "title": "Mobile Application Development", "credits": "3(2-3)"},
-      {"code": "IT 321", "title": "Web Technologies", "credits": "3(2-3)"},
-      {"code": "IT 331", "title": "Parallel & Distributed Computing", "credits": "3(2-3)"}
-     ]
-    },
-    {
-     "semester": 7,
-     "courses": [
-      {"code": "CS 443", "title": "Computer Organization & Assembly Language", "credits": "3(2-3)"},
-      {"code": "CS 424", "title": "Compiler Construction", "credits": "3(2-3)"},
-      {"code": "IT 433", "title": "Cloud Computing", "credits": "3(2-3)"},
-      {"code": "SE 371", "title": "HCI & Computer Graphics", "credits": "3(2-3)"},
-      {"code": "SE 362", "title": "Software Verification & Validation", "credits": "3(2-3)"},
-      {"code": "CS 483", "title": "Final Year Project-I", "credits": "2(0-6)"}
-     ]
-    },
-    {
-     "semester": 8,
-     "courses": [
-      {"code": "IT 412", "title": "Cyber Security", "credits": "3(2-3)"},
-      {"code": "GEC 101", "title": "Introduction to Arts & Humanities (Professional Practices)", "credits": "2(2-0)"},
-      {"code": "GEC 206", "title": "Ideology and Constitution of Pakistan", "credits": "2(2-0)"},
-      {"code": "GEC 207", "title": "Civics and Community Engagement", "credits": "2(2-0)"},
-      {"code": "GEC 216", "title": "Entrepreneurship", "credits": "2(2-0)"},
-      {"code": "CS 484", "title": "Final Year Project-II", "credits": "4(0-12)"}
-     ]
-    }
-   ]
-  },
-  {
-   "slug": "bs-software-engineering",
-   "name": "BS Software Engineering",
-   "level": "Bachelor",
-   "offeredBy": "Department of Software Engineering, Faculty of Computing & Information Technology",
-   "catalogueYear": "Fall 2024 onwards",
-   "totalCredits": 136,
-   "note": "Lab credits are included in each course. The plan also lists two non-credit pre-calculus courses in semesters 1 and 2. A non-credit internship falls in the summer after semester 6.",
-   "source": "https://www.iiu.edu.pk/wp-content/uploads/2025/07/BS-Software-Engineering-approved-Scheme-of-Studies-Fall%202024-18072024.pdf",
-   "checked": "2026-12-24",
-   "semesters": [
-    {
-     "semester": 1,
-     "courses": [
-      {"code": "GEC114", "title": "Application of Information & Communication Technologies", "credits": "3 (2-3)"},
-      {"code": "CS111", "title": "Programming Fundamentals", "credits": "4 (3-3)"},
-      {"code": "GEC113", "title": "Quantitative Reasoning I (Discrete Structures)", "credits": "3"},
-      {"code": "GEC215", "title": "Quantitative Reasoning II (Calculus and Analytical Geometry/Calculus-I)", "credits": "3"},
-      {"code": "GEC102", "title": "Functional English", "credits": "3"},
-      {"code": "GEC112", "title": "Intro to Social Sciences (Intro to Management)", "credits": "2"}
-     ]
-    },
-    {
-     "semester": 2,
-     "courses": [
-      {"code": "CS212", "title": "Object Oriented Programming", "credits": "4 (3-3)"},
-      {"code": "CS141", "title": "Digital Logic Design", "credits": "3 (2-3)"},
-      {"code": "MAT223", "title": "Multivariable Calculus (Calculus III)", "credits": "3"},
-      {"code": "GEC101", "title": "Introduction to Arts & Humanities (Professional Practices)", "credits": "2"},
-      {"code": "SE111", "title": "Software Engineering", "credits": "3"},
-      {"code": "GEC103", "title": "Islamic Studies", "credits": "2"}
-     ]
-    },
-    {
-     "semester": 3,
-     "courses": [
-      {"code": "GEC205", "title": "Expository Writing", "credits": "3"},
-      {"code": "PHY251", "title": "Basic Electronics (Natural Sciences: Applied Physics)", "credits": "3 (2-3)"},
-      {"code": "CS251", "title": "Computer Networks", "credits": "3 (2-3)"},
-      {"code": "CS221", "title": "Data Structures", "credits": "4 (3-3)"},
-      {"code": "GEC207", "title": "Civics and Community Engagement", "credits": "2"},
-      {"code": "SEA211", "title": "Probability & Statistics", "credits": "3"}
-     ]
-    },
-    {
-     "semester": 4,
-     "courses": [
-      {"code": "AI201", "title": "Artificial Intelligence", "credits": "3 (2-3)"},
-      {"code": "CS231", "title": "Database Systems", "credits": "4 (3-3)"},
-      {"code": "GEC216", "title": "Entrepreneurship", "credits": "2"},
-      {"code": "GEC206", "title": "Ideology and Constitution of Pakistan", "credits": "2"},
-      {"code": "SE241", "title": "Software Requirement Engineering", "credits": "3 (2-3)"},
-      {"code": "URC201", "title": "Functional Arabic", "credits": "3"}
-     ]
-    },
-    {
-     "semester": 5,
-     "courses": [
-      {"code": "SE385", "title": "Domain Elective 2 / Web Frameworks", "credits": "3 (2-3)"},
-      {"code": "CS342", "title": "Operating Systems", "credits": "3 (2-3)"},
-      {"code": "CS343", "title": "Computer Organization & Assembly Language", "credits": "3 (2-3)"},
-      {"code": "URC302", "title": "Understanding Quran", "credits": "3 (3-0)"},
-      {"code": "CS352", "title": "Information Security", "credits": "3 (2-3)"},
-      {"code": "CS322", "title": "Analysis of Algorithms", "credits": "3 (3-0)"}
-     ]
-    },
-    {
-     "semester": 6,
-     "courses": [
-      {"code": "IT331", "title": "Parallel & Distributed Computing", "credits": "3 (2-3)"},
-      {"code": "SE332", "title": "Domain Elective 3 / Object Oriented Analysis & Design", "credits": "3 (2-3)"},
-      {"code": "SE333", "title": "Software Design & Architecture", "credits": "3 (2-3)"},
-      {"code": "SE371", "title": "Domain Elective 4 / User Experience Design", "credits": "3 (2-3)"},
-      {"code": "GEC306", "title": "Technical & Business Writing", "credits": "3 (3-0)"},
-      {"code": "CS313", "title": "Domain Elective 1 / Advanced Programming", "credits": "3 (2-3)"}
-     ]
-    },
-    {
-     "semester": 7,
-     "courses": [
-      {"code": "SE483", "title": "Final Year Project – I", "credits": "2 (0-6)"},
-      {"code": "SE451", "title": "Software Construction & Development", "credits": "3 (2-3)"},
-      {"code": "SE421", "title": "Software Project Management", "credits": "3 (2-3)"},
-      {"code": null, "title": "Domain Elective 5", "credits": "3"},
-      {"code": null, "title": "Domain Elective 6", "credits": "3"},
-      {"code": "SEA412", "title": "Linear Algebra", "credits": "3 (3-0)"}
-     ]
-    },
-    {
-     "semester": 8,
-     "courses": [
-      {"code": "SE484", "title": "Final Year Project – II", "credits": "4 (0-12)"},
-      {"code": null, "title": "Domain Elective 7", "credits": "3"},
-      {"code": "SE461", "title": "Software Quality Engineering", "credits": "3 (2-3)"},
-      {"code": "PSY106", "title": "Introduction to Psychology", "credits": "3 (3-0)"}
-     ]
-    }
-   ]
-  }
- ]
-}
+{"university": "international-islamic-university-islamabad", "programs": [
+ {"slug": "bs-computer-science", "name": "BS Computer Science", "level": "Bachelor", "offeredBy": null, "catalogueYear": "Fall 2024 onwards", "totalCredits": 133, "note": "Lab credits are included in each course. Pre-medical students also take two non-credit Mathematics courses in semesters 1 and 2. A non-credit internship falls in the summer after semester 6.", "source": "https://www.iiu.edu.pk/wp-content/uploads/2025/07/Scheme-of-Study-BSCS-2024-18072025.pdf", "checked": "2026-12-24", "semesters": [
+  {"semester": 1, "courses": [
+   {"code": "GEC 102", "title": "Functional English", "credits": "3(3-0)"},
+   {"code": "GEC 113", "title": "Discrete Structure (QR-I)", "credits": "3(3-0)"},
+   {"code": "GEC 114", "title": "Application of Information & Communication Technologies", "credits": "3(2-3)"},
+   {"code": "GEC 215", "title": "Calculus & Analytical Geometry (QR-II)", "credits": "3(3-0)"},
+   {"code": "PHY 251", "title": "Applied Physics (Basic Electronics)", "credits": "3(2-3)"}
+  ]},
+  {"semester": 2, "courses": [
+   {"code": "CS 111", "title": "Programming Fundamentals", "credits": "4(3-3)"},
+   {"code": "CS 141", "title": "Digital Logic Design", "credits": "3(2-3)"},
+   {"code": "URC 201", "title": "Functional Arabic", "credits": "3(3-0)"},
+   {"code": "GEC 205", "title": "Expository Writing", "credits": "3(3-0)"},
+   {"code": "MAT 122", "title": "Multivariable Calculus", "credits": "3(3-0)"},
+   {"code": "GEC 103", "title": "Islamic Studies", "credits": "2(2-0)"}
+  ]},
+  {"semester": 3, "courses": [
+   {"code": "CS 212", "title": "Object Oriented Programming", "credits": "4(3-3)"},
+   {"code": "URC 302", "title": "Understanding Quran", "credits": "3(3-0)"},
+   {"code": "GEC 112", "title": "Introduction to Social Sciences (Intro to Management)", "credits": "2(2-0)"},
+   {"code": "MAT 221", "title": "Linear Algebra", "credits": "3(3-0)"},
+   {"code": "SE 111", "title": "Software Engineering", "credits": "3(3-0)"}
+  ]},
+  {"semester": 4, "courses": [
+   {"code": "CS 221", "title": "Data Structures", "credits": "4(3-3)"},
+   {"code": "CS 251", "title": "Computer Networks", "credits": "3(2-3)"},
+   {"code": "CS 231", "title": "Database Systems", "credits": "4(3-3)"},
+   {"code": "SE 232", "title": "Object Oriented Analysis & Design", "credits": "3(2-3)"},
+   {"code": "ASE 211", "title": "Probability & Statistics", "credits": "3(3-0)"}
+  ]},
+  {"semester": 5, "courses": [
+   {"code": "CS 313", "title": "Advance Programming", "credits": "3(2-3)"},
+   {"code": "CS 322", "title": "Analysis of Algorithms", "credits": "3(3-0)"},
+   {"code": "CS 342", "title": "Operating Systems", "credits": "3(2-3)"},
+   {"code": "CS 352", "title": "Information Security", "credits": "3(2-3)"},
+   {"code": "CS 332", "title": "Advance Database Management Systems", "credits": "3(2-3)"},
+   {"code": "CS 344", "title": "Computer Architecture", "credits": "3(2-3)"}
+  ]},
+  {"semester": 6, "courses": [
+   {"code": "AI 201", "title": "Artificial Intelligence", "credits": "3(2-3)"},
+   {"code": "CS 323", "title": "Theory of Automata", "credits": "3(3-0)"},
+   {"code": "GEC 306", "title": "Technical & Business Writing", "credits": "3(3-0)"},
+   {"code": "SE 481", "title": "Mobile Application Development", "credits": "3(2-3)"},
+   {"code": "IT 321", "title": "Web Technologies", "credits": "3(2-3)"},
+   {"code": "IT 331", "title": "Parallel & Distributed Computing", "credits": "3(2-3)"}
+  ]},
+  {"semester": 7, "courses": [
+   {"code": "CS 443", "title": "Computer Organization & Assembly Language", "credits": "3(2-3)"},
+   {"code": "CS 424", "title": "Compiler Construction", "credits": "3(2-3)"},
+   {"code": "IT 433", "title": "Cloud Computing", "credits": "3(2-3)"},
+   {"code": "SE 371", "title": "HCI & Computer Graphics", "credits": "3(2-3)"},
+   {"code": "SE 362", "title": "Software Verification & Validation", "credits": "3(2-3)"},
+   {"code": "CS 483", "title": "Final Year Project-I", "credits": "2(0-6)"}
+  ]},
+  {"semester": 8, "courses": [
+   {"code": "IT 412", "title": "Cyber Security", "credits": "3(2-3)"},
+   {"code": "GEC 101", "title": "Introduction to Arts & Humanities (Professional Practices)", "credits": "2(2-0)"},
+   {"code": "GEC 206", "title": "Ideology and Constitution of Pakistan", "credits": "2(2-0)"},
+   {"code": "GEC 207", "title": "Civics and Community Engagement", "credits": "2(2-0)"},
+   {"code": "GEC 216", "title": "Entrepreneurship", "credits": "2(2-0)"},
+   {"code": "CS 484", "title": "Final Year Project-II", "credits": "4(0-12)"}
+  ]}
+ ]},
+ {"slug": "bs-software-engineering", "name": "BS Software Engineering", "level": "Bachelor", "offeredBy": "Department of Software Engineering, Faculty of Computing & Information Technology", "catalogueYear": "Fall 2024 onwards", "totalCredits": 136, "note": "Lab credits are included in each course. The plan also lists two non-credit pre-calculus courses in semesters 1 and 2. A non-credit internship falls in the summer after semester 6.", "source": "https://www.iiu.edu.pk/wp-content/uploads/2025/07/BS-Software-Engineering-approved-Scheme-of-Studies-Fall%202024-18072024.pdf", "checked": "2026-12-24", "semesters": [
+  {"semester": 1, "courses": [
+   {"code": "GEC114", "title": "Application of Information & Communication Technologies", "credits": "3 (2-3)"},
+   {"code": "CS111", "title": "Programming Fundamentals", "credits": "4 (3-3)"},
+   {"code": "GEC113", "title": "Quantitative Reasoning I (Discrete Structures)", "credits": "3"},
+   {"code": "GEC215", "title": "Quantitative Reasoning II (Calculus and Analytical Geometry/Calculus-I)", "credits": "3"},
+   {"code": "GEC102", "title": "Functional English", "credits": "3"},
+   {"code": "GEC112", "title": "Intro to Social Sciences (Intro to Management)", "credits": "2"}
+  ]},
+  {"semester": 2, "courses": [
+   {"code": "CS212", "title": "Object Oriented Programming", "credits": "4 (3-3)"},
+   {"code": "CS141", "title": "Digital Logic Design", "credits": "3 (2-3)"},
+   {"code": "MAT223", "title": "Multivariable Calculus (Calculus III)", "credits": "3"},
+   {"code": "GEC101", "title": "Introduction to Arts & Humanities (Professional Practices)", "credits": "2"},
+   {"code": "SE111", "title": "Software Engineering", "credits": "3"},
+   {"code": "GEC103", "title": "Islamic Studies", "credits": "2"}
+  ]},
+  {"semester": 3, "courses": [
+   {"code": "GEC205", "title": "Expository Writing", "credits": "3"},
+   {"code": "PHY251", "title": "Basic Electronics (Natural Sciences: Applied Physics)", "credits": "3 (2-3)"},
+   {"code": "CS251", "title": "Computer Networks", "credits": "3 (2-3)"},
+   {"code": "CS221", "title": "Data Structures", "credits": "4 (3-3)"},
+   {"code": "GEC207", "title": "Civics and Community Engagement", "credits": "2"},
+   {"code": "SEA211", "title": "Probability & Statistics", "credits": "3"}
+  ]},
+  {"semester": 4, "courses": [
+   {"code": "AI201", "title": "Artificial Intelligence", "credits": "3 (2-3)"},
+   {"code": "CS231", "title": "Database Systems", "credits": "4 (3-3)"},
+   {"code": "GEC216", "title": "Entrepreneurship", "credits": "2"},
+   {"code": "GEC206", "title": "Ideology and Constitution of Pakistan", "credits": "2"},
+   {"code": "SE241", "title": "Software Requirement Engineering", "credits": "3 (2-3)"},
+   {"code": "URC201", "title": "Functional Arabic", "credits": "3"}
+  ]},
+  {"semester": 5, "courses": [
+   {"code": "SE385", "title": "Domain Elective 2 / Web Frameworks", "credits": "3 (2-3)"},
+   {"code": "CS342", "title": "Operating Systems", "credits": "3 (2-3)"},
+   {"code": "CS343", "title": "Computer Organization & Assembly Language", "credits": "3 (2-3)"},
+   {"code": "URC302", "title": "Understanding Quran", "credits": "3 (3-0)"},
+   {"code": "CS352", "title": "Information Security", "credits": "3 (2-3)"},
+   {"code": "CS322", "title": "Analysis of Algorithms", "credits": "3 (3-0)"}
+  ]},
+  {"semester": 6, "courses": [
+   {"code": "IT331", "title": "Parallel & Distributed Computing", "credits": "3 (2-3)"},
+   {"code": "SE332", "title": "Domain Elective 3 / Object Oriented Analysis & Design", "credits": "3 (2-3)"},
+   {"code": "SE333", "title": "Software Design & Architecture", "credits": "3 (2-3)"},
+   {"code": "SE371", "title": "Domain Elective 4 / User Experience Design", "credits": "3 (2-3)"},
+   {"code": "GEC306", "title": "Technical & Business Writing", "credits": "3 (3-0)"},
+   {"code": "CS313", "title": "Domain Elective 1 / Advanced Programming", "credits": "3 (2-3)"}
+  ]},
+  {"semester": 7, "courses": [
+   {"code": "SE483", "title": "Final Year Project – I", "credits": "2 (0-6)"},
+   {"code": "SE451", "title": "Software Construction & Development", "credits": "3 (2-3)"},
+   {"code": "SE421", "title": "Software Project Management", "credits": "3 (2-3)"},
+   {"code": null, "title": "Domain Elective 5", "credits": "3"},
+   {"code": null, "title": "Domain Elective 6", "credits": "3"},
+   {"code": "SEA412", "title": "Linear Algebra", "credits": "3 (3-0)"}
+  ]},
+  {"semester": 8, "courses": [
+   {"code": "SE484", "title": "Final Year Project – II", "credits": "4 (0-12)"},
+   {"code": null, "title": "Domain Elective 7", "credits": "3"},
+   {"code": "SE461", "title": "Software Quality Engineering", "credits": "3 (2-3)"},
+   {"code": "PSY106", "title": "Introduction to Psychology", "credits": "3 (3-0)"}
+  ]}
+ ]},
+ {"slug": "bba", "name": "Bachelor of Business Administration (BBA)", "level": "Bachelor", "offeredBy": "Department of Business Administration, Faculty of Management Sciences", "catalogueYear": null, "totalCredits": 136, "note": "In semesters 7 and 8 students take four courses from one specialization.", "source": "https://www.iiu.edu.pk/wp-content/uploads/2022/06/scheme-of%20study-bba-4y.pdf", "checked": "2026-12-30", "semesters": [
+  {"semester": 1, "courses": [
+   {"code": "GEN107", "title": "Business English I", "credits": "3"},
+   {"code": "TM201", "title": "IT in Business", "credits": "3"},
+   {"code": "GEN101", "title": "Understanding Quran-I", "credits": "3"},
+   {"code": "GEN203", "title": "Introduction to Sociology", "credits": "3"},
+   {"code": "GEN202", "title": "Introduction to Psychology", "credits": "3"},
+   {"code": "GEN109", "title": "Islamic Studies", "credits": "2"}
+  ]},
+  {"semester": 2, "courses": [
+   {"code": "GEN108", "title": "Business English II", "credits": "3"},
+   {"code": "QNT302", "title": "Mathematics & Statistics for Business", "credits": "3"},
+   {"code": "GEN102", "title": "Understanding of Quran II", "credits": "3"},
+   {"code": "GEN201", "title": "Introduction to Philosophy", "credits": "3"},
+   {"code": "MGT201", "title": "Principle of Management", "credits": "3"},
+   {"code": "ECO201", "title": "Principles of Microeconomics", "credits": "3"}
+  ]},
+  {"semester": 3, "courses": [
+   {"code": "GEN303", "title": "Business English III (Oral Communication & Presentation)", "credits": "3"},
+   {"code": "GEN302", "title": "Creative Thinking & Reasoning", "credits": "3"},
+   {"code": "ECO202", "title": "Principles of Macroeconomics", "credits": "3"},
+   {"code": "MKT201", "title": "Principles of Marketing", "credits": "3"},
+   {"code": "ACT201", "title": "Principles of Accounting", "credits": "3"},
+   {"code": "QNT401", "title": "Statistical Inference", "credits": "3"}
+  ]},
+  {"semester": 4, "courses": [
+   {"code": "GEN401", "title": "Business Communication & Report Writing", "credits": "3"},
+   {"code": "FIN402", "title": "Islamic Banking and Finance", "credits": "3"},
+   {"code": "GEN112", "title": "Islamic Law of Business Transactions", "credits": "3"},
+   {"code": "FIN201", "title": "Business Finance", "credits": "3"},
+   {"code": "ACT301", "title": "Financial Accounting", "credits": "3"},
+   {"code": "MGT303", "title": "Human Resource Management", "credits": "3"}
+  ]},
+  {"semester": 5, "courses": [
+   {"code": "MGT403", "title": "Operations Management", "credits": "3"},
+   {"code": "MKT301", "title": "Marketing Management", "credits": "3"},
+   {"code": "FIN301", "title": "Financial Management", "credits": "3"},
+   {"code": "MGT405", "title": "Entrepreneurship", "credits": "3"},
+   {"code": "TM401", "title": "MIS and E-Business", "credits": "3"},
+   {"code": "GEN113", "title": "Pakistan Studies", "credits": "2"}
+  ]},
+  {"semester": 6, "courses": [
+   {"code": "MKT401", "title": "Consumer Behavior", "credits": "3"},
+   {"code": "ACT302", "title": "Cost Accounting", "credits": "3"},
+   {"code": "FIN428", "title": "Introduction to Fintech", "credits": "3"},
+   {"code": "FIN401", "title": "Financial Institutions & Markets", "credits": "3"},
+   {"code": "MKT403", "title": "Digital Marketing", "credits": "3"},
+   {"code": "MGT304", "title": "Organizational Behavior", "credits": "3"}
+  ]},
+  {"semester": 7, "courses": [
+   {"code": "MKT402", "title": "Integrated Marketing Communication", "credits": "3"},
+   {"code": "MGT416", "title": "Business Policy & Strategy", "credits": "3"},
+   {"code": "MGT402", "title": "Business Research Methods", "credits": "3"},
+   {"code": null, "title": "Specialization I", "credits": "3"},
+   {"code": null, "title": "Specialization II", "credits": "3"}
+  ]},
+  {"semester": 8, "courses": [
+   {"code": "MGT404", "title": "Project Management", "credits": "3"},
+   {"code": "ACT403", "title": "Auditing and Taxation", "credits": "3"},
+   {"code": null, "title": "Specialization III", "credits": "3"},
+   {"code": null, "title": "Specialization IV", "credits": "3"},
+   {"code": "PR400", "title": "Project", "credits": "3"}
+  ]}
+ ]},
+ {"slug": "bs-mathematics", "name": "BS Mathematics", "level": "Bachelor", "offeredBy": "Department of Mathematics & Statistics, Faculty of Sciences", "catalogueYear": "Fall 2016 onward", "totalCredits": null, "note": "The project in semester 8 can be replaced by a fifth elective.", "source": "https://www.iiu.edu.pk/wp-content/uploads/2023/02/Scheme-of-Studies-Maths-230223.pdf", "checked": "2026-12-30", "semesters": [
+  {"semester": 1, "courses": [
+   {"code": "GC-115", "title": "Understanding of Quran-I", "credits": "3"},
+   {"code": "GC-111", "title": "Functional English-I", "credits": "3"},
+   {"code": "PHY-116", "title": "Basic Electricity and Magnetism", "credits": "3"},
+   {"code": "GC-151", "title": "Introduction to the Use of Computer", "credits": "3"},
+   {"code": "MATH 101", "title": "Elements of Set Theory and Logic", "credits": "3"},
+   {"code": "MATH 111", "title": "Calculus-I", "credits": "3"}
+  ]},
+  {"semester": 2, "courses": [
+   {"code": "GC-112", "title": "Functional English-II", "credits": "3"},
+   {"code": "PHY-211", "title": "Waves and Oscillations", "credits": "3"},
+   {"code": "GC-116", "title": "Understanding of Quran-II", "credits": "3"},
+   {"code": "BLC-001", "title": "Introduction to Law", "credits": "3"},
+   {"code": "MATH 112", "title": "Calculus-II", "credits": "3"},
+   {"code": "MATH 121", "title": "Introduction to Linear Algebra", "credits": "3"}
+  ]},
+  {"semester": 3, "courses": [
+   {"code": "GC-214", "title": "Basics of Academic Writing", "credits": "3"},
+   {"code": "GC-221", "title": "Islamic Studies", "credits": "3"},
+   {"code": "GC-242", "title": "Elementary Statistics", "credits": "3"},
+   {"code": "MATH 213", "title": "Calculus-III", "credits": "3"},
+   {"code": "MATH 231", "title": "Mechanics-I", "credits": "3"}
+  ]},
+  {"semester": 4, "courses": [
+   {"code": "ECN-001", "title": "Introduction to Economics", "credits": "3"},
+   {"code": "PSY-001", "title": "Psychology", "credits": "3"},
+   {"code": "MATH 222", "title": "Elementary Number Theory and Combinatorics", "credits": "3"},
+   {"code": "MATH 241", "title": "Elementary Differential Equations", "credits": "3"},
+   {"code": "MATH 232", "title": "Mechanics-II", "credits": "3"}
+  ]},
+  {"semester": 5, "courses": [
+   {"code": "GC-231", "title": "Pakistani Culture & Society", "credits": "3"},
+   {"code": "MATH 323", "title": "Linear Algebra", "credits": "3"},
+   {"code": "MATH 342", "title": "Ordinary Differential Equations", "credits": "3"},
+   {"code": "MATH 351", "title": "Set Topology", "credits": "3"},
+   {"code": "MATH 361", "title": "Real Analysis-I", "credits": "3"},
+   {"code": "MATH 362", "title": "Complex Analysis", "credits": "3"}
+  ]},
+  {"semester": 6, "courses": [
+   {"code": "CS-291", "title": "Discrete Structures", "credits": "3"},
+   {"code": "MATH 324", "title": "Group Theory", "credits": "3"},
+   {"code": "MATH 333", "title": "Analytical Mechanics", "credits": "3"},
+   {"code": "MATH 343", "title": "Partial Differential Equations", "credits": "3"},
+   {"code": "MATH 352", "title": "Differential Geometry-I", "credits": "3"},
+   {"code": "MATH 363", "title": "Real Analysis-II", "credits": "3"}
+  ]},
+  {"semester": 7, "courses": [
+   {"code": "CS-001", "title": "Programming Language", "credits": "3"},
+   {"code": "MATH 464", "title": "Functional Analysis-I", "credits": "3"},
+   {"code": "MATH 471", "title": "Numerical Methods", "credits": "3"},
+   {"code": null, "title": "Elective-I", "credits": "3"},
+   {"code": null, "title": "Elective-II", "credits": "3"}
+  ]},
+  {"semester": 8, "courses": [
+   {"code": "CS-002", "title": "Software Tools", "credits": "3"},
+   {"code": "MATH 472", "title": "Mathematical Statistics", "credits": "3"},
+   {"code": null, "title": "Elective-III", "credits": "3"},
+   {"code": null, "title": "Elective-IV", "credits": "3"},
+   {"code": "MATH 491", "title": "Project or Elective-V", "credits": "3"}
+  ]}
+ ]},
+ {"slug": "bs-mechanical-engineering", "name": "BS Mechanical Engineering", "level": "Bachelor", "offeredBy": "Department of Mechanical Engineering, Faculty of Engineering & Technology", "catalogueYear": "Revision III, Fall 2014 onward", "totalCredits": null, "note": "The page states 134 credit hours for the program, but its semester totals add up to 136.", "source": "https://www.iiu.edu.pk/faculties/engineering-and-technology/academic-programmes/bs-in-mech-engineering/", "checked": "2026-12-30", "semesters": [
+  {"semester": 1, "courses": [
+   {"code": "GS-101", "title": "Math-I: Calculus and Analytical Geometry", "credits": "3+0"},
+   {"code": "GS-102", "title": "Applied Physics", "credits": "2+1"},
+   {"code": "GS-103", "title": "Applied Chemistry", "credits": "2+0"},
+   {"code": "EN-101", "title": "Functional English", "credits": "2+0"},
+   {"code": "CS-101", "title": "Computer Systems and Programming", "credits": "2+1"},
+   {"code": "ME-111", "title": "Engineering Drawing and Graphics", "credits": "2+1"},
+   {"code": "GR-101", "title": "Arabic for Understanding Quran-I", "credits": "2+0"}
+  ]},
+  {"semester": 2, "courses": [
+   {"code": "GS-104", "title": "Math-II: Linear Algebra and Ordinary Differential Equations", "credits": "3+0"},
+   {"code": "EE-101", "title": "Electrical Engineering", "credits": "2+1"},
+   {"code": "ME-121", "title": "Thermodynamics-I", "credits": "3+0"},
+   {"code": "ME-112", "title": "Workshop Practice", "credits": "0+2"},
+   {"code": "ME-113", "title": "Engineering Mechanics-I: Statics", "credits": "3+1"},
+   {"code": "GR-102", "title": "Arabic for Understanding Quran-II", "credits": "2+0"}
+  ]},
+  {"semester": 3, "courses": [
+   {"code": "GR-201", "title": "Pakistan Studies", "credits": "2+0"},
+   {"code": "ME-221", "title": "Thermodynamics-II", "credits": "3+1"},
+   {"code": "ME-211", "title": "Engineering Mechanics-II: Dynamics", "credits": "3+1"},
+   {"code": "ME-212", "title": "Mechanics of Materials-I", "credits": "3+0"},
+   {"code": "ME-222", "title": "Fluid Mechanics-I", "credits": "3+0"},
+   {"code": "EN-201", "title": "Communication Skills & Report Writing", "credits": "2+0"}
+  ]},
+  {"semester": 4, "courses": [
+   {"code": "ME-213", "title": "Engineering Materials", "credits": "3+0"},
+   {"code": "EE-201", "title": "Electronics Engineering", "credits": "2+1"},
+   {"code": "GS-201", "title": "Statistics and Probability for Engineers", "credits": "2+0"},
+   {"code": "ME-215", "title": "Mechanics of Materials-II", "credits": "3+1"},
+   {"code": "ME-223", "title": "Fluid Mechanics-II", "credits": "3+1"},
+   {"code": "GR-202", "title": "Islamic Studies / Ethics", "credits": "2+0"}
+  ]},
+  {"semester": 5, "courses": [
+   {"code": "ME-311", "title": "Machine Design and CAD-I", "credits": "2+1"},
+   {"code": "ME-312", "title": "Mechanics of Machines", "credits": "3+1"},
+   {"code": "ME-313", "title": "Manufacturing Processes", "credits": "3+1"},
+   {"code": "ME-314", "title": "Introduction to Mechatronics", "credits": "2+1"},
+   {"code": "GS-301", "title": "Applied Math-III (Vector Calculus and PDEs)", "credits": "3+0"}
+  ]},
+  {"semester": 6, "courses": [
+   {"code": "ME-315", "title": "Machine Design and CAD-II", "credits": "2+1"},
+   {"code": "MS-301", "title": "Engineering Management and Economics", "credits": "2+0"},
+   {"code": "ME-316", "title": "Control Engineering & Instrumentation", "credits": "2+1"},
+   {"code": "GS-302", "title": "Applied Math-IV (Complex Variable Technique & Fourier Transform)", "credits": "3+0"},
+   {"code": "ME-321", "title": "Heat & Mass Transfer", "credits": "3+1"},
+   {"code": "GR-301", "title": "Ethical and Legal Dimensions for Engineers", "credits": "2+0"}
+  ]},
+  {"semester": 7, "courses": [
+   {"code": "ME-421", "title": "IC Engines", "credits": "2+1"},
+   {"code": "GS-401", "title": "Numerical Analysis & Computation", "credits": "2+1"},
+   {"code": "ME-422", "title": "Refrigeration and Air Conditioning", "credits": "2+1"},
+   {"code": null, "title": "Technical Elective-I", "credits": "3+0"},
+   {"code": "ME-499", "title": "Project", "credits": "0+3"}
+  ]},
+  {"semester": 8, "courses": [
+   {"code": null, "title": "Technical Elective-II", "credits": "3+0"},
+   {"code": "ME-411", "title": "Mechanical Vibrations", "credits": "3+1"},
+   {"code": null, "title": "Technical Elective-III", "credits": "3+0"},
+   {"code": null, "title": "Management Elective", "credits": "3+0"},
+   {"code": "ME-499", "title": "Project", "credits": "0+3"}
+  ]}
+ ]},
+ {"slug": "bs-economics", "name": "BS Economics", "level": "Bachelor", "offeredBy": "School of Economics, International Institute of Islamic Economics", "catalogueYear": null, "totalCredits": 138, "note": "The page states 46 courses and 138 credit hours, but doesn't print credit hours for each course.", "source": "https://www.iiu.edu.pk/faculties/international-institute-islamic-economics/academic-programs/b-s-economics/", "checked": "2026-12-30", "semesters": [
+  {"semester": 1, "courses": [
+   {"code": "GCE101", "title": "English-I", "credits": null},
+   {"code": "GCE104", "title": "Arabic-I", "credits": null},
+   {"code": "GCE113", "title": "Islamic Studies", "credits": null},
+   {"code": "ECN101", "title": "Principles of Microeconomics", "credits": null},
+   {"code": "GCE114", "title": "Introduction to Computer", "credits": null},
+   {"code": "SNL111", "title": "Principles of Islamic Jurisprudence", "credits": null}
+  ]},
+  {"semester": 2, "courses": [
+   {"code": "GCE102", "title": "English-II", "credits": null},
+   {"code": "GCE105", "title": "Arabic-II", "credits": null},
+   {"code": "GCE111", "title": "Economic Teaching of Quran and Sunnah", "credits": null},
+   {"code": "ECN111", "title": "Principles of Macroeconomics", "credits": null},
+   {"code": "GCE119", "title": "Business Management and Organizational Behavior", "credits": null},
+   {"code": "QTN101", "title": "Mathematics for Economics and Finance-I", "credits": null}
+  ]},
+  {"semester": 3, "courses": [
+   {"code": "GCE203", "title": "English-III", "credits": null},
+   {"code": "GCE206", "title": "Arabic-III", "credits": null},
+   {"code": "QTN211", "title": "Statistics for Economics and Finance-I", "credits": null},
+   {"code": "ECN202", "title": "Intermediate Microeconomics-I", "credits": null},
+   {"code": "SNL212", "title": "Islamic Law of Business Transactions-I", "credits": null},
+   {"code": "QTN202", "title": "Mathematics for Economics and Finance-II", "credits": null}
+  ]},
+  {"semester": 4, "courses": [
+   {"code": "ANF211", "title": "Fundamental of Corporate Finance", "credits": null},
+   {"code": "ECN271", "title": "Islamic Economics", "credits": null},
+   {"code": "QTN212", "title": "Statistics for Economics and Finance-II", "credits": null},
+   {"code": "ECN212", "title": "Intermediate Macroeconomics-I", "credits": null},
+   {"code": null, "title": "General Elective", "credits": null},
+   {"code": "GCE212", "title": "Pakistan Studies", "credits": null}
+  ]},
+  {"semester": 5, "courses": [
+   {"code": "ECN362", "title": "World Economic History", "credits": null},
+   {"code": "ECN303", "title": "Intermediate Microeconomics-II", "credits": null},
+   {"code": "ANF301", "title": "Financial Accounting-I", "credits": null},
+   {"code": "ECN351", "title": "Econometrics-I", "credits": null},
+   {"code": "IBF331", "title": "Zakat and Public Finance", "credits": null},
+   {"code": "ECN327", "title": "Behavioral Economics", "credits": null}
+  ]},
+  {"semester": 6, "courses": [
+   {"code": "ECN343", "title": "Public Sector Economics", "credits": null},
+   {"code": "ECN313", "title": "Intermediate Macroeconomics-II", "credits": null},
+   {"code": "IBF311", "title": "Islamic Banking Theory & Practice", "credits": null},
+   {"code": "ECN352", "title": "Econometrics-II", "credits": null},
+   {"code": "ECN331", "title": "Monetary Economics", "credits": null},
+   {"code": "ECN341", "title": "Development and Growth", "credits": null}
+  ]},
+  {"semester": 7, "courses": [
+   {"code": "ECN404", "title": "Advanced Microeconomics", "credits": null},
+   {"code": "QTN422", "title": "Computing Packages for Economics and Finance", "credits": null},
+   {"code": "QTN421", "title": "Research Methods for Economics and Finance", "credits": null},
+   {"code": null, "title": "Elective-I (ECO)", "credits": null},
+   {"code": null, "title": "Elective-II (ECO)", "credits": null}
+  ]},
+  {"semester": 8, "courses": [
+   {"code": "ECN414", "title": "Advanced Macroeconomics", "credits": null},
+   {"code": "ECN426", "title": "International Economics", "credits": null},
+   {"code": "ECN464", "title": "Pakistan Economy", "credits": null},
+   {"code": null, "title": "Elective-III (ECO)", "credits": null},
+   {"code": null, "title": "Elective-IV (ECO)", "credits": null}
+  ]}
+ ]},
+ {"slug": "bs-accounting-and-finance", "name": "BS Accounting and Finance", "level": "Bachelor", "offeredBy": "Department of Accounting, Finance & Commerce, Faculty of Management Sciences", "catalogueYear": null, "totalCredits": 135, "note": "The document prints a program total but no semester totals. A 6-8 week internship is also required.", "source": "https://www.iiu.edu.pk/wp-content/uploads/2022/06/scheme-of%20study-bsaf.pdf", "checked": "2026-12-30", "semesters": [
+  {"semester": 1, "courses": [
+   {"code": "GEN103", "title": "Understanding Quran-I", "credits": "3"},
+   {"code": "ITM201", "title": "IT in Business", "credits": "3"},
+   {"code": "QNT201", "title": "Mathematics & Statistics for Business", "credits": "3"},
+   {"code": "GEN107", "title": "Functional English-I", "credits": "3"},
+   {"code": "ACT201", "title": "Principles of Accounting", "credits": "3"},
+   {"code": "ECO201", "title": "Principles of Microeconomics", "credits": "3"}
+  ]},
+  {"semester": 2, "courses": [
+   {"code": "ECO202", "title": "Principles of Macroeconomics", "credits": "3"},
+   {"code": "MGT202", "title": "Principles of Management", "credits": "3"},
+   {"code": "GEN301", "title": "Introduction to Sociology", "credits": "3"},
+   {"code": "GEN108", "title": "Functional English-II", "credits": "3"},
+   {"code": "ACT401", "title": "Financial Accounting", "credits": "3"},
+   {"code": "GEN104", "title": "Understanding Quran-II", "credits": "3"}
+  ]},
+  {"semester": 3, "courses": [
+   {"code": "GEN203", "title": "Organizational Psychology", "credits": "3"},
+   {"code": "MKT201", "title": "Principles of Marketing", "credits": "3"},
+   {"code": "MGT201", "title": "Oral Communication & Presentation", "credits": "3"},
+   {"code": "FIN201", "title": "Business Finance", "credits": "3"},
+   {"code": null, "title": "Cost Accounting", "credits": "3"},
+   {"code": "GEN111", "title": "Islamic Banking and Finance", "credits": "3"}
+  ]},
+  {"semester": 4, "courses": [
+   {"code": "MGT407", "title": "Operations Management", "credits": "3"},
+   {"code": "FIN408", "title": "Financial Management", "credits": "3"},
+   {"code": "FIN411", "title": "Financial Reporting I", "credits": "3"},
+   {"code": "FIN410", "title": "Corporate Law", "credits": "3"},
+   {"code": "GEN111", "title": "Pakistan Studies", "credits": "3"},
+   {"code": "ACT443", "title": "Management Accounting", "credits": "3"}
+  ]},
+  {"semester": 5, "courses": [
+   {"code": "FIN405", "title": "Financial Institutions & Markets", "credits": "3"},
+   {"code": "MGT406", "title": "Business Research Methods", "credits": "3"},
+   {"code": "FIN413", "title": "Analysis of Financial Statements", "credits": "3"},
+   {"code": "GEN113", "title": "Islamic Law & Business Transactions", "credits": "3"},
+   {"code": "GEN302", "title": "Business, Society & Ethics", "credits": "3"},
+   {"code": "FIN466", "title": "Advanced Audit & Assurance", "credits": "3"}
+  ]},
+  {"semester": 6, "courses": [
+   {"code": "FIN444", "title": "Advance Taxation", "credits": "3"},
+   {"code": "FIN442", "title": "Financial Econometrics", "credits": "3"},
+   {"code": "FIN437", "title": "Project Management and Financial Decision Making", "credits": "3"},
+   {"code": null, "title": "Specialization 1", "credits": "3"},
+   {"code": null, "title": "Specialization 2", "credits": "3"}
+  ]},
+  {"semester": 7, "courses": [
+   {"code": null, "title": "Central and Commercial Banking", "credits": "3"},
+   {"code": "FIN439", "title": "Corporate Finance", "credits": "3"},
+   {"code": "ECO403", "title": "Public Finance & Policy", "credits": "3"},
+   {"code": null, "title": "Specialization 3", "credits": "3"},
+   {"code": null, "title": "Specialization 4", "credits": "3"}
+  ]},
+  {"semester": 8, "courses": [
+   {"code": null, "title": "Project", "credits": "3"},
+   {"code": "FIN431", "title": "Entrepreneurial Finance", "credits": "3"},
+   {"code": "FIN441", "title": "Forensic Accounting", "credits": "3"},
+   {"code": "FIN445", "title": "International Financial Management", "credits": "3"},
+   {"code": null, "title": "Fin Tech", "credits": "3"}
+  ]}
+ ]},
+ {"slug": "bs-bioinformatics", "name": "BS Bioinformatics", "level": "Bachelor", "offeredBy": "Department of Bioinformatics, Faculty of Computing", "catalogueYear": "Fall 2024 onwards", "totalCredits": 130, "note": "The document prints 18 credit hours for semester 4, but the courses listed add up to 17, which is what the 130 total needs. Pre-medical students also take two non-credit mathematics courses.", "source": "https://www.iiu.edu.pk/wp-content/uploads/2026/07/bs-bio-info-current-scheme-15072026.pdf", "checked": "2026-12-30", "semesters": [
+  {"semester": 1, "courses": [
+   {"code": "GEC-114", "title": "Applications of Information and Communication Technologies (ICT)", "credits": "2+1"},
+   {"code": "GEC-113", "title": "Discrete Structures (Quantitative Reasoning I)", "credits": "3"},
+   {"code": "GEC-102", "title": "Functional English", "credits": "3"},
+   {"code": "BI-101", "title": "Basic Chemistry", "credits": "3"},
+   {"code": "BI-102", "title": "Basic Biology and Cell Biology", "credits": "2+1"},
+   {"code": "M-101", "title": "Mathematics-I (pre-medical students only, non-credit)", "credits": "0"}
+  ]},
+  {"semester": 2, "courses": [
+   {"code": "CS-111", "title": "Programming Fundamentals", "credits": "3+1"},
+   {"code": "GEC-206", "title": "Ideology and Constitution of Pakistan", "credits": "2"},
+   {"code": "BI-111", "title": "Introduction to Bioinformatics", "credits": "2+1"},
+   {"code": "GEC-205", "title": "Expository Writing", "credits": "3"},
+   {"code": "BI-450", "title": "Biostatistics", "credits": "3"},
+   {"code": "GEC-215", "title": "Quantitative Reasoning II (Calculus-I)", "credits": "3"},
+   {"code": "M-102", "title": "Mathematics-II (pre-medical students only, non-credit)", "credits": "0"}
+  ]},
+  {"semester": 3, "courses": [
+   {"code": "MAT-122", "title": "Multivariable Calculus", "credits": "3"},
+   {"code": "BI-201", "title": "Bio Computing", "credits": "2+1"},
+   {"code": "CS-352", "title": "Information Security", "credits": "2+1"},
+   {"code": "CS-242", "title": "Database Systems", "credits": "3+1"},
+   {"code": "URC-201", "title": "Arts & Humanities (Functional Arabic)", "credits": "2"},
+   {"code": "GEC-103 / GEC-104", "title": "Islamic Studies (Understanding Quran) / Ethics (for non-Muslims)", "credits": "2"}
+  ]},
+  {"semester": 4, "courses": [
+   {"code": "CS-212", "title": "Object Oriented Programming", "credits": "3+1"},
+   {"code": "MAT-211", "title": "Introduction to Linear Algebra", "credits": "3"},
+   {"code": "BI-221", "title": "DNA Science: Introduction to Hereditary", "credits": "2+1"},
+   {"code": "GEC-306", "title": "Technical and Business Writing", "credits": "3"},
+   {"code": "CS-221", "title": "Data Structures", "credits": "3+1"}
+  ]},
+  {"semester": 5, "courses": [
+   {"code": "CS-322", "title": "Analysis of Algorithms (Biological)", "credits": "3"},
+   {"code": "CS-342", "title": "Operating System (Linux)", "credits": "2+1"},
+   {"code": "BI-312", "title": "Computational Biology", "credits": "2+1"},
+   {"code": "AI-201", "title": "Artificial Intelligence", "credits": "2+1"},
+   {"code": "BI-212", "title": "Genomics", "credits": "3"},
+   {"code": "EM-501", "title": "Engineering Management", "credits": "3"}
+  ]},
+  {"semester": 6, "courses": [
+   {"code": "BI-313", "title": "Biological/Gene Networks", "credits": "3"},
+   {"code": "GEC-216", "title": "Entrepreneurship", "credits": "2"},
+   {"code": "SE-211", "title": "Software Engineering (Bioinformatics)", "credits": "3"},
+   {"code": "BI-301", "title": "Protein Bioinformatics", "credits": "2+1"},
+   {"code": "CS-313", "title": "Advanced Programming (R)", "credits": "2+1"},
+   {"code": "BI-401", "title": "Phylogenetics", "credits": "3"}
+  ]},
+  {"semester": 7, "courses": [
+   {"code": "BI-303", "title": "Computer Aided Drug Designing", "credits": "2+1"},
+   {"code": null, "title": "Web Development", "credits": "2+1"},
+   {"code": "BI-301", "title": "Special Topics in Bioinformatics", "credits": "3"},
+   {"code": "BI-311", "title": "Microbial Genetics", "credits": "3"},
+   {"code": "GEC-207", "title": "Civics & Community Engagement", "credits": "2"},
+   {"code": "CS-483", "title": "Final Year Project-I", "credits": "2"}
+  ]},
+  {"semester": 8, "courses": [
+   {"code": "BI-402", "title": "Forensic Genetics", "credits": "3"},
+   {"code": "MAT-473", "title": "Natural Sciences (Numerical Methods)", "credits": "2+1"},
+   {"code": "GEC-112", "title": "Social Sciences (Introduction to Management)", "credits": "2"},
+   {"code": "CS-484", "title": "Final Year Project-II", "credits": "4"}
+  ]}
+ ]},
+ {"slug": "bs-english", "name": "BS English", "level": "Bachelor", "offeredBy": "Department of English, Faculty of Languages & Literature", "catalogueYear": null, "totalCredits": 132, "note": "Every course is 3 credit hours. Semesters 7 and 8 have lists of 11 and 15 literature and linguistics courses, from which six and five are offered.", "source": "https://www.iiu.edu.pk/?page_id=4474", "checked": "2026-12-30", "semesters": [
+  {"semester": 1, "courses": [
+   {"code": "GC 101", "title": "Study Skills", "credits": "3"},
+   {"code": "GC 102", "title": "Reading and Writing Skills", "credits": "3"},
+   {"code": "GC 103", "title": "Geography", "credits": "3"},
+   {"code": "GC 104", "title": "Arabic-I", "credits": "3"},
+   {"code": "GC 105", "title": "Islamic Studies", "credits": "3"},
+   {"code": "ELL 101", "title": "Introduction to Literature", "credits": "3"}
+  ]},
+  {"semester": 2, "courses": [
+   {"code": "GC 106", "title": "Islamic History & Culture", "credits": "3"},
+   {"code": "GC 107", "title": "Communication and Presentation Skills", "credits": "3"},
+   {"code": "GC 108", "title": "Introduction to I.T. Skills", "credits": "3"},
+   {"code": "GC 109", "title": "Arabic-II", "credits": "3"},
+   {"code": "GC 110", "title": "Pakistan Studies", "credits": "3"},
+   {"code": "ELL 102", "title": "Short Fiction", "credits": "3"}
+  ]},
+  {"semester": 3, "courses": [
+   {"code": "GC 201", "title": "Introduction to Philosophy", "credits": "3"},
+   {"code": "GC 202", "title": "Creative Writing", "credits": "3"},
+   {"code": "GC 203", "title": "Social Sciences", "credits": "3"},
+   {"code": "ELL 201", "title": "Classical Poetry (from Spenser to Pope)", "credits": "3"},
+   {"code": "ELL 202", "title": "Popular Fiction", "credits": "3"}
+  ]},
+  {"semester": 4, "courses": [
+   {"code": "GC 204", "title": "Introduction to Psychology", "credits": "3"},
+   {"code": "ELL 203", "title": "Fiction (1700-1900)", "credits": "3"},
+   {"code": "ELL 204", "title": "Romantic Poetry", "credits": "3"},
+   {"code": "ELL 205", "title": "Classical Drama", "credits": "3"},
+   {"code": "ELL 206", "title": "English Literary Prose", "credits": "3"}
+  ]},
+  {"semester": 5, "courses": [
+   {"code": "GC 301", "title": "History of Urdu Language & Literature", "credits": "3"},
+   {"code": "ELL 301", "title": "Pakistani Literature in English", "credits": "3"},
+   {"code": "ELL 302", "title": "Introduction to General Linguistics", "credits": "3"},
+   {"code": "ELL 303", "title": "Modern Fiction", "credits": "3"},
+   {"code": "ELL 304", "title": "Introduction to Literary Criticism: From Plato to Eliot", "credits": "3"}
+  ]},
+  {"semester": 6, "courses": [
+   {"code": "GC 302", "title": "Islam and Modern Western Thought", "credits": "3"},
+   {"code": "ELL 305", "title": "South Asian Literature in English", "credits": "3"},
+   {"code": "ELL 306", "title": "Introduction to Applied Linguistics", "credits": "3"},
+   {"code": "ELL 307", "title": "Literary Theory and Practice", "credits": "3"},
+   {"code": "ELL 308", "title": "Stylistics", "credits": "3"},
+   {"code": "ELL 309", "title": "Modern American Literature", "credits": "3"}
+  ]},
+  {"semester": 7, "courses": [
+   {"code": null, "title": "Course 1 from the semester 7 list", "credits": "3"},
+   {"code": null, "title": "Course 2 from the semester 7 list", "credits": "3"},
+   {"code": null, "title": "Course 3 from the semester 7 list", "credits": "3"},
+   {"code": null, "title": "Course 4 from the semester 7 list", "credits": "3"},
+   {"code": null, "title": "Course 5 from the semester 7 list", "credits": "3"},
+   {"code": null, "title": "Course 6 from the semester 7 list", "credits": "3"}
+  ]},
+  {"semester": 8, "courses": [
+   {"code": null, "title": "Course 1 from the semester 8 list", "credits": "3"},
+   {"code": null, "title": "Course 2 from the semester 8 list", "credits": "3"},
+   {"code": null, "title": "Course 3 from the semester 8 list", "credits": "3"},
+   {"code": null, "title": "Course 4 from the semester 8 list", "credits": "3"},
+   {"code": null, "title": "Course 5 from the semester 8 list", "credits": "3"}
+  ]}
+ ]},
+ {"slug": "llb-hons-shariah-and-law", "name": "LLB (Hons) Shariah & Law", "level": "Bachelor", "offeredBy": "Faculty of Shariah and Law", "catalogueYear": null, "totalCredits": null, "note": "A five-year program. The Arabic language skills courses carry no credit, and four more of them are taught in a compulsory summer semester after the first year.", "source": "https://www.iiu.edu.pk/wp-content/uploads/downloads/faculties/fsl/scheme/law/2019/scheme-of-studies-BA-LLB-Hons-Shariah-&-Law-240919.pdf", "checked": "2026-12-30", "semesters": [
+  {"semester": 1, "courses": [
+   {"code": "DA-01", "title": "Listening Skills (1) (non-credit)", "credits": "0"},
+   {"code": "DA-02", "title": "Speaking Skills (1) (non-credit)", "credits": "0"},
+   {"code": "DA-03", "title": "Audio, Video Language Activities (1) (non-credit)", "credits": "0"},
+   {"code": "DA-04", "title": "Reading Skills (1) (non-credit)", "credits": "0"},
+   {"code": "DA-05", "title": "Writing Skills (1) (non-credit)", "credits": "0"},
+   {"code": "DA-06", "title": "Grammar-1", "credits": "3"},
+   {"code": "GC-120", "title": "B.A English-I", "credits": "3"},
+   {"code": "GC-104", "title": "Basic Mathematics", "credits": "3"}
+  ]},
+  {"semester": 2, "courses": [
+   {"code": "DA-07", "title": "Listening Skills (2) (non-credit)", "credits": "0"},
+   {"code": "DA-08", "title": "Speaking Skills (2) (non-credit)", "credits": "0"},
+   {"code": "DA-09", "title": "Audio, Video Language Activities (2) (non-credit)", "credits": "0"},
+   {"code": "DA-10", "title": "Reading Skills (2) (non-credit)", "credits": "0"},
+   {"code": "DA-11", "title": "Writing Skills (2) (non-credit)", "credits": "0"},
+   {"code": "DA-12", "title": "Grammar-2", "credits": "3"},
+   {"code": "GC-205", "title": "B.A English-II", "credits": "3"},
+   {"code": "GC-106", "title": "Pakistani Culture and Society", "credits": "3"}
+  ]},
+  {"semester": 3, "courses": [
+   {"code": "DA-17", "title": "Functional Arabic Language (1) (non-credit)", "credits": "0"},
+   {"code": "DA-18", "title": "Islamic Legal Terminology-1", "credits": "3"},
+   {"code": "GC-105", "title": "Introduction to General Science", "credits": "3"},
+   {"code": "GC-206", "title": "Introduction to Economics", "credits": "3"},
+   {"code": "GC-209", "title": "Introduction to Political Science", "credits": "3"},
+   {"code": "BLC-334", "title": "Introduction to Pakistani Legal System", "credits": "3"},
+   {"code": "BSC-317", "title": "Islamic Legal History", "credits": "3"}
+  ]},
+  {"semester": 4, "courses": [
+   {"code": "DA-19", "title": "Functional Arabic Language (2) (non-credit)", "credits": "0"},
+   {"code": "DA-20", "title": "Islamic Legal Terminology-2", "credits": "3"},
+   {"code": "GC-208", "title": "English for Special Purposes (ESP - Law)", "credits": "3"},
+   {"code": "SC-202", "title": "Introduction to Quranic Studies", "credits": "3"},
+   {"code": "SC-205", "title": "Introduction to Hadith Sciences", "credits": "3"},
+   {"code": "SC-210", "title": "Usul-ul-Fiqh-1", "credits": "3"},
+   {"code": "SC-203", "title": "Textual Study of Fiqh-I", "credits": "3"},
+   {"code": "A-005", "title": "Arabic Rhetoric", "credits": "3"}
+  ]},
+  {"semester": 5, "courses": [
+   {"code": "SC-204", "title": "Legal Study of the Qur'an", "credits": "3"},
+   {"code": "SC-207", "title": "Usul-ul-Fiqh-2 (Sources of Islamic Law)", "credits": "3"},
+   {"code": "SC-209", "title": "Legal Study of the Sunnah", "credits": "3"},
+   {"code": "SC-206", "title": "Textual Study of Fiqh-II", "credits": "3"},
+   {"code": "BSC-106", "title": "Theories of Islamic Law (Theory of Contract)", "credits": "3"},
+   {"code": "BLC-101", "title": "Jurisprudence-I", "credits": "3"},
+   {"code": "BLC-212", "title": "Public International Law-1", "credits": "3"},
+   {"code": "BLC-104", "title": "Criminal Law-I (General Principles of Criminal Liability & Specified Sections of PPC)", "credits": "3"}
+  ]},
+  {"semester": 6, "courses": [
+   {"code": "BSC-111", "title": "Commutative and Gratuitous Contract", "credits": "3"},
+   {"code": "BSC-313", "title": "Islamic Procedural Law", "credits": "3"},
+   {"code": "BSC-315", "title": "Islamic Family Law-I", "credits": "3"},
+   {"code": "BLC-216", "title": "Public International Law-2", "credits": "3"},
+   {"code": "BLC-102", "title": "Constitutional History of Pakistan", "credits": "3"},
+   {"code": "BLC-103", "title": "Law of Contract-I", "credits": "3"},
+   {"code": "BLC-109", "title": "Jurisprudence-II", "credits": "3"},
+   {"code": "BLC-110", "title": "Criminal Law-II (Qisas and Diyat Provisions of PPC and Hudood Ordinances)", "credits": "3"}
+  ]},
+  {"semester": 7, "courses": [
+   {"code": "BSC-316", "title": "Islamic Family Law-II", "credits": "3"},
+   {"code": "BSC-117", "title": "Islamic Criminal Law-1", "credits": "3"},
+   {"code": "BSC-213", "title": "Islamic Law of Partnership", "credits": "3"},
+   {"code": "BSC-113", "title": "Fiqh-ul-Usul-3", "credits": "3"},
+   {"code": "BLC-219", "title": "Law of Human Rights", "credits": "3"},
+   {"code": "BLC-107", "title": "Law of Contract-II (Indemnity, Agency etc. & The Sale of Goods Act)", "credits": "3"},
+   {"code": "BLC-105", "title": "Law of Torts", "credits": "3"},
+   {"code": "BLC-336", "title": "Constitutional Law of Pakistan", "credits": "3"}
+  ]},
+  {"semester": 8, "courses": [
+   {"code": "BSC-214", "title": "Islamic Criminal Law-2", "credits": "3"},
+   {"code": "BSC-211", "title": "Islamic Law of Surety Ship", "credits": "3"},
+   {"code": "BSC-115", "title": "Islamic Law of Banking", "credits": "3"},
+   {"code": "BLC-213", "title": "Mercantile Law-I (Negotiable Instruments Act & Partnership Act)", "credits": "3"},
+   {"code": "BLC-211", "title": "Transfer of Property Act-I", "credits": "3"},
+   {"code": "BLC-337", "title": "Administrative Law", "credits": "3"},
+   {"code": "BLC-217 / BLC-221", "title": "Taxation Laws / Labor Laws", "credits": "3"},
+   {"code": "BLC-108", "title": "Equity, Trust & Specific Relief", "credits": "3"}
+  ]},
+  {"semester": 9, "courses": [
+   {"code": "BSC-314", "title": "Islamic Law of Torts", "credits": "3"},
+   {"code": "BLC-324", "title": "Interpretation of Statutes & Legal Ethics", "credits": "3"},
+   {"code": "BLC-214", "title": "Mercantile Law-II (Companies Ordinance, 1984)", "credits": "3"},
+   {"code": "BLC-215", "title": "Transfer of Property Act-II & The Registration Act", "credits": "3"},
+   {"code": "BLC-222", "title": "Intellectual Property Law", "credits": "3"},
+   {"code": "BLC-321", "title": "Civil Procedure Code-I", "credits": "3"},
+   {"code": "BLC-322", "title": "Criminal Procedure Code-I", "credits": "3"},
+   {"code": "BLC-323", "title": "Law of Evidence-I", "credits": "3"}
+  ]},
+  {"semester": 10, "courses": [
+   {"code": "BSC-212", "title": "Islamic Legal Maxims", "credits": "3"},
+   {"code": "BSC-319", "title": "Usul-ul-Fiqh-4", "credits": "3"},
+   {"code": "BLC-327", "title": "Legal Drafting (Conveyancing & Pleadings)", "credits": "3"},
+   {"code": "BLC-328", "title": "Civil Procedure Code-II & Limitation Act", "credits": "3"},
+   {"code": "BLC-329", "title": "Criminal Procedure Code-II & The Medical Jurisprudence", "credits": "3"},
+   {"code": "BLC-330", "title": "Law of Evidence-II", "credits": "3"},
+   {"code": "BLC-220 / BLC-223", "title": "Minor Acts / Environmental Laws", "credits": "3"},
+   {"code": "BLC-325 / BLC-333", "title": "Land Laws / Banking Laws", "credits": "3"},
+   {"code": "BLC-339", "title": "Law Moot (non-credit)", "credits": "0"}
+  ]}
+ ]},
+ {"slug": "bs-mechanical-engineering-technology", "name": "BS Mechanical Engineering Technology", "level": "Bachelor", "offeredBy": "Department of Mechanical Engineering, Faculty of Engineering & Technology", "catalogueYear": null, "totalCredits": 136, "note": "Semesters 7 and 8 are supervised industrial training, 16 weeks each.", "source": "https://www.iiu.edu.pk/wp-content/uploads/2025/12/BS-Tech-ME-T3-Form-22122025.pdf", "checked": "2026-12-30", "semesters": [
+  {"semester": 1, "courses": [
+   {"code": "GEC-103 / GEC-104", "title": "Islamic Studies / Ethics (for non-Muslims)", "credits": "2+0"},
+   {"code": "MES-113", "title": "Applied Physics", "credits": "2+1"},
+   {"code": "MES-123", "title": "Applied Mathematics-I", "credits": "3+0"},
+   {"code": "GEC-114", "title": "Application of Information and Communication Technologies (ICT)", "credits": "2+1"},
+   {"code": "MES-133", "title": "Applied Chemistry", "credits": "2+0"},
+   {"code": "GEC-102", "title": "Functional English", "credits": "3+0"}
+  ]},
+  {"semester": 2, "courses": [
+   {"code": "MES-143", "title": "Computer Fundamentals", "credits": "1+2"},
+   {"code": "MET-113", "title": "Workshop Technology", "credits": "1+2"},
+   {"code": "MET-123", "title": "Technical Drawing and Graphics", "credits": "1+2"},
+   {"code": "MET-133", "title": "Applied Mechanics", "credits": "2+1"},
+   {"code": "MEH-132", "title": "Communication Skills", "credits": "2+0"},
+   {"code": "MEM-112", "title": "Introduction to Industrial Management", "credits": "2+0"},
+   {"code": "MEH-111", "title": "Psychology", "credits": "1+0"}
+  ]},
+  {"semester": 3, "courses": [
+   {"code": "GEC-206", "title": "Ideology and Constitution of Pakistan", "credits": "2+0"},
+   {"code": "MET-223", "title": "Industrial Materials", "credits": "2+1"},
+   {"code": "MET-233", "title": "Mechanics of Material", "credits": "2+1"},
+   {"code": "MET-273", "title": "Probability and Statistics", "credits": "2+1"},
+   {"code": "MET-245", "title": "Basic Electrical & Electronics", "credits": "2+2"},
+   {"code": "URC-201", "title": "Functional Arabic", "credits": "3+0"}
+  ]},
+  {"semester": 4, "courses": [
+   {"code": "MET-252", "title": "Machine Design", "credits": "2+0"},
+   {"code": "MET-264", "title": "Fluid Mechanics and Hydraulic Machines", "credits": "3+1"},
+   {"code": "MET-212", "title": "Computer Aided Drafting and Modeling", "credits": "0+2"},
+   {"code": "MET-244", "title": "Applied Thermodynamics", "credits": "3+1"},
+   {"code": "GEC-216", "title": "Entrepreneurship", "credits": "2+0"},
+   {"code": "MET-234", "title": "Industrial Maintenance and Safety", "credits": "2+1"}
+  ]},
+  {"semester": 5, "courses": [
+   {"code": "MET-313", "title": "Heat and Mass Transfer", "credits": "2+1"},
+   {"code": "MES-312", "title": "Computer Programming", "credits": "1+1"},
+   {"code": "MET-323", "title": "Project-I", "credits": "0+3"},
+   {"code": "MET-333", "title": "Manufacturing Processes", "credits": "2+1"},
+   {"code": "MEM-313", "title": "Project Management", "credits": "2+1"},
+   {"code": "MEH-322", "title": "Economics", "credits": "2+0"},
+   {"code": "URC-302", "title": "Understanding Quran", "credits": "2+0"}
+  ]},
+  {"semester": 6, "courses": [
+   {"code": "MET-343", "title": "Instrumentation and Control", "credits": "2+1"},
+   {"code": "MET-353", "title": "Energy and Power Technologies", "credits": "2+1"},
+   {"code": "MET-363", "title": "Mechanical Vibration", "credits": "2+1"},
+   {"code": "MET-373", "title": "Heating, Air-Condition and Ventilation Technologies", "credits": "2+1"},
+   {"code": "MEM-333", "title": "Total Quality Management", "credits": "2+1"},
+   {"code": "MET-383", "title": "Project-II", "credits": "0+3"}
+  ]},
+  {"semester": 7, "courses": [
+   {"code": "MET-411", "title": "Supervised Industrial/Field Training (16 weeks)", "credits": "0+16"}
+  ]},
+  {"semester": 8, "courses": [
+   {"code": "MET-421", "title": "Supervised Industrial/Field Training (16 weeks)", "credits": "0+16"}
+  ]}
+ ]},
+ {"slug": "bs-arabic", "name": "BS Arabic", "level": "Bachelor", "offeredBy": "Department of Literature & Linguistics, Faculty of Arabic", "catalogueYear": null, "totalCredits": null, "note": null, "source": "https://admission.iiu.edu.pk/public/index.php/programes", "checked": "2026-12-30", "semesters": []},
+ {"slug": "ms-arabic-literature-and-linguistics", "name": "MS Arabic (Literature & Linguistics)", "level": "Master", "offeredBy": "Department of Literature & Linguistics, Faculty of Arabic", "catalogueYear": null, "totalCredits": null, "note": null, "source": "https://admission.iiu.edu.pk/public/index.php/programes", "checked": "2026-12-30", "semesters": []},
+ {"slug": "phd-arabic-literature-and-linguistics", "name": "PhD Arabic (Literature & Linguistics)", "level": "Doctorate", "offeredBy": "Department of Literature & Linguistics, Faculty of Arabic", "catalogueYear": null, "totalCredits": null, "note": null, "source": "https://admission.iiu.edu.pk/public/index.php/programes", "checked": "2026-12-30", "semesters": []},
+ {"slug": "bs-translation-and-interpretation", "name": "BS Translation & Interpretation", "level": "Bachelor", "offeredBy": "Department of Translation & Interpretation, Faculty of Arabic", "catalogueYear": null, "totalCredits": null, "note": null, "source": "https://admission.iiu.edu.pk/public/index.php/programes", "checked": "2026-12-30", "semesters": []},
+ {"slug": "ms-translation-studies", "name": "MS Translation Studies", "level": "Master", "offeredBy": "Department of Translation & Interpretation, Faculty of Arabic", "catalogueYear": null, "totalCredits": null, "note": null, "source": "https://admission.iiu.edu.pk/public/index.php/programes", "checked": "2026-12-30", "semesters": []},
+ {"slug": "phd-translation-studies", "name": "PhD Translation Studies", "level": "Doctorate", "offeredBy": "Department of Translation & Interpretation, Faculty of Arabic", "catalogueYear": null, "totalCredits": null, "note": null, "source": "https://admission.iiu.edu.pk/public/index.php/programes", "checked": "2026-12-30", "semesters": []},
+ {"slug": "bs-statistics", "name": "BS Statistics", "level": "Bachelor", "offeredBy": "Department of Mathematics & Statistics, Faculty of Sciences", "catalogueYear": null, "totalCredits": null, "note": null, "source": "https://admission.iiu.edu.pk/public/index.php/programes", "checked": "2026-12-30", "semesters": []},
+ {"slug": "bs-statistical-data-science", "name": "BS Statistical Data Science", "level": "Bachelor", "offeredBy": "Department of Mathematics & Statistics, Faculty of Sciences", "catalogueYear": null, "totalCredits": null, "note": null, "source": "https://admission.iiu.edu.pk/public/index.php/programes", "checked": "2026-12-30", "semesters": []},
+ {"slug": "bs-computational-mathematics-and-artificial-intelligence", "name": "BS Computational Mathematics & Artificial Intelligence", "level": "Bachelor", "offeredBy": "Department of Mathematics & Statistics, Faculty of Sciences", "catalogueYear": null, "totalCredits": null, "note": null, "source": "https://admission.iiu.edu.pk/public/index.php/programes", "checked": "2026-12-30", "semesters": []},
+ {"slug": "ms-statistics", "name": "MS Statistics", "level": "Master", "offeredBy": "Department of Mathematics & Statistics, Faculty of Sciences", "catalogueYear": null, "totalCredits": null, "note": null, "source": "https://admission.iiu.edu.pk/public/index.php/programes", "checked": "2026-12-30", "semesters": []},
+ {"slug": "ms-mathematics", "name": "MS Mathematics", "level": "Master", "offeredBy": "Department of Mathematics & Statistics, Faculty of Sciences", "catalogueYear": null, "totalCredits": null, "note": null, "source": "https://admission.iiu.edu.pk/public/index.php/programes", "checked": "2026-12-30", "semesters": []},
+ {"slug": "phd-statistics", "name": "PhD Statistics", "level": "Doctorate", "offeredBy": "Department of Mathematics & Statistics, Faculty of Sciences", "catalogueYear": null, "totalCredits": null, "note": null, "source": "https://admission.iiu.edu.pk/public/index.php/programes", "checked": "2026-12-30", "semesters": []},
+ {"slug": "phd-mathematics", "name": "PhD Mathematics", "level": "Doctorate", "offeredBy": "Department of Mathematics & Statistics, Faculty of Sciences", "catalogueYear": null, "totalCredits": null, "note": null, "source": "https://admission.iiu.edu.pk/public/index.php/programes", "checked": "2026-12-30", "semesters": []},
+ {"slug": "bs-physics", "name": "BS Physics", "level": "Bachelor", "offeredBy": "Department of Physics, Faculty of Sciences", "catalogueYear": null, "totalCredits": null, "note": null, "source": "https://admission.iiu.edu.pk/public/index.php/programes", "checked": "2026-12-30", "semesters": []},
+ {"slug": "ms-physics", "name": "MS Physics", "level": "Master", "offeredBy": "Department of Physics, Faculty of Sciences", "catalogueYear": null, "totalCredits": null, "note": null, "source": "https://admission.iiu.edu.pk/public/index.php/programes", "checked": "2026-12-30", "semesters": []},
+ {"slug": "phd-physics", "name": "PhD Physics", "level": "Doctorate", "offeredBy": "Department of Physics, Faculty of Sciences", "catalogueYear": null, "totalCredits": null, "note": null, "source": "https://admission.iiu.edu.pk/public/index.php/programes", "checked": "2026-12-30", "semesters": []},
+ {"slug": "bs-environmental-sustainability-and-climate-change", "name": "BS Environmental Sustainability and Climate Change", "level": "Bachelor", "offeredBy": "Department of Environmental Sciences, Faculty of Sciences", "catalogueYear": null, "totalCredits": null, "note": null, "source": "https://admission.iiu.edu.pk/public/index.php/programes", "checked": "2026-12-30", "semesters": []},
+ {"slug": "bs-environmental-science", "name": "BS Environmental Science", "level": "Bachelor", "offeredBy": "Department of Environmental Sciences, Faculty of Sciences", "catalogueYear": null, "totalCredits": null, "note": null, "source": "https://admission.iiu.edu.pk/public/index.php/programes", "checked": "2026-12-30", "semesters": []},
+ {"slug": "bs-microbiology", "name": "BS Microbiology", "level": "Bachelor", "offeredBy": "Department of Biological Sciences, Faculty of Sciences", "catalogueYear": null, "totalCredits": null, "note": null, "source": "https://admission.iiu.edu.pk/public/index.php/programes", "checked": "2026-12-30", "semesters": []},
+ {"slug": "bs-food-science-and-technology", "name": "BS Food Science and Technology", "level": "Bachelor", "offeredBy": "Department of Biological Sciences, Faculty of Sciences", "catalogueYear": null, "totalCredits": null, "note": null, "source": "https://admission.iiu.edu.pk/public/index.php/programes", "checked": "2026-12-30", "semesters": []},
+ {"slug": "bs-biotechnology", "name": "BS Biotechnology", "level": "Bachelor", "offeredBy": "Department of Biological Sciences, Faculty of Sciences", "catalogueYear": null, "totalCredits": null, "note": null, "source": "https://admission.iiu.edu.pk/public/index.php/programes", "checked": "2026-12-30", "semesters": []},
+ {"slug": "bs-biology", "name": "BS Biology", "level": "Bachelor", "offeredBy": "Department of Biological Sciences, Faculty of Sciences", "catalogueYear": null, "totalCredits": null, "note": null, "source": "https://admission.iiu.edu.pk/public/index.php/programes", "checked": "2026-12-30", "semesters": []},
+ {"slug": "bs-biochemistry", "name": "BS Biochemistry", "level": "Bachelor", "offeredBy": "Department of Biological Sciences, Faculty of Sciences", "catalogueYear": null, "totalCredits": null, "note": null, "source": "https://admission.iiu.edu.pk/public/index.php/programes", "checked": "2026-12-30", "semesters": []},
+ {"slug": "ms-bio-technology", "name": "MS Bio-Technology", "level": "Master", "offeredBy": "Department of Biological Sciences, Faculty of Sciences", "catalogueYear": null, "totalCredits": null, "note": null, "source": "https://admission.iiu.edu.pk/public/index.php/programes", "checked": "2026-12-30", "semesters": []},
+ {"slug": "bs-chemistry", "name": "BS Chemistry", "level": "Bachelor", "offeredBy": "SA Centre for Interdisciplinary Research in Basic Sciences, Faculty of Sciences", "catalogueYear": null, "totalCredits": null, "note": null, "source": "https://admission.iiu.edu.pk/public/index.php/programes", "checked": "2026-12-30", "semesters": []},
+ {"slug": "phd-nanoscience-and-engineering", "name": "PhD Nanoscience and Engineering", "level": "Doctorate", "offeredBy": "SA Centre for Interdisciplinary Research in Basic Sciences, Faculty of Sciences", "catalogueYear": null, "totalCredits": null, "note": null, "source": "https://admission.iiu.edu.pk/public/index.php/programes", "checked": "2026-12-30", "semesters": []},
+ {"slug": "ms-electrical-engineering", "name": "MS Electrical Engineering", "level": "Master", "offeredBy": "Department of Electrical & Computer Engineering, Faculty of Engineering & Technology", "catalogueYear": null, "totalCredits": null, "note": null, "source": "https://admission.iiu.edu.pk/public/index.php/programes", "checked": "2026-12-30", "semesters": []},
+ {"slug": "ms-biomedical-engineering", "name": "MS Biomedical Engineering", "level": "Master", "offeredBy": "Department of Electrical & Computer Engineering, Faculty of Engineering & Technology", "catalogueYear": null, "totalCredits": null, "note": null, "source": "https://admission.iiu.edu.pk/public/index.php/programes", "checked": "2026-12-30", "semesters": []},
+ {"slug": "phd-electrical-engineering", "name": "PhD Electrical Engineering", "level": "Doctorate", "offeredBy": "Department of Electrical & Computer Engineering, Faculty of Engineering & Technology", "catalogueYear": null, "totalCredits": null, "note": null, "source": "https://admission.iiu.edu.pk/public/index.php/programes", "checked": "2026-12-30", "semesters": []},
+ {"slug": "phd-biomedical-engineering", "name": "PhD Biomedical Engineering", "level": "Doctorate", "offeredBy": "Department of Electrical & Computer Engineering, Faculty of Engineering & Technology", "catalogueYear": null, "totalCredits": null, "note": null, "source": "https://admission.iiu.edu.pk/public/index.php/programes", "checked": "2026-12-30", "semesters": []},
+ {"slug": "ms-mechanical-engineering", "name": "MS Mechanical Engineering", "level": "Master", "offeredBy": "Department of Mechanical Engineering, Faculty of Engineering & Technology", "catalogueYear": null, "totalCredits": null, "note": null, "source": "https://admission.iiu.edu.pk/public/index.php/programes", "checked": "2026-12-30", "semesters": []},
+ {"slug": "phd-mechanical-engineering", "name": "PhD Mechanical Engineering", "level": "Doctorate", "offeredBy": "Department of Mechanical Engineering, Faculty of Engineering & Technology", "catalogueYear": null, "totalCredits": null, "note": null, "source": "https://admission.iiu.edu.pk/public/index.php/programes", "checked": "2026-12-30", "semesters": []},
+ {"slug": "ms-civil-engineering", "name": "MS Civil Engineering", "level": "Master", "offeredBy": "Department of Civil Engineering, Faculty of Engineering & Technology", "catalogueYear": null, "totalCredits": null, "note": null, "source": "https://admission.iiu.edu.pk/public/index.php/programes", "checked": "2026-12-30", "semesters": []},
+ {"slug": "bs-usuluddin-hadith-and-its-sciences", "name": "BS Usuluddin (Hadith & Its Sciences)", "level": "Bachelor", "offeredBy": "Department of Hadith & Its Sciences, Faculty of Usuluddin (Islamic Studies); Department of The Study of Religions, Faculty of Usuluddin (Islamic Studies); Department of Dawah & Islamic Culture, Faculty of Usuluddin (Islamic Studies); Department of Aqeedah & Philosophy, Faculty of Usuluddin (Islamic Studies); Department of Seerah & Islamic History, Faculty of Usuluddin (Islamic Studies); Department of Tafseer & Qur'anic Sciences, Faculty of Usuluddin (Islamic Studies)", "catalogueYear": null, "totalCredits": null, "note": null, "source": "https://admission.iiu.edu.pk/public/index.php/programes", "checked": "2026-12-30", "semesters": []},
+ {"slug": "ms-usuluddin-dawah-and-islamic-culture", "name": "MS Usuluddin (Dawah & Islamic Culture)", "level": "Master", "offeredBy": "Department of Dawah & Islamic Culture, Faculty of Usuluddin (Islamic Studies); Department of Aqeedah & Philosophy, Faculty of Usuluddin (Islamic Studies); Department of Tafseer & Qur'anic Sciences, Faculty of Usuluddin (Islamic Studies)", "catalogueYear": null, "totalCredits": null, "note": null, "source": "https://admission.iiu.edu.pk/public/index.php/programes", "checked": "2026-12-30", "semesters": []},
+ {"slug": "phd-usuluddin-dawah-and-islamic-culture", "name": "PhD Usuluddin (Dawah & Islamic Culture)", "level": "Doctorate", "offeredBy": "Department of Dawah & Islamic Culture, Faculty of Usuluddin (Islamic Studies); Department of Aqeedah & Philosophy, Faculty of Usuluddin (Islamic Studies); Department of Seerah & Islamic History, Faculty of Usuluddin (Islamic Studies); Department of Tafseer & Qur'anic Sciences, Faculty of Usuluddin (Islamic Studies)", "catalogueYear": null, "totalCredits": null, "note": null, "source": "https://admission.iiu.edu.pk/public/index.php/programes", "checked": "2026-12-30", "semesters": []},
+ {"slug": "bs-urdu", "name": "BS Urdu", "level": "Bachelor", "offeredBy": "Department of Urdu, Faculty of Languages & Literature", "catalogueYear": null, "totalCredits": null, "note": null, "source": "https://admission.iiu.edu.pk/public/index.php/programes", "checked": "2026-12-30", "semesters": []},
+ {"slug": "ms-urdu", "name": "MS Urdu", "level": "Master", "offeredBy": "Department of Urdu, Faculty of Languages & Literature", "catalogueYear": null, "totalCredits": null, "note": null, "source": "https://admission.iiu.edu.pk/public/index.php/programes", "checked": "2026-12-30", "semesters": []},
+ {"slug": "phd-urdu", "name": "PhD Urdu", "level": "Doctorate", "offeredBy": "Department of Urdu, Faculty of Languages & Literature", "catalogueYear": null, "totalCredits": null, "note": null, "source": "https://admission.iiu.edu.pk/public/index.php/programes", "checked": "2026-12-30", "semesters": []},
+ {"slug": "bs-persian", "name": "BS Persian", "level": "Bachelor", "offeredBy": "Department of Persian, Faculty of Languages & Literature", "catalogueYear": null, "totalCredits": null, "note": null, "source": "https://admission.iiu.edu.pk/public/index.php/programes", "checked": "2026-12-30", "semesters": []},
+ {"slug": "bs-public-policy-and-e-governance", "name": "BS Public Policy & E-Governance", "level": "Bachelor", "offeredBy": "Department of Business Administration, Faculty of Management Sciences", "catalogueYear": null, "totalCredits": null, "note": null, "source": "https://admission.iiu.edu.pk/public/index.php/programes", "checked": "2026-12-30", "semesters": []},
+ {"slug": "bs-digital-marketing", "name": "BS Digital Marketing", "level": "Bachelor", "offeredBy": "Department of Business Administration, Faculty of Management Sciences", "catalogueYear": null, "totalCredits": null, "note": null, "source": "https://admission.iiu.edu.pk/public/index.php/programes", "checked": "2026-12-30", "semesters": []},
+ {"slug": "mba-2-years-evening", "name": "MBA (2 years, evening)", "level": "Master", "offeredBy": "Department of Business Administration, Faculty of Management Sciences", "catalogueYear": null, "totalCredits": null, "note": null, "source": "https://admission.iiu.edu.pk/public/index.php/programes", "checked": "2026-12-30", "semesters": []},
+ {"slug": "ms-management-sciences", "name": "MS Management Sciences", "level": "Master", "offeredBy": "Department of Business Administration, Faculty of Management Sciences", "catalogueYear": null, "totalCredits": null, "note": null, "source": "https://admission.iiu.edu.pk/public/index.php/programes", "checked": "2026-12-30", "semesters": []},
+ {"slug": "bs-financial-technology-and-e-commerce", "name": "BS Financial Technology & E-Commerce", "level": "Bachelor", "offeredBy": "Department of Accounting, Finance & Commerce, Faculty of Management Sciences", "catalogueYear": null, "totalCredits": null, "note": null, "source": "https://admission.iiu.edu.pk/public/index.php/programes", "checked": "2026-12-30", "semesters": []},
+ {"slug": "ms-accounting-and-finance", "name": "MS Accounting & Finance", "level": "Master", "offeredBy": "Department of Accounting, Finance & Commerce, Faculty of Management Sciences", "catalogueYear": null, "totalCredits": null, "note": null, "source": "https://admission.iiu.edu.pk/public/index.php/programes", "checked": "2026-12-30", "semesters": []},
+ {"slug": "bs-project-management", "name": "BS Project Management", "level": "Bachelor", "offeredBy": "Department of Technology & Project Management, Faculty of Management Sciences", "catalogueYear": null, "totalCredits": null, "note": null, "source": "https://admission.iiu.edu.pk/public/index.php/programes", "checked": "2026-12-30", "semesters": []},
+ {"slug": "bs-business-analytics", "name": "BS Business Analytics", "level": "Bachelor", "offeredBy": "Department of Technology & Project Management, Faculty of Management Sciences", "catalogueYear": null, "totalCredits": null, "note": null, "source": "https://admission.iiu.edu.pk/public/index.php/programes", "checked": "2026-12-30", "semesters": []},
+ {"slug": "ms-project-management", "name": "MS Project Management", "level": "Master", "offeredBy": "Department of Technology & Project Management, Faculty of Management Sciences", "catalogueYear": null, "totalCredits": null, "note": null, "source": "https://admission.iiu.edu.pk/public/index.php/programes", "checked": "2026-12-30", "semesters": []},
+ {"slug": "bs-pakistan-studies", "name": "BS Pakistan Studies", "level": "Bachelor", "offeredBy": "Department of History and Pakistan Studies, Faculty of Social Sciences", "catalogueYear": null, "totalCredits": null, "note": null, "source": "https://admission.iiu.edu.pk/public/index.php/programes", "checked": "2026-12-30", "semesters": []},
+ {"slug": "bs-history", "name": "BS History", "level": "Bachelor", "offeredBy": "Department of History and Pakistan Studies, Faculty of Social Sciences", "catalogueYear": null, "totalCredits": null, "note": null, "source": "https://admission.iiu.edu.pk/public/index.php/programes", "checked": "2026-12-30", "semesters": []},
+ {"slug": "ms-pakistan-studies", "name": "MS Pakistan Studies", "level": "Master", "offeredBy": "Department of History and Pakistan Studies, Faculty of Social Sciences", "catalogueYear": null, "totalCredits": null, "note": null, "source": "https://admission.iiu.edu.pk/public/index.php/programes", "checked": "2026-12-30", "semesters": []},
+ {"slug": "bs-media-and-communication-studies", "name": "BS Media & Communication Studies", "level": "Bachelor", "offeredBy": "Department of Media and Communication Studies, Faculty of Social Sciences", "catalogueYear": null, "totalCredits": null, "note": null, "source": "https://admission.iiu.edu.pk/public/index.php/programes", "checked": "2026-12-30", "semesters": []},
+ {"slug": "ms-media-and-communication-studies", "name": "MS Media & Communication Studies", "level": "Master", "offeredBy": "Department of Media and Communication Studies, Faculty of Social Sciences", "catalogueYear": null, "totalCredits": null, "note": null, "source": "https://admission.iiu.edu.pk/public/index.php/programes", "checked": "2026-12-30", "semesters": []},
+ {"slug": "phd-media-and-communication-studies", "name": "PhD Media and Communication Studies", "level": "Doctorate", "offeredBy": "Department of Media and Communication Studies, Faculty of Social Sciences", "catalogueYear": null, "totalCredits": null, "note": null, "source": "https://admission.iiu.edu.pk/public/index.php/programes", "checked": "2026-12-30", "semesters": []},
+ {"slug": "bs-political-science", "name": "BS Political Science", "level": "Bachelor", "offeredBy": "Department of Politics and International Relations, Faculty of Social Sciences", "catalogueYear": null, "totalCredits": null, "note": null, "source": "https://admission.iiu.edu.pk/public/index.php/programes", "checked": "2026-12-30", "semesters": []},
+ {"slug": "bs-international-relations", "name": "BS International Relations", "level": "Bachelor", "offeredBy": "Department of Politics and International Relations, Faculty of Social Sciences", "catalogueYear": null, "totalCredits": null, "note": null, "source": "https://admission.iiu.edu.pk/public/index.php/programes", "checked": "2026-12-30", "semesters": []},
+ {"slug": "bs-psychology", "name": "BS Psychology", "level": "Bachelor", "offeredBy": "Department of Psychology, Faculty of Social Sciences", "catalogueYear": null, "totalCredits": null, "note": null, "source": "https://admission.iiu.edu.pk/public/index.php/programes", "checked": "2026-12-30", "semesters": []},
+ {"slug": "ms-psychology", "name": "MS Psychology", "level": "Master", "offeredBy": "Department of Psychology, Faculty of Social Sciences", "catalogueYear": null, "totalCredits": null, "note": null, "source": "https://admission.iiu.edu.pk/public/index.php/programes", "checked": "2026-12-30", "semesters": []},
+ {"slug": "bs-sociology", "name": "BS Sociology", "level": "Bachelor", "offeredBy": "Department of Sociology, Faculty of Social Sciences", "catalogueYear": null, "totalCredits": null, "note": null, "source": "https://admission.iiu.edu.pk/public/index.php/programes", "checked": "2026-12-30", "semesters": []},
+ {"slug": "bs-anthropology", "name": "BS Anthropology", "level": "Bachelor", "offeredBy": "Department of Sociology, Faculty of Social Sciences", "catalogueYear": null, "totalCredits": null, "note": null, "source": "https://admission.iiu.edu.pk/public/index.php/programes", "checked": "2026-12-30", "semesters": []},
+ {"slug": "phd-sociology", "name": "PhD Sociology", "level": "Doctorate", "offeredBy": "Department of Sociology, Faculty of Social Sciences", "catalogueYear": null, "totalCredits": null, "note": null, "source": "https://admission.iiu.edu.pk/public/index.php/programes", "checked": "2026-12-30", "semesters": []},
+ {"slug": "bs-islamic-art-and-architecture", "name": "BS Islamic Art & Architecture", "level": "Bachelor", "offeredBy": "Department of Islamic Arts and Architecture Studies, Faculty of Social Sciences", "catalogueYear": null, "totalCredits": null, "note": null, "source": "https://admission.iiu.edu.pk/public/index.php/programes", "checked": "2026-12-30", "semesters": []},
+ {"slug": "bs-economics-with-data-science", "name": "BS Economics with Data Science", "level": "Bachelor", "offeredBy": "School of Economics, International Institute of Islamic Economics", "catalogueYear": null, "totalCredits": null, "note": null, "source": "https://admission.iiu.edu.pk/public/index.php/programes", "checked": "2026-12-30", "semesters": []},
+ {"slug": "ms-economics", "name": "MS Economics", "level": "Master", "offeredBy": "School of Economics, International Institute of Islamic Economics", "catalogueYear": null, "totalCredits": null, "note": null, "source": "https://admission.iiu.edu.pk/public/index.php/programes", "checked": "2026-12-30", "semesters": []},
+ {"slug": "phd-economics", "name": "PhD Economics", "level": "Doctorate", "offeredBy": "School of Economics, International Institute of Islamic Economics", "catalogueYear": null, "totalCredits": null, "note": null, "source": "https://admission.iiu.edu.pk/public/index.php/programes", "checked": "2026-12-30", "semesters": []},
+ {"slug": "bs-islamic-banking-and-finance", "name": "BS Islamic Banking and Finance", "level": "Bachelor", "offeredBy": "School of Islamic Banking & Finance, International Institute of Islamic Economics", "catalogueYear": null, "totalCredits": null, "note": null, "source": "https://admission.iiu.edu.pk/public/index.php/programes", "checked": "2026-12-30", "semesters": []},
+ {"slug": "bs-economics-and-finance", "name": "BS Economics & Finance", "level": "Bachelor", "offeredBy": "Department of Economics & Finance, International Institute of Islamic Economics", "catalogueYear": null, "totalCredits": null, "note": null, "source": "https://admission.iiu.edu.pk/public/index.php/programes", "checked": "2026-12-30", "semesters": []},
+ {"slug": "ms-economics-and-finance", "name": "MS Economics & Finance", "level": "Master", "offeredBy": "Department of Economics & Finance, International Institute of Islamic Economics", "catalogueYear": null, "totalCredits": null, "note": null, "source": "https://admission.iiu.edu.pk/public/index.php/programes", "checked": "2026-12-30", "semesters": []},
+ {"slug": "llm-shariah-and-law", "name": "LLM Shariah & Law", "level": "Master", "offeredBy": "Department of Shariah, Faculty of Shariah and Law", "catalogueYear": null, "totalCredits": null, "note": null, "source": "https://admission.iiu.edu.pk/public/index.php/programes", "checked": "2026-12-30", "semesters": []},
+ {"slug": "phd-shariah-islamic-law-and-jurisprudence", "name": "PhD Shariah (Islamic Law & Jurisprudence)", "level": "Doctorate", "offeredBy": "Department of Shariah, Faculty of Shariah and Law", "catalogueYear": null, "totalCredits": null, "note": null, "source": "https://admission.iiu.edu.pk/public/index.php/programes", "checked": "2026-12-30", "semesters": []},
+ {"slug": "llm-human-rights-law", "name": "LLM Human Rights Law", "level": "Master", "offeredBy": "Department of Law, Faculty of Shariah and Law", "catalogueYear": null, "totalCredits": null, "note": null, "source": "https://admission.iiu.edu.pk/public/index.php/programes", "checked": "2026-12-30", "semesters": []},
+ {"slug": "phd-law", "name": "PhD Law", "level": "Doctorate", "offeredBy": "Department of Law, Faculty of Shariah and Law", "catalogueYear": null, "totalCredits": null, "note": null, "source": "https://admission.iiu.edu.pk/public/index.php/programes", "checked": "2026-12-30", "semesters": []},
+ {"slug": "ms-bioinformatics", "name": "MS Bioinformatics", "level": "Master", "offeredBy": "Department of Bioinformatics, Faculty of Computing", "catalogueYear": null, "totalCredits": null, "note": null, "source": "https://admission.iiu.edu.pk/public/index.php/programes", "checked": "2026-12-30", "semesters": []},
+ {"slug": "bs-education-educational-leadership-and-management", "name": "BS Education (Educational Leadership and Management)", "level": "Bachelor", "offeredBy": "Department of Educational Leadership and Management, Faculty of Education; Department of Teacher Education, Faculty of Education", "catalogueYear": null, "totalCredits": null, "note": null, "source": "https://admission.iiu.edu.pk/public/index.php/programes", "checked": "2026-12-30", "semesters": []},
+ {"slug": "b-ed-1-5-years-educational-leadership-and-management", "name": "B.Ed 1.5 years (Educational Leadership and Management)", "level": "Bachelor", "offeredBy": "Department of Educational Leadership and Management, Faculty of Education; Department of Teacher Education, Faculty of Education", "catalogueYear": null, "totalCredits": null, "note": null, "source": "https://admission.iiu.edu.pk/public/index.php/programes", "checked": "2026-12-30", "semesters": []},
+ {"slug": "ms-education-educational-leadership-and-management", "name": "MS Education (Educational Leadership and Management)", "level": "Master", "offeredBy": "Department of Educational Leadership and Management, Faculty of Education", "catalogueYear": null, "totalCredits": null, "note": null, "source": "https://admission.iiu.edu.pk/public/index.php/programes", "checked": "2026-12-30", "semesters": []},
+ {"slug": "bs-education-with-information-technology", "name": "BS Education with Information Technology", "level": "Bachelor", "offeredBy": "Department of Teacher Education, Faculty of Education", "catalogueYear": null, "totalCredits": null, "note": null, "source": "https://admission.iiu.edu.pk/public/index.php/programes", "checked": "2026-12-30", "semesters": []},
+ {"slug": "b-ed-hons-elementary-education", "name": "B.Ed (Hons) Elementary Education", "level": "Bachelor", "offeredBy": "Department of Teacher Education, Faculty of Education", "catalogueYear": null, "totalCredits": null, "note": null, "source": "https://admission.iiu.edu.pk/public/index.php/programes", "checked": "2026-12-30", "semesters": []},
+ {"slug": "ms-teacher-education", "name": "MS Teacher Education", "level": "Master", "offeredBy": "Department of Teacher Education, Faculty of Education", "catalogueYear": null, "totalCredits": null, "note": null, "source": "https://admission.iiu.edu.pk/public/index.php/programes", "checked": "2026-12-30", "semesters": []},
+ {"slug": "phd-teacher-education", "name": "PhD Teacher Education", "level": "Doctorate", "offeredBy": "Department of Teacher Education, Faculty of Education", "catalogueYear": null, "totalCredits": null, "note": null, "source": "https://admission.iiu.edu.pk/public/index.php/programes", "checked": "2026-12-30", "semesters": []},
+ {"slug": "bs-information-technology", "name": "BS Information Technology", "level": "Bachelor", "offeredBy": "Faculty of Computing", "catalogueYear": null, "totalCredits": null, "note": null, "source": "https://www.iiu.edu.pk/fee-structure/pakistani-students/", "checked": "2026-12-30", "semesters": []},
+ {"slug": "bs-electrical-engineering", "name": "BS Electrical Engineering", "level": "Bachelor", "offeredBy": "Faculty of Engineering & Technology", "catalogueYear": null, "totalCredits": null, "note": null, "source": "https://www.iiu.edu.pk/fee-structure/pakistani-students/", "checked": "2026-12-30", "semesters": []},
+ {"slug": "bs-civil-engineering", "name": "BS Civil Engineering", "level": "Bachelor", "offeredBy": "Faculty of Engineering & Technology", "catalogueYear": null, "totalCredits": null, "note": null, "source": "https://www.iiu.edu.pk/fee-structure/pakistani-students/", "checked": "2026-12-30", "semesters": []},
+ {"slug": "bs-computer-engineering", "name": "BS Computer Engineering", "level": "Bachelor", "offeredBy": "Faculty of Engineering & Technology", "catalogueYear": null, "totalCredits": null, "note": null, "source": "https://www.iiu.edu.pk/fee-structure/pakistani-students/", "checked": "2026-12-30", "semesters": []},
+ {"slug": "bs-artificial-intelligence-engineering-technology", "name": "BS Artificial Intelligence Engineering Technology", "level": "Bachelor", "offeredBy": "Faculty of Engineering & Technology", "catalogueYear": null, "totalCredits": null, "note": null, "source": "https://www.iiu.edu.pk/fee-structure/pakistani-students/", "checked": "2026-12-30", "semesters": []},
+ {"slug": "bs-cybersecurity-engineering", "name": "BS Cybersecurity Engineering", "level": "Bachelor", "offeredBy": "Faculty of Engineering & Technology", "catalogueYear": null, "totalCredits": null, "note": null, "source": "https://www.iiu.edu.pk/fee-structure/pakistani-students/", "checked": "2026-12-30", "semesters": []},
+ {"slug": "bs-civil-engineering-technology", "name": "BS Civil Engineering Technology", "level": "Bachelor", "offeredBy": "Faculty of Engineering & Technology", "catalogueYear": null, "totalCredits": null, "note": null, "source": "https://www.iiu.edu.pk/fee-structure/pakistani-students/", "checked": "2026-12-30", "semesters": []},
+ {"slug": "bs-computer-engineering-technology", "name": "BS Computer Engineering Technology", "level": "Bachelor", "offeredBy": "Faculty of Engineering & Technology", "catalogueYear": null, "totalCredits": null, "note": null, "source": "https://www.iiu.edu.pk/fee-structure/pakistani-students/", "checked": "2026-12-30", "semesters": []},
+ {"slug": "bs-electrical-engineering-technology", "name": "BS Electrical Engineering Technology", "level": "Bachelor", "offeredBy": "Faculty of Engineering & Technology", "catalogueYear": null, "totalCredits": null, "note": null, "source": "https://www.iiu.edu.pk/fee-structure/pakistani-students/", "checked": "2026-12-30", "semesters": []},
+ {"slug": "bs-public-administration", "name": "BS Public Administration", "level": "Bachelor", "offeredBy": "Faculty of Management Sciences", "catalogueYear": null, "totalCredits": null, "note": null, "source": "https://www.iiu.edu.pk/fee-structure/pakistani-students/", "checked": "2026-12-30", "semesters": []},
+ {"slug": "bs-entrepreneurship-and-commercial-law", "name": "BS Entrepreneurship and Commercial Law", "level": "Bachelor", "offeredBy": "Faculty of Management Sciences", "catalogueYear": null, "totalCredits": null, "note": null, "source": "https://www.iiu.edu.pk/fee-structure/pakistani-students/", "checked": "2026-12-30", "semesters": []},
+ {"slug": "bs-finance-and-taxation", "name": "BS Finance & Taxation", "level": "Bachelor", "offeredBy": "Faculty of Management Sciences", "catalogueYear": null, "totalCredits": null, "note": null, "source": "https://www.iiu.edu.pk/fee-structure/pakistani-students/", "checked": "2026-12-30", "semesters": []},
+ {"slug": "bs-media-production", "name": "BS Media Production", "level": "Bachelor", "offeredBy": "Faculty of Social Sciences", "catalogueYear": null, "totalCredits": null, "note": null, "source": "https://www.iiu.edu.pk/fee-structure/pakistani-students/", "checked": "2026-12-30", "semesters": []},
+ {"slug": "llb-5-years", "name": "LLB (5 years)", "level": "Bachelor", "offeredBy": "Faculty of Shariah and Law", "catalogueYear": null, "totalCredits": null, "note": null, "source": "https://www.iiu.edu.pk/fee-structure/pakistani-students/", "checked": "2026-12-30", "semesters": []},
+ {"slug": "bs-shariah-islamic-law-and-jurisprudence", "name": "BS Shariah (Islamic Law & Jurisprudence)", "level": "Bachelor", "offeredBy": "Faculty of Shariah and Law", "catalogueYear": null, "totalCredits": null, "note": null, "source": "https://www.iiu.edu.pk/fee-structure/pakistani-students/", "checked": "2026-12-30", "semesters": []},
+ {"slug": "bs-arabic-language-and-media", "name": "BS Arabic Language & Media", "level": "Bachelor", "offeredBy": "Faculty of Arabic", "catalogueYear": null, "totalCredits": null, "note": null, "source": "https://www.iiu.edu.pk/fee-structure/pakistani-students/", "checked": "2026-12-30", "semesters": []},
+ {"slug": "bs-arabic-language-and-computing", "name": "BS Arabic Language & Computing", "level": "Bachelor", "offeredBy": "Faculty of Arabic", "catalogueYear": null, "totalCredits": null, "note": null, "source": "https://www.iiu.edu.pk/fee-structure/pakistani-students/", "checked": "2026-12-30", "semesters": []}
+]}
