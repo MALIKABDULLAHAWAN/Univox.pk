@@ -13,13 +13,10 @@ import { academicYearFor } from '@/lib/review-rules';
 import { getSaved } from '@/lib/saved';
 import { requirePageUser } from '@/lib/session';
 import { siteUrl } from '@/lib/site';
-import { emailMatchesDomains } from '@/lib/verification';
 
 export const dynamic = 'force-dynamic';
 
 const PICKER_SIZE = 12;
-/** Off until the mail provider clears the account. Pull request #4 replaces links with codes and drops this. */
-const EMAIL_LINKS_ON: boolean = false;
 
 export default async function WriteReviewPage(props: { searchParams: Promise<{ university?: string; department?: string; course?: string; q?: string }> }) {
   const searchParams = await props.searchParams;
@@ -50,6 +47,14 @@ export default async function WriteReviewPage(props: { searchParams: Promise<{ u
       ? await prisma.review.findUnique({
           where: { userId_scopeKey: { userId: user.id, scopeKey: `university:${university.id}:${academicYearFor(new Date())}` } },
           select: { id: true },
+        })
+      : null;
+  const canEmail = mailConfigured();
+  const pendingCode =
+    university && canEmail
+      ? await prisma.emailCode.findFirst({
+          where: { userId: user.id, universityId: university.id, expiresAt: { gt: new Date() } },
+          select: { userId: true },
         })
       : null;
 
@@ -102,9 +107,15 @@ export default async function WriteReviewPage(props: { searchParams: Promise<{ u
             ) : (
               <div className="space-y-4">
                 <h2 className="font-display text-xl font-extrabold">First, show that you study here</h2>
-                <p className="text-sm text-text-muted">You can write as soon as it&apos;s sent. Your name stays hidden unless you choose to show it.</p>
+                <p className="text-sm text-text-muted">
+                  {canEmail && university.emailDomains.length > 0 ? 'A code to your university email is all it takes.' : 'You can write as soon as it\u2019s sent.'} Your name stays hidden unless you choose to show it.
+                </p>
                 {affiliation?.status === 'REJECTED' && <p className="text-sm font-bold">Your last request was not approved. You can try again.</p>}
-                <VerifyEnrolment universityId={university.id} emailEligible={EMAIL_LINKS_ON && mailConfigured() && Boolean(user.email && emailMatchesDomains(user.email, university.emailDomains))} />
+                <VerifyEnrolment
+                  universityId={university.id}
+                  emailDomains={canEmail ? university.emailDomains : []}
+                  codePending={Boolean(pendingCode)}
+                />
               </div>
             )}
           </div>

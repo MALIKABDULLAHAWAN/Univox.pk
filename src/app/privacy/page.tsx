@@ -19,7 +19,7 @@ export default function PrivacyPage() {
           <h2 className="text-xl font-display font-bold">2. Information We Collect</h2>
           <ul className="list-disc list-inside space-y-1.5 text-text-muted">
             <li><strong>Account data:</strong> Name, email address, and authentication provider identifiers.</li>
-            <li><strong>Verification proof:</strong> University email confirmation or temporary document uploads. Verification documents are inspected privately by authorized moderators and deleted following verification approval.</li>
+            <li><strong>Verification proof:</strong> A code sent to your university email, or temporary document uploads. Our database keeps only a scrambled (keyed hash) form of your university address, so one address can verify only one account. The code is sent through our email provider, Brevo, which handles the address to deliver it and can keep a record of the message. Verification documents are inspected privately by authorized moderators and deleted following verification approval.</li>
             <li><strong>Saved universities:</strong> Kept in your account when you are signed in. Without an account, the list stays in a cookie on your own device.</li>
             <li><strong>Review contributions:</strong> Star ratings, criteria scores, program names, and written comments.</li>
           </ul>
@@ -42,7 +42,7 @@ export default function PrivacyPage() {
         <section className="space-y-3">
           <h2 className="text-xl font-display font-bold">5. Account & Data Deletion</h2>
           <p>
-            You can delete your account at any time through your dashboard profile settings. Upon deletion, your personal details are expunged from our database records.
+            You can delete your account at any time through your dashboard profile settings. Upon deletion, your personal details are expunged from our database records. The scrambled form of a university address you verified is kept, no longer linked to your account, so it cannot be used to verify a new one.
           </p>
         </section>
       </div>
