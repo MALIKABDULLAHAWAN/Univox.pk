@@ -3,7 +3,7 @@ import Link from 'next/link';
 import { notFound } from 'next/navigation';
 import { cache } from 'react';
 import { ExternalLink } from 'lucide-react';
-import { isElectiveSlot, offersProgram, titleSlug } from '@/lib/plan-courses';
+import { isElectiveSlot, planDepartment, titleSlug } from '@/lib/plan-courses';
 import { prisma } from '@/lib/prisma';
 
 export const dynamic = 'force-dynamic';
@@ -31,11 +31,8 @@ export default async function ProgramPage(props: Props) {
   const program = await getProgram(id, programId);
   if (!program) notFound();
   const semesters = [...new Set(program.courses.map((c) => c.semester))];
-  // Reviews live on a department's course, so a plan no department claims has nowhere to link.
-  const department =
-    program.level === 'Bachelor'
-      ? program.university.departments.filter((d) => offersProgram(d, program)).sort((a, b) => b.name.length - a.name.length)[0]
-      : undefined;
+  // A plan no department claims has nowhere to link its courses.
+  const department = planDepartment(program.university.departments, program);
   const checked = program.checkedOn.toLocaleDateString('en-GB', { day: 'numeric', month: 'short', year: 'numeric' });
 
   return (

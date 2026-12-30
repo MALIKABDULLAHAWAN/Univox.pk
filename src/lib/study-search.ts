@@ -1,5 +1,6 @@
 /** Finds degree programs and the courses inside them, for the search box and the results page. */
 import type { Prisma } from '@prisma/client';
+import { isElectiveSlot, planDepartment, titleSlug } from '@/lib/plan-courses';
 import { prisma } from '@/lib/prisma';
 import { MIN_STUDY_QUERY, studyWords } from '@/lib/study-words';
 
@@ -23,7 +24,12 @@ export async function searchStudy(q: string, take: number): Promise<StudyMatches
   const findCourses = (where: Prisma.ProgramCourseWhereInput) =>
     prisma.programCourse.findMany({
       where,
-      select: { title: true, code: true, semester: true, program: { select: { name: true, slug: true, university } } },
+      select: {
+        title: true,
+        code: true,
+        semester: true,
+        program: { select: { name: true, slug: true, offeredBy: true, level: true, university: { select: { ...university.select, departments: { select: { name: true, school: true, slug: true } } } } } },
+      },
       orderBy: [{ title: 'asc' }, { programId: 'asc' }],
       take: 60,
     });
@@ -51,13 +57,18 @@ export async function searchStudy(q: string, take: number): Promise<StudyMatches
         return !seen.has(key) && Boolean(seen.add(key));
       })
       .slice(0, take)
-      .map((c) => ({
-        title: c.title,
-        code: c.code,
-        program: c.program.name,
-        university: c.program.university.name,
-        semester: c.semester,
-        href: `/universities/${c.program.university.slug}/programs/${c.program.slug}#semester-${c.semester}`,
-      })),
+      .map((c) => {
+        const base = `/universities/${c.program.university.slug}`;
+        // Straight to the course where a department has it, else to its place in the plan.
+        const department = isElectiveSlot(c.title) ? undefined : planDepartment(c.program.university.departments, c.program);
+        return {
+          title: c.title,
+          code: c.code,
+          program: c.program.name,
+          university: c.program.university.name,
+          semester: c.semester,
+          href: department ? `${base}/departments/${department.slug}/courses/${titleSlug(c.title)}` : `${base}/programs/${c.program.slug}#semester-${c.semester}`,
+        };
+      }),
   };
 }

@@ -27,7 +27,7 @@ export default async function CoursePage(props: { params: Promise<{ id: string; 
     // A stray % in a hand-typed address: look it up as it is.
   }
   const entries = (await departmentCourses(department.id)).filter((c) => !c.slot);
-  const course = entries.find((c) => c.slug === slug) ?? entries.find((c) => c.planSlug === slug);
+  const course = entries.find((c) => c.slug === slug) ?? entries.find((c) => c.planSlug === slug || c.aliases.includes(slug));
   if (!course) notFound();
   const reviews = course.id ? await getPublishedReviews({ courseId: course.id }, { take: 100 }) : [];
   const base = `/universities/${params.id}`;
@@ -77,7 +77,7 @@ export default async function CoursePage(props: { params: Promise<{ id: string; 
         <h2 className="font-display text-xl font-medium mb-4">Ratings out of 5</h2>
         <Criteria reviews={reviews} />
       </section>
-      <ReviewList reviews={reviews} writeHref={reviewHref} />
+      <ReviewList reviews={reviews} writeHref={elsewhere ? null : reviewHref} />
     </div>
   );
 }

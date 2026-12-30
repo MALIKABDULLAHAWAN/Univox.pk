@@ -33,6 +33,17 @@ export const titleKey = (title: string) =>
     .replace(/[^\p{L}\p{M}\p{N}]+/gu, ' ')
     .trim();
 
+/**
+ * One course as two study plans spell it: "Database Systems" and "Database System",
+ * "A & B" and "A, B", "Technology (ICT)" and "Technology".
+ */
+export const courseKey = (title: string) =>
+  titleKey(title.replace(/\((?:A?ICT|PBUH)\)/g, ' '))
+    .split(' ')
+    .filter((w) => w !== 'and')
+    .map((w) => w.replace(/(?<=[^s]{3})s$/, ''))
+    .join(' ');
+
 /** The listed course with the same code or title. `ignoreId` is the one being corrected. */
 export function findDuplicate<T extends { id: string; code: string | null; title: string }>(
   listed: T[],
@@ -40,7 +51,7 @@ export function findDuplicate<T extends { id: string; code: string | null; title
   ignoreId?: string | null
 ): T | undefined {
   return listed.find(
-    (c) => c.id !== ignoreId && ((c.code !== null && codeKey(wanted.code) !== '' && codeKey(c.code) === codeKey(wanted.code)) || titleKey(c.title) === titleKey(wanted.title))
+    (c) => c.id !== ignoreId && ((c.code !== null && codeKey(wanted.code) !== '' && codeKey(c.code) === codeKey(wanted.code)) || courseKey(c.title) === courseKey(wanted.title))
   );
 }
 

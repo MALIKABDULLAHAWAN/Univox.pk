@@ -183,7 +183,7 @@ export default async function DepartmentPage(props: { params: Promise<{ id: stri
       )}
       <section>
         <h2 className="font-display text-xl font-medium mb-3">Department reviews</h2>
-        <ReviewList reviews={reviews} />
+        <ReviewList reviews={reviews} writeHref={elsewhere ? null : `/review/new?university=${params.id}&department=${department.id}`} />
       </section>
     </div>
   );

@@ -156,7 +156,8 @@ export function DepartmentPicker({ groups }: { groups: { university: string; dep
       className="space-y-3"
       onSubmit={(e) => {
         e.preventDefault();
-        if (window.confirm('You can choose only once. Only a univox admin can change it later. Continue?')) {
+        const name = groups.flatMap((g) => g.departments).find((d) => d.id === value)?.name;
+        if (window.confirm(`Set ${name} as your department? You can choose only once. Only a univox admin can change it later.`)) {
           send('/api/account', 'PATCH', { departmentId: value }, 'Department saved.');
         }
       }}
