@@ -30,6 +30,9 @@ type Props = {
   programs: string[];
   initialDepartment: string;
   initialCourse: string;
+  /** From their last review here, so they need not type them again. */
+  initialProgram: string;
+  initialYear: string;
   /** Says which departments this student may review. */
   departmentNote: string;
   /** The student card is still waiting to be checked. */
@@ -55,13 +58,13 @@ function Stars({ label, value, onChange, large }: { label: string; value: number
   );
 }
 
-export default function ReviewForm({ universityId, inviteHref, departments, programs, initialDepartment, initialCourse, departmentNote, waiting }: Props) {
+export default function ReviewForm({ universityId, inviteHref, departments, programs, initialDepartment, initialCourse, initialProgram, initialYear, departmentNote, waiting }: Props) {
   const draftKey = `univox-draft-${universityId}`;
   const [data, setData] = useState({
     departmentId: initialDepartment,
     courseId: initialCourse,
-    program: '',
-    enrollmentYear: '',
+    program: initialProgram,
+    enrollmentYear: initialYear,
     ratings: {} as Record<string, number>,
     comment: '',
     isAnonymous: true,
@@ -83,6 +86,8 @@ export default function ReviewForm({ universityId, inviteHref, departments, prog
         setData((d) => ({
           ...d,
           ...draft,
+          program: draft.program || d.program,
+          enrollmentYear: draft.enrollmentYear || d.enrollmentYear,
           departmentId: initialDepartment || draft.departmentId,
           courseId: initialCourse || draft.courseId,
         }));
