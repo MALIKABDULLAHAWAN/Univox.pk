@@ -26,7 +26,7 @@ const reviewSchema = z.object({
 });
 
 export const POST = route(async (request) => {
-  if (isDemo()) return Response.json({ id: 'preview', status: 'PENDING' }, { status: 201 });
+  if (isDemo()) return { reviewId: 'preview' };
   const user = await requireUser();
   const input = await readJson(request, reviewSchema);
   const { verified } = await requireReviewer(user.id, input.universityId);

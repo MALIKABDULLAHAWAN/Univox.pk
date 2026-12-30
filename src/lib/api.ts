@@ -1,3 +1,4 @@
+import { isDemo } from '@/lib/preview/demo';
 import { NextRequest, NextResponse } from 'next/server';
 import { allowRequest } from '@/lib/limiter';
 import { getCurrentUser, isModerator } from '@/lib/session';
@@ -35,6 +36,7 @@ async function guardWrite(request: NextRequest) {
     throw new ApiError(403, 'Cross-site requests are not allowed');
   }
   if (Number(request.headers.get('content-length') ?? 0) > MAX_BODY_BYTES) throw new ApiError(413, 'That upload is too large');
+  if (isDemo()) return;
   if (!(await allowRequest('write', clientKey(request), WRITES_PER_MINUTE, 60 * 1000))) throw new ApiError(429, 'Too many requests. Try again in a minute.');
 }
 
