@@ -90,12 +90,6 @@ export default async function WriteReviewPage(props: { searchParams: Promise<{ u
                 <Button href="/dashboard">See my review</Button>
               </div>
             ) : affiliation?.status === 'VERIFIED' || waiting ? (
-              <>
-              {waiting && (
-                <p role="status" className="mb-5 rounded-2xl bg-primary-soft px-4 py-3 text-sm">
-                  <strong>We have your card.</strong> You can write now. Your review shows once a moderator has checked both.
-                </p>
-              )}
               <ReviewForm
                 universityId={university.id}
                 departments={university.departments}
@@ -105,7 +99,6 @@ export default async function WriteReviewPage(props: { searchParams: Promise<{ u
                 initialDepartment={searchParams.department ?? ''}
                 initialCourse={searchParams.course ?? ''}
               />
-              </>
             ) : (
               <div className="space-y-4">
                 <h2 className="font-display text-xl font-extrabold">First, show that you study here</h2>

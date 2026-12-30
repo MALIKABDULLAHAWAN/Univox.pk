@@ -167,6 +167,11 @@ export default function ReviewForm({ universityId, inviteHref, departments, prog
 
   return (
     <form onSubmit={submit} className="space-y-6">
+      {waiting && (
+        <p role="status" className="rounded-2xl bg-primary-soft px-4 py-3 text-sm">
+          <strong>We have your card.</strong> You can write now. Your review shows once a moderator has checked both.
+        </p>
+      )}
       <div ref={stars}>
         <div className="flex items-baseline justify-between gap-3">
           <h2 className="font-display text-xl font-extrabold">How is it overall?</h2>
