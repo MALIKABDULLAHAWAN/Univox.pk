@@ -56,6 +56,10 @@
 }
 
 @layer base {
+  /* Keeps a field that gets focus clear of the top bar and the phone's bottom bar. */
+  html {
+    scroll-padding: 6.5rem 0 6rem;
+  }
   body {
     background: rgb(var(--background));
     color: rgb(var(--text));

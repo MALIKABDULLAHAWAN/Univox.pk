@@ -1,6 +1,7 @@
 import Link from 'next/link';
 import Avatar from '@/components/Avatar';
 import ReviewForm from '@/components/ReviewForm';
+import SearchBox from '@/components/SearchBox';
 import VerifyEnrolment from '@/components/VerifyEnrolment';
 import Button from '@/components/ui/Button';
 import { getUniversitySummaries } from '@/lib/data';
@@ -8,26 +9,33 @@ import { filterUniversities, parseFilters } from '@/lib/filters';
 import { shortName } from '@/lib/labels';
 import { mailConfigured } from '@/lib/mail';
 import { prisma } from '@/lib/prisma';
+import { academicYearFor } from '@/lib/review-rules';
+import { getSaved } from '@/lib/saved';
 import { requirePageUser } from '@/lib/session';
+import { siteUrl } from '@/lib/site';
 import { emailMatchesDomains } from '@/lib/verification';
 
 export const dynamic = 'force-dynamic';
 
-const PICKER_SIZE = 24;
+const PICKER_SIZE = 12;
 /** Off until the mail provider clears the account. Pull request #4 replaces links with codes and drops this. */
 const EMAIL_LINKS_ON: boolean = false;
 
 export default async function WriteReviewPage(props: { searchParams: Promise<{ university?: string; department?: string; course?: string; q?: string }> }) {
   const searchParams = await props.searchParams;
   const query = new URLSearchParams(searchParams as Record<string, string>).toString();
-  const user = await requirePageUser(query ? `/review/new?${query}` : '/review/new');
+  const user = await requirePageUser(query ? `/review/new?${query}` : '/review/new', 'signup');
 
-  const matches = searchParams.university ? [] : filterUniversities(await getUniversitySummaries(), parseFilters({ q: searchParams.q }));
+  const found = searchParams.university ? [] : filterUniversities(await getUniversitySummaries(), parseFilters({ q: searchParams.q }));
+  // Before a search, whatever they saved is the likeliest pick.
+  const saved = searchParams.university || searchParams.q ? new Set<string>() : (await getSaved()).slugs;
+  const matches = [...found.filter((u) => saved.has(u.slug)), ...found.filter((u) => !saved.has(u.slug))];
   const university = searchParams.university
     ? await prisma.university.findUnique({
         where: { slug: searchParams.university },
         include: {
           fees: { select: { programName: true } },
+          programs: { select: { name: true } },
           departments: { orderBy: { name: 'asc' }, include: { courses: { orderBy: { code: 'asc' } } } },
         },
       })
@@ -35,6 +43,15 @@ export default async function WriteReviewPage(props: { searchParams: Promise<{ u
   const affiliation = university
     ? await prisma.affiliation.findUnique({ where: { userId_universityId: { userId: user.id, universityId: university.id } } })
     : null;
+  // A card on its way to a moderator is enough to write. Nothing is published until both are checked.
+  const waiting = affiliation?.status === 'PENDING' && affiliation.method === 'MODERATOR';
+  const alreadySent =
+    university && affiliation && !searchParams.course
+      ? await prisma.review.findUnique({
+          where: { userId_scopeKey: { userId: user.id, scopeKey: `university:${university.id}:${academicYearFor(new Date())}` } },
+          select: { id: true },
+        })
+      : null;
 
   return (
     <div className="mx-auto max-w-2xl space-y-4 px-4 py-5">
@@ -43,15 +60,12 @@ export default async function WriteReviewPage(props: { searchParams: Promise<{ u
       {!university ? (
         <>
           <p className="font-semibold">Where do you study?</p>
-          <form action="/review/new" method="get" role="search" className="flex gap-2">
-            <input name="q" type="search" defaultValue={searchParams.q} aria-label="Find your university" placeholder="Name, short name or city" className="field min-w-0 flex-1" />
-            <Button type="submit" variant="secondary">Search</Button>
-          </form>
+          <SearchBox key={searchParams.q} action="/review/new" pick="review" label="Find your university" placeholder="Name, short name or city" defaultValue={searchParams.q} />
           {!matches.length && <p className="text-text-muted">No university matches. Try its short name or city.</p>}
           <ul className="grid grid-cols-2 gap-3 sm:grid-cols-3">
             {matches.slice(0, PICKER_SIZE).map((u) => (
               <li key={u.slug}>
-                <Link href={`/review/new?university=${u.slug}`} className="card flex h-full flex-col items-center gap-2 p-4 text-center hover:border-primary">
+                <Link href={`/review/new?university=${u.slug}`} prefetch={false} className="card flex h-full flex-col items-center gap-2 p-4 text-center hover:border-primary">
                   <Avatar name={u.name} slug={u.slug} size="md" />
                   <span className="font-display font-extrabold">{shortName(u.name)}</span>
                   <span className="text-xs text-text-muted">{u.name}</span>
@@ -69,21 +83,26 @@ export default async function WriteReviewPage(props: { searchParams: Promise<{ u
             <Link href="/review/new" className="inline-flex min-h-11 items-center px-2 text-sm font-bold text-primary">Change</Link>
           </div>
           <div className="card p-5">
-            {affiliation?.status === 'VERIFIED' ? (
+            {alreadySent ? (
+              <div className="space-y-4">
+                <h2 className="font-display text-xl font-extrabold">You&apos;ve reviewed it this year</h2>
+                <p className="text-sm text-text-muted">Each student gets one review of a university per academic year. You can read or change yours in your dashboard.</p>
+                <Button href="/dashboard">See my review</Button>
+              </div>
+            ) : affiliation?.status === 'VERIFIED' || waiting ? (
               <ReviewForm
                 universityId={university.id}
                 departments={university.departments}
-                programs={[...new Set(university.fees.map((f) => f.programName))]}
+                programs={[...new Set([...university.programs, ...university.fees.map((f) => ({ name: f.programName }))].map((p) => p.name))].sort()}
+                waiting={waiting}
+                inviteHref={`https://wa.me/?text=${encodeURIComponent(`I just reviewed ${shortName(university.name)} on univox. Add yours so new students know what it's really like: ${siteUrl()}/review/new?university=${university.slug}`)}`}
                 initialDepartment={searchParams.department ?? ''}
                 initialCourse={searchParams.course ?? ''}
               />
             ) : (
               <div className="space-y-4">
                 <h2 className="font-display text-xl font-extrabold">First, show that you study here</h2>
-                <p className="text-sm text-text-muted">Your review can stay under a pseudonym.</p>
-                {affiliation?.status === 'PENDING' && affiliation.method === 'MODERATOR' && (
-                  <p className="text-sm font-bold">A moderator is checking your request.</p>
-                )}
+                <p className="text-sm text-text-muted">You can write as soon as it&apos;s sent. Your name stays hidden unless you choose to show it.</p>
                 {affiliation?.status === 'REJECTED' && <p className="text-sm font-bold">Your last request was not approved. You can try again.</p>}
                 <VerifyEnrolment universityId={university.id} emailEligible={EMAIL_LINKS_ON && mailConfigured() && Boolean(user.email && emailMatchesDomains(user.email, university.emailDomains))} />
               </div>

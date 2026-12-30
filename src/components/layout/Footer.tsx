@@ -6,7 +6,6 @@ const LINKS = [
   ['/rankings/method', 'How scores work'],
   ['/static/how-verification-works', 'How reviews are checked'],
   ['/about', 'About'],
-  ['/moderation', 'Moderation'],
   ['/takedown', 'Takedown request'],
   ['/terms', 'Terms'],
   ['/privacy', 'Privacy'],
@@ -18,7 +17,7 @@ export default function Footer() {
       <ul className="flex flex-wrap gap-x-4">
         {LINKS.map(([href, label]) => (
           <li key={href}>
-            <Link href={href} className="inline-flex min-h-9 items-center hover:text-text">{label}</Link>
+            <Link href={href} prefetch={false} className="inline-flex min-h-9 items-center hover:text-text">{label}</Link>
           </li>
         ))}
       </ul>

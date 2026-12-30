@@ -1,5 +1,5 @@
 import { z } from 'zod';
-import { ApiError, isDuplicate, readJson, requireUser, requireVerified, route } from '@/lib/api';
+import { ApiError, isDuplicate, readJson, requireReviewer, requireUser, route } from '@/lib/api';
 import { getPublishedReviews } from '@/lib/data';
 import { prisma } from '@/lib/prisma';
 import { academicYearFor, hashReview, MAX_COMMENT_LENGTH, MIN_COMMENT_LENGTH } from '@/lib/review-rules';
@@ -27,7 +27,10 @@ const reviewSchema = z.object({
 export const POST = route(async (request) => {
   const user = await requireUser();
   const input = await readJson(request, reviewSchema);
-  await requireVerified(user.id, input.universityId);
+  const { verified } = await requireReviewer(user.id, input.universityId);
+  if (!verified && (await prisma.review.count({ where: { userId: user.id, universityId: input.universityId } })) > 0) {
+    throw new ApiError(409, 'You can add another review once a moderator has checked your card');
+  }
 
   let departmentId = input.departmentId ?? null;
   const courseId = input.courseId ?? null;

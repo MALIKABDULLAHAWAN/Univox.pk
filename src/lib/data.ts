@@ -27,6 +27,7 @@ async function loadUniversitySummaries() {
       fees: true,
       scholarships: true,
       departments: { select: { name: true, slug: true } },
+      programs: { select: { name: true } },
       reviews: { where: { status: 'PUBLISHED' }, select: { userId: true, overallRating: true, facilities: true } },
     },
     orderBy: { name: 'asc' },
@@ -56,14 +57,17 @@ async function loadUniversitySummaries() {
       minFee: amounts.length ? Math.min(...amounts) : null,
       feesChecked: u.fees.length > 0 && u.fees.every((f) => f.lastVerified !== null),
       scholarshipTag: u.scholarships[0]?.title,
+      fees: u.fees.map((f) => ({ program: f.programName, amount: f.amount })),
+      scholarships: u.scholarships.map((s) => s.title),
       programs: u.fees.map((f) => f.programName),
+      plans: [...new Set(u.programs.map((p) => p.name))],
       departments: u.departments.map((d) => d.name),
     };
   });
 }
 
 /** Every university with its score computed from current fees and published reviews. */
-export const getUniversitySummaries = cache(unstable_cache(loadUniversitySummaries, ['university-summaries-2'], cached));
+export const getUniversitySummaries = cache(unstable_cache(loadUniversitySummaries, ['university-summaries-3'], cached));
 
 export type UniversitySummary = Awaited<ReturnType<typeof getUniversitySummaries>>[number];
 

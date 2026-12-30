@@ -77,6 +77,20 @@ export async function requireVerified(userId: string, universityId: string) {
   }
 }
 
+/**
+ * Writing is open to verified students and to those whose card is with a
+ * moderator. Says which, because only a verified author's review can be published.
+ */
+export async function requireReviewer(userId: string, universityId: string) {
+  const { prisma } = await import('@/lib/prisma');
+  const affiliation = await prisma.affiliation.findUnique({
+    where: { userId_universityId: { userId, universityId } },
+  });
+  if (affiliation?.status === 'VERIFIED') return { verified: true };
+  if (affiliation?.status === 'PENDING' && affiliation.method === 'MODERATOR') return { verified: false };
+  throw new ApiError(403, 'Show that you study at this university first');
+}
+
 export function isDuplicate(error: unknown) {
   return typeof error === 'object' && error !== null && (error as { code?: string }).code === 'P2002';
 }

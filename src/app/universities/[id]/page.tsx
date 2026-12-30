@@ -1,17 +1,19 @@
+import type { Metadata } from 'next';
 import Link from 'next/link';
 import { notFound } from 'next/navigation';
-import { ExternalLink, PenLine, Scale } from 'lucide-react';
+import { BookOpen, ExternalLink, PenLine, Scale } from 'lucide-react';
 import Avatar from '@/components/Avatar';
 import ReviewList from '@/components/ReviewList';
 import SaveButton from '@/components/SaveButton';
 import TierBadge from '@/components/TierBadge';
 import UncheckedNote from '@/components/UncheckedNote';
+import WhatsAppLink from '@/components/WhatsAppLink';
 import Button from '@/components/ui/Button';
 import { formatPkr, getPublishedReviews, getUniversitySummaries } from '@/lib/data';
-import { compactPkr } from '@/lib/labels';
+import { compactPkr, shortName } from '@/lib/labels';
 import { prisma } from '@/lib/prisma';
 import { MIN_REVIEWS_THRESHOLD } from '@/lib/ranking';
-import { getCurrentUser } from '@/lib/session';
+import { getSaved } from '@/lib/saved';
 
 export const dynamic = 'force-dynamic';
 
@@ -24,6 +26,20 @@ const TABS = [
 
 const card = 'card p-5';
 const HEC_LIST = 'https://www.hec.gov.pk/english/universities/pages/recognised.aspx';
+
+export async function generateMetadata(props: { params: Promise<{ id: string }> }): Promise<Metadata> {
+  const { id } = await props.params;
+  const u = (await getUniversitySummaries()).find((x) => x.slug === id);
+  if (!u) return {};
+  const title = `${u.name} · UniVox PK`;
+  const description = [
+    `${u.sector ? `${u.sector} university` : 'University'} in ${u.city}.`,
+    u.minFee === null ? '' : `Fees from PKR ${u.minFee.toLocaleString('en-US')} a year${u.feesChecked ? '' : ' (not checked yet)'}.`,
+    u.plans.length ? 'Courses by semester.' : '',
+    u.reviewCount ? `${u.reviewCount} ${u.reviewCount === 1 ? 'review' : 'reviews'} from verified students.` : 'Be the first student to review it.',
+  ].filter(Boolean).join(' ');
+  return { title, description, openGraph: { title, description } };
+}
 
 export default async function UniversityPage(props: { params: Promise<{ id: string }>; searchParams: Promise<{ tab?: string; dept?: string }> }) {
   const params = await props.params;
@@ -39,10 +55,8 @@ export default async function UniversityPage(props: { params: Promise<{ id: stri
       departments: { orderBy: { name: 'asc' }, include: { _count: { select: { reviews: { where: { status: 'PUBLISHED' } } } } } },
     },
   });
-  const user = await getCurrentUser();
-  const saved = user
-    ? Boolean(await prisma.savedUniversity.findUnique({ where: { userId_universityId: { userId: user.id, universityId: summary.id } } }))
-    : false;
+  const saved = await getSaved();
+  const short = shortName(summary.name);
 
   const tab = TABS.find(([id]) => id === searchParams.tab)?.[0] ?? 'overview';
   const base = `/universities/${summary.slug}`;
@@ -61,6 +75,13 @@ export default async function UniversityPage(props: { params: Promise<{ id: stri
     [summary.minFee === null ? '–' : compactPkr(summary.minFee), 'PKR a year, from'],
     [summary.score === null ? '–' : String(summary.score), summary.score === null ? 'no score yet' : 'score out of 100'],
   ];
+
+  // With no reviews to read, the next best thing is a friend who studies there.
+  const ask = (
+    <WhatsAppLink text={`Do you study at ${short}, or know someone who does? I'd like to know what it's really like. You can review it here:`} path={`/review/new?university=${summary.slug}`}>
+      Ask someone who studies here
+    </WhatsAppLink>
+  );
 
   return (
     <div className="mx-auto max-w-2xl space-y-4 px-4 py-5">
@@ -82,14 +103,15 @@ export default async function UniversityPage(props: { params: Promise<{ id: stri
             {summary.city}{summary.sector ? ` · ${summary.sector}` : ''} <TierBadge tier={summary.tier} />
           </p>
         </div>
-        <div className="flex flex-wrap items-start gap-2">
-          <Button href={`/review/new?university=${summary.slug}`} className="min-w-[180px] flex-1 gap-2">
+        <div className="grid grid-cols-2 gap-2">
+          <Button href={`/review/new?university=${summary.slug}`} className="gap-2 px-3">
             <PenLine className="h-4 w-4" aria-hidden /> Write a review
           </Button>
-          <SaveButton universityId={summary.id} initialSaved={saved} signedIn={Boolean(user)} />
-          <Button href={`/compare?u=${summary.slug}`} variant="secondary" className="gap-2">
+          <SaveButton universityId={summary.id} slug={summary.slug} initialSaved={saved.slugs.has(summary.slug)} signedIn={saved.signedIn} />
+          <Button href={`/compare?u=${summary.slug}`} variant="secondary" className="gap-2 px-3">
             <Scale className="h-4 w-4" aria-hidden /> Compare
           </Button>
+          <WhatsAppLink className="px-3" text={`Have a look at ${short} on univox:`} path={base}>WhatsApp</WhatsAppLink>
         </div>
       </header>
 
@@ -104,6 +126,7 @@ export default async function UniversityPage(props: { params: Promise<{ id: stri
           <Link
             key={id}
             href={`${base}?tab=${id}`}
+            prefetch={false}
             scroll={false}
             aria-current={tab === id ? 'page' : undefined}
             className={`flex min-h-12 items-center justify-center border-b-[3px] text-sm font-bold ${tab === id ? 'border-text text-text' : 'border-transparent text-text-muted'}`}
@@ -115,6 +138,15 @@ export default async function UniversityPage(props: { params: Promise<{ id: stri
 
       {tab === 'overview' && (
         <div className="space-y-4">
+          {university.programs.length > 0 && (
+            <Link href={`${base}?tab=departments`} scroll={false} prefetch={false} className={`${card} flex items-center gap-3 hover:border-primary`}>
+              <BookOpen className="h-6 w-6 shrink-0 text-primary" aria-hidden />
+              <span className="min-w-0 text-sm">
+                <span className="block font-bold">Courses by semester</span>
+                <span className="text-text-muted">{university.programs.length} {university.programs.length === 1 ? 'program' : 'programs'} so far</span>
+              </span>
+            </Link>
+          )}
           <section className={card}>
             <h2 className="sr-only">About</h2>
             {university.description && <p className="mb-3 leading-relaxed">{university.description}</p>}
@@ -161,13 +193,13 @@ export default async function UniversityPage(props: { params: Promise<{ id: stri
             ) : (
               <p className="text-sm text-text-muted">No score yet. It appears once {MIN_REVIEWS_THRESHOLD} verified students have reviewed, if a fee is listed.</p>
             )}
-            <Link href="/rankings/method" className="mt-2 inline-flex min-h-11 items-center text-sm font-bold text-primary">How scores work</Link>
+            <Link href="/rankings/method" prefetch={false} className="mt-2 inline-flex min-h-11 items-center text-sm font-bold text-primary">How scores work</Link>
           </section>
         </div>
       )}
 
       {tab === 'reviews' && (
-        <ReviewList reviews={await getPublishedReviews({ universityId: summary.id }, { take: 100 })} writeHref={`/review/new?university=${summary.slug}`} />
+        <ReviewList reviews={await getPublishedReviews({ universityId: summary.id }, { take: 100 })} writeHref={`/review/new?university=${summary.slug}`} ask={ask} />
       )}
 
       {tab === 'fees' && (

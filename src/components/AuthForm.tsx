@@ -31,15 +31,28 @@ export default function AuthForm({ mode, callbackUrl, google, initialError }: { 
     }
   };
 
-  const other = `${signup ? '/auth/signin' : '/auth/signup'}?callbackUrl=${encodeURIComponent(callbackUrl)}`;
+  const back = `?callbackUrl=${encodeURIComponent(callbackUrl)}`;
+  const reviewing = callbackUrl.startsWith('/review/new');
+  const tab = (active: boolean) => `flex min-h-11 items-center justify-center rounded-full text-sm font-bold ${active ? 'bg-surface text-text shadow-sm' : 'text-text-muted'}`;
 
   return (
     <div className="card mx-4 my-8 max-w-md space-y-5 p-6 sm:mx-auto">
-      <h1 className="text-2xl font-display font-bold">{signup ? 'Create account' : 'Sign in'}</h1>
+      <nav aria-label="Account" className="grid grid-cols-2 rounded-full bg-surface-muted p-1">
+        <Link href={`/auth/signup${back}`} replace aria-current={signup ? 'page' : undefined} className={tab(signup)}>I&apos;m new</Link>
+        <Link href={`/auth/signin${back}`} replace aria-current={signup ? undefined : 'page'} className={tab(!signup)}>Sign in</Link>
+      </nav>
+      <div>
+        <h1 className="font-display text-2xl font-extrabold">{signup ? 'Create your account' : 'Welcome back'}</h1>
+        {reviewing && (
+          <p className="mt-1 text-sm text-text-muted">
+            {signup ? 'It takes a minute, then you can write your review. Your name stays hidden unless you choose to show it.' : 'Sign in to write your review.'}
+          </p>
+        )}
+      </div>
       {error && <p role="alert" className="rounded-2xl border border-danger p-3 text-sm text-danger">{error}</p>}
       <form onSubmit={submit} className="space-y-4">
-        {signup && <TextInput label="Display name" required minLength={2} maxLength={60} value={name} onChange={(e) => setName(e.target.value)} />}
-        <TextInput label="Email" type="email" required autoComplete="email" value={email} onChange={(e) => setEmail(e.target.value)} helperText={signup ? 'A university address lets you verify by email.' : undefined} />
+        {signup && <TextInput label="Name" autoComplete="nickname" helperText="A nickname is fine." required minLength={2} maxLength={60} value={name} onChange={(e) => setName(e.target.value)} />}
+        <TextInput label="Email" type="email" required autoComplete="email" value={email} onChange={(e) => setEmail(e.target.value)} helperText={signup ? 'Any email you use. You show that you study there in the next step.' : undefined} />
         <TextInput label="Password" type="password" required autoComplete={signup ? 'new-password' : 'current-password'} value={password} onChange={(e) => setPassword(e.target.value)} />
         {signup && (
           <p className="text-xs text-text-muted">
@@ -55,9 +68,6 @@ export default function AuthForm({ mode, callbackUrl, google, initialError }: { 
           Continue with Google
         </Button>
       )}
-      <p className="text-center text-sm">
-        <Link href={other} className="text-primary">{signup ? 'Already have an account? Sign in' : "Don't have an account? Sign up"}</Link>
-      </p>
       <p className="text-center text-xs text-text-muted">
         By continuing you agree to our <Link href="/terms" className="text-primary">Terms</Link> and{' '}
         <Link href="/privacy" className="text-primary">Privacy Policy</Link>.

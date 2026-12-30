@@ -1,30 +1,59 @@
 'use client';
 
-import { useEffect, useState } from 'react';
-import { Star } from 'lucide-react';
+import { useEffect, useRef, useState } from 'react';
+import { Check, ChevronDown, Star } from 'lucide-react';
 import Button from '@/components/ui/Button';
 import TextInput from '@/components/ui/TextInput';
 import { apiRequest } from '@/components/api-client';
 import { shrinkImage } from '@/components/shrink-image';
 import { cn } from '@/lib/utils';
 
+const WORDS = ['', 'Poor', 'Not great', 'Okay', 'Good', 'Great'];
+const MIN_LENGTH = 50;
+const YEARS_BACK = 20;
+
 const CRITERIA = [
-  ['overall', 'Overall (required)'],
+  ['teaching', 'Teaching'],
   ['curriculum', 'Curriculum'],
   ['facilities', 'Labs and facilities'],
-  ['teaching', 'Teaching'],
   ['affordability', 'Affordability'],
 ] as const;
 
+/** Tapping one starts a line in the review, for people who don't know where to begin. */
+const PROMPTS = ['Teachers', 'Labs', 'Hostel', 'Fees', 'Campus life', 'Transport', 'Jobs after'];
+
 type Props = {
   universityId: string;
+  /** Shown to a friend in the message after submitting. */
+  inviteHref: string;
   departments: { id: string; name: string; courses: { id: string; code: string; title: string }[] }[];
   programs: string[];
   initialDepartment: string;
   initialCourse: string;
+  /** The student card is still with a moderator. */
+  waiting: boolean;
 };
 
-export default function ReviewForm({ universityId, departments, programs, initialDepartment, initialCourse }: Props) {
+function Stars({ label, value, onChange, large }: { label: string; value: number; onChange: (stars: number) => void; large?: boolean }) {
+  return (
+    <div className="flex" role="group" aria-label={label}>
+      {[1, 2, 3, 4, 5].map((star) => (
+        <button
+          key={star}
+          type="button"
+          aria-label={`${label}: ${star} of 5, ${WORDS[star]}`}
+          aria-pressed={value === star}
+          onClick={() => onChange(star)}
+          className={cn('grid place-items-center rounded-full hover:bg-surface-muted', large ? 'h-14 w-14' : 'h-11 w-11')}
+        >
+          <Star className={cn(large ? 'h-10 w-10' : 'h-7 w-7', star <= value ? 'fill-star text-star' : 'text-text-muted')} aria-hidden />
+        </button>
+      ))}
+    </div>
+  );
+}
+
+export default function ReviewForm({ universityId, inviteHref, departments, programs, initialDepartment, initialCourse, waiting }: Props) {
   const draftKey = `univox-draft-${universityId}`;
   const [data, setData] = useState({
     departmentId: initialDepartment,
@@ -40,6 +69,9 @@ export default function ReviewForm({ universityId, departments, programs, initia
   const [busy, setBusy] = useState(false);
   const [done, setDone] = useState('');
   const [loaded, setLoaded] = useState(false);
+  const stars = useRef<HTMLDivElement>(null);
+  const comment = useRef<HTMLTextAreaElement>(null);
+  const thisYear = new Date().getFullYear();
 
   // Keep a draft so a dropped connection loses nothing.
   useEffect(() => {
@@ -64,10 +96,26 @@ export default function ReviewForm({ universityId, departments, programs, initia
   }, [data, loaded, done, draftKey]);
 
   const courses = departments.find((d) => d.id === data.departmentId)?.courses ?? [];
+  const missing = MIN_LENGTH - data.comment.trim().length;
+  const rate = (key: string) => (value: number) => setData((d) => ({ ...d, ratings: { ...d.ratings, [key]: value } }));
+
+  const prompt = (word: string) => {
+    setData((d) => ({ ...d, comment: `${d.comment}${d.comment && !d.comment.endsWith('\n') ? '\n' : ''}${word}: ` }));
+    comment.current?.focus();
+  };
 
   const submit = async (e: React.FormEvent) => {
     e.preventDefault();
-    if (!data.ratings.overall) return setError('Choose an overall star rating');
+    if (!data.ratings.overall) {
+      setError('Tap the stars at the top to give an overall rating.');
+      stars.current?.scrollIntoView({ block: 'center' });
+      return;
+    }
+    if (missing > 0) {
+      setError(`Your review needs ${missing} more ${missing === 1 ? 'character' : 'characters'}.`);
+      comment.current?.focus();
+      return;
+    }
     setBusy(true);
     setError('');
     try {
@@ -82,15 +130,18 @@ export default function ReviewForm({ universityId, departments, programs, initia
         isAnonymous: data.isAnonymous,
       });
       localStorage.removeItem(draftKey);
-      let note = 'A moderator will read it before it is shown.';
+      let note = waiting
+        ? 'It shows on the site once a moderator has checked your card and read your review.'
+        : 'It shows on the site once a moderator has read it.';
       if (evidence) {
         const form = new FormData();
         form.set('file', await shrinkImage(evidence));
         await apiRequest(`/api/reviews/${reviewId}/evidence`, 'POST', form).catch((err: Error) => {
-          note += ` The image was not added: ${err.message}. You can add it from your dashboard.`;
+          note += ` The photo was not added: ${err.message}. You can add it from your dashboard.`;
         });
       }
       setDone(note);
+      window.scrollTo({ top: 0 });
     } catch (err) {
       setError((err as Error).message);
     } finally {
@@ -100,10 +151,14 @@ export default function ReviewForm({ universityId, departments, programs, initia
 
   if (done) {
     return (
-      <div className="text-center space-y-4" role="status">
-        <h2 className="text-2xl font-display font-bold">Review submitted</h2>
+      <div className="flex flex-col items-center gap-4 py-4 text-center" role="status">
+        <span className="grid h-16 w-16 place-items-center rounded-full bg-accent text-on-accent"><Check className="h-8 w-8" strokeWidth={3} aria-hidden /></span>
+        <h2 className="font-display text-2xl font-extrabold">Thanks, it&apos;s sent</h2>
         <p className="text-text-muted">{done}</p>
-        <Button href="/dashboard">Go to your dashboard</Button>
+        <div className="flex w-full flex-col gap-2">
+          <a href={inviteHref} target="_blank" rel="noreferrer" className="inline-flex min-h-12 items-center justify-center rounded-full bg-primary px-6 font-bold text-on-primary">Invite classmates on WhatsApp</a>
+          <Button href="/dashboard" variant="secondary" className="h-12">See my reviews</Button>
+        </div>
       </div>
     );
   }
@@ -112,64 +167,91 @@ export default function ReviewForm({ universityId, departments, programs, initia
 
   return (
     <form onSubmit={submit} className="space-y-6">
-      <label className="block text-sm font-medium">
-        Department
-        <select value={data.departmentId} onChange={(e) => setData({ ...data, departmentId: e.target.value, courseId: '' })} className={select}>
-          <option value="">The university as a whole</option>
-          {departments.map((d) => <option key={d.id} value={d.id}>{d.name}</option>)}
-        </select>
-      </label>
-      {courses.length > 0 && (
-        <label className="block text-sm font-medium">
-          Course
-          <select value={data.courseId} onChange={(e) => setData({ ...data, courseId: e.target.value })} className={select}>
-            <option value="">No particular course</option>
-            {courses.map((c) => <option key={c.id} value={c.id}>{c.code}: {c.title}</option>)}
-          </select>
-        </label>
+      {waiting && (
+        <p role="status" className="rounded-2xl bg-primary-soft px-4 py-3 text-sm">
+          <strong>We have your card.</strong> You can write now. Your review shows once a moderator has checked both.
+        </p>
       )}
-      <TextInput label="Program" placeholder="e.g. BS Computer Science" list="programs" required value={data.program} onChange={(e) => setData({ ...data, program: e.target.value })} />
-      <datalist id="programs">{programs.map((p) => <option key={p} value={p} />)}</datalist>
-      <TextInput label="Year you started" inputMode="numeric" required pattern="\d{4}" value={data.enrollmentYear} onChange={(e) => setData({ ...data, enrollmentYear: e.target.value })} />
-
-      <div className="space-y-2">
-        {CRITERIA.map(([key, label]) => (
-          <fieldset key={key} className="flex flex-col gap-1 sm:flex-row sm:items-center sm:justify-between">
-            <legend className="sr-only">{label}</legend>
-            <span className="text-sm font-bold" aria-hidden>{label}</span>
-            <div className="flex">
-              {[1, 2, 3, 4, 5].map((star) => (
-                <button
-                  key={star}
-                  type="button"
-                  aria-label={`${label}: ${star} of 5`}
-                  aria-pressed={data.ratings[key] === star}
-                  onClick={() => setData({ ...data, ratings: { ...data.ratings, [key]: star } })}
-                  className="grid h-12 w-12 place-items-center rounded-full hover:bg-surface-muted"
-                >
-                  <Star className={cn('h-8 w-8', star <= (data.ratings[key] ?? 0) ? 'fill-star text-star' : 'text-text-muted')} aria-hidden />
-                </button>
-              ))}
-            </div>
-          </fieldset>
-        ))}
+      <div ref={stars}>
+        <div className="flex items-baseline justify-between gap-3">
+          <h2 className="font-display text-xl font-extrabold">How is it overall?</h2>
+          <span className="font-bold text-primary" aria-hidden>{WORDS[data.ratings.overall ?? 0]}</span>
+        </div>
+        <div className="-ml-2 mt-1">
+          <Stars label="Overall" large value={data.ratings.overall ?? 0} onChange={rate('overall')} />
+        </div>
       </div>
 
-      <label className="block text-sm font-medium">
-        Your review (at least 50 characters)
-        <textarea required minLength={50} maxLength={5000} value={data.comment} onChange={(e) => setData({ ...data, comment: e.target.value })} className="field mt-1 h-40 py-3" />
-        <span className="text-xs text-text-muted">{data.comment.trim().length} characters</span>
+      <div className="space-y-2">
+        <label htmlFor="comment" className="block font-display text-xl font-extrabold">What should a new student know?</label>
+        <div className="flex flex-wrap gap-2" role="group" aria-label="Topics to write about">
+          {PROMPTS.map((word) => (
+            <button key={word} type="button" onClick={() => prompt(word)} className="min-h-11 rounded-full bg-surface-muted px-3.5 text-sm font-semibold hover:bg-primary-soft">{word}</button>
+          ))}
+        </div>
+        <textarea id="comment" ref={comment} maxLength={5000} value={data.comment} onChange={(e) => setData({ ...data, comment: e.target.value })} placeholder="The good and the bad, in English, Urdu or Roman Urdu. No names, please." aria-describedby="comment-length" className="field h-40 py-3" />
+        <p id="comment-length" className={cn('text-xs', missing > 0 ? 'text-text-muted' : 'font-bold text-primary')}>
+          {missing > 0 ? `${missing} more characters to go` : 'Long enough. Add more if you like.'}
+        </p>
+      </div>
+
+      <div className="grid gap-4 sm:grid-cols-2">
+        <div>
+          <TextInput label="Your program" placeholder="e.g. BS Computer Science" list="programs" required minLength={2} maxLength={120} value={data.program} onChange={(e) => setData({ ...data, program: e.target.value })} />
+          <datalist id="programs">{programs.map((p) => <option key={p} value={p} />)}</datalist>
+        </div>
+        <label className="block text-sm font-medium">
+          Year you started
+          <select required value={data.enrollmentYear} onChange={(e) => setData({ ...data, enrollmentYear: e.target.value })} className="field mt-1.5">
+            <option value="">Choose a year</option>
+            {Array.from({ length: YEARS_BACK }, (_, i) => String(thisYear - i)).map((year) => <option key={year} value={year}>{year}</option>)}
+          </select>
+        </label>
+      </div>
+
+      <details className="group rounded-2xl border border-border" open={Boolean(initialDepartment || initialCourse) || undefined}>
+        <summary className="flex min-h-14 cursor-pointer list-none items-center justify-between gap-2 px-4 font-bold">
+          <span>Add more detail <span className="font-normal text-text-muted">(optional)</span></span>
+          <ChevronDown className="h-5 w-5 transition-transform group-open:rotate-180" aria-hidden />
+        </summary>
+        <div className="space-y-5 border-t border-border p-4">
+          {CRITERIA.map(([key, label]) => (
+            <div key={key} className="flex flex-col sm:flex-row sm:items-center sm:justify-between">
+              <span className="text-sm font-bold" aria-hidden>{label}</span>
+              <span className="-ml-2"><Stars label={label} value={data.ratings[key] ?? 0} onChange={rate(key)} /></span>
+            </div>
+          ))}
+          {departments.length > 0 && (
+            <label className="block text-sm font-medium">
+              Department
+              <select value={data.departmentId} onChange={(e) => setData({ ...data, departmentId: e.target.value, courseId: '' })} className={select}>
+                <option value="">The university as a whole</option>
+                {departments.map((d) => <option key={d.id} value={d.id}>{d.name}</option>)}
+              </select>
+            </label>
+          )}
+          {courses.length > 0 && (
+            <label className="block text-sm font-medium">
+              Course
+              <select value={data.courseId} onChange={(e) => setData({ ...data, courseId: e.target.value })} className={select}>
+                <option value="">No particular course</option>
+                {courses.map((c) => <option key={c.id} value={c.id}>{c.code}: {c.title}</option>)}
+              </select>
+            </label>
+          )}
+          <label className="block text-sm font-medium">
+            A photo that backs it up (JPEG or PNG). Only moderators see it.
+            <input type="file" accept="image/jpeg,image/png" onChange={(e) => setEvidence(e.target.files?.[0] ?? null)} className="mt-1 block w-full text-sm file:mr-3 file:min-h-11 file:rounded-full file:border-0 file:bg-primary-soft file:px-4 file:font-bold file:text-primary" />
+          </label>
+        </div>
+      </details>
+
+      <label className="flex min-h-11 items-start gap-3 text-sm">
+        <input type="checkbox" checked={data.isAnonymous} onChange={(e) => setData({ ...data, isAnonymous: e.target.checked })} className="mt-0.5 h-5 w-5 shrink-0 accent-primary" />
+        <span><strong>Hide my name.</strong> Others see “Student” and a code instead.</span>
       </label>
-      <label className="block text-sm">
-        Evidence, optional (JPEG or PNG). Only moderators see it.
-        <input type="file" accept="image/jpeg,image/png" onChange={(e) => setEvidence(e.target.files?.[0] ?? null)} className="mt-1 block w-full text-sm file:mr-3 file:min-h-11 file:rounded-full file:border-0 file:bg-primary-soft file:px-4 file:font-bold file:text-primary" />
-      </label>
-      <label className="flex items-center gap-3 min-h-11 text-sm">
-        <input type="checkbox" checked={data.isAnonymous} onChange={(e) => setData({ ...data, isAnonymous: e.target.checked })} className="w-5 h-5 accent-primary" />
-        Post under a pseudonym (recommended)
-      </label>
-      {error && <p role="alert" className="text-sm text-danger">{error}</p>}
-      <Button type="submit" size="large" disabled={busy}>{busy ? 'Submitting...' : 'Submit review'}</Button>
+      {error && <p role="alert" className="text-sm font-semibold text-danger">{error}</p>}
+      <Button type="submit" size="large" className="w-full" disabled={busy}>{busy ? 'Sending...' : 'Send review'}</Button>
     </form>
   );
 }
