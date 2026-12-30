@@ -5,7 +5,10 @@ import { mergeCourses, offersProgram, PLAN_REF, type CourseEntry } from '@/lib/p
 import { prisma } from '@/lib/prisma';
 
 export const departmentCourses = cache(async (departmentId: string): Promise<CourseEntry[]> => {
-  const department = await prisma.department.findUnique({ where: { id: departmentId }, include: { courses: true } });
+  const department = await prisma.department.findUnique({
+    where: { id: departmentId },
+    include: { courses: true, university: { select: { departments: { select: { name: true } } } } },
+  });
   if (!department) return [];
   // The eight semesters are a Bachelor's degree. A Master's plan would mix its own in.
   const programs = await prisma.program.findMany({
@@ -16,7 +19,7 @@ export const departmentCourses = cache(async (departmentId: string): Promise<Cou
       courses: { orderBy: [{ semester: 'asc' }, { position: 'asc' }], select: { semester: true, code: true, title: true, credits: true } },
     },
   });
-  return mergeCourses(programs.filter((p) => offersProgram(department, p)), department.courses);
+  return mergeCourses(programs.filter((p) => offersProgram(department, p, department.university.departments)), department.courses);
 });
 
 /**

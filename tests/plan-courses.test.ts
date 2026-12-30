@@ -1,6 +1,6 @@
 import { test } from 'node:test';
 import assert from 'node:assert/strict';
-import { isElectiveSlot, mergeCourses, offersProgram, PLAN_REF, titleSlug } from '../src/lib/plan-courses.ts';
+import { isElectiveSlot, mergeCourses, offersProgram, planDepartment, PLAN_REF, titleSlug } from '../src/lib/plan-courses.ts';
 
 const course = (semester: number, code: string | null, title: string, credits = '3') => ({ semester, code, title, credits });
 const programs = [
@@ -77,4 +77,44 @@ test('a lab, a second part or another course under the same number stays separat
   const titles = ['Machine Learning', 'Machine Learning Lab', 'Final Year Project I', 'Final Year Project II', 'Cloud Computing', 'Field Experience', 'GEN(NS) General Course', 'GEN(SS) General Course'];
   const list = mergeCourses([{ name: 'A', courses: titles.map((t) => course(1, 'CS401', t)) }], []);
   assert.equal(list.length, titles.length);
+});
+
+test('a campus written after a department must match, unless it is the only one of that name', () => {
+  const dept = (name: string, school: string | null = null) => ({ name, school });
+  const program = (name: string, offeredBy: string | null) => ({ name, offeredBy });
+  const ksk = dept('Department of Energy Engineering (KSK)', 'New Campus, Kala Shah Kaku');
+  assert.equal(offersProgram(ksk, program('BSc Energy Systems Management', 'Department of Energy Engineering, New Campus (Kala Shah Kaku)')), true);
+  assert.equal(offersProgram(ksk, program('BSc Energy', 'Department of Energy Engineering, Main Campus')), false);
+  const h11 = dept('Department of Computer Science (Islamabad H-11 Campus)');
+  assert.equal(offersProgram(h11, program('BS Computer Science', 'Department of Computer Science, Islamabad E-8 Campus')), false);
+  const campuses = [dept('Department of Civil Engineering (Nowshera)'), dept('Department of Civil Engineering (Peshawar)')];
+  const shared = { ...program('BSc Civil Engineering', 'Department of Civil Engineering (Peshawar, Nowshera and Bannu campuses)'), level: 'Bachelor' };
+  assert.equal(planDepartment(campuses, shared)!.name, 'Department of Civil Engineering (Peshawar)');
+  const peshawar = dept('Department of Computer Science (Peshawar)');
+  const nowshera = dept('Department of Computer Science (Nowshera)');
+  const bare = program('BS Computer Science', 'Department of Computer Science');
+  assert.equal(offersProgram(peshawar, bare, [peshawar, nowshera]), false);
+  const mining = dept('Department of Mining Engineering (Peshawar)');
+  assert.equal(offersProgram(mining, program('BSc Mining Engineering', 'Department of Mining Engineering'), [mining, nowshera]), true);
+});
+
+test('a plan may name a school by its short form, or without it', () => {
+  const software = { name: 'Department of Software Engineering', school: 'School of Electrical Engineering and Computer Science (SEECS)' };
+  assert.equal(offersProgram(software, { name: 'Bachelor of Software Engineering', offeredBy: 'SEECS, Islamabad and MCS, Rawalpindi (same plan)' }), true);
+  const quetta = { name: 'Department of Computer Science', school: 'NUST Balochistan Campus (NBC)' };
+  assert.equal(offersProgram(quetta, { name: 'BS Computer Science (Balochistan Campus)', offeredBy: 'NUST Balochistan Campus' }), true);
+});
+
+test('one course spelled two ways under one code is listed once, and a lab stays apart', () => {
+  const plan = (name: string, ...courses: [string, string][]) => ({ name, courses: courses.map(([code, title]) => course(1, code, title)) });
+  const list = mergeCourses(
+    [
+      plan('A', ['HM211', 'Islamic Studies'], ['ISL203', 'Fehm-e-Quran – I'], ['CS181', 'Applications of ICT'], ['CS181L', 'Applications of ICT Lab']),
+      plan('B', ['HM211', 'Islamic Studies/Ethics'], ['ISL203', 'Fehmul Quran – I'], ['CS181', 'Applications of Information and Communication Technologies (ICT)']),
+    ],
+    []
+  );
+  assert.equal(list.length, 4);
+  assert.deepEqual(list.find((c) => c.code === 'HM211')!.aliases, ['islamic-studies-ethics']);
+  assert.equal(mergeCourses([plan('A', ['FY4', 'Final Year Project I']), plan('B', ['FY4', 'Final Year Project II'])], []).length, 2);
 });

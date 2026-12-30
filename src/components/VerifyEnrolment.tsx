@@ -23,7 +23,7 @@ export default function VerifyEnrolment({
   const [busy, setBusy] = useState(false);
   const [email, setEmail] = useState('');
   const [entering, setEntering] = useState(codePending);
-  const [codeUnavailable, setCodeUnavailable] = useState(false);
+  const [wantsCard, setWantsCard] = useState(false);
   const router = useRouter();
 
   const run = async (form: 'email' | 'card', action: () => Promise<void>) => {
@@ -36,7 +36,7 @@ export default function VerifyEnrolment({
       const { message } = e as Error;
       setMessage(message);
       // The server points to the card when no code can be sent.
-      if (/student card/i.test(message)) setCodeUnavailable(true);
+      if (/student card/i.test(message)) setWantsCard(true);
     } finally {
       setBusy(false);
     }
@@ -69,8 +69,8 @@ export default function VerifyEnrolment({
       router.refresh();
     });
 
-  // Someone has to look at every card, so it is offered only when a code cannot be used.
-  const offerCard = emailDomains.length === 0 || codeUnavailable;
+  // Someone has to look at every card, so the code comes first and the card is for those who cannot use it.
+  const offerCard = emailDomains.length === 0 || wantsCard;
 
   const answer = (form: 'email' | 'card') =>
     message && from === form ? (
@@ -125,6 +125,11 @@ export default function VerifyEnrolment({
             {answer('email')}
           </form>
         ))}
+      {!offerCard && (
+        <button type="button" className="min-h-11 text-left text-sm font-bold text-primary" onClick={() => setWantsCard(true)}>
+          No university email? Send your student card instead
+        </button>
+      )}
       {offerCard && (
         <form
           className="space-y-3"
