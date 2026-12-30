@@ -68,9 +68,9 @@ export default async function DepartmentPage(props: { params: Promise<{ id: stri
         ]}
         here={department.name}
       />
-      <header className={`${card} flex flex-wrap items-center justify-between gap-4`}>
+      <header className="flex flex-wrap items-center justify-between gap-3">
         <div>
-          <h1 className="text-2xl font-display font-extrabold">{department.name}</h1>
+          <h1 className="text-2xl font-display font-semibold">{department.name}</h1>
           {department.school && <p className="text-sm font-semibold">{department.school}</p>}
           <p className="text-sm text-text-muted">{reviews.length} verified {reviews.length === 1 ? 'review' : 'reviews'}</p>
         </div>
@@ -81,8 +81,8 @@ export default async function DepartmentPage(props: { params: Promise<{ id: stri
         )}
       </header>
       <section id="courses" className="scroll-mt-20 space-y-3">
-        <h2 className="font-display text-xl font-extrabold">Courses by semester</h2>
-        <p className="text-sm font-bold text-text-muted" aria-hidden>Semester</p>
+        <h2 className="font-display text-xl font-semibold">Courses by semester</h2>
+        <p className="text-sm font-semibold text-text-muted" aria-hidden>Semester</p>
         <nav aria-label="Semesters" className="grid grid-cols-5 gap-2 sm:flex sm:flex-wrap">
           {[...semesters, null].map((n) => (
             <Link
@@ -92,7 +92,7 @@ export default async function DepartmentPage(props: { params: Promise<{ id: stri
               prefetch={false}
               aria-current={semester === n ? 'page' : undefined}
               aria-label={n === null ? undefined : `Semester ${n}`}
-              className={`inline-flex min-h-11 min-w-11 items-center justify-center rounded-full px-3 text-sm font-bold ${n === null ? 'col-span-2' : ''} ${semester === n ? 'bg-primary text-on-primary' : 'bg-surface-muted'}`}
+              className={`inline-flex min-h-11 min-w-11 items-center justify-center rounded-md px-3 text-sm font-semibold ${n === null ? 'col-span-2' : ''} ${semester === n ? 'bg-primary text-on-primary' : 'bg-surface-muted'}`}
             >
               {n === null ? 'Electives' : n}
             </Link>
@@ -105,13 +105,14 @@ export default async function DepartmentPage(props: { params: Promise<{ id: stri
               : 'No courses listed for this semester yet. We list them from the university\'s own study plan.'}
           </p>
         )}
+        <div className="divide-y divide-border border-y border-border empty:hidden">
         {shown.map((c) =>
           c.slot ? (
-            <div key={c.ref} className="rounded-3xl border border-dashed border-border p-4 text-sm text-text-muted">
-              {c.title}: the study plan leaves this open. Look under <Link href="?semester=other" scroll={false} className="font-bold text-primary underline">Electives</Link>.
+            <div key={c.ref} className="py-3 text-sm text-text-muted">
+              {c.title}: the study plan leaves this open. Look under <Link href="?semester=other" scroll={false} className="font-semibold text-primary underline">Electives</Link>.
             </div>
           ) : (
-            <Link key={c.ref} href={`${base}/departments/${department.slug}/courses/${c.slug}`} prefetch={false} className="card block p-4 hover:border-primary">
+            <Link key={c.ref} href={`${base}/departments/${department.slug}/courses/${c.slug}`} prefetch={false} className="block py-3 hover:bg-surface-muted">
               <h3 className="font-semibold leading-snug">{c.title}</h3>
               <p className="text-xs text-text-muted">
                 {[
@@ -122,14 +123,15 @@ export default async function DepartmentPage(props: { params: Promise<{ id: stri
               </p>
               {/* A long list of programs buries the title, so past two it is a count. */}
               {c.programs.length > 0 && <p className="text-xs text-text-muted">{c.programs.length > 2 ? `In ${c.programs.length} programs` : c.programs.join(', ')}</p>}
-              {c.id && disputed.has(c.id) && <p className="text-xs font-bold text-danger">Disputed: a correction is being voted on</p>}
+              {c.id && disputed.has(c.id) && <p className="text-xs font-semibold text-danger">Disputed: a correction is being voted on</p>}
             </Link>
           )
         )}
+        </div>
       </section>
       {member && (
         <section className="space-y-3">
-          <h2 className="font-display text-xl font-extrabold">Add to your department</h2>
+          <h2 className="font-display text-xl font-semibold">Add to your department</h2>
           <div className="flex flex-wrap items-start gap-3">
             <AddContribution key={semester ?? 'other'} departmentId={department.id} kind="COURSE" current={{ semester }} label="Add an elective or a missing course" />
             <AddContribution departmentId={department.id} kind="INFO" label="Add other information" />
@@ -138,7 +140,7 @@ export default async function DepartmentPage(props: { params: Promise<{ id: stri
       )}
       {open.length > 0 && (
         <section className="space-y-3">
-          <h2 className="font-display text-xl font-extrabold">Waiting for classmates</h2>
+          <h2 className="font-display text-xl font-semibold">Waiting for classmates</h2>
           {open.map((item) => (
             <ContributionCard key={item.id} item={item} note={item.userId === user!.id ? 'Yours' : undefined}>
               {item.userId !== user!.id && <VoteButtons id={item.id} mine={item.votes.find((v) => v.userId === user!.id)?.agree} />}
@@ -148,7 +150,7 @@ export default async function DepartmentPage(props: { params: Promise<{ id: stri
       )}
       {department.instructors.length > 0 && (
         <section className={card}>
-          <h2 className="font-display text-xl font-extrabold mb-2">Instructors</h2>
+          <h2 className="font-display text-xl font-semibold mb-2">Instructors</h2>
           <ul className="divide-y divide-border">
             {department.instructors.map((i) => (
               <li key={i.id} className="py-2">
@@ -161,7 +163,7 @@ export default async function DepartmentPage(props: { params: Promise<{ id: stri
       )}
       {programs.length > 0 && (
         <section className={card}>
-          <h2 className="font-display text-xl font-extrabold mb-2">Programs</h2>
+          <h2 className="font-display text-xl font-semibold mb-2">Programs</h2>
           <ul className="divide-y divide-border">
             {programs.map((p) => (
               <li key={p.id}>
@@ -176,26 +178,26 @@ export default async function DepartmentPage(props: { params: Promise<{ id: stri
       )}
       {reviews.length > 0 && (
         <section className={card}>
-          <h2 className="font-display text-xl font-extrabold mb-4">Ratings out of 5</h2>
+          <h2 className="font-display text-xl font-semibold mb-4">Ratings out of 5</h2>
           <Criteria reviews={reviews} />
         </section>
       )}
       {notes.length > 0 && (
         <section className="space-y-3">
-          <h2 className="font-display text-xl font-extrabold">From students here</h2>
+          <h2 className="font-display text-xl font-semibold">From students here</h2>
           {notes.map((n) => (
             <article key={n.id} className={`${card} space-y-2`}>
               <h3 className="font-semibold break-words">{n.title}</h3>
-              {disputed.has(n.id) && <p className="text-xs font-bold text-danger">Disputed: a correction is being voted on</p>}
+              {disputed.has(n.id) && <p className="text-xs font-semibold text-danger">Disputed: a correction is being voted on</p>}
               <p className="whitespace-pre-line break-words text-sm">{n.details}</p>
-              {n.sourceUrl && <a href={n.sourceUrl} target="_blank" rel="noreferrer nofollow ugc" className="block break-all text-sm font-bold text-primary">{n.sourceUrl}</a>}
+              {n.sourceUrl && <a href={n.sourceUrl} target="_blank" rel="noreferrer nofollow ugc" className="block break-all text-sm font-semibold text-primary">{n.sourceUrl}</a>}
               {member && !disputed.has(n.id) && <AddContribution departmentId={department.id} kind="INFO" fixes={n.id} current={{ title: n.title, details: n.details, sourceUrl: n.sourceUrl }} label="Suggest a correction" />}
             </article>
           ))}
         </section>
       )}
       <section>
-        <h2 className="font-display text-xl font-extrabold mb-3">Department reviews</h2>
+        <h2 className="font-display text-xl font-semibold mb-3">Department reviews</h2>
         <ReviewList reviews={reviews} writeHref={elsewhere ? null : `/review/new?university=${params.id}&department=${department.id}`} />
       </section>
     </div>

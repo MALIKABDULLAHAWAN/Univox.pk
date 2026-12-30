@@ -58,7 +58,7 @@ export default async function AdminReviewsPage(props: { searchParams: Promise<{ 
 
   return (
     <>
-      <h1 className="font-display text-3xl font-extrabold">Reviews</h1>
+      <h1 className="font-display text-3xl font-semibold">Reviews</h1>
       <div className="flex flex-wrap gap-2">
         {Object.entries(VIEWS).map(([key, v]) => (
           <Link
@@ -66,7 +66,7 @@ export default async function AdminReviewsPage(props: { searchParams: Promise<{ 
             href={`/admin/reviews?view=${key}`}
             prefetch={false}
             aria-current={!id && key === current ? 'page' : undefined}
-            className={`inline-flex min-h-11 items-center rounded-full px-4 text-sm font-bold ${!id && key === current ? 'bg-primary text-on-primary' : 'bg-surface-muted'}`}
+            className={`inline-flex min-h-11 items-center rounded-md px-4 text-sm font-semibold ${!id && key === current ? 'bg-primary text-on-primary' : 'bg-surface-muted'}`}
           >
             {v.label}
           </Link>
@@ -75,7 +75,7 @@ export default async function AdminReviewsPage(props: { searchParams: Promise<{ 
       <form action="/admin/reviews" className="flex gap-2">
         <input type="hidden" name="view" value={current} />
         <input name="q" defaultValue={search} aria-label="Search reviews" placeholder="University or words in the review" className="field min-w-0 flex-1" />
-        <button className="min-h-11 rounded-full border border-border px-5 text-sm font-bold">Search</button>
+        <button className="min-h-11 rounded-md border border-border px-5 text-sm font-semibold">Search</button>
       </form>
       {total > reviews.length && <p className="text-sm text-text-muted">Showing {reviews.length} of {total}. Search to narrow.</p>}
 
@@ -86,7 +86,7 @@ export default async function AdminReviewsPage(props: { searchParams: Promise<{ 
           </p>
           <p className="whitespace-pre-line break-words text-sm">{r.comment}</p>
           {!canApprove(r) && (
-            <p className="text-sm font-bold">
+            <p className="text-sm font-semibold">
               {cardOf(r) === 'REJECTED' ? "This student's card was not approved, so the review can't go up." : "Check this student's card first, under Card checks."}
             </p>
           )}

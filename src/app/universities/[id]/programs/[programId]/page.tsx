@@ -38,19 +38,19 @@ export default async function ProgramPage(props: Props) {
   return (
     <div className="mx-auto max-w-2xl space-y-4 px-4 py-5">
       <nav aria-label="Breadcrumb" className="text-sm">
-        <Link href={`/universities/${program.university.slug}?tab=departments`} className="inline-flex min-h-11 items-center font-bold text-primary">
+        <Link href={`/universities/${program.university.slug}?tab=departments`} className="inline-flex min-h-11 items-center font-semibold text-primary">
           {program.university.name}
         </Link>
       </nav>
       <header className="space-y-2">
-        <h1 className="font-display text-2xl font-extrabold leading-tight">{program.name}</h1>
+        <h1 className="font-display text-2xl font-semibold leading-tight">{program.name}</h1>
         <p className="text-sm text-text-muted">
           {[program.offeredBy, program.catalogueYear, program.totalCredits && `${program.totalCredits} credit hours`].filter(Boolean).join(' · ')}
         </p>
         {program.note && <p className="text-sm">{program.note}</p>}
         {department && <p className="text-sm font-semibold">Open a course to read or write its reviews.</p>}
         <p className="text-xs text-text-muted">Read on the university&apos;s site on {checked}. Plans change, so confirm yours with your department.</p>
-        <a href={program.sourceUrl} target="_blank" rel="noreferrer" className="inline-flex min-h-11 items-center gap-1 text-sm font-bold text-primary">
+        <a href={program.sourceUrl} target="_blank" rel="noreferrer" className="inline-flex min-h-11 items-center gap-1 text-sm font-semibold text-primary">
           {semesters.length ? 'Official plan of study' : 'On the university site'} <ExternalLink className="h-3.5 w-3.5" aria-hidden />
         </a>
       </header>
@@ -65,7 +65,7 @@ export default async function ProgramPage(props: Props) {
 
       {semesters.map((n) => (
         <section key={n} id={`semester-${n}`} className="card scroll-mt-20 p-5">
-          <h2 className="mb-2 font-display text-lg font-extrabold">Semester {n}</h2>
+          <h2 className="mb-2 font-display text-lg font-semibold">Semester {n}</h2>
           <ul className="divide-y divide-border">
             {program.courses.filter((c) => c.semester === n).map((c) => {
               const row = (
