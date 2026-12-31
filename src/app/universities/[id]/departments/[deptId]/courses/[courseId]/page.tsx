@@ -1,3 +1,4 @@
+import type { Metadata } from 'next';
 import Link from 'next/link';
 import { notFound } from 'next/navigation';
 import { AddContribution } from '@/components/ContributionActions';
@@ -13,6 +14,13 @@ import { prisma } from '@/lib/prisma';
 import { getCurrentUser } from '@/lib/session';
 
 export const dynamic = 'force-dynamic';
+
+export async function generateMetadata(props: { params: Promise<{ id: string; deptId: string; courseId: string }> }): Promise<Metadata> {
+  const { id, deptId, courseId } = await props.params;
+  const found = await prisma.department.findFirst({ where: { slug: deptId, university: { slug: id } }, select: { id: true, university: { select: { name: true } } } });
+  const course = found && (await departmentCourses(found.id)).find((c) => c.slug === courseId || c.planSlug === courseId || c.aliases.includes(courseId));
+  return found && course ? { title: `${course.title}, ${shortName(found.university.name)} · UniVox PK` } : {};
+}
 
 export default async function CoursePage(props: { params: Promise<{ id: string; deptId: string; courseId: string }> }) {
   const params = await props.params;
@@ -56,16 +64,17 @@ export default async function CoursePage(props: { params: Promise<{ id: string; 
         <div>
           <h1 className="text-2xl font-display font-extrabold">{course.code ? `${course.code}: ` : ''}{course.title}</h1>
           <p className="text-sm text-text-muted">
-            {[semester, course.credits && `${course.credits} credit hours`, `${reviews.length} verified ${reviews.length === 1 ? 'review' : 'reviews'}`].filter(Boolean).join(' · ')}
+            {[semester, course.credits && `${course.credits} credit hours`, reviews.length > 0 && `${reviews.length} verified ${reviews.length === 1 ? 'review' : 'reviews'}`].filter(Boolean).join(' · ')}
           </p>
-          {course.programs.length > 0 && <p className="text-sm text-text-muted">{course.programs.join(', ')}</p>}
+          {course.programs.length > 0 && <p className="text-sm text-text-muted">{course.programs.length > 2 ? `In ${course.programs.length} programs` : course.programs.join(', ')}</p>}
           {course.sourceUrl && <a href={course.sourceUrl} target="_blank" rel="noreferrer nofollow ugc" className="text-sm font-bold text-primary">Official outline</a>}
           {disputed && <p className="text-sm font-bold text-danger">Disputed: a correction is being voted on</p>}
         </div>
         {elsewhere ? (
           <p className="text-sm text-text-muted">Only students of this department can review it.</p>
         ) : (
-          <Button variant="accent" href={reviewHref}>Review this course</Button>
+          // With no reviews yet, the empty list below asks for the first one.
+          reviews.length > 0 && <Button variant="accent" href={reviewHref}>Review this course</Button>
         )}
       </header>
       {member && !disputed && (

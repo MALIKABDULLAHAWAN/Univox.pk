@@ -89,13 +89,14 @@ export default async function UniversityPage(props: { params: Promise<{ id: stri
   ].filter(Boolean).join(' and ').replace('and S', 'and s');
   const facts: [string, string | null][] = [
     ['Type', university.sector],
-    ['Main campus', `${university.city}, ${university.province}`],
+    ['Main campus', university.city === university.province ? university.city : `${university.city}, ${university.province}`],
     ['Also in', university.campusCities.join(', ')],
   ];
+  // A score that does not exist yet is left out, not shown as a dash.
   const stats = [
     [String(summary.reviewCount), summary.reviewCount === 1 ? 'review' : 'reviews'],
-    [summary.minFee === null ? '–' : compactPkr(summary.minFee), 'PKR a year, from'],
-    [summary.score === null ? '–' : String(summary.score), summary.score === null ? 'no score yet' : 'score out of 100'],
+    [summary.minFee === null ? '–' : compactPkr(summary.minFee), 'PKR a year'],
+    ...(summary.score === null ? [] : [[String(summary.score), 'score out of 100']]),
   ];
 
   // With no reviews to read, the next best thing is a friend who studies there.
@@ -110,7 +111,7 @@ export default async function UniversityPage(props: { params: Promise<{ id: stri
       <header className="space-y-4">
         <div className="flex items-center gap-4">
           <Avatar name={summary.name} slug={summary.slug} size="lg" />
-          <dl className="grid min-w-0 flex-1 grid-cols-3 gap-1 text-center">
+          <dl className="grid min-w-0 flex-1 auto-cols-fr grid-flow-col gap-1 text-center">
             {stats.map(([value, label]) => (
               <div key={label} className="flex min-w-0 flex-col-reverse">
                 <dt className="text-xs leading-tight text-text-muted">{label}</dt>
@@ -235,7 +236,12 @@ export default async function UniversityPage(props: { params: Promise<{ id: stri
                   <div className="font-semibold">{fee.programName}</div>
                   <div className="font-display text-xl font-extrabold">{formatPkr(fee.amount)} <span className="text-sm font-semibold text-text-muted">a year</span></div>
                   {fee.academicYear && <div className="text-sm font-semibold">{fee.academicYear}</div>}
-                  {fee.note && <div className="text-sm text-text-muted">{fee.note}</div>}
+                  {fee.note && (
+                    <details className="text-sm text-text-muted">
+                      <summary className="flex min-h-11 cursor-pointer items-center font-bold text-primary">What it covers</summary>
+                      <p>{fee.note}</p>
+                    </details>
+                  )}
                   <div className="text-xs text-text-muted">
                     {fee.lastVerified
                       ? `Last checked ${fee.lastVerified.toLocaleDateString('en-GB', { day: 'numeric', month: 'short', year: 'numeric' })}`

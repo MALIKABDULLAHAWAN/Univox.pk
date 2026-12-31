@@ -1,3 +1,4 @@
+import type { Metadata } from 'next';
 import Link from 'next/link';
 import { notFound } from 'next/navigation';
 import { AddContribution, VoteButtons } from '@/components/ContributionActions';
@@ -17,6 +18,12 @@ import { getCurrentUser } from '@/lib/session';
 export const dynamic = 'force-dynamic';
 
 const card = 'card p-5';
+
+export async function generateMetadata(props: { params: Promise<{ id: string; deptId: string }> }): Promise<Metadata> {
+  const { id, deptId } = await props.params;
+  const found = await prisma.department.findFirst({ where: { slug: deptId, university: { slug: id } }, select: { name: true, university: { select: { name: true } } } });
+  return found ? { title: `${found.name}, ${shortName(found.university.name)} · UniVox PK` } : {};
+}
 
 export default async function DepartmentPage(props: { params: Promise<{ id: string; deptId: string }>; searchParams: Promise<{ semester?: string }> }) {
   const params = await props.params;
@@ -72,7 +79,7 @@ export default async function DepartmentPage(props: { params: Promise<{ id: stri
         <div>
           <h1 className="text-2xl font-display font-extrabold">{department.name}</h1>
           {department.school && <p className="text-sm font-semibold">{department.school}</p>}
-          <p className="text-sm text-text-muted">{reviews.length} verified {reviews.length === 1 ? 'review' : 'reviews'}</p>
+          {reviews.length > 0 && <p className="text-sm text-text-muted">{reviews.length} verified {reviews.length === 1 ? 'review' : 'reviews'}</p>}
         </div>
         {elsewhere ? (
           <p className="text-sm text-text-muted">You can read this department. Only its students can add or review here.</p>
@@ -117,7 +124,7 @@ export default async function DepartmentPage(props: { params: Promise<{ id: stri
                 {[
                   c.code,
                   c.credits && `${c.credits} credit ${c.credits === '1' ? 'hour' : 'hours'}`,
-                  reviewed.get(c.id ?? '') ? `${reviewed.get(c.id ?? '')} ${reviewed.get(c.id ?? '') === 1 ? 'review' : 'reviews'}` : 'No reviews yet',
+                  reviewed.get(c.id ?? '') && `${reviewed.get(c.id ?? '')} ${reviewed.get(c.id ?? '') === 1 ? 'review' : 'reviews'}`,
                 ].filter(Boolean).join(' · ')}
               </p>
               {/* A long list of programs buries the title, so past two it is a count. */}
@@ -167,7 +174,7 @@ export default async function DepartmentPage(props: { params: Promise<{ id: stri
               <li key={p.id}>
                 <Link href={`${base}/programs/${p.slug}`} prefetch={false} className="flex min-h-12 flex-col justify-center py-2.5 hover:text-primary">
                   <span className="font-semibold leading-snug">{p.name}</span>
-                  <span className="text-xs text-text-muted">{p._count.courses ? 'Courses by semester' : 'Courses not added yet'}</span>
+                  {!p._count.courses && <span className="text-xs text-text-muted">Courses not added yet</span>}
                 </Link>
               </li>
             ))}
@@ -194,10 +201,13 @@ export default async function DepartmentPage(props: { params: Promise<{ id: stri
           ))}
         </section>
       )}
-      <section>
-        <h2 className="font-display text-xl font-extrabold mb-3">Department reviews</h2>
-        <ReviewList reviews={reviews} writeHref={elsewhere ? null : `/review/new?university=${params.id}&department=${department.id}`} />
-      </section>
+      {/* With none yet, the button at the top already asks for the first. */}
+      {reviews.length > 0 && (
+        <section>
+          <h2 className="font-display text-xl font-extrabold mb-3">Department reviews</h2>
+          <ReviewList reviews={reviews} writeHref={elsewhere ? null : `/review/new?university=${params.id}&department=${department.id}`} />
+        </section>
+      )}
     </div>
   );
 }

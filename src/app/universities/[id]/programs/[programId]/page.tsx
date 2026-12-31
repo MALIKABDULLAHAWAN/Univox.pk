@@ -48,8 +48,7 @@ export default async function ProgramPage(props: Props) {
           {[program.offeredBy, program.catalogueYear, program.totalCredits && `${program.totalCredits} credit hours`].filter(Boolean).join(' · ')}
         </p>
         {program.note && <p className="text-sm">{program.note}</p>}
-        {department && <p className="text-sm font-semibold">Open a course to read or write its reviews.</p>}
-        <p className="text-xs text-text-muted">Read on the university&apos;s site on {checked}. Plans change, so confirm yours with your department.</p>
+        <p className="text-xs text-text-muted">Checked {checked}. Confirm yours with your department.</p>
         <a href={program.sourceUrl} target="_blank" rel="noreferrer" className="inline-flex min-h-11 items-center gap-1 text-sm font-bold text-primary">
           {semesters.length ? 'Official plan of study' : 'On the university site'} <ExternalLink className="h-3.5 w-3.5" aria-hidden />
         </a>

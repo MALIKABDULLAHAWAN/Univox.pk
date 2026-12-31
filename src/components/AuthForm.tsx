@@ -59,7 +59,7 @@ export default function AuthForm({ mode, callbackUrl, google, initialError }: { 
         )}
         {signup && (
           <p className="text-xs text-text-muted">
-            {passwordProblems(password).length ? `Needs: ${passwordProblems(password).join(', ')}` : 'Password looks good.'}
+            {!password ? 'At least 8 characters with a number.' : passwordProblems(password).length ? `Needs: ${passwordProblems(password).join(', ')}` : 'Password looks good.'}
           </p>
         )}
         <Button type="submit" size="large" className="w-full" disabled={busy}>

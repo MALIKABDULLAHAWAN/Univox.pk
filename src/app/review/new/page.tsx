@@ -57,6 +57,14 @@ export default async function WriteReviewPage(props: { searchParams: Promise<{ u
           select: { id: true },
         })
       : null;
+  // Someone reviewing a second course should not type their program and year again.
+  const before = university
+    ? await prisma.review.findFirst({
+        where: { userId: user.id, universityId: university.id, program: { not: null } },
+        orderBy: { createdAt: 'desc' },
+        select: { program: true, enrollmentYear: true },
+      })
+    : null;
   // The courses of their own department: the only ones they may review.
   const ownCourses = university?.departments.some((d) => d.id === user.departmentId)
     ? (await departmentCourses(user.departmentId!))
@@ -141,6 +149,8 @@ export default async function WriteReviewPage(props: { searchParams: Promise<{ u
                 programs={[...new Set([...university.programs, ...university.fees.map((f) => ({ name: f.programName }))].map((p) => p.name))].sort()}
                 waiting={waiting}
                 inviteHref={`https://wa.me/?text=${encodeURIComponent(`I just reviewed ${shortName(university.name)} on univox. Add yours so new students know what it's really like: ${siteUrl()}/review/new?university=${university.slug}`)}`}
+                initialProgram={before?.program ?? ''}
+                initialYear={before?.enrollmentYear ? String(before.enrollmentYear) : ''}
                 initialDepartment={searchParams.department ?? ''}
                 initialCourse={searchParams.course ?? ''}
               />

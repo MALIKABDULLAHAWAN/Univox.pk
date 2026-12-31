@@ -2,6 +2,7 @@ import { Star } from 'lucide-react';
 import Badge from '@/components/ui/Badge';
 import ReviewActions from '@/components/ReviewActions';
 import type { PublicReview } from '@/lib/data';
+import { shortName } from '@/lib/labels';
 import { cn } from '@/lib/utils';
 
 export default function ReviewCard({ review, showUniversity = false, className }: { review: PublicReview; showUniversity?: boolean; className?: string }) {
@@ -14,7 +15,7 @@ export default function ReviewCard({ review, showUniversity = false, className }
         <div className="min-w-0 flex-1">
           <h3 className="truncate text-sm font-bold">{review.pseudonym}</h3>
           <p className="text-xs text-text-muted">
-            {[showUniversity ? review.university : null, review.program, review.academicYear].filter(Boolean).join(' · ')}
+            {[showUniversity ? shortName(review.university) : null, review.program, review.academicYear].filter(Boolean).join(' · ')}
           </p>
         </div>
         <div className="flex shrink-0 items-center gap-1" role="img" aria-label={`${review.rating} out of 5 stars`}>

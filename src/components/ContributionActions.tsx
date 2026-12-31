@@ -175,7 +175,7 @@ export function DepartmentPicker({ groups }: { groups: { university: string; dep
           ))}
         </select>
       </label>
-      <p className="text-xs text-text-muted">You can read every department. You add, review and vote only in your own, and you choose it once.</p>
+      <p className="text-xs text-text-muted">You add and review only in yours. You choose it once.</p>
       <Button type="submit" disabled={busy || !value}>Save department</Button>
       {message}
     </form>

@@ -28,13 +28,15 @@ export default async function AdminPage() {
   return (
     <>
       <h1 className="font-display text-3xl font-extrabold">Waiting for you</h1>
-      <ul className="grid gap-3 sm:grid-cols-2">
+      <ul className="card divide-y divide-border overflow-hidden">
         {waiting.map((w) => (
           <li key={w.href}>
-            <Link href={w.href} prefetch={false} className="card block h-full space-y-1 p-5 hover:border-primary">
-              <span className="font-display text-3xl font-extrabold">{w.count}</span>
-              <span className="block font-bold">{w.label}</span>
-              <span className="block text-sm text-text-muted">{w.note}</span>
+            <Link href={w.href} prefetch={false} className="flex min-h-14 items-center gap-3 px-4 py-2 hover:bg-surface-muted">
+              <span className="min-w-0 flex-1">
+                <span className="block font-bold">{w.label}</span>
+                {w.count > 0 && <span className="block text-xs text-text-muted">{w.note}</span>}
+              </span>
+              <span className={w.count > 0 ? 'rounded-full bg-primary px-3 py-1 text-sm font-bold text-on-primary' : 'text-sm text-text-muted'}>{w.count}</span>
             </Link>
           </li>
         ))}

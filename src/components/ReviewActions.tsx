@@ -37,7 +37,7 @@ export default function ReviewActions({ reviewId, confirmations }: { reviewId: s
       <div className="flex items-center justify-between">
         <button type="button" onClick={() => send('confirm', {}, 'Confirmed. Thank you.')} className="flex min-h-11 items-center gap-1.5 rounded-full hover:text-primary">
           <ThumbsUp className="h-5 w-5" aria-hidden />
-          Confirm ({confirmations})
+          Confirm{confirmations > 0 && ` (${confirmations})`}
         </button>
         <button type="button" onClick={() => setFlagging(!flagging)} aria-expanded={flagging} className="flex min-h-11 items-center gap-1.5 hover:text-danger">
           <Flag className="h-5 w-5" aria-hidden />
